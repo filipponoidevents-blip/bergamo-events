@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-11-28T12:10",
+ "generated": "2026-11-28T17:16",
  "this_week": {
   "from": "2026-11-23",
   "to": "2026-11-29",
@@ -269,6 +269,14 @@
       "line2": "Commerciale",
       "time": "00:00",
       "score": 40.6,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Setai Club",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 39.8,
       "fascia": "serata",
       "family": "Commerciale"
      },
@@ -552,12 +560,28 @@
      "family": "House / Elettronica"
     },
     {
+     "line1": "Into The Woods",
+     "line2": "Commerciale",
+     "time": "00:00",
+     "score": 51.3,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "Savana Funk @ Druso",
      "line2": "Disco / Rock",
      "time": "22:00",
      "score": 49.8,
      "fascia": "preserata",
      "family": "House / Elettronica"
+    },
+    {
+     "line1": "Ecco I Nostri Prossimi Format!! @ MURETTO DI BERGAMO",
+     "line2": "dj set, IL NUOVO CARAVAGGIO",
+     "time": "21:00",
+     "score": 48.3,
+     "fascia": "preserata",
+     "family": "Altro"
     },
     {
      "line1": "Sezione.8 @ Ink Club",
@@ -785,6 +809,7 @@
    "@revel_treviglio",
    "@bolgia.official",
    "@vibetheclub",
+   "@setai_club_official",
    "@alonic_shakti",
    "@utopia.direction",
    "@corinna_fm",
@@ -793,8 +818,7 @@
    "@scalpo_punk",
    "@sezione.8",
    "@cafeteriatreviolo",
-   "@earth_ofc",
-   "@kinodeejay"
+   "@earth_ofc"
   ],
   "hashtags": [
    "#bergamo",
@@ -858,6 +882,14 @@
   },
   "preserate": {
    "2026-12-01": [
+    {
+     "line1": "Senti Che Punch Ha Tirato @ MURETTO DI BERGAMO",
+     "line2": "Hip Hop",
+     "time": "00:00",
+     "score": 48.3,
+     "fascia": "preserata",
+     "family": "Hip Hop / Trap"
+    },
     {
      "line1": "Serata Giochi: Scacchi Briscola Scopa @ Ink Club",
      "line2": "dj set",
@@ -1077,6 +1109,14 @@
      "family": "Altro"
     },
     {
+     "line1": "Daste Bistro @ Daste",
+     "line2": "aperitivo",
+     "time": "11:00",
+     "score": 69.5,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Decibel Club",
      "line2": "Latino",
      "time": "14:30",
@@ -1091,10 +1131,14 @@
    "@ninfeasocialclub",
    "@nxtbergamo",
    "@prenotazione",
+   "@daste_bergamo",
    "@consumazione",
    "@gres_art_671",
-   "@daste_bergamo",
    "@vibetheclub",
+   "@berghem_freestyle",
+   "@fede_rich_goat",
+   "@dani_cibbi",
+   "@sle.youngboy",
    "@inkclub_bergamo",
    "@emozioni.in.fiore",
    "@unplug__bg",
@@ -1113,11 +1157,7 @@
    "@naomiplanapadilla",
    "@thanksmike_",
    "@ema___a",
-   "@quei_bravi_ragazzi_bg",
-   "@paolorivapasticceria",
-   "@officinapanarari",
-   "@bolgia.official",
-   "@sommet_night"
+   "@quei_bravi_ragazzi_bg"
   ],
   "hashtags": [
    "#bergamo",
@@ -1498,6 +1538,14 @@
       "line2": "Commerciale",
       "time": "00:00",
       "score": 40.6,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Setai Club",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 39.8,
       "fascia": "serata",
       "family": "Commerciale"
      },
@@ -2069,12 +2117,28 @@
      "family": "House / Elettronica"
     },
     {
+     "line1": "Into The Woods",
+     "line2": "Commerciale",
+     "time": "00:00",
+     "score": 51.3,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "Savana Funk @ Druso",
      "line2": "Disco / Rock",
      "time": "22:00",
      "score": 49.8,
      "fascia": "preserata",
      "family": "House / Elettronica"
+    },
+    {
+     "line1": "Ecco I Nostri Prossimi Format!! @ MURETTO DI BERGAMO",
+     "line2": "dj set, IL NUOVO CARAVAGGIO",
+     "time": "21:00",
+     "score": 48.3,
+     "fascia": "preserata",
+     "family": "Altro"
     },
     {
      "line1": "Sezione.8 @ Ink Club",
@@ -2402,6 +2466,16 @@
       "family": "Altro"
      }
     ],
+    "2026-12-07": [
+     {
+      "line1": "Daste",
+      "line2": "",
+      "time": "22:00",
+      "score": 33.3,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
     "2026-12-11": [
      {
       "line1": "Teatro Miela",
@@ -2562,6 +2636,14 @@
   },
   "preserate": {
    "2026-12-01": [
+    {
+     "line1": "Senti Che Punch Ha Tirato @ MURETTO DI BERGAMO",
+     "line2": "Hip Hop",
+     "time": "00:00",
+     "score": 48.3,
+     "fascia": "preserata",
+     "family": "Hip Hop / Trap"
+    },
     {
      "line1": "Serata Giochi: Scacchi Briscola Scopa @ Ink Club",
      "line2": "dj set",
@@ -2781,6 +2863,14 @@
      "family": "Altro"
     },
     {
+     "line1": "Daste Bistro @ Daste",
+     "line2": "aperitivo",
+     "time": "11:00",
+     "score": 69.5,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Decibel Club",
      "line2": "Latino",
      "time": "14:30",
@@ -2813,6 +2903,14 @@
      "score": 54.2,
      "fascia": "preserata",
      "family": "House / Elettronica"
+    },
+    {
+     "line1": "Longobardia Grand Clash @ MURETTO DI BERGAMO",
+     "line2": "dj set, PIRAHH",
+     "time": "21:30",
+     "score": 48.3,
+     "fascia": "preserata",
+     "family": "Altro"
     },
     {
      "line1": "Quei Bravi Ragazzi",
@@ -2977,6 +3075,14 @@
      "score": 46.5,
      "fascia": "preserata",
      "family": "Commerciale"
+    },
+    {
+     "line1": "Bloom",
+     "line2": "Jazz",
+     "time": "00:00",
+     "score": 35.7,
+     "fascia": "preserata",
+     "family": "Altro"
     }
    ],
    "2026-12-17": [
@@ -3086,17 +3192,18 @@
   "caption_handles": [
    "@prenotazione",
    "@nxtbergamo",
-   "@bolgia.official",
    "@daste_bergamo",
+   "@bolgia.official",
    "@bloom_mezzago",
+   "@consumazione",
    "@drusobg",
    "@ninfeasocialclub",
-   "@consumazione",
    "@gres_art_671",
    "@vibetheclub",
    "@circolinomalpensata_bergamo",
    "@discoteca_queen",
    "@galactica.festival",
+   "@berghem_freestyle",
    "@inkclub_bergamo",
    "@zeroclub.bg",
    "@reservation",
@@ -3112,8 +3219,7 @@
    "@afrodylanofficial",
    "@jolly_club_mantova_",
    "@theboxbergamo",
-   "@teatromiela_trieste",
-   "@coreografie"
+   "@teatromiela_trieste"
   ],
   "hashtags": [
    "#bergamo",

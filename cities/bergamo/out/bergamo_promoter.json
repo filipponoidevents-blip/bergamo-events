@@ -1,20 +1,20 @@
 {
  "city": "Bergamo",
- "generated": "2026-11-28T12:10",
+ "generated": "2026-11-28T17:16",
  "nights": [
   {
    "date": "2026-11-28",
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 11,
-   "load": 469.3,
+   "events": 12,
+   "load": 509.1,
    "level": "piena",
-   "capacity_taken": 8650,
+   "capacity_taken": 9350,
    "by_family": {
     "House / Elettronica": 5,
     "Hip Hop / Trap": 1,
-    "Commerciale": 3,
+    "Commerciale": 4,
     "Altro": 2
    },
    "missing_families": [],
@@ -263,15 +263,15 @@
    "weekday": "lunedì",
    "note": "prefestivo (Immacolata)",
    "weekend_like": true,
-   "events": 3,
-   "load": 156.8,
+   "events": 4,
+   "load": 190.1,
    "level": "media",
-   "capacity_taken": 3500,
+   "capacity_taken": 3900,
    "by_family": {
     "House / Elettronica": 1,
     "Hip Hop / Trap": 1,
     "Commerciale": 1,
-    "Altro": 0
+    "Altro": 1
    },
    "missing_families": [],
    "top": [
@@ -289,6 +289,11 @@
      "title": "[Hip Hop / Commerciale] Ink Club · Nyvek",
      "score": 38.7,
      "capacity": 200
+    },
+    {
+     "title": "Daste",
+     "score": 33.3,
+     "capacity": 400
     }
    ]
   },
