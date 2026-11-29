@@ -12566,10 +12566,10 @@
   "capacity_source": "stima",
   "city": "Bergamo",
   "competition": {
-   "capacity_same_night": 650,
-   "events_same_night": 2,
+   "capacity_same_night": 150,
+   "events_same_night": 1,
    "same_family": 1,
-   "strongest_rival": "Aperitivo Martini @ Bobadilla"
+   "strongest_rival": "Revel Treviglio @ Revel Treviglio"
   },
   "confidence": 0.8,
   "date": "2026-11-29",
@@ -12597,7 +12597,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 3,
+  "rank_in_night": 2,
   "room": null,
   "scope": "zona",
   "score": 7.7,
@@ -12757,34 +12757,34 @@
   "venue_type": "club",
   "weekday": "domenica"
  },
- "2026-11-29-bobadilla": {
+ "2026-11-29-bobadilla-pre": {
   "address": "Via Pascolo, 34, 24044 Dalmine BG",
   "brand": null,
   "capacity": 500,
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 250,
-   "events_same_night": 2,
-   "same_family": 0,
-   "strongest_rival": "Revel Treviglio @ Revel Treviglio"
+   "capacity_same_night": 1850,
+   "events_same_night": 10,
+   "same_family": 2,
+   "strongest_rival": "Sabotage @ Daste"
   },
-  "confidence": 0.7,
+  "confidence": 0.8,
   "date": "2026-11-29",
   "day_note": null,
-  "end": null,
+  "end": "01:00",
   "entry": null,
   "family": "Commerciale",
-  "fascia": "serata",
-  "fascia_why": "locale di solito serata",
-  "first_seen": "2026-11-28",
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 19:00",
+  "first_seen": "2026-11-29",
   "genre": "Commerciale",
   "genre_source": "promoter (conoscenze)",
   "guests": [],
   "handles": [],
   "headliner": null,
-  "id": "2026-11-29-bobadilla",
-  "image": "https://scontent-dfw5-2.cdninstagram.com/v/t39.30808-6/907405124_122208055934838514_5347925806130219315_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=gBffp_i1UykQ7kNvwFpu44d&_nc_oc=AdpWcmth13hZOYw5izxwrwNjhkGs5Ob-P6Aij-lLZpexuoBdFm2YuwAGHa5Pa5BzhUw&_nc_zt=23&_nc_ht=scontent-dfw5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=kQDZu0R-imN8Qm8mU0RrdA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQTSLUifkibtj77hduVdFfd92krwFq847b6cCl8AUchChQ&oe=6B0E6D54",
+  "id": "2026-11-29-bobadilla-pre",
+  "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/928115167_17926347141453485_5946265569667035449_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=kCpuzUwqa4YQ7kNvwHeg_zc&_nc_oc=Adp0p7tgCtlp7NFeBRTX7mchBvhYEujKO2OW0lozMLk0uSuguhys-IAnBj72I40iHQE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=EkSQEW0X6WPGnBBva_TJFQ&_nc_tpa=Q5bMBQI_8ieAG0IFT06rAZoT42zIdh9B1qYbBDJ9kpEzPfz8sBCHVsi-dAu_UR7fNHygNUqbVlCdVHK6Xg&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQUFwcXaMSVqUj5Hooqd1-KfBUjXGzqOwTSdMNxS2PglQA&oe=6B114568",
   "in_posts": true,
   "km": 9.1,
   "lead_days": 5,
@@ -12795,25 +12795,25 @@
   "promoter_followers": 2359,
   "promoter_instagram": "aperitivomartini",
   "promoter_name": "Aperitivo Martini",
-  "rank_in_night": 1,
+  "rank_in_night": 2,
   "room": null,
   "scope": "zona",
-  "score": 43.9,
+  "score": 56.5,
   "score_parts": {
    "capacity": 5.6,
-   "guest": 0.0,
+   "distance": 6.4,
    "promoter": 2.9,
-   "venue": 6,
    "venue_followers": 7.8
   },
   "sources": [
    "instagram-promoter"
   ],
-  "start": null,
+  "start": "19:00",
   "status": "pubblicato",
   "tickets": null,
   "type": "dj set",
   "urls": [
+   "https://www.instagram.com/reel/DgQD0v2DozS/",
    "https://www.instagram.com/p/DgIVaJkmQ93/"
   ],
   "venue": "Bobadilla",
@@ -12830,8 +12830,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 1750,
-   "events_same_night": 9,
+   "capacity_same_night": 2250,
+   "events_same_night": 10,
    "same_family": 1,
    "strongest_rival": "Sabotage @ Daste"
   },
@@ -12859,7 +12859,7 @@
   ],
   "headliner": "DJ KINO",
   "id": "2026-11-29-cafeteria",
-  "image": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/925123264_17967983478198291_831666850607564025_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=S_3zp3nVmvMQ7kNvwGI0tAT&_nc_oc=AdoHSKG9flP2vs6BkliqgAFHjIoNYQieLC0ALmr1dbb6CPAqnzQqvf11YMzCYlDq6fc&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=r08N1Hjswx5fAZWoKHG9Lw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQRK-YjVUlHCWu7QVT3h0_rFZGsTFdqGf1fFvyOfv0PDSw&oe=6B0E51E2",
+  "image": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/925123264_17967983478198291_831666850607564025_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=y1OwuCl5ev4Q7kNvwGaVtZv&_nc_oc=AdqAVrZSWrwMdgTWCAocWnE_1PfJ2Tt82iBxLXZtmqmnDj8C0-SgzhaBkrP4RoK20pI&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ivSsBdyp0h_qde6Td5RmNw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVNeawSrfhTh6zlCpmNLrXa3CnrW7vUnBRnyHSPhsWSIA&oe=6B112D22",
   "in_posts": true,
   "km": 4.0,
   "lead_days": 5,
@@ -12867,10 +12867,10 @@
   "party": "L'Apéritif by Earth",
   "posted": "2026-11-24T11:53+00:00",
   "price": null,
-  "promoter_followers": 1129,
+  "promoter_followers": 1132,
   "promoter_instagram": "earth_ofc",
   "promoter_name": "L'Apéritif by Earth",
-  "rank_in_night": 4,
+  "rank_in_night": 5,
   "room": null,
   "scope": "zona",
   "score": 41.5,
@@ -13056,8 +13056,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 1750,
-   "events_same_night": 9,
+   "capacity_same_night": 2250,
+   "events_same_night": 10,
    "same_family": 4,
    "strongest_rival": "Sabotage @ Daste"
   },
@@ -13096,7 +13096,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 9,
+  "rank_in_night": 10,
   "room": null,
   "scope": "zona",
   "score": 29.4,
@@ -13131,10 +13131,10 @@
   "capacity_source": "conoscenze",
   "city": "Bergamo",
   "competition": {
-   "capacity_same_night": 1450,
-   "events_same_night": 9,
+   "capacity_same_night": 1950,
+   "events_same_night": 10,
    "same_family": 0,
-   "strongest_rival": "Malpaga winter night @ Druso"
+   "strongest_rival": "Aperitivo Martini @ Bobadilla"
   },
   "confidence": 0.99,
   "date": "2026-11-29",
@@ -13176,7 +13176,7 @@
   "party": "Sabotage",
   "posted": "2026-11-22T16:12+00:00",
   "price": 31,
-  "promoter_followers": 15666,
+  "promoter_followers": 15681,
   "promoter_instagram": "sabotagemilano",
   "promoter_name": "Sabotage",
   "rank_in_night": 1,
@@ -13216,9 +13216,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 1650,
-   "events_same_night": 9,
-   "same_family": 1,
+   "capacity_same_night": 2150,
+   "events_same_night": 10,
+   "same_family": 2,
    "strongest_rival": "Sabotage @ Daste"
   },
   "confidence": 0.95,
@@ -13254,7 +13254,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 7,
+  "rank_in_night": 8,
   "room": "sala 1",
   "scope": "zona",
   "score": 30.9,
@@ -13288,9 +13288,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 1650,
-   "events_same_night": 9,
-   "same_family": 1,
+   "capacity_same_night": 2150,
+   "events_same_night": 10,
+   "same_family": 2,
    "strongest_rival": "Sabotage @ Daste"
   },
   "confidence": 0.95,
@@ -13326,7 +13326,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 8,
+  "rank_in_night": 9,
   "room": "sala 2",
   "scope": "zona",
   "score": 30.9,
@@ -13360,8 +13360,8 @@
   "capacity_source": "stima",
   "city": "Bergamo",
   "competition": {
-   "capacity_same_night": 1800,
-   "events_same_night": 9,
+   "capacity_same_night": 2300,
+   "events_same_night": 10,
    "same_family": 4,
    "strongest_rival": "Sabotage @ Daste"
   },
@@ -13391,7 +13391,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 6,
+  "rank_in_night": 7,
   "room": null,
   "scope": "zona",
   "score": 31.8,
@@ -13483,8 +13483,8 @@
   "capacity_source": "stima",
   "city": "Ranica",
   "competition": {
-   "capacity_same_night": 1550,
-   "events_same_night": 9,
+   "capacity_same_night": 2050,
+   "events_same_night": 10,
    "same_family": 4,
    "strongest_rival": "Sabotage @ Daste"
   },
@@ -13516,7 +13516,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 2,
+  "rank_in_night": 3,
   "room": null,
   "scope": "zona",
   "score": 49.8,
@@ -13552,8 +13552,8 @@
   "capacity_source": null,
   "city": "Carobbio degli Angeli",
   "competition": {
-   "capacity_same_night": 1850,
-   "events_same_night": 9,
+   "capacity_same_night": 2350,
+   "events_same_night": 10,
    "same_family": 1,
    "strongest_rival": "Sabotage @ Daste"
   },
@@ -13585,7 +13585,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": "Gabass Subculture",
-  "rank_in_night": 5,
+  "rank_in_night": 6,
   "room": null,
   "scope": "zona",
   "score": 35.3,
@@ -13620,8 +13620,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 1450,
-   "events_same_night": 9,
+   "capacity_same_night": 1950,
+   "events_same_night": 10,
    "same_family": 4,
    "strongest_rival": "Sabotage @ Daste"
   },
@@ -13651,7 +13651,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 3,
+  "rank_in_night": 4,
   "room": null,
   "scope": "zona",
   "score": 42.9,
@@ -13855,8 +13855,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 1750,
-   "events_same_night": 9,
+   "capacity_same_night": 2250,
+   "events_same_night": 10,
    "same_family": 4,
    "strongest_rival": "Sabotage @ Daste"
   },
@@ -13895,7 +13895,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 10,
+  "rank_in_night": 11,
   "room": null,
   "scope": "zona",
   "score": 8.8,
@@ -14116,10 +14116,10 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 600,
-   "events_same_night": 2,
+   "capacity_same_night": 100,
+   "events_same_night": 1,
    "same_family": 1,
-   "strongest_rival": "Aperitivo Martini @ Bobadilla"
+   "strongest_rival": "Kaleidoscopic Cello @ Aula Magna, sede di Sant'Agostino"
   },
   "confidence": 0.7,
   "date": "2026-11-29",
@@ -14147,7 +14147,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 2,
+  "rank_in_night": 1,
   "room": null,
   "scope": "zona",
   "score": 26.6,
@@ -16325,8 +16325,8 @@
   "city": null,
   "competition": {
    "capacity_same_night": 500,
-   "events_same_night": 1,
-   "same_family": 1,
+   "events_same_night": 2,
+   "same_family": 2,
    "strongest_rival": "Sommet @ Vibe Club"
   },
   "confidence": 0.99,
@@ -16921,6 +16921,72 @@
   "venue_type": "open_air",
   "weekday": "sabato"
  },
+ "2026-12-05-officina_panarari": {
+  "address": "Via Caravaggio 31, Treviglio",
+  "brand": null,
+  "capacity": null,
+  "capacity_source": null,
+  "city": "Treviglio",
+  "competition": {
+   "capacity_same_night": 3500,
+   "events_same_night": 2,
+   "same_family": 2,
+   "strongest_rival": "CHELINA MANUHUTU @ Bolgia"
+  },
+  "confidence": 0.75,
+  "date": "2026-12-05",
+  "day_note": null,
+  "end": null,
+  "entry": "gratis",
+  "family": "House / Elettronica",
+  "fascia": "serata",
+  "fascia_why": "finisce a tarda notte",
+  "first_seen": "2026-11-29",
+  "genre": "House",
+  "genre_source": "promoter (conoscenze)",
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2026-12-05-officina_panarari",
+  "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/930722348_18025214276935539_3035732838760241933_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=EABS5tRZM7UQ7kNvwF3dZsM&_nc_oc=AdrQV2mj7x3ymrRMFE21TNBAs9qjY1ycQx-FaRWTmtT5tv7pgNQR-WmxMb_3_ZKlIlA&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=t5A-PfdpQtmvNurZhf51Ig&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWzSlrgqCAOoRm-tDbAGaiSkyC9Y4loCVoGHb22mJ_yyA&oe=6B1148B8",
+  "in_posts": true,
+  "km": 20.8,
+  "lead_days": 8,
+  "nightlife": true,
+  "party": "Naif",
+  "posted": "2026-11-27T11:00+00:00",
+  "price": 0,
+  "promoter_followers": 5130,
+  "promoter_instagram": "naif.party",
+  "promoter_name": "Naif",
+  "rank_in_night": 3,
+  "room": null,
+  "scope": "zona",
+  "score": 24.6,
+  "score_parts": {
+   "capacity": 0.0,
+   "guest": 0.0,
+   "promoter": 4.4,
+   "venue": 3,
+   "venue_followers": 4.5
+  },
+  "sources": [
+   "instagram-promoter"
+  ],
+  "start": null,
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "dj set",
+  "urls": [
+   "https://www.instagram.com/p/DgLpdKoobIR/"
+  ],
+  "venue": "Officina Panarari",
+  "venue_followers": 5416,
+  "venue_instagram": "officinapanarari",
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "sabato"
+ },
  "2026-12-05-paci_paciana-pre": {
   "address": "Via Grumello 61/c, Bergamo",
   "brand": null,
@@ -17137,8 +17203,8 @@
   "city": "Treviolo",
   "competition": {
    "capacity_same_night": 3000,
-   "events_same_night": 1,
-   "same_family": 1,
+   "events_same_night": 2,
+   "same_family": 2,
    "strongest_rival": "CHELINA MANUHUTU @ Bolgia"
   },
   "confidence": 0.9,
@@ -17381,7 +17447,7 @@
   "party": "Daste Bistro",
   "posted": "2026-11-27T12:39+00:00",
   "price": null,
-  "promoter_followers": 9440,
+  "promoter_followers": 9441,
   "promoter_instagram": "daste_bistro",
   "promoter_name": "Daste Bistro",
   "rank_in_night": 2,
@@ -17686,7 +17752,7 @@
   "competition": {
    "capacity_same_night": 1850,
    "events_same_night": 5,
-   "same_family": 3,
+   "same_family": 2,
    "strongest_rival": "Alive @ Vibe Club"
   },
   "confidence": 0.9,
@@ -17749,8 +17815,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 900,
-   "events_same_night": 3,
+   "capacity_same_night": 1500,
+   "events_same_night": 4,
    "same_family": 0,
    "strongest_rival": "Afrodylan @ Druso"
   },
@@ -17817,6 +17883,74 @@
   "venue_type": "club",
   "weekday": "lunedì"
  },
+ "2026-12-07-capogiro": {
+  "address": "Via Trento, 14, 24035 Curno BG",
+  "brand": null,
+  "capacity": 600,
+  "capacity_source": "stima",
+  "city": null,
+  "competition": {
+   "capacity_same_night": 3900,
+   "events_same_night": 4,
+   "same_family": 1,
+   "strongest_rival": "NOVAH @ Bolgia"
+  },
+  "confidence": 0.95,
+  "date": "2026-12-07",
+  "day_note": "prefestivo (Immacolata)",
+  "end": "04:00",
+  "entry": "a pagamento",
+  "family": "Commerciale",
+  "fascia": "serata",
+  "fascia_why": "inizia alle 00:00",
+  "first_seen": "2026-11-29",
+  "genre": "Commerciale",
+  "genre_source": "promoter (conoscenze)",
+  "guests": [],
+  "handles": [
+   "capogirojoyclub"
+  ],
+  "headliner": null,
+  "id": "2026-12-07-capogiro",
+  "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/934909370_18027930680949120_4985185281410519476_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0aRr9wmuSSQQ7kNvwFNHPAx&_nc_oc=AdrxaWZuWcCIxQTMkFiJJvkhcc3aRqYEri-mUfEqg20qVSbswao2PmI8P1e0PYH44OM&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Yj5aGAhFO1SBxyBpUNa7vA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVKlCFO09tKKvDkLCs5F_rSTAs9LFQZmpwTnx-2g4d3eg&oe=6B1126DD",
+  "in_posts": true,
+  "km": 4.8,
+  "lead_days": 10,
+  "nightlife": true,
+  "party": "Spicy",
+  "posted": "2026-11-27T17:59+00:00",
+  "price": null,
+  "promoter_followers": 4066,
+  "promoter_instagram": "spicy.italy",
+  "promoter_name": "Spicy",
+  "rank_in_night": 3,
+  "room": null,
+  "scope": "zona",
+  "score": 45.2,
+  "score_parts": {
+   "capacity": 6.1,
+   "guest": 0.0,
+   "promoter": 4.0,
+   "venue": 6,
+   "venue_followers": 6.7
+  },
+  "sources": [
+   "instagram-promoter"
+  ],
+  "start": "00:00",
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "dj set",
+  "urls": [
+   "https://www.instagram.com/p/DgQQ-QpB4q-/"
+  ],
+  "venue": "Capogiro",
+  "venue_followers": 17770,
+  "venue_instagram": "capogirojoyclub",
+  "venue_known": true,
+  "venue_type": "club",
+  "weekday": "lunedì"
+ },
  "2026-12-07-daste": {
   "address": "Via Daste e Spalenga 13-15, 24125 Bergamo",
   "brand": null,
@@ -17824,8 +17958,8 @@
   "capacity_source": "conoscenze",
   "city": "Bergamo",
   "competition": {
-   "capacity_same_night": 3500,
-   "events_same_night": 3,
+   "capacity_same_night": 4100,
+   "events_same_night": 4,
    "same_family": 0,
    "strongest_rival": "NOVAH @ Bolgia"
   },
@@ -17855,7 +17989,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 4,
+  "rank_in_night": 5,
   "room": null,
   "scope": "zona",
   "score": 33.3,
@@ -17890,9 +18024,9 @@
   "capacity_source": "stima",
   "city": "Ranica",
   "competition": {
-   "capacity_same_night": 3600,
-   "events_same_night": 3,
-   "same_family": 0,
+   "capacity_same_night": 4200,
+   "events_same_night": 4,
+   "same_family": 1,
    "strongest_rival": "NOVAH @ Bolgia"
   },
   "confidence": 0.95,
@@ -17993,8 +18127,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 3700,
-   "events_same_night": 3,
+   "capacity_same_night": 4300,
+   "events_same_night": 4,
    "same_family": 0,
    "strongest_rival": "NOVAH @ Bolgia"
   },
@@ -18054,7 +18188,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 3,
+  "rank_in_night": 4,
   "room": null,
   "scope": "zona",
   "score": 38.7,
@@ -18091,7 +18225,7 @@
   "competition": {
    "capacity_same_night": 1700,
    "events_same_night": 5,
-   "same_family": 3,
+   "same_family": 0,
    "strongest_rival": "Alive @ Vibe Club"
   },
   "confidence": 0.95,
@@ -18099,12 +18233,12 @@
   "day_note": "prefestivo (Immacolata)",
   "end": null,
   "entry": "gratis",
-  "family": "Altro",
+  "family": "Hip Hop / Trap",
   "fascia": "preserata",
   "fascia_why": "inizia alle 21:30",
   "first_seen": "2026-11-28",
-  "genre": null,
-  "genre_source": null,
+  "genre": "Hip Hop",
+  "genre_source": "locale (abitudine)",
   "guests": [
    {
     "followers": 1596,
@@ -18219,7 +18353,7 @@
   "competition": {
    "capacity_same_night": 850,
    "events_same_night": 5,
-   "same_family": 3,
+   "same_family": 2,
    "strongest_rival": "Alive @ Vibe Club"
   },
   "confidence": 0.9,
@@ -18490,7 +18624,7 @@
   "competition": {
    "capacity_same_night": 1350,
    "events_same_night": 5,
-   "same_family": 3,
+   "same_family": 2,
    "strongest_rival": "NXT Station @ NXT Station"
   },
   "confidence": 0.85,
@@ -19832,17 +19966,34 @@
   "fascia": "serata",
   "fascia_why": "inizia alle 23:30",
   "first_seen": "2026-11-25",
-  "genre": "Techno",
-  "genre_source": "locale (conoscenze)",
+  "genre": "Hard Techno",
+  "genre_source": "promoter (conoscenze)",
   "guests": [
    {
     "followers": null,
     "instagram": null,
     "level": null,
     "name": "VLADIMIR CAUCHEMAR"
+   },
+   {
+    "followers": null,
+    "instagram": "vladimircauchemar",
+    "level": null,
+    "name": "vladimircauchemar"
+   },
+   {
+    "followers": null,
+    "instagram": "hell_reporter",
+    "level": null,
+    "name": "hell_reporter"
    }
   ],
-  "handles": [],
+  "handles": [
+   "bolgia.official",
+   "hell_reporter",
+   "vladimircauchemar",
+   "zeroclub.bg"
+  ],
   "headliner": "VLADIMIR CAUCHEMAR",
   "id": "2026-12-12-bolgia",
   "image": "https://scontent-sjc6-1.cdninstagram.com/v/t51.71878-15/922541323_1912833519852801_4982131488213215557_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=KM5mHPSnsQsQ7kNvwHeNt6N&_nc_oc=AdpF4v1FuHdoKTD-U_3RTzY5-mdIKRDd6Wp64JGrHg2NTXjY8LSocmrCd8OMHbAqKXk&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Qme2wSiTr5FNdTi-L_nNiA&_nc_tpa=Q5bMBQLPWhe4LhuCrVpkvJZSR6hMqIyAiZj1DF30C1MJF8bSXaoYxmSH7xpAMYBcpapCDbHqkM9xg7PGEw&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQV3BXbwcqy3H7FykoOn4MCVoDd5UtZ9gPNuwcsxkGoGRw&oe=6B10834F",
@@ -19850,26 +20001,27 @@
   "km": 9.2,
   "lead_days": 17,
   "nightlife": true,
-  "party": null,
+  "party": "Hidden Hell",
   "posted": "2026-11-25T13:39+00:00",
   "price": 20,
-  "promoter_followers": null,
-  "promoter_instagram": null,
-  "promoter_name": null,
-  "rank_in_night": 2,
+  "promoter_followers": 11154,
+  "promoter_instagram": "hiddenhell.techno",
+  "promoter_name": "Hidden Hell",
+  "rank_in_night": 1,
   "room": null,
   "scope": "zona",
-  "score": 60.0,
+  "score": 71.8,
   "score_parts": {
    "capacity": 10.0,
    "guest": 0.0,
-   "promoter": 0.0,
+   "promoter": 5.9,
    "venue": 10,
    "venue_followers": 10.0
   },
   "sources": [
    "instagram",
-   "instagram-locale"
+   "instagram-locale",
+   "instagram-promoter"
   ],
   "start": "23:30",
   "status": "pubblicato",
@@ -19877,6 +20029,7 @@
   "type": "dj set",
   "urls": [
    "https://www.instagram.com/reel/DgKptz0oLax/",
+   "https://www.instagram.com/p/DgSFXg3kW3M/",
    "https://www.instagram.com/reel/DgKqkhxuflY/"
   ],
   "venue": "Bolgia",
@@ -20174,7 +20327,7 @@
    "capacity_same_night": 3000,
    "events_same_night": 1,
    "same_family": 1,
-   "strongest_rival": "VLADIMIR CAUCHEMAR @ Bolgia"
+   "strongest_rival": "Hidden Hell @ Bolgia"
   },
   "confidence": 0.9,
   "date": "2026-12-12",
@@ -20241,7 +20394,7 @@
   "promoter_followers": 7886,
   "promoter_instagram": "noidfamilia",
   "promoter_name": "NØID",
-  "rank_in_night": 1,
+  "rank_in_night": 2,
   "room": null,
   "scope": "zona",
   "score": 66.3,
@@ -21863,6 +22016,90 @@
   "venue_type": "club",
   "weekday": "mercoledì"
  },
+ "2026-12-25-bolgia": {
+  "address": "Via Vaccarezza 8",
+  "brand": null,
+  "capacity": 3000,
+  "capacity_source": "stima",
+  "city": null,
+  "competition": {
+   "capacity_same_night": 100,
+   "events_same_night": 1,
+   "same_family": 0,
+   "strongest_rival": "Via Treviglio 2058, Fara Gera d'Adda @ Via Treviglio 2058, Fara Gera d'Adda"
+  },
+  "confidence": 0.75,
+  "date": "2026-12-25",
+  "day_note": "prefestivo (Santo Stefano)",
+  "end": null,
+  "entry": null,
+  "family": "House / Elettronica",
+  "fascia": "serata",
+  "fascia_why": "locale di solito serata",
+  "first_seen": "2026-11-29",
+  "genre": "Hard Techno",
+  "genre_source": "promoter (conoscenze)",
+  "guests": [
+   {
+    "followers": null,
+    "instagram": "vladimircauchemar",
+    "level": null,
+    "name": "vladimircauchemar"
+   },
+   {
+    "followers": null,
+    "instagram": "hell_reporter",
+    "level": null,
+    "name": "hell_reporter"
+   }
+  ],
+  "handles": [
+   "bolgia.official",
+   "hell_reporter",
+   "vladimircauchemar",
+   "zeroclub.bg"
+  ],
+  "headliner": null,
+  "id": "2026-12-25-bolgia",
+  "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/931658419_18101151785673094_6566986978813367858_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=TQ_ZNM_Dab0Q7kNvwF9lUG9&_nc_oc=AdofOo9gMlakySP6kzs_MpHkt-5yt_4THpkscXjbVclSi7Ejzg7eeW5AwnqHbMRzAck&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=nzo__yjjXDNP7N_jdWrD9w&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXfrJJRF-dU4iLmQQIUOSH1ngYv4T0HWUMbVzDDJrb0WQ&oe=6B115495",
+  "in_posts": true,
+  "km": 9.2,
+  "lead_days": 27,
+  "nightlife": true,
+  "party": "Hidden Hell",
+  "posted": "2026-11-28T10:52+00:00",
+  "price": null,
+  "promoter_followers": 11154,
+  "promoter_instagram": "hiddenhell.techno",
+  "promoter_name": "Hidden Hell",
+  "rank_in_night": 1,
+  "room": null,
+  "scope": "zona",
+  "score": 71.8,
+  "score_parts": {
+   "capacity": 10.0,
+   "guest": 0.0,
+   "promoter": 5.9,
+   "venue": 10,
+   "venue_followers": 10.0
+  },
+  "sources": [
+   "instagram-promoter"
+  ],
+  "start": null,
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "dj set",
+  "urls": [
+   "https://www.instagram.com/p/DgSFXg3kW3M/"
+  ],
+  "venue": "Bolgia",
+  "venue_followers": 125473,
+  "venue_instagram": "bolgia.official",
+  "venue_known": true,
+  "venue_type": "club",
+  "weekday": "venerdì"
+ },
  "2026-12-25-druso": {
   "address": "Via Antonio Locatelli 17, 24020, Ranica",
   "brand": null,
@@ -21954,10 +22191,10 @@
   "capacity_source": "stima",
   "city": "Treviglio",
   "competition": {
-   "capacity_same_night": 0,
-   "events_same_night": 0,
+   "capacity_same_night": 3000,
+   "events_same_night": 1,
    "same_family": 0,
-   "strongest_rival": null
+   "strongest_rival": "Hidden Hell @ Bolgia"
   },
   "confidence": 0.9,
   "date": "2026-12-25",
@@ -21994,7 +22231,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 1,
+  "rank_in_night": 2,
   "room": null,
   "scope": "zona",
   "score": 7.7,
@@ -22614,7 +22851,7 @@
   "party": "Naif",
   "posted": "2026-11-22T17:10+00:00",
   "price": 25,
-  "promoter_followers": 5132,
+  "promoter_followers": 5130,
   "promoter_instagram": "naif.party",
   "promoter_name": "Naif",
   "rank_in_night": 2,

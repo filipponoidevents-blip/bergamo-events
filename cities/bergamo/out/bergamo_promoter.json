@@ -1,76 +1,28 @@
 {
  "city": "Bergamo",
- "generated": "2026-11-28T17:16",
+ "generated": "2026-11-29T00:05",
  "nights": [
-  {
-   "date": "2026-11-28",
-   "weekday": "sabato",
-   "note": null,
-   "weekend_like": true,
-   "events": 12,
-   "load": 509.1,
-   "level": "piena",
-   "capacity_taken": 9350,
-   "by_family": {
-    "House / Elettronica": 5,
-    "Hip Hop / Trap": 1,
-    "Commerciale": 4,
-    "Altro": 2
-   },
-   "missing_families": [],
-   "top": [
-    {
-     "title": "Divina Music Bar · Miss DIVINA Fulvio Facchinetti",
-     "score": 60.6,
-     "capacity": 950
-    },
-    {
-     "title": "[Techno] Bolgia · MARIE VAUNT",
-     "score": 60.0,
-     "capacity": 3000
-    },
-    {
-     "title": "[Trap] Nikita · Savage",
-     "score": 51.6,
-     "capacity": 1000
-    },
-    {
-     "title": "[Commerciale] Capogiro · Cheri",
-     "score": 45.6,
-     "capacity": 600
-    },
-    {
-     "title": "[Commerciale] Thanka · Gloss Party",
-     "score": 40.6,
-     "capacity": 1000
-    }
-   ]
-  },
   {
    "date": "2026-11-29",
    "weekday": "domenica",
    "note": null,
    "weekend_like": false,
-   "events": 3,
-   "load": 78.2,
-   "level": "media",
-   "capacity_taken": 750,
+   "events": 2,
+   "load": 34.3,
+   "level": "tranquilla",
+   "capacity_taken": 250,
    "by_family": {
     "House / Elettronica": 0,
     "Hip Hop / Trap": 0,
-    "Commerciale": 1,
+    "Commerciale": 0,
     "Altro": 2
    },
    "missing_families": [
     "House / Elettronica",
-    "Hip Hop / Trap"
+    "Hip Hop / Trap",
+    "Commerciale"
    ],
    "top": [
-    {
-     "title": "[Commerciale] Bobadilla · Aperitivo Martini",
-     "score": 43.9,
-     "capacity": 500
-    },
     {
      "title": "[Rock] Revel Treviglio",
      "score": 26.6,
@@ -209,12 +161,12 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 2,
-   "load": 95.5,
+   "events": 3,
+   "load": 120.1,
    "level": "media",
    "capacity_taken": 3500,
    "by_family": {
-    "House / Elettronica": 2,
+    "House / Elettronica": 3,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
     "Altro": 0
@@ -233,6 +185,11 @@
      "title": "[House] Vibe Club · Sommet",
      "score": 35.5,
      "capacity": 500
+    },
+    {
+     "title": "[House] Officina Panarari · Naif",
+     "score": 24.6,
+     "capacity": null
     }
    ]
   },
@@ -263,14 +220,14 @@
    "weekday": "lunedì",
    "note": "prefestivo (Immacolata)",
    "weekend_like": true,
-   "events": 4,
-   "load": 190.1,
+   "events": 5,
+   "load": 235.3,
    "level": "media",
-   "capacity_taken": 3900,
+   "capacity_taken": 4500,
    "by_family": {
     "House / Elettronica": 1,
     "Hip Hop / Trap": 1,
-    "Commerciale": 1,
+    "Commerciale": 2,
     "Altro": 1
    },
    "missing_families": [],
@@ -284,6 +241,11 @@
      "title": "[Afro / Reggaeton] Druso · Afrodylan",
      "score": 58.1,
      "capacity": 300
+    },
+    {
+     "title": "[Commerciale] Capogiro · Spicy",
+     "score": 45.2,
+     "capacity": 600
     },
     {
      "title": "[Hip Hop / Commerciale] Ink Club · Nyvek",
@@ -402,7 +364,7 @@
    "note": null,
    "weekend_like": true,
    "events": 2,
-   "load": 126.3,
+   "load": 138.1,
    "level": "media",
    "capacity_taken": 3500,
    "by_family": {
@@ -417,14 +379,14 @@
    ],
    "top": [
     {
+     "title": "[Hard Techno] Bolgia · Hidden Hell w/ VLADIMIR CAUCHEMAR",
+     "score": 71.8,
+     "capacity": 3000
+    },
+    {
      "title": "[House] Zero Club · NØID w/ Germano Ventura",
      "score": 66.3,
      "capacity": 500
-    },
-    {
-     "title": "[Techno] Bolgia · VLADIMIR CAUCHEMAR",
-     "score": 60.0,
-     "capacity": 3000
     }
    ]
   },
@@ -718,22 +680,26 @@
    "weekday": "venerdì",
    "note": "prefestivo (Santo Stefano)",
    "weekend_like": true,
-   "events": 1,
-   "load": 7.7,
-   "level": "libera",
-   "capacity_taken": 100,
+   "events": 2,
+   "load": 79.5,
+   "level": "media",
+   "capacity_taken": 3100,
    "by_family": {
-    "House / Elettronica": 0,
+    "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
     "Altro": 1
    },
    "missing_families": [
-    "House / Elettronica",
     "Hip Hop / Trap",
     "Commerciale"
    ],
    "top": [
+    {
+     "title": "[Hard Techno] Bolgia · Hidden Hell",
+     "score": 71.8,
+     "capacity": 3000
+    },
     {
      "title": "Via Treviglio 2058, Fara Gera d'Adda",
      "score": 7.7,
@@ -2143,6 +2109,28 @@
    "weekday": "giovedì",
    "note": null,
    "weekend_like": false,
+   "events": 0,
+   "load": 0,
+   "level": "non ancora annunciata",
+   "capacity_taken": 0,
+   "by_family": {
+    "House / Elettronica": 0,
+    "Hip Hop / Trap": 0,
+    "Commerciale": 0,
+    "Altro": 0
+   },
+   "missing_families": [
+    "House / Elettronica",
+    "Hip Hop / Trap",
+    "Commerciale"
+   ],
+   "top": []
+  },
+  {
+   "date": "2027-02-26",
+   "weekday": "venerdì",
+   "note": null,
+   "weekend_like": true,
    "events": 0,
    "load": 0,
    "level": "non ancora annunciata",

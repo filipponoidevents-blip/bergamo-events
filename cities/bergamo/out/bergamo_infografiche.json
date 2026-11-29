@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-11-28T17:16",
+ "generated": "2026-11-29T00:05",
  "this_week": {
   "from": "2026-11-23",
   "to": "2026-11-29",
@@ -285,16 +285,6 @@
       "line2": "Commerciale",
       "time": "00:00",
       "score": 37.3,
-      "fascia": "serata",
-      "family": "Commerciale"
-     }
-    ],
-    "2026-11-29": [
-     {
-      "line1": "Aperitivo Martini @ Bobadilla",
-      "line2": "Commerciale",
-      "time": "00:00",
-      "score": 43.9,
       "fascia": "serata",
       "family": "Commerciale"
      }
@@ -714,6 +704,14 @@
      "family": "Hip Hop / Trap"
     },
     {
+     "line1": "Aperitivo Martini @ Bobadilla",
+     "line2": "Commerciale",
+     "time": "19:00",
+     "score": 56.5,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "Malpaga winter night @ Druso",
      "line2": "Rock",
      "time": "16:00",
@@ -874,6 +872,14 @@
       "line2": "House",
       "time": "00:00",
       "score": 35.5,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
+      "line1": "Naif @ Officina Panarari",
+      "line2": "House",
+      "time": "00:00",
+      "score": 24.6,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -1134,6 +1140,7 @@
    "@daste_bergamo",
    "@consumazione",
    "@gres_art_671",
+   "@officinapanarari",
    "@vibetheclub",
    "@berghem_freestyle",
    "@fede_rich_goat",
@@ -1156,8 +1163,7 @@
    "@icksdresstoimpress",
    "@naomiplanapadilla",
    "@thanksmike_",
-   "@ema___a",
-   "@quei_bravi_ragazzi_bg"
+   "@ema___a"
   ],
   "hashtags": [
    "#bergamo",
@@ -1554,16 +1560,6 @@
       "line2": "Commerciale",
       "time": "00:00",
       "score": 37.3,
-      "fascia": "serata",
-      "family": "Commerciale"
-     }
-    ],
-    "2026-11-29": [
-     {
-      "line1": "Aperitivo Martini @ Bobadilla",
-      "line2": "Commerciale",
-      "time": "00:00",
-      "score": 43.9,
       "fascia": "serata",
       "family": "Commerciale"
      }
@@ -2271,6 +2267,14 @@
      "family": "Hip Hop / Trap"
     },
     {
+     "line1": "Aperitivo Martini @ Bobadilla",
+     "line2": "Commerciale",
+     "time": "19:00",
+     "score": 56.5,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "Malpaga winter night @ Druso",
      "line2": "Rock",
      "time": "16:00",
@@ -2422,6 +2426,14 @@
       "score": 58.1,
       "fascia": "serata",
       "family": "Commerciale"
+     },
+     {
+      "line1": "Spicy @ Capogiro",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 45.2,
+      "fascia": "serata",
+      "family": "Commerciale"
      }
     ],
     "2026-12-08": [
@@ -2544,6 +2556,14 @@
       "score": 35.5,
       "fascia": "serata",
       "family": "House / Elettronica"
+     },
+     {
+      "line1": "Naif @ Officina Panarari",
+      "line2": "House",
+      "time": "00:00",
+      "score": 24.6,
+      "fascia": "serata",
+      "family": "House / Elettronica"
      }
     ],
     "2026-12-07": [
@@ -2558,18 +2578,18 @@
     ],
     "2026-12-12": [
      {
-      "line1": "NØID @ Zero Club",
-      "line2": "House, Germano Ventura",
-      "time": "00:00",
-      "score": 66.3,
+      "line1": "Hidden Hell @ Bolgia",
+      "line2": "Hard Techno, VLADIMIR CAUCHEMAR",
+      "time": "23:30",
+      "score": 71.8,
       "fascia": "serata",
       "family": "House / Elettronica"
      },
      {
-      "line1": "VLADIMIR CAUCHEMAR @ Bolgia",
-      "line2": "Techno",
-      "time": "23:30",
-      "score": 60.0,
+      "line1": "NØID @ Zero Club",
+      "line2": "House, Germano Ventura",
+      "time": "00:00",
+      "score": 66.3,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -2588,6 +2608,16 @@
       "line2": "Techno, Hard Techno, MATTIA TRANI",
       "time": "20:00",
       "score": 46.8,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     }
+    ],
+    "2026-12-25": [
+     {
+      "line1": "Hidden Hell @ Bolgia",
+      "line2": "Hard Techno",
+      "time": "00:00",
+      "score": 71.8,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -2906,11 +2936,11 @@
     },
     {
      "line1": "Longobardia Grand Clash @ MURETTO DI BERGAMO",
-     "line2": "dj set, PIRAHH",
+     "line2": "Hip Hop, PIRAHH",
      "time": "21:30",
      "score": 48.3,
      "fascia": "preserata",
-     "family": "Altro"
+     "family": "Hip Hop / Trap"
     },
     {
      "line1": "Quei Bravi Ragazzi",
@@ -3199,9 +3229,11 @@
    "@drusobg",
    "@ninfeasocialclub",
    "@gres_art_671",
+   "@officinapanarari",
    "@vibetheclub",
    "@circolinomalpensata_bergamo",
    "@discoteca_queen",
+   "@capogirojoyclub",
    "@galactica.festival",
    "@berghem_freestyle",
    "@inkclub_bergamo",
@@ -3211,15 +3243,13 @@
    "@revel_treviglio",
    "@nikita__land",
    "@quei_bravi_ragazzi_bg",
-   "@officinapanarari",
+   "@naif.party",
    "@importanti",
    "@noidfamilia",
    "@tassinocafe",
    "@aliveofficialparty",
    "@afrodylanofficial",
-   "@jolly_club_mantova_",
-   "@theboxbergamo",
-   "@teatromiela_trieste"
+   "@jolly_club_mantova_"
   ],
   "hashtags": [
    "#bergamo",
