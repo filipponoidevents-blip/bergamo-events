@@ -1,6 +1,6 @@
 {
  "city": "Bergamo",
- "generated": "2026-11-29T00:05",
+ "generated": "2026-11-29T08:03",
  "nights": [
   {
    "date": "2026-11-29",
@@ -84,14 +84,14 @@
    "weekday": "mercoledì",
    "note": null,
    "weekend_like": false,
-   "events": 1,
-   "load": 46.3,
-   "level": "tranquilla",
-   "capacity_taken": 500,
+   "events": 2,
+   "load": 82.0,
+   "level": "media",
+   "capacity_taken": 900,
    "by_family": {
     "House / Elettronica": 0,
     "Hip Hop / Trap": 0,
-    "Commerciale": 1,
+    "Commerciale": 2,
     "Altro": 0
    },
    "missing_families": [
@@ -103,6 +103,11 @@
      "title": "[Commerciale 360] Zero Club · Please",
      "score": 46.3,
      "capacity": 500
+    },
+    {
+     "title": "[Latino / Commerciale] Queen Club",
+     "score": 35.7,
+     "capacity": 400
     }
    ]
   },
@@ -133,47 +138,40 @@
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 1,
-   "load": 40.6,
+   "events": 0,
+   "load": 0,
    "level": "libera",
-   "capacity_taken": 1000,
+   "capacity_taken": 0,
    "by_family": {
     "House / Elettronica": 0,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
-    "Altro": 1
+    "Altro": 0
    },
    "missing_families": [
     "House / Elettronica",
     "Hip Hop / Trap",
     "Commerciale"
    ],
-   "top": [
-    {
-     "title": "[Latin] Thanka · Noche Latina",
-     "score": 40.6,
-     "capacity": 1000
-    }
-   ]
+   "top": []
   },
   {
    "date": "2026-12-05",
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 3,
-   "load": 120.1,
-   "level": "media",
-   "capacity_taken": 3500,
+   "events": 4,
+   "load": 154.3,
+   "level": "piena",
+   "capacity_taken": 4000,
    "by_family": {
     "House / Elettronica": 3,
     "Hip Hop / Trap": 0,
-    "Commerciale": 0,
+    "Commerciale": 1,
     "Altro": 0
    },
    "missing_families": [
-    "Hip Hop / Trap",
-    "Commerciale"
+    "Hip Hop / Trap"
    ],
    "top": [
     {
@@ -184,6 +182,11 @@
     {
      "title": "[House] Vibe Club · Sommet",
      "score": 35.5,
+     "capacity": 500
+    },
+    {
+     "title": "[Commerciale] Sabbie Mobili",
+     "score": 34.2,
      "capacity": 500
     },
     {
@@ -220,14 +223,14 @@
    "weekday": "lunedì",
    "note": "prefestivo (Immacolata)",
    "weekend_like": true,
-   "events": 5,
-   "load": 235.3,
+   "events": 7,
+   "load": 289.3,
    "level": "media",
-   "capacity_taken": 4500,
+   "capacity_taken": 5500,
    "by_family": {
     "House / Elettronica": 1,
     "Hip Hop / Trap": 1,
-    "Commerciale": 2,
+    "Commerciale": 4,
     "Altro": 1
    },
    "missing_families": [],
@@ -681,7 +684,7 @@
    "note": "prefestivo (Santo Stefano)",
    "weekend_like": true,
    "events": 2,
-   "load": 79.5,
+   "load": 99.5,
    "level": "media",
    "capacity_taken": 3100,
    "by_family": {
@@ -696,8 +699,8 @@
    ],
    "top": [
     {
-     "title": "[Hard Techno] Bolgia · Hidden Hell",
-     "score": 71.8,
+     "title": "[Hard Techno] Bolgia · Hidden Hell w/ VLADIMIR CAUCHEMAR",
+     "score": 91.8,
      "capacity": 3000
     },
     {

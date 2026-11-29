@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-11-29T00:05",
+ "generated": "2026-11-29T08:03",
  "this_week": {
   "from": "2026-11-23",
   "to": "2026-11-29",
@@ -829,7 +829,6 @@
   "to": "2026-12-06",
   "dates_with_serate": [
    "2026-12-02",
-   "2026-12-04",
    "2026-12-05"
   ],
   "serate_by_family": {
@@ -842,18 +841,24 @@
       "score": 46.3,
       "fascia": "serata",
       "family": "Commerciale"
-     }
-    ]
-   },
-   "Altro": {
-    "2026-12-04": [
+     },
      {
-      "line1": "Noche Latina @ Thanka",
-      "line2": "Latin",
+      "line1": "Queen Club",
+      "line2": "Latino / Commerciale",
       "time": "00:00",
-      "score": 40.6,
+      "score": 35.7,
       "fascia": "serata",
-      "family": "Altro"
+      "family": "Commerciale"
+     }
+    ],
+    "2026-12-05": [
+     {
+      "line1": "Sabbie Mobili",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 34.2,
+      "fascia": "serata",
+      "family": "Commerciale"
      }
     ]
    },
@@ -890,7 +895,7 @@
    "2026-12-01": [
     {
      "line1": "Senti Che Punch Ha Tirato @ MURETTO DI BERGAMO",
-     "line2": "Hip Hop",
+     "line2": "Hip Hop, Dani Cibbi",
      "time": "00:00",
      "score": 48.3,
      "fascia": "preserata",
@@ -997,6 +1002,14 @@
      "score": 57.1,
      "fascia": "preserata",
      "family": "Hip Hop / Trap"
+    },
+    {
+     "line1": "Noche Latina @ Thanka",
+     "line2": "Latin",
+     "time": "22:30",
+     "score": 54.4,
+     "fascia": "preserata",
+     "family": "Altro"
     },
     {
      "line1": "Quei Bravi Ragazzi",
@@ -1143,27 +1156,27 @@
    "@officinapanarari",
    "@vibetheclub",
    "@berghem_freestyle",
-   "@fede_rich_goat",
    "@dani_cibbi",
+   "@fede_rich_goat",
    "@sle.youngboy",
    "@inkclub_bergamo",
    "@emozioni.in.fiore",
    "@unplug__bg",
    "@zeroclub.bg",
    "@please.nights",
+   "@discoteca_queen",
    "@reservation",
    "@contributo",
    "@particolare",
    "@possibilita",
    "@revel_treviglio",
    "@gemboyofficial_",
-   "@thanka.official",
-   "@noche__latina",
    "@nikita__land",
    "@icksdresstoimpress",
    "@naomiplanapadilla",
    "@thanksmike_",
-   "@ema___a"
+   "@ema___a",
+   "@thanka.official"
   ],
   "hashtags": [
    "#bergamo",
@@ -2393,7 +2406,6 @@
   "to": "2026-12-31",
   "dates_with_serate": [
    "2026-12-02",
-   "2026-12-04",
    "2026-12-05",
    "2026-12-07",
    "2026-12-08",
@@ -2416,6 +2428,24 @@
       "score": 46.3,
       "fascia": "serata",
       "family": "Commerciale"
+     },
+     {
+      "line1": "Queen Club",
+      "line2": "Latino / Commerciale",
+      "time": "00:00",
+      "score": 35.7,
+      "fascia": "serata",
+      "family": "Commerciale"
+     }
+    ],
+    "2026-12-05": [
+     {
+      "line1": "Sabbie Mobili",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 34.2,
+      "fascia": "serata",
+      "family": "Commerciale"
      }
     ],
     "2026-12-07": [
@@ -2432,6 +2462,22 @@
       "line2": "Commerciale",
       "time": "00:00",
       "score": 45.2,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Sabbie Mobili",
+      "line2": "Afro, sala 1",
+      "time": "23:30",
+      "score": 27.0,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Sabbie Mobili",
+      "line2": "Afro, sala 2",
+      "time": "23:30",
+      "score": 27.0,
       "fascia": "serata",
       "family": "Commerciale"
      }
@@ -2464,78 +2510,6 @@
       "score": 24.3,
       "fascia": "serata",
       "family": "Commerciale"
-     }
-    ]
-   },
-   "Altro": {
-    "2026-12-04": [
-     {
-      "line1": "Noche Latina @ Thanka",
-      "line2": "Latin",
-      "time": "00:00",
-      "score": 40.6,
-      "fascia": "serata",
-      "family": "Altro"
-     }
-    ],
-    "2026-12-07": [
-     {
-      "line1": "Daste",
-      "line2": "",
-      "time": "22:00",
-      "score": 33.3,
-      "fascia": "serata",
-      "family": "Altro"
-     }
-    ],
-    "2026-12-11": [
-     {
-      "line1": "Teatro Miela",
-      "line2": "Indie / Rock",
-      "time": "21:00",
-      "score": 31.8,
-      "fascia": "serata",
-      "family": "Altro"
-     }
-    ],
-    "2026-12-15": [
-     {
-      "line1": "Morlacchi - Premiata Pasticceria Artigianale",
-      "line2": "",
-      "time": "00:00",
-      "score": 26.7,
-      "fascia": "serata",
-      "family": "Altro"
-     }
-    ],
-    "2026-12-25": [
-     {
-      "line1": "Via Treviglio 2058, Fara Gera d'Adda",
-      "line2": "",
-      "time": "00:00",
-      "score": 7.7,
-      "fascia": "serata",
-      "family": "Altro"
-     }
-    ],
-    "2026-12-26": [
-     {
-      "line1": "Charlie Cinelli @ Bloom",
-      "line2": "Rock / Jazz",
-      "time": "00:00",
-      "score": 49.8,
-      "fascia": "serata",
-      "family": "Altro"
-     }
-    ],
-    "2026-12-31": [
-     {
-      "line1": "Via Rossaro, 28",
-      "line2": "",
-      "time": "00:00",
-      "score": 7.7,
-      "fascia": "serata",
-      "family": "Altro"
      }
     ]
    },
@@ -2615,9 +2589,9 @@
     "2026-12-25": [
      {
       "line1": "Hidden Hell @ Bolgia",
-      "line2": "Hard Techno",
+      "line2": "Hard Techno, VLADIMIR CAUCHEMAR",
       "time": "00:00",
-      "score": 71.8,
+      "score": 91.8,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -2662,13 +2636,75 @@
       "family": "Hip Hop / Trap"
      }
     ]
+   },
+   "Altro": {
+    "2026-12-07": [
+     {
+      "line1": "Daste",
+      "line2": "",
+      "time": "22:00",
+      "score": 33.3,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
+    "2026-12-11": [
+     {
+      "line1": "Teatro Miela",
+      "line2": "Indie / Rock",
+      "time": "21:00",
+      "score": 31.8,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
+    "2026-12-15": [
+     {
+      "line1": "Morlacchi - Premiata Pasticceria Artigianale",
+      "line2": "",
+      "time": "00:00",
+      "score": 26.7,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
+    "2026-12-25": [
+     {
+      "line1": "Via Treviglio 2058, Fara Gera d'Adda",
+      "line2": "",
+      "time": "00:00",
+      "score": 7.7,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
+    "2026-12-26": [
+     {
+      "line1": "Charlie Cinelli @ Bloom",
+      "line2": "Rock / Jazz",
+      "time": "00:00",
+      "score": 49.8,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
+    "2026-12-31": [
+     {
+      "line1": "Via Rossaro, 28",
+      "line2": "",
+      "time": "00:00",
+      "score": 7.7,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ]
    }
   },
   "preserate": {
    "2026-12-01": [
     {
      "line1": "Senti Che Punch Ha Tirato @ MURETTO DI BERGAMO",
-     "line2": "Hip Hop",
+     "line2": "Hip Hop, Dani Cibbi",
      "time": "00:00",
      "score": 48.3,
      "fascia": "preserata",
@@ -2775,6 +2811,14 @@
      "score": 57.1,
      "fascia": "preserata",
      "family": "Hip Hop / Trap"
+    },
+    {
+     "line1": "Noche Latina @ Thanka",
+     "line2": "Latin",
+     "time": "22:30",
+     "score": 54.4,
+     "fascia": "preserata",
+     "family": "Altro"
     },
     {
      "line1": "Quei Bravi Ragazzi",
@@ -3107,7 +3151,7 @@
      "family": "Commerciale"
     },
     {
-     "line1": "Bloom",
+     "line1": "Enrico Cipollini @ Bloom",
      "line2": "Jazz",
      "time": "00:00",
      "score": 35.7,
@@ -3226,13 +3270,14 @@
    "@bolgia.official",
    "@bloom_mezzago",
    "@consumazione",
+   "@discoteca_queen",
    "@drusobg",
    "@ninfeasocialclub",
    "@gres_art_671",
    "@officinapanarari",
    "@vibetheclub",
+   "@sabbiemobili_official",
    "@circolinomalpensata_bergamo",
-   "@discoteca_queen",
    "@capogirojoyclub",
    "@galactica.festival",
    "@berghem_freestyle",
@@ -3248,8 +3293,7 @@
    "@noidfamilia",
    "@tassinocafe",
    "@aliveofficialparty",
-   "@afrodylanofficial",
-   "@jolly_club_mantova_"
+   "@afrodylanofficial"
   ],
   "hashtags": [
    "#bergamo",
