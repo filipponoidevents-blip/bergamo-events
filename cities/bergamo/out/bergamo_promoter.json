@@ -1,6 +1,6 @@
 {
  "city": "Bergamo",
- "generated": "2026-11-29T08:03",
+ "generated": "2026-11-29T17:15",
  "nights": [
   {
    "date": "2026-11-29",
@@ -138,22 +138,27 @@
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 0,
-   "load": 0,
+   "events": 1,
+   "load": 42.0,
    "level": "libera",
-   "capacity_taken": 0,
+   "capacity_taken": 550,
    "by_family": {
-    "House / Elettronica": 0,
+    "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
     "Altro": 0
    },
    "missing_families": [
-    "House / Elettronica",
     "Hip Hop / Trap",
     "Commerciale"
    ],
-   "top": []
+   "top": [
+    {
+     "title": "[Tech House] Ninfea Social Club · Boffe",
+     "score": 42.0,
+     "capacity": 550
+    }
+   ]
   },
   {
    "date": "2026-12-05",
