@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-11-30T00:50",
+ "generated": "2026-11-30T09:12",
  "this_week": {
   "from": "2026-11-30",
   "to": "2026-12-06",
@@ -62,6 +62,14 @@
     ],
     "2026-12-05": [
      {
+      "line1": "TALK @ Zero Club",
+      "line2": "House, Germano Ventura",
+      "time": "00:00",
+      "score": 61.5,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
       "line1": "CHELINA MANUHUTU @ Bolgia",
       "line2": "Techno",
       "time": "23:30",
@@ -99,47 +107,15 @@
      "family": "Hip Hop / Trap"
     },
     {
-     "line1": "Serata Giochi: Scacchi Briscola Scopa @ Ink Club",
-     "line2": "dj set",
-     "time": "00:00",
-     "score": 47.6,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
-    {
      "line1": "Emozioni In Fiore @ Ninfea Social Club",
      "line2": "Elettronica",
      "time": "19:30",
      "score": 44.6,
      "fascia": "preserata",
      "family": "House / Elettronica"
-    },
-    {
-     "line1": "Unplug Bar",
-     "line2": "dj set",
-     "time": "21:00",
-     "score": 33.8,
-     "fascia": "preserata",
-     "family": "Altro"
     }
    ],
    "2026-12-02": [
-    {
-     "line1": "NXT Station",
-     "line2": "Live",
-     "time": "20:00",
-     "score": 58.6,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
-    {
-     "line1": "Gres Art 671",
-     "line2": "dj set",
-     "time": "00:00",
-     "score": 57.3,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
     {
      "line1": "Keller Factory",
      "line2": "comedy",
@@ -163,22 +139,6 @@
      "line2": "Live",
      "time": "21:00",
      "score": 58.6,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
-    {
-     "line1": "Gres Art 671",
-     "line2": "dj set",
-     "time": "09:00",
-     "score": 57.3,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
-    {
-     "line1": "Possibilita @ Daste",
-     "line2": "dj set",
-     "time": "00:00",
-     "score": 53.0,
      "fascia": "preserata",
      "family": "Altro"
     },
@@ -361,35 +321,35 @@
   "big_events": [],
   "caption_handles": [
    "@ninfeasocialclub",
+   "@zeroclub.bg",
+   "@consumazione",
    "@nxtbergamo",
    "@prenotazione",
-   "@daste_bergamo",
-   "@consumazione",
-   "@gres_art_671",
    "@officinapanarari",
    "@vibetheclub",
+   "@daste_bergamo",
    "@dj_valo_afro",
    "@berghem_freestyle",
    "@dani_cibbi",
    "@fede_rich_goat",
-   "@sle.youngboy",
-   "@inkclub_bergamo",
    "@emozioni.in.fiore",
-   "@unplug__bg",
-   "@zeroclub.bg",
    "@please.nights",
    "@discoteca_queen",
-   "@reservation",
    "@kellerfactory_",
-   "@contributo",
-   "@particolare",
-   "@possibilita",
    "@revel_treviglio",
    "@gemboyofficial_",
    "@il_boffe",
    "@nikita__land",
    "@icksdresstoimpress",
-   "@naomiplanapadilla"
+   "@naomiplanapadilla",
+   "@thanksmike_",
+   "@ema___a",
+   "@thanka.official",
+   "@noche__latina",
+   "@quei_bravi_ragazzi_bg",
+   "@paolorivapasticceria",
+   "@talk.maf",
+   "@16manu___"
   ],
   "hashtags": [
    "#bergamo",
@@ -496,16 +456,6 @@
     ]
    },
    "Altro": {
-    "2026-12-07": [
-     {
-      "line1": "Daste",
-      "line2": "",
-      "time": "22:00",
-      "score": 33.3,
-      "fascia": "serata",
-      "family": "Altro"
-     }
-    ],
     "2026-12-11": [
      {
       "line1": "Teatro Miela",
@@ -572,11 +522,11 @@
    "2026-12-08": [
     {
      "line1": "NXT Station",
-     "line2": "Latino",
+     "line2": "Live",
      "time": "17:00",
      "score": 58.6,
      "fascia": "preserata",
-     "family": "Commerciale"
+     "family": "Altro"
     },
     {
      "line1": "Daniele Fiamma @ Revel Treviglio",
@@ -591,24 +541,6 @@
      "line2": "dj set",
      "time": "11:00",
      "score": 25.4,
-     "fascia": "preserata",
-     "family": "Altro"
-    }
-   ],
-   "2026-12-09": [
-    {
-     "line1": "NXT Station",
-     "line2": "Live",
-     "time": "20:00",
-     "score": 58.6,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
-    {
-     "line1": "Gres Art 671",
-     "line2": "dj set",
-     "time": "00:00",
-     "score": 57.3,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -629,14 +561,6 @@
      "score": 26.6,
      "fascia": "preserata",
      "family": "Altro"
-    },
-    {
-     "line1": "Brina Pasticceria",
-     "line2": "dj set",
-     "time": "00:00",
-     "score": 22.0,
-     "fascia": "preserata",
-     "family": "Altro"
     }
    ],
    "2026-12-11": [
@@ -653,14 +577,6 @@
      "line2": "Rock / Jazz",
      "time": "00:00",
      "score": 35.7,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
-    {
-     "line1": "Cena Pokemon Ore 20:30 @ Il Pirata Pub",
-     "line2": "dj set",
-     "time": "20:30",
-     "score": 25.5,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -729,12 +645,11 @@
   "big_events": [],
   "caption_handles": [
    "@nxtbergamo",
-   "@prenotazione",
    "@bolgia.official",
    "@discoteca_queen",
-   "@daste_bergamo",
    "@sabbiemobili_official",
    "@theboxbergamo",
+   "@prenotazione",
    "@coreografie",
    "@bloom_mezzago",
    "@drusobg",
@@ -744,8 +659,8 @@
    "@spicy.italy",
    "@inkclub_bergamo",
    "@ny.vek.wor.ld",
-   "@allucanbeats",
    "@smok_rhymes",
+   "@allucanbeats",
    "@contributo",
    "@vibetheclub",
    "@aliveofficialparty",
@@ -755,9 +670,10 @@
    "@berghem_freestyle",
    "@hydra_aka_sbrellz",
    "@pirahh_ndello",
-   "@consumazione",
    "@rango_endofdays",
-   "@sal.draven"
+   "@consumazione",
+   "@sal.draven",
+   "@skuraa.pika"
   ],
   "hashtags": [
    "#bergamo",
@@ -1993,7 +1909,6 @@
    "2026-12-08",
    "2026-12-11",
    "2026-12-12",
-   "2026-12-15",
    "2026-12-18",
    "2026-12-19",
    "2026-12-25",
@@ -2108,6 +2023,14 @@
     ],
     "2026-12-05": [
      {
+      "line1": "TALK @ Zero Club",
+      "line2": "House, Germano Ventura",
+      "time": "00:00",
+      "score": 61.5,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
       "line1": "CHELINA MANUHUTU @ Bolgia",
       "line2": "Techno",
       "time": "23:30",
@@ -2206,14 +2129,6 @@
       "score": 43.9,
       "fascia": "serata",
       "family": "House / Elettronica"
-     },
-     {
-      "line1": "Naif @ Officina Panarari",
-      "line2": "House, VIII. Deslumbre",
-      "time": "21:00",
-      "score": 24.9,
-      "fascia": "serata",
-      "family": "House / Elettronica"
      }
     ]
    },
@@ -2230,42 +2145,12 @@
     ]
    },
    "Altro": {
-    "2026-12-07": [
-     {
-      "line1": "Daste",
-      "line2": "",
-      "time": "22:00",
-      "score": 33.3,
-      "fascia": "serata",
-      "family": "Altro"
-     }
-    ],
     "2026-12-11": [
      {
       "line1": "Teatro Miela",
       "line2": "Indie / Rock",
       "time": "21:00",
       "score": 31.8,
-      "fascia": "serata",
-      "family": "Altro"
-     }
-    ],
-    "2026-12-15": [
-     {
-      "line1": "Morlacchi - Premiata Pasticceria Artigianale",
-      "line2": "",
-      "time": "00:00",
-      "score": 26.7,
-      "fascia": "serata",
-      "family": "Altro"
-     }
-    ],
-    "2026-12-25": [
-     {
-      "line1": "Via Treviglio 2058, Fara Gera d'Adda",
-      "line2": "",
-      "time": "00:00",
-      "score": 7.7,
       "fascia": "serata",
       "family": "Altro"
      }
@@ -2303,47 +2188,15 @@
      "family": "Hip Hop / Trap"
     },
     {
-     "line1": "Serata Giochi: Scacchi Briscola Scopa @ Ink Club",
-     "line2": "dj set",
-     "time": "00:00",
-     "score": 47.6,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
-    {
      "line1": "Emozioni In Fiore @ Ninfea Social Club",
      "line2": "Elettronica",
      "time": "19:30",
      "score": 44.6,
      "fascia": "preserata",
      "family": "House / Elettronica"
-    },
-    {
-     "line1": "Unplug Bar",
-     "line2": "dj set",
-     "time": "21:00",
-     "score": 33.8,
-     "fascia": "preserata",
-     "family": "Altro"
     }
    ],
    "2026-12-02": [
-    {
-     "line1": "NXT Station",
-     "line2": "Live",
-     "time": "20:00",
-     "score": 58.6,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
-    {
-     "line1": "Gres Art 671",
-     "line2": "dj set",
-     "time": "00:00",
-     "score": 57.3,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
     {
      "line1": "Keller Factory",
      "line2": "comedy",
@@ -2367,22 +2220,6 @@
      "line2": "Live",
      "time": "21:00",
      "score": 58.6,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
-    {
-     "line1": "Gres Art 671",
-     "line2": "dj set",
-     "time": "09:00",
-     "score": 57.3,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
-    {
-     "line1": "Possibilita @ Daste",
-     "line2": "dj set",
-     "time": "00:00",
-     "score": 53.0,
      "fascia": "preserata",
      "family": "Altro"
     },
@@ -2614,11 +2451,11 @@
    "2026-12-08": [
     {
      "line1": "NXT Station",
-     "line2": "Latino",
+     "line2": "Live",
      "time": "17:00",
      "score": 58.6,
      "fascia": "preserata",
-     "family": "Commerciale"
+     "family": "Altro"
     },
     {
      "line1": "Daniele Fiamma @ Revel Treviglio",
@@ -2633,24 +2470,6 @@
      "line2": "dj set",
      "time": "11:00",
      "score": 25.4,
-     "fascia": "preserata",
-     "family": "Altro"
-    }
-   ],
-   "2026-12-09": [
-    {
-     "line1": "NXT Station",
-     "line2": "Live",
-     "time": "20:00",
-     "score": 58.6,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
-    {
-     "line1": "Gres Art 671",
-     "line2": "dj set",
-     "time": "00:00",
-     "score": 57.3,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -2671,14 +2490,6 @@
      "score": 26.6,
      "fascia": "preserata",
      "family": "Altro"
-    },
-    {
-     "line1": "Brina Pasticceria",
-     "line2": "dj set",
-     "time": "00:00",
-     "score": 22.0,
-     "fascia": "preserata",
-     "family": "Altro"
     }
    ],
    "2026-12-11": [
@@ -2695,14 +2506,6 @@
      "line2": "Rock / Jazz",
      "time": "00:00",
      "score": 35.7,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
-    {
-     "line1": "Cena Pokemon Ore 20:30 @ Il Pirata Pub",
-     "line2": "dj set",
-     "time": "20:30",
-     "score": 25.5,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -2821,14 +2624,6 @@
      "score": 49.5,
      "fascia": "preserata",
      "family": "Commerciale"
-    },
-    {
-     "line1": "Door 74",
-     "line2": "dj set",
-     "time": "00:00",
-     "score": 48.2,
-     "fascia": "preserata",
-     "family": "Altro"
     }
    ],
    "2026-12-23": [
@@ -2861,12 +2656,12 @@
      "family": "Commerciale"
     },
     {
-     "line1": "Barrier",
-     "line2": "dj set",
-     "time": "20:00",
-     "score": 43.9,
+     "line1": "Naif @ Officina Panarari",
+     "line2": "House",
+     "time": "00:00",
+     "score": 30.9,
      "fascia": "preserata",
-     "family": "Altro"
+     "family": "House / Elettronica"
     }
    ]
   },
@@ -2874,14 +2669,14 @@
   "caption_handles": [
    "@prenotazione",
    "@nxtbergamo",
-   "@daste_bergamo",
    "@bolgia.official",
    "@ninfeasocialclub",
    "@bloom_mezzago",
-   "@consumazione",
    "@discoteca_queen",
+   "@daste_bergamo",
    "@drusobg",
-   "@gres_art_671",
+   "@zeroclub.bg",
+   "@consumazione",
    "@officinapanarari",
    "@sabbiemobili_official",
    "@vibetheclub",
@@ -2889,19 +2684,19 @@
    "@capogirojoyclub",
    "@galactica.festival",
    "@berghem_freestyle",
-   "@inkclub_bergamo",
-   "@zeroclub.bg",
-   "@reservation",
    "@kellerfactory_",
-   "@contributo",
    "@revel_treviglio",
    "@nikita__land",
    "@quei_bravi_ragazzi_bg",
+   "@16manu___",
    "@naif.party",
    "@importanti",
    "@noidfamilia",
    "@tassinocafe",
-   "@aliveofficialparty"
+   "@aliveofficialparty",
+   "@dj_valo_afro",
+   "@afrodylanofficial",
+   "@jolly_club_mantova_"
   ],
   "hashtags": [
    "#bergamo",

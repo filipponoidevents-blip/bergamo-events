@@ -1,6 +1,6 @@
 {
  "city": "Bergamo",
- "generated": "2026-11-30T00:50",
+ "generated": "2026-11-30T09:12",
  "nights": [
   {
    "date": "2026-11-30",
@@ -132,12 +132,12 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 4,
-   "load": 167.9,
+   "events": 5,
+   "load": 229.4,
    "level": "piena",
-   "capacity_taken": 4000,
+   "capacity_taken": 4500,
    "by_family": {
-    "House / Elettronica": 3,
+    "House / Elettronica": 4,
     "Hip Hop / Trap": 0,
     "Commerciale": 1,
     "Altro": 0
@@ -146,6 +146,11 @@
     "Hip Hop / Trap"
    ],
    "top": [
+    {
+     "title": "[House] Zero Club · TALK w/ Germano Ventura",
+     "score": 61.5,
+     "capacity": 500
+    },
     {
      "title": "[Techno] Bolgia · CHELINA MANUHUTU",
      "score": 60.0,
@@ -195,15 +200,15 @@
    "weekday": "lunedì",
    "note": "prefestivo (Immacolata)",
    "weekend_like": true,
-   "events": 7,
-   "load": 289.3,
+   "events": 6,
+   "load": 256.0,
    "level": "media",
-   "capacity_taken": 5500,
+   "capacity_taken": 5100,
    "by_family": {
     "House / Elettronica": 1,
     "Hip Hop / Trap": 1,
     "Commerciale": 4,
-    "Altro": 1
+    "Altro": 0
    },
    "missing_families": [],
    "top": [
@@ -228,9 +233,9 @@
      "capacity": 200
     },
     {
-     "title": "Daste",
-     "score": 33.3,
-     "capacity": 400
+     "title": "[Afro] Sabbie Mobili (sala 1)",
+     "score": 27.0,
+     "capacity": 500
     }
    ]
   },
@@ -414,28 +419,22 @@
    "weekday": "martedì",
    "note": null,
    "weekend_like": false,
-   "events": 1,
-   "load": 26.7,
+   "events": 0,
+   "load": 0,
    "level": "tranquilla",
-   "capacity_taken": 150,
+   "capacity_taken": 0,
    "by_family": {
     "House / Elettronica": 0,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
-    "Altro": 1
+    "Altro": 0
    },
    "missing_families": [
     "House / Elettronica",
     "Hip Hop / Trap",
     "Commerciale"
    ],
-   "top": [
-    {
-     "title": "Morlacchi - Premiata Pasticceria Artigianale",
-     "score": 26.7,
-     "capacity": 150
-    }
-   ]
+   "top": []
   },
   {
    "date": "2026-12-16",
@@ -655,15 +654,15 @@
    "weekday": "venerdì",
    "note": "prefestivo (Santo Stefano)",
    "weekend_like": true,
-   "events": 2,
-   "load": 99.5,
+   "events": 1,
+   "load": 91.8,
    "level": "media",
-   "capacity_taken": 3100,
+   "capacity_taken": 3000,
    "by_family": {
     "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
-    "Altro": 1
+    "Altro": 0
    },
    "missing_families": [
     "Hip Hop / Trap",
@@ -674,11 +673,6 @@
      "title": "[Hard Techno] Bolgia · Hidden Hell w/ VLADIMIR CAUCHEMAR",
      "score": 91.8,
      "capacity": 3000
-    },
-    {
-     "title": "Via Treviglio 2058, Fara Gera d'Adda",
-     "score": 7.7,
-     "capacity": 100
     }
    ]
   },
@@ -807,12 +801,12 @@
    "weekday": "giovedì",
    "note": "Capodanno (veglione)",
    "weekend_like": true,
-   "events": 4,
-   "load": 100.8,
+   "events": 3,
+   "load": 75.9,
    "level": "media",
    "capacity_taken": 900,
    "by_family": {
-    "House / Elettronica": 2,
+    "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
     "Commerciale": 1,
     "Altro": 1
@@ -825,11 +819,6 @@
      "title": "[Melodic House] Daste · utōpia",
      "score": 43.9,
      "capacity": 400
-    },
-    {
-     "title": "[House] Officina Panarari · Naif w/ VIII. Deslumbre",
-     "score": 24.9,
-     "capacity": null
     },
     {
      "title": "[Revival] Keller Factory",
