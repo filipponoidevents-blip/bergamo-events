@@ -9,14 +9,15 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-11-30T10:19",
+ "generated": "2026-11-30T11:26",
  "this_week": {
   "from": "2026-11-30",
   "to": "2026-12-06",
   "dates_with_serate": [
    "2026-12-02",
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
   "serate_by_family": {
    "Commerciale": {
@@ -66,6 +67,22 @@
       "score": 42.0,
       "fascia": "serata",
       "family": "House / Elettronica"
+     },
+     {
+      "line1": "This Week @ Vibe Club",
+      "line2": "Tech House",
+      "time": "00:00",
+      "score": 35.2,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
+      "line1": "Sommet @ Vibe Club",
+      "line2": "House, theater room",
+      "time": "00:00",
+      "score": 19.9,
+      "fascia": "serata",
+      "family": "House / Elettronica"
      }
     ],
     "2026-12-05": [
@@ -100,6 +117,24 @@
       "score": 24.6,
       "fascia": "serata",
       "family": "House / Elettronica"
+     },
+     {
+      "line1": "Sommet @ Vibe Club",
+      "line2": "House, theater room",
+      "time": "00:00",
+      "score": 19.9,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     }
+    ],
+    "2026-12-06": [
+     {
+      "line1": "Sommet @ Vibe Club",
+      "line2": "House, theater room",
+      "time": "00:00",
+      "score": 19.9,
+      "fascia": "serata",
+      "family": "House / Elettronica"
      }
     ]
    }
@@ -113,6 +148,14 @@
      "score": 48.3,
      "fascia": "preserata",
      "family": "Hip Hop / Trap"
+    },
+    {
+     "line1": "Ink Club",
+     "line2": "quiz",
+     "time": "20:00",
+     "score": 47.6,
+     "fascia": "preserata",
+     "family": "Altro"
     },
     {
      "line1": "Emozioni In Fiore @ Ninfea Social Club",
@@ -243,6 +286,14 @@
      "family": "Commerciale"
     },
     {
+     "line1": "Ink Club",
+     "line2": "Hip Hop",
+     "time": "21:00",
+     "score": 47.6,
+     "fascia": "preserata",
+     "family": "Hip Hop / Trap"
+    },
+    {
      "line1": "NØID @ DNA PROJECT",
      "line2": "House, Esotic Wave",
      "time": "00:00",
@@ -328,14 +379,19 @@
   },
   "big_events": [],
   "caption_handles": [
+   "@vibetheclub",
    "@ninfeasocialclub",
+   "@sommet_night",
+   "@weareternity.night",
+   "@desir.night",
+   "@drinkordie_",
+   "@inkclub_bergamo",
    "@zeroclub.bg",
    "@please.nights",
    "@consumazione",
    "@nxtbergamo",
    "@prenotazione",
    "@officinapanarari",
-   "@vibetheclub",
    "@daste_bergamo",
    "@dj_valo_afro",
    "@berghem_freestyle",
@@ -352,12 +408,7 @@
    "@naomiplanapadilla",
    "@thanksmike_",
    "@ema___a",
-   "@thanka.official",
-   "@noche__latina",
-   "@quei_bravi_ragazzi_bg",
-   "@paolorivapasticceria",
-   "@talk.maf",
-   "@16manu___"
+   "@thanka.official"
   ],
   "hashtags": [
    "#bergamo",
@@ -382,6 +433,14 @@
       "line2": "Techno",
       "time": "23:30",
       "score": 60.0,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
+      "line1": "Sommet @ Vibe Club",
+      "line2": "House, theater room",
+      "time": "00:00",
+      "score": 19.9,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -470,6 +529,16 @@
       "line2": "Indie / Rock",
       "time": "21:00",
       "score": 31.8,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
+    "2026-12-12": [
+     {
+      "line1": "Bucolic Party @ Ink Club",
+      "line2": "Altro",
+      "time": "21:30",
+      "score": 29.7,
       "fascia": "serata",
       "family": "Altro"
      }
@@ -663,33 +732,33 @@
    "@nxtbergamo",
    "@bolgia.official",
    "@discoteca_queen",
+   "@inkclub_bergamo",
+   "@contributo",
    "@sabbiemobili_official",
+   "@vibetheclub",
    "@theboxbergamo",
    "@prenotazione",
    "@coreografie",
    "@bloom_mezzago",
+   "@elettronica",
    "@drusobg",
    "@afrodylanofficial",
    "@jolly_club_mantova_",
    "@capogirojoyclub",
    "@spicy.italy",
-   "@inkclub_bergamo",
    "@ny.vek.wor.ld",
    "@smok_rhymes",
    "@allucanbeats",
-   "@contributo",
-   "@vibetheclub",
+   "@sommet_night",
+   "@drinkordie_",
    "@aliveofficialparty",
+   "@weareternity.night",
+   "@desir.night",
    "@numerosissime",
    "@tassinocafe",
    "@gasbeer_official",
    "@berghem_freestyle",
-   "@hydra_aka_sbrellz",
-   "@pirahh_ndello",
-   "@rango_endofdays",
-   "@consumazione",
-   "@ilbarbaa_",
-   "@sal.draven"
+   "@hydra_aka_sbrellz"
   ],
   "hashtags": [
    "#bergamo",
@@ -1921,6 +1990,7 @@
    "2026-12-02",
    "2026-12-04",
    "2026-12-05",
+   "2026-12-06",
    "2026-12-07",
    "2026-12-08",
    "2026-12-11",
@@ -2043,6 +2113,22 @@
       "score": 42.0,
       "fascia": "serata",
       "family": "House / Elettronica"
+     },
+     {
+      "line1": "This Week @ Vibe Club",
+      "line2": "Tech House",
+      "time": "00:00",
+      "score": 35.2,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
+      "line1": "Sommet @ Vibe Club",
+      "line2": "House, theater room",
+      "time": "00:00",
+      "score": 19.9,
+      "fascia": "serata",
+      "family": "House / Elettronica"
      }
     ],
     "2026-12-05": [
@@ -2077,6 +2163,24 @@
       "score": 24.6,
       "fascia": "serata",
       "family": "House / Elettronica"
+     },
+     {
+      "line1": "Sommet @ Vibe Club",
+      "line2": "House, theater room",
+      "time": "00:00",
+      "score": 19.9,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     }
+    ],
+    "2026-12-06": [
+     {
+      "line1": "Sommet @ Vibe Club",
+      "line2": "House, theater room",
+      "time": "00:00",
+      "score": 19.9,
+      "fascia": "serata",
+      "family": "House / Elettronica"
      }
     ],
     "2026-12-07": [
@@ -2085,6 +2189,14 @@
       "line2": "Techno",
       "time": "23:30",
       "score": 60.0,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
+      "line1": "Sommet @ Vibe Club",
+      "line2": "House, theater room",
+      "time": "00:00",
+      "score": 19.9,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -2179,6 +2291,16 @@
       "family": "Altro"
      }
     ],
+    "2026-12-12": [
+     {
+      "line1": "Bucolic Party @ Ink Club",
+      "line2": "Altro",
+      "time": "21:30",
+      "score": 29.7,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
     "2026-12-26": [
      {
       "line1": "Charlie Cinelli @ Bloom",
@@ -2210,6 +2332,14 @@
      "score": 48.3,
      "fascia": "preserata",
      "family": "Hip Hop / Trap"
+    },
+    {
+     "line1": "Ink Club",
+     "line2": "quiz",
+     "time": "20:00",
+     "score": 47.6,
+     "fascia": "preserata",
+     "family": "Altro"
     },
     {
      "line1": "Emozioni In Fiore @ Ninfea Social Club",
@@ -2338,6 +2468,14 @@
      "score": 53.0,
      "fascia": "preserata",
      "family": "Commerciale"
+    },
+    {
+     "line1": "Ink Club",
+     "line2": "Hip Hop",
+     "time": "21:00",
+     "score": 47.6,
+     "fascia": "preserata",
+     "family": "Hip Hop / Trap"
     },
     {
      "line1": "NØID @ DNA PROJECT",
@@ -2624,6 +2762,14 @@
    ],
    "2026-12-19": [
     {
+     "line1": "Discopasta Social Club @ Ninfea Social Club",
+     "line2": "Disco, marlonmostaceromendoza",
+     "time": "19:00",
+     "score": 50.6,
+     "fascia": "preserata",
+     "family": "House / Elettronica"
+    },
+    {
      "line1": "Druso",
      "line2": "Jazz",
      "time": "21:30",
@@ -2699,12 +2845,18 @@
   },
   "big_events": [],
   "caption_handles": [
+   "@vibetheclub",
    "@prenotazione",
+   "@ninfeasocialclub",
    "@nxtbergamo",
    "@bolgia.official",
-   "@ninfeasocialclub",
+   "@sommet_night",
    "@bloom_mezzago",
+   "@inkclub_bergamo",
    "@discoteca_queen",
+   "@weareternity.night",
+   "@desir.night",
+   "@drinkordie_",
    "@capogirojoyclub",
    "@daste_bergamo",
    "@drusobg",
@@ -2712,8 +2864,8 @@
    "@consumazione",
    "@officinapanarari",
    "@sabbiemobili_official",
-   "@vibetheclub",
    "@circolinomalpensata_bergamo",
+   "@elettronica",
    "@galactica.festival",
    "@berghem_freestyle",
    "@please.nights",
@@ -2722,13 +2874,7 @@
    "@nikita__land",
    "@quei_bravi_ragazzi_bg",
    "@16manu___",
-   "@naif.party",
-   "@importanti",
-   "@noidfamilia",
-   "@tassinocafe",
-   "@aliveofficialparty",
-   "@dj_valo_afro",
-   "@afrodylanofficial"
+   "@naif.party"
   ],
   "hashtags": [
    "#bergamo",

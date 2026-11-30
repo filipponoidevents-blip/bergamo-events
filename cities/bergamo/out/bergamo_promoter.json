@@ -1,6 +1,6 @@
 {
  "city": "Bergamo",
- "generated": "2026-11-30T10:19",
+ "generated": "2026-11-30T11:26",
  "nights": [
   {
    "date": "2026-11-30",
@@ -105,12 +105,12 @@
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 1,
-   "load": 42.0,
-   "level": "libera",
-   "capacity_taken": 550,
+   "events": 3,
+   "load": 97.1,
+   "level": "media",
+   "capacity_taken": 1100,
    "by_family": {
-    "House / Elettronica": 1,
+    "House / Elettronica": 3,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
     "Altro": 0
@@ -124,6 +124,16 @@
      "title": "[Tech House] Ninfea Social Club · Boffe",
      "score": 42.0,
      "capacity": 550
+    },
+    {
+     "title": "[Tech House] Vibe Club · This Week",
+     "score": 35.2,
+     "capacity": 500
+    },
+    {
+     "title": "[House] Vibe Club (theater room) · Sommet",
+     "score": 19.9,
+     "capacity": 50
     }
    ]
   },
@@ -132,12 +142,12 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 6,
-   "load": 272.6,
+   "events": 7,
+   "load": 292.5,
    "level": "piena",
-   "capacity_taken": 5100,
+   "capacity_taken": 5150,
    "by_family": {
-    "House / Elettronica": 4,
+    "House / Elettronica": 5,
     "Hip Hop / Trap": 0,
     "Commerciale": 2,
     "Altro": 0
@@ -178,34 +188,39 @@
    "weekday": "domenica",
    "note": null,
    "weekend_like": false,
-   "events": 0,
-   "load": 0,
+   "events": 1,
+   "load": 19.9,
    "level": "tranquilla",
-   "capacity_taken": 0,
+   "capacity_taken": 50,
    "by_family": {
-    "House / Elettronica": 0,
+    "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
     "Altro": 0
    },
    "missing_families": [
-    "House / Elettronica",
     "Hip Hop / Trap",
     "Commerciale"
    ],
-   "top": []
+   "top": [
+    {
+     "title": "[House] Vibe Club (theater room) · Sommet",
+     "score": 19.9,
+     "capacity": 50
+    }
+   ]
   },
   {
    "date": "2026-12-07",
    "weekday": "lunedì",
    "note": "prefestivo (Immacolata)",
    "weekend_like": true,
-   "events": 6,
-   "load": 256.0,
+   "events": 7,
+   "load": 275.9,
    "level": "media",
-   "capacity_taken": 5100,
+   "capacity_taken": 5150,
    "by_family": {
-    "House / Elettronica": 1,
+    "House / Elettronica": 2,
     "Hip Hop / Trap": 1,
     "Commerciale": 4,
     "Altro": 0
@@ -343,15 +358,15 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 2,
-   "load": 138.1,
-   "level": "media",
-   "capacity_taken": 3500,
+   "events": 3,
+   "load": 167.8,
+   "level": "piena",
+   "capacity_taken": 3700,
    "by_family": {
     "House / Elettronica": 2,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
-    "Altro": 0
+    "Altro": 1
    },
    "missing_families": [
     "Hip Hop / Trap",
@@ -367,6 +382,11 @@
      "title": "[House] Zero Club · NØID w/ Germano Ventura",
      "score": 66.3,
      "capacity": 500
+    },
+    {
+     "title": "[Altro] Ink Club · Bucolic Party",
+     "score": 29.7,
+     "capacity": 200
     }
    ]
   },
