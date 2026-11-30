@@ -1,40 +1,7 @@
 {
  "city": "Bergamo",
- "generated": "2026-11-29T17:15",
+ "generated": "2026-11-30T00:50",
  "nights": [
-  {
-   "date": "2026-11-29",
-   "weekday": "domenica",
-   "note": null,
-   "weekend_like": false,
-   "events": 2,
-   "load": 34.3,
-   "level": "tranquilla",
-   "capacity_taken": 250,
-   "by_family": {
-    "House / Elettronica": 0,
-    "Hip Hop / Trap": 0,
-    "Commerciale": 0,
-    "Altro": 2
-   },
-   "missing_families": [
-    "House / Elettronica",
-    "Hip Hop / Trap",
-    "Commerciale"
-   ],
-   "top": [
-    {
-     "title": "[Rock] Revel Treviglio",
-     "score": 26.6,
-     "capacity": 150
-    },
-    {
-     "title": "Aula Magna, sede di Sant'Agostino · Kaleidoscopic Cello",
-     "score": 7.7,
-     "capacity": 100
-    }
-   ]
-  },
   {
    "date": "2026-11-30",
    "weekday": "lunedì",
@@ -166,7 +133,7 @@
    "note": null,
    "weekend_like": true,
    "events": 4,
-   "load": 154.3,
+   "load": 167.9,
    "level": "piena",
    "capacity_taken": 4000,
    "by_family": {
@@ -185,13 +152,13 @@
      "capacity": 3000
     },
     {
-     "title": "[House] Vibe Club · Sommet",
-     "score": 35.5,
+     "title": "[Commerciale] Sabbie Mobili · Andrea Zanetti - Jack Sparrow",
+     "score": 47.8,
      "capacity": 500
     },
     {
-     "title": "[Commerciale] Sabbie Mobili",
-     "score": 34.2,
+     "title": "[House] Vibe Club · Sommet",
+     "score": 35.5,
      "capacity": 500
     },
     {
@@ -2137,6 +2104,28 @@
   {
    "date": "2027-02-26",
    "weekday": "venerdì",
+   "note": null,
+   "weekend_like": true,
+   "events": 0,
+   "load": 0,
+   "level": "non ancora annunciata",
+   "capacity_taken": 0,
+   "by_family": {
+    "House / Elettronica": 0,
+    "Hip Hop / Trap": 0,
+    "Commerciale": 0,
+    "Altro": 0
+   },
+   "missing_families": [
+    "House / Elettronica",
+    "Hip Hop / Trap",
+    "Commerciale"
+   ],
+   "top": []
+  },
+  {
+   "date": "2027-02-27",
+   "weekday": "sabato",
    "note": null,
    "weekend_like": true,
    "events": 0,
