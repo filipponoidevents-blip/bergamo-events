@@ -62,7 +62,7 @@ TYPES = [  # tipo di intrattenimento
     ("karaoke", r"karaoke"), ("quiz", r"\bquiz\b|trivia|pub\s*quiz|tombola|bingo|giochi\s+da\s+tavolo|serata\s+giochi|scacchi|briscola|burraco|beer\s*pong|torneo"),
     ("comedy", r"stand\s*-?up|comedy|cabaret|comic[oi]"), ("dinner show", r"dinner\s*show|cena\s+spettacolo|cena\s+con\s+(?:musica|spettacolo|delitto)"),
     ("festival", r"\bfestival\b|open\s*air\b"),
-    ("culture", r"\bmostra\b|vernissage|presentazione|\blibro\b|workshop|laboratorio|\bcorso\b|mercatino|\bmarket\b|proiezione|\bfilm\b|cineforum|teatro|spettacolo teatrale|conferenza|\btalk\b|incontro con|degustazione|yoga|pattinaggio|\bbambini\b|aperitivo in lingua|convegno"),
+    ("culture", r"\bmostra\b|vernissage|presentazione|\blibro\b|workshop|laboratorio|\bcorso\b|mercatino|\bmarket\b|proiezione|\bfilm\b|cineforum|teatro|spettacolo teatrale|conferenza|talk\s*show|\btalk\s+(?:con|su|di|sul|sulla)\b|incontro con|degustazione|yoga|pattinaggio|\bbambini\b|aperitivo in lingua|convegno"),
     ("sport", r"maxischermo|champions\s+league|\bin\s+diretta\b"),
     ("dj set", r"dj\s*-?set|\bdj[s']?\b|consol+e|line\s*-?up|special\s+guest|b2b|behind\s+the\s+decks|dancefloor|clubbing"),
     ("live", r"\blive\b(?!\s*(?:club|set))|concerto|\bband\b|unplugged|acustic|tribute|cover\s*band|jam\s*session|cantautor"),
@@ -293,6 +293,8 @@ class Reader:
         """Il nome della serata quando nessun promoter è riconosciuto: la prima riga corta scritta in maiuscolo."""
         for line in text.splitlines()[:6]:
             l = re.sub(r"^\d{1,2}\s+", "", clean_name(line)).strip()
+            l = re.sub(rf"^(?:{MONTH_RE}|tonight|stasera|oggi|domani)\b[\s|·:\-–]*", "", l, flags=re.I)
+            l = re.split(r"\s*(?:\bw/|\bfeat\.?\s|\bwith\s)", l, maxsplit=1, flags=re.I)[0].strip(" |·-–")
             if line.rstrip().endswith(":"):
                 continue
             if not (3 <= len(l) <= 40) or D_MONTH.search(l) or D_NUM.search(l) or re.search(rf"\b(?:{WD_LONG})\b", plain(l).lower()):
@@ -350,6 +352,8 @@ class Reader:
         times = find_times(text)
         entry, price = find_price(text)
         typ = find_type(text)
+        if typ is None and (venue or {}).get("type") == "club" and re.search(r"\b(?:donn[ae]|uomini|uomo)\s*(?:€\s*)?\d|drink\s+inclus|\bdr\*nk|\btavol[io]\b", text, re.I):
+            typ = "dj set"   # ingresso donna 10 uomo 15, drink incluso: in discoteca è una serata da ballare
         genre = find_genre(text)
         tickets = next((u.rstrip(").,") for u in URL.findall(text) if re.search(r"xceed|ticket|upass|eventbrite|dice\.fm|shotgun|fourvenues|/bk/|/fk/|prenot|book", u, re.I)), None)
 

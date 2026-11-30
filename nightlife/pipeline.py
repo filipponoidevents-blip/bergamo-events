@@ -98,7 +98,10 @@ def merge(raws: list[dict]) -> list[dict]:
                 s_room = next((x["room"] for x in s if x.get("room")), None)
                 s_band = next((_band(x) for x in s if _band(x)), None)
                 same_room = (room == s_room) or (room is None and s_room in (None, "main room")) or (s_room is None and room == "main room")
-                if same_room and (band is None or s_band is None or band == s_band):
+                s_types = {x.get("type") for x in s if x.get("type")}
+                clash = e.get("type") and s_types and ((e["type"] == "dj set") != ("dj set" in s_types)) \
+                    and not ({e["type"], *s_types} & {"festival", "evento"})   # il live delle 22:30 e la discoteca da mezzanotte restano due righe
+                if same_room and not clash and (band is None or s_band is None or band == s_band):
                     target = s
                     break
             if target is None:
@@ -169,6 +172,8 @@ def fascia_of(city: City, ev: dict, v: dict | None, big: bool) -> tuple[str, str
     late_start = s is not None and (s >= hhmm(f["serata_start"]) or s < 6 * 60)
     ends_late = ev.get("late_end") or (e is not None and hhmm(f["serata_end"]) <= e < 12 * 60)
     ends_early = e is not None and not ends_late
+    if s is not None and s < 6 * 60:
+        return "serata", f"inizia dopo mezzanotte ({ev['start']})"
     if late_start and not ends_early:
         return "serata", f"inizia alle {ev['start']}"
     if s is not None and ends_late and s >= hhmm(f["early_start"]):
@@ -257,6 +262,9 @@ def build(city: City, raws: list[dict], online: bool = True) -> tuple[list[dict]
         typ = (v or {}).get("category") or ev.get("type") or ("dj set" if (v or {}).get("type") == "club" or prom or ev["guests"] else "evento")
         if typ in ("dinner show", "aperitivo", "evento") and (v or {}).get("type") == "club" and genre and family_of(city, genre) != list(city.settings["genre_families"])[-1]:
             typ = "dj set"   # "cena + dj" in discoteca (Setai, Maison Grove): è una serata
+        if typ == "dj set" and (v or {}).get("type") not in ("club", "arena") and not ev.get("fixed") and not ev.get("genre") and not prom \
+                and not re.search(r"dj\s*-?set|\bdj[s']?\b|consol+e|b2b|line\s*-?up", ev.get("all_text") or "", re.I):
+            typ = "evento"   # bar o caffè con "serata"/"party" ma senza musica, DJ o promoter: resta nei dati, non nel calendario serate
         fascia, why = fascia_of(city, {**ev, "type": typ}, v, big)
         show_guest = top_guest and (top_guest["level"] or (fam != "Commerciale" and (top_guest.get("cue") or top_guest["score"] > 0)))
         headliner = ev.get("headliner") or (top_guest["name"] if show_guest else None)
