@@ -1,6 +1,6 @@
 {
  "city": "Bergamo",
- "generated": "2026-11-30T09:12",
+ "generated": "2026-11-30T10:19",
  "nights": [
   {
    "date": "2026-11-30",
@@ -132,14 +132,14 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 5,
-   "load": 229.4,
+   "events": 6,
+   "load": 272.6,
    "level": "piena",
-   "capacity_taken": 4500,
+   "capacity_taken": 5100,
    "by_family": {
     "House / Elettronica": 4,
     "Hip Hop / Trap": 0,
-    "Commerciale": 1,
+    "Commerciale": 2,
     "Altro": 0
    },
    "missing_families": [
@@ -162,14 +162,14 @@
      "capacity": 500
     },
     {
+     "title": "[Commerciale 360] Capogiro · Please",
+     "score": 43.2,
+     "capacity": 600
+    },
+    {
      "title": "[House] Vibe Club · Sommet",
      "score": 35.5,
      "capacity": 500
-    },
-    {
-     "title": "[House] Officina Panarari · Naif",
-     "score": 24.6,
-     "capacity": null
     }
    ]
   },

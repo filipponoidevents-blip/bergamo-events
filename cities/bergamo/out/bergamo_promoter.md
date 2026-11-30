@@ -1,6 +1,6 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 30/11/2026 09:12. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 30/11/2026 10:19. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 02/01 sono ancora quasi vuote.
 
@@ -21,7 +21,7 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 02/01 sono a
 |---|---|---|---|---|---|---|
 | 02/12 mer | media | 2 | 82.0 | 900 | Commerciale 2 | [Commerciale 360] Zero Club · Please; [Latino / Commerciale] Queen Club |
 | 04/12 ven | libera | 1 | 42.0 | 550 | House 1 | [Tech House] Ninfea Social Club · Boffe |
-| 05/12 sab | piena | 5 | 229.4 | 4500 | House 4, Commerciale 1 | [House] Zero Club · TALK w/ Germano Ventura; [Techno] Bolgia · CHELINA MANUHUTU; [Commerciale] Sabbie Mobili · Andrea Zanetti - Jack Sparrow |
+| 05/12 sab | piena | 6 | 272.6 | 5100 | House 4, Commerciale 2 | [House] Zero Club · TALK w/ Germano Ventura; [Techno] Bolgia · CHELINA MANUHUTU; [Commerciale] Sabbie Mobili · Andrea Zanetti - Jack Sparrow |
 | 07/12 lun (prefestivo (Immacolata)) | media | 6 | 256.0 | 5100 | House 1, Hip Hop 1, Commerciale 4 | [Techno] Bolgia · NOVAH; [Afro / Reggaeton] Druso · Afrodylan; [Commerciale] Capogiro · Spicy |
 | 08/12 mar (festivo (Immacolata)) | tranquilla | 1 | 29.0 | 100 | Commerciale 1 | [Commerciale] Easy Drink and Food · cento10elode |
 | 11/12 ven | libera | 1 | 31.8 | 500 | Altro 1 | [Indie / Rock] Teatro Miela |
