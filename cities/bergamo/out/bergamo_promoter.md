@@ -1,6 +1,6 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 30/11/2026 11:26. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 30/11/2026 12:21. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 02/01 sono ancora quasi vuote.
 
@@ -21,7 +21,7 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 02/01 sono a
 |---|---|---|---|---|---|---|
 | 02/12 mer | media | 2 | 82.0 | 900 | Commerciale 2 | [Commerciale 360] Zero Club · Please; [Latino / Commerciale] Queen Club |
 | 04/12 ven | media | 3 | 97.1 | 1100 | House 3 | [Tech House] Ninfea Social Club · Boffe; [Tech House] Vibe Club · This Week; [House] Vibe Club (theater room) · Sommet |
-| 05/12 sab | piena | 7 | 292.5 | 5150 | House 5, Commerciale 2 | [House] Zero Club · TALK w/ Germano Ventura; [Techno] Bolgia · CHELINA MANUHUTU; [Commerciale] Sabbie Mobili · Andrea Zanetti - Jack Sparrow |
+| 05/12 sab | piena | 8 | 353.1 | 6100 | House 5, Commerciale 2, Altro 1 | [House] Zero Club · TALK w/ Germano Ventura; Divina Music Bar · Miss DIVINA Fulvio Facchinetti; [Techno] Bolgia · CHELINA MANUHUTU |
 | 06/12 dom | tranquilla | 1 | 19.9 | 50 | House 1 | [House] Vibe Club (theater room) · Sommet |
 | 07/12 lun (prefestivo (Immacolata)) | media | 7 | 275.9 | 5150 | House 2, Hip Hop 1, Commerciale 4 | [Techno] Bolgia · NOVAH; [Afro / Reggaeton] Druso · Afrodylan; [Commerciale] Capogiro · Spicy |
 | 08/12 mar (festivo (Immacolata)) | tranquilla | 1 | 29.0 | 100 | Commerciale 1 | [Commerciale] Easy Drink and Food · cento10elode |
