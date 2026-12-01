@@ -1,6 +1,6 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 01/12/2026 03:13. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 01/12/2026 19:04. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 02/01 sono ancora quasi vuote.
 
@@ -23,9 +23,9 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 02/01 sono a
 | 04/12 ven | media | 3 | 97.1 | 1100 | House 3 | [Tech House] Ninfea Social Club · Boffe; [Tech House] Vibe Club · This Week; [House] Vibe Club (theater room) · Sommet |
 | 05/12 sab | piena | 9 | 406.5 | 6600 | House 5, Commerciale 3, Altro 1 | [House] Zero Club · TALK w/ Germano Ventura; Divina Music Bar · Miss DIVINA Fulvio Facchinetti; [Techno] Bolgia · CHELINA MANUHUTU |
 | 06/12 dom | tranquilla | 1 | 19.9 | 50 | House 1 | [House] Vibe Club (theater room) · Sommet |
-| 07/12 lun (prefestivo (Immacolata)) | media | 7 | 275.9 | 5150 | House 2, Hip Hop 1, Commerciale 4 | [Techno] Bolgia · NOVAH; [Afro / Reggaeton] Druso · Afrodylan; [Commerciale] Capogiro · Spicy |
+| 07/12 lun (prefestivo (Immacolata)) | media | 8 | 300.5 | 5150 | House 3, Hip Hop 1, Commerciale 4 | [Techno] Bolgia · NOVAH; [Afro / Reggaeton] Druso · Afrodylan; [Commerciale] Capogiro · Spicy |
 | 08/12 mar (festivo (Immacolata)) | tranquilla | 1 | 29.0 | 100 | Commerciale 1 | [Commerciale] Easy Drink and Food · cento10elode |
-| 11/12 ven | libera | 1 | 31.8 | 500 | Altro 1 | [Indie / Rock] Teatro Miela |
+| 11/12 ven | libera | 1 | 31.8 | 500 | Altro 1 | [Indie / Rock] Teatro Miela · Speciale Promo |
 | 12/12 sab | piena | 3 | 167.8 | 3700 | House 2, Altro 1 | [Hard Techno] Bolgia · Hidden Hell w/ VLADIMIR CAUCHEMAR; [House] Zero Club · NØID w/ Germano Ventura; [Altro] Ink Club · Bucolic Party |
 | 18/12 ven | libera | 1 | 43.0 | 1000 | Commerciale 1 | [Commerciale] Nikita |
 | 19/12 sab | media | 2 | 112.8 | 3000 | House 2 | [Techno, Hard Techno] Bolgia · Galactica Festival; [Techno, Hard Techno] Fiera di Bergamo · Galactica Festival w/ MATTIA TRANI |
