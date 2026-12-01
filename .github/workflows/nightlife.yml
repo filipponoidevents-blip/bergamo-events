@@ -1,21 +1,20 @@
-# Nuova versione (v2). Ogni 2 ore: scopre locali e profili, raccoglie gli eventi, li classifica e pubblica i file.
-# Non tocca la versione 1: i file escono sul branch `feed-v2`, i dati restano nel branch di lavoro.
-name: nightlife-v2
+# Ogni 2 ore: scopre locali e profili, raccoglie gli eventi, li classifica e pubblica i calendari.
+# I file escono sul branch `feed` (stessi link della versione 1), i dati restano su main.
+name: nightlife
 on:
   schedule: [{cron: "41 */2 * * *"}]
   workflow_dispatch: {}
   push:
-    branches: ["claude/project-thread-b9jaty"]
+    branches: [main]
     paths: ["nightlife/**", "cities/*/city.yaml", "cities/*/conoscenze*.yaml", ".github/workflows/nightlife.yml"]
 permissions:
   contents: write
-concurrency: {group: nightlife-v2, cancel-in-progress: false}
+concurrency: {group: nightlife, cancel-in-progress: false}
 jobs:
   run:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with: {ref: claude/project-thread-b9jaty}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: sudo apt-get install -y -q tesseract-ocr tesseract-ocr-ita > /dev/null
@@ -37,9 +36,9 @@ jobs:
             echo "::endgroup::"
             git add cities
             if ! git diff --cached --quiet; then
-              git commit -q -m "Aggiorna eventi v2 [skip ci]"
-              git pull -q --rebase -X theirs origin claude/project-thread-b9jaty || true
-              git push -q origin HEAD:claude/project-thread-b9jaty || true
+              git commit -q -m "Aggiorna eventi [skip ci]"
+              git pull -q --rebase -X theirs origin main || true
+              git push -q origin HEAD:main || true
             fi
             if [ "$i" -lt "$CYCLES" ]; then sleep 3660; fi
           done
@@ -48,14 +47,14 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: hashFiles('cities/*/out/post/*.png') != ''
         with: {name: post, path: "cities/*/out/post/", retention-days: 30}
-      - name: Pubblica le uscite sul branch feed-v2
+      - name: Pubblica le uscite sul branch feed
         run: |
           mkdir -p /tmp/site
           for d in cities/*/out; do cp -r "$d"/. /tmp/site/; done
           rm -rf /tmp/site/post
           cd /tmp/site
-          git init -q -b feed-v2
+          git init -q -b feed
           git config user.name "events-bot"
           git config user.email "events-bot@users.noreply.github.com"
-          git add -A && git commit -q -m "feed v2"
-          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" feed-v2
+          git add -A && git commit -q -m "feed"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" feed

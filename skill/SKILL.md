@@ -16,7 +16,7 @@ Talk to Filippo in Italian, simple words, click-by-click steps, free tools only.
 2. Collection: Instagram Business Discovery (≈20 profiles per run, every 2 h), Xceed, DICE pages, schema.org JSON-LD pages, articles.
 3. Reading: free rule-based reader (`nightlife/reader.py`): dates (also monthly programmes), times, rooms, price, promoter, guests, genre, type, confidence.
 4. Merge across sources, serata/preserata, score 0-100, competition per night.
-5. Outputs in `cities/<city>/out/` and branch `feed-v2`: .ics calendars (serate, preserate, grandi eventi, tutto), events CSV, promoter calendar (md/json),
+5. Outputs in `cities/<city>/out/` and branch `feed`: .ics calendars (serate, preserate, grandi eventi, tutto), events CSV, promoter calendar (md/json),
    infographics JSON (week/month, serate by genre family, preserate, big events, caption @handles), venue and profile lists, status report.
    Optional `old_feeds` in city.yaml publishes extra .ics files with legacy names (Bergamo: bergamo.ics, alerts.ics, all.ics, other.ics).
 6. Post graphics (`python -m nightlife posts`): wall-calendar slides, IG 4:5 and TikTok 9:16, Monday week / Wednesday "Prima della serata" /
@@ -30,7 +30,7 @@ Talk to Filippo in Italian, simple words, click-by-click steps, free tools only.
 3. Optional `conoscenze.yaml`: `seeds` (2-5 main club Instagram handles speed up discovery). Everything else is optional; the person's choices always win.
 4. Commit on a branch and push: the `nightlife-v2` workflow runs on push, then every 2 h once on the default branch (`python -m nightlife run --city all`).
 5. First week: discovery grows by itself (Meta limit ≈20 profiles/run). Check `cities/<nome>/out/<nome>_stato.md` and `<nome>_locali.csv` after a day.
-6. Phone calendars: the person subscribes once to the `.ics` URLs served from `feed-v2` (Cloudflare Pages pointed at that branch, no build command).
+6. Phone calendars: the person subscribes once to the `.ics` URLs served from `feed` (Cloudflare Pages pointed at that branch, no build command).
 
 ## Rerun / check Bergamo
 - Status: `cities/bergamo/out/bergamo_stato.md` (sources skipped, Instagram limit or expired token, events to check).

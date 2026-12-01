@@ -3,7 +3,7 @@
 Trova da solo locali, promoter e DJ di una città, raccoglie gli eventi, li divide in **serata** e **preserata**,
 li mette in classifica e prepara i calendari e i dati per i post. Gratis: niente AI a pagamento.
 
-## Cosa esce (cartella `cities/<città>/out/`, pubblicata anche sul branch `feed-v2`)
+## Cosa esce (cartella `cities/<città>/out/`, pubblicata anche sul branch `feed`)
 
 | File | A cosa serve |
 |---|---|
