@@ -1,6 +1,6 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-01T19:04",
+ "generated": "2026-12-01T20:11",
  "nights": [
   {
    "date": "2026-12-01",
@@ -83,25 +83,34 @@
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 3,
-   "load": 97.1,
-   "level": "media",
-   "capacity_taken": 1100,
+   "events": 6,
+   "load": 208.7,
+   "level": "piena",
+   "capacity_taken": 2600,
    "by_family": {
     "House / Elettronica": 3,
     "Hip Hop / Trap": 0,
-    "Commerciale": 0,
+    "Commerciale": 3,
     "Altro": 0
    },
    "missing_families": [
-    "Hip Hop / Trap",
-    "Commerciale"
+    "Hip Hop / Trap"
    ],
    "top": [
+    {
+     "title": "[Commerciale] Capogiro · Jolie.Bg",
+     "score": 43.0,
+     "capacity": 600
+    },
     {
      "title": "[Tech House] Ninfea Social Club · Boffe",
      "score": 42.0,
      "capacity": 550
+    },
+    {
+     "title": "[Dance] Queen Club · DiscoDance",
+     "score": 36.1,
+     "capacity": 400
     },
     {
      "title": "[Tech House] Vibe Club · This Week",
@@ -109,9 +118,9 @@
      "capacity": 500
     },
     {
-     "title": "[House] Vibe Club (theater room) · Sommet",
-     "score": 19.9,
-     "capacity": 50
+     "title": "[Commerciale] Baia del Re · BAIA",
+     "score": 32.5,
+     "capacity": 500
     }
    ]
   },
@@ -120,14 +129,14 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 9,
-   "load": 406.5,
+   "events": 11,
+   "load": 475.1,
    "level": "piena",
-   "capacity_taken": 6600,
+   "capacity_taken": 7500,
    "by_family": {
     "House / Elettronica": 5,
     "Hip Hop / Trap": 0,
-    "Commerciale": 3,
+    "Commerciale": 5,
     "Altro": 1
    },
    "missing_families": [
@@ -166,21 +175,25 @@
    "weekday": "domenica",
    "note": null,
    "weekend_like": false,
-   "events": 1,
-   "load": 19.9,
-   "level": "tranquilla",
-   "capacity_taken": 50,
+   "events": 2,
+   "load": 63.8,
+   "level": "media",
+   "capacity_taken": 550,
    "by_family": {
     "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
-    "Commerciale": 0,
+    "Commerciale": 1,
     "Altro": 0
    },
    "missing_families": [
-    "Hip Hop / Trap",
-    "Commerciale"
+    "Hip Hop / Trap"
    ],
    "top": [
+    {
+     "title": "[Commerciale] Bobadilla · Aperitivo Martini",
+     "score": 43.9,
+     "capacity": 500
+    },
     {
      "title": "[House] Vibe Club (theater room) · Sommet",
      "score": 19.9,
@@ -193,14 +206,14 @@
    "weekday": "lunedì",
    "note": "prefestivo (Immacolata)",
    "weekend_like": true,
-   "events": 8,
-   "load": 300.5,
+   "events": 9,
+   "load": 348.1,
    "level": "media",
-   "capacity_taken": 5150,
+   "capacity_taken": 5550,
    "by_family": {
     "House / Elettronica": 3,
     "Hip Hop / Trap": 1,
-    "Commerciale": 4,
+    "Commerciale": 5,
     "Altro": 0
    },
    "missing_families": [],
@@ -226,9 +239,9 @@
      "capacity": 200
     },
     {
-     "title": "[Afro] Sabbie Mobili (sala 1)",
-     "score": 27.0,
-     "capacity": 500
+     "title": "[House] Officina Panarari · Naif w/ Hotel Costez",
+     "score": 36.1,
+     "capacity": null
     }
    ]
   },

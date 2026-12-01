@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-01T19:04",
+ "generated": "2026-12-01T20:11",
  "this_week": {
   "from": "2026-11-30",
   "to": "2026-12-06",
@@ -39,6 +39,32 @@
       "family": "Commerciale"
      }
     ],
+    "2026-12-04": [
+     {
+      "line1": "Jolie.Bg @ Capogiro",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 43.0,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "DiscoDance @ Queen Club",
+      "line2": "Dance",
+      "time": "22:30",
+      "score": 36.1,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "BAIA @ Baia del Re",
+      "line2": "Commerciale",
+      "time": "22:30",
+      "score": 32.5,
+      "fascia": "serata",
+      "family": "Commerciale"
+     }
+    ],
     "2026-12-05": [
      {
       "line1": "Justice @ Hype Club",
@@ -61,6 +87,32 @@
       "line2": "Commerciale 360",
       "time": "00:00",
       "score": 43.2,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Happy Birthday Queen @ Queen Club",
+      "line2": "Revival",
+      "time": "22:30",
+      "score": 36.1,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "BAIA @ Baia del Re",
+      "line2": "Commerciale",
+      "time": "22:30",
+      "score": 32.5,
+      "fascia": "serata",
+      "family": "Commerciale"
+     }
+    ],
+    "2026-12-06": [
+     {
+      "line1": "Aperitivo Martini @ Bobadilla",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 43.9,
       "fascia": "serata",
       "family": "Commerciale"
      }
@@ -248,6 +300,14 @@
      "family": "Altro"
     },
     {
+     "line1": "MINT",
+     "line2": "Commerciale / House",
+     "time": "21:00",
+     "score": 34.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "Quei Bravi Ragazzi",
      "line2": "live",
      "time": "22:00",
@@ -362,6 +422,14 @@
      "family": "Altro"
     },
     {
+     "line1": "MINT",
+     "line2": "Commerciale / House",
+     "time": "21:00",
+     "score": 34.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "Campane d'allegrezza e a concerto @ Centro storico",
      "line2": "live",
      "time": "15:00",
@@ -396,6 +464,14 @@
      "family": "House / Elettronica"
     },
     {
+     "line1": "L'Apéritif by Earth @ Cafeteria",
+     "line2": "House Commerciale",
+     "time": "00:00",
+     "score": 41.5,
+     "fascia": "preserata",
+     "family": "House / Elettronica"
+    },
+    {
      "line1": "Decibel Club",
      "line2": "Latino",
      "time": "14:30",
@@ -409,14 +485,18 @@
   "caption_handles": [
    "@vibetheclub",
    "@ninfeasocialclub",
+   "@consumazione",
    "@sommet_night",
+   "@discoteca_queen",
    "@desir.night",
    "@inkclub_bergamo",
    "@zeroclub.bg",
    "@please.nights",
-   "@consumazione",
    "@nxtbergamo",
    "@prenotazione",
+   "@capogirojoyclub",
+   "@baiadelrebrignano",
+   "@mint_lounge",
    "@officinapanarari",
    "@daste_bergamo",
    "@dj_valo_afro",
@@ -424,19 +504,15 @@
    "@dani_cibbi",
    "@fede_rich_goat",
    "@emozioni.in.fiore",
-   "@discoteca_queen",
    "@kellerfactory_",
    "@revel_treviglio",
    "@gemboyofficial_",
+   "@jolie.bg",
    "@il_boffe",
    "@nikita__land",
    "@icksdresstoimpress",
    "@naomiplanapadilla",
-   "@thanksmike_",
-   "@ema___a",
-   "@thanka.official",
-   "@noche__latina",
-   "@quei_bravi_ragazzi_bg"
+   "@thanksmike_"
   ],
   "hashtags": [
    "#bergamo",
@@ -466,9 +542,9 @@
      },
      {
       "line1": "Naif @ Officina Panarari",
-      "line2": "House",
+      "line2": "House, Hotel Costez",
       "time": "00:00",
-      "score": 24.6,
+      "score": 36.1,
       "fascia": "serata",
       "family": "House / Elettronica"
      },
@@ -515,6 +591,14 @@
       "line2": "Commerciale",
       "time": "00:00",
       "score": 45.2,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Malyna Vibes - Arriva La @ Queen Club",
+      "line2": "Dance / Hits / Revival",
+      "time": "22:30",
+      "score": 36.1,
       "fascia": "serata",
       "family": "Commerciale"
      },
@@ -642,6 +726,14 @@
      "family": "Altro"
     },
     {
+     "line1": "Concerto Gospel @ Oriocenter",
+     "line2": "live",
+     "time": "17:00",
+     "score": 48.1,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Daniele Fiamma @ Revel Treviglio",
      "line2": "comedy",
      "time": "20:30",
@@ -662,14 +754,6 @@
      "line2": "live",
      "time": "20:45",
      "score": 25.1,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
-    {
-     "line1": "Concerto Gospel @ Oriocenter",
-     "line2": "live",
-     "time": "17:00",
-     "score": 23.6,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -774,13 +858,15 @@
   "big_events": [],
   "caption_handles": [
    "@nxtbergamo",
-   "@bolgia.official",
    "@discoteca_queen",
+   "@bolgia.official",
    "@inkclub_bergamo",
    "@contributo",
+   "@consumazione",
    "@sabbiemobili_official",
    "@vibetheclub",
    "@theboxbergamo",
+   "@performance",
    "@prenotazione",
    "@coreografie",
    "@bloom_mezzago",
@@ -800,9 +886,7 @@
    "@aliveofficialparty",
    "@desir.night",
    "@numerosissime",
-   "@tassinocafe",
-   "@gasbeer_official",
-   "@quei_bravi_ragazzi_bg"
+   "@tassinocafe"
   ],
   "hashtags": [
    "#bergamo",
@@ -849,6 +933,32 @@
       "family": "Commerciale"
      }
     ],
+    "2026-12-04": [
+     {
+      "line1": "Jolie.Bg @ Capogiro",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 43.0,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "DiscoDance @ Queen Club",
+      "line2": "Dance",
+      "time": "22:30",
+      "score": 36.1,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "BAIA @ Baia del Re",
+      "line2": "Commerciale",
+      "time": "22:30",
+      "score": 32.5,
+      "fascia": "serata",
+      "family": "Commerciale"
+     }
+    ],
     "2026-12-05": [
      {
       "line1": "Justice @ Hype Club",
@@ -873,6 +983,32 @@
       "score": 43.2,
       "fascia": "serata",
       "family": "Commerciale"
+     },
+     {
+      "line1": "Happy Birthday Queen @ Queen Club",
+      "line2": "Revival",
+      "time": "22:30",
+      "score": 36.1,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "BAIA @ Baia del Re",
+      "line2": "Commerciale",
+      "time": "22:30",
+      "score": 32.5,
+      "fascia": "serata",
+      "family": "Commerciale"
+     }
+    ],
+    "2026-12-06": [
+     {
+      "line1": "Aperitivo Martini @ Bobadilla",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 43.9,
+      "fascia": "serata",
+      "family": "Commerciale"
      }
     ],
     "2026-12-07": [
@@ -889,6 +1025,14 @@
       "line2": "Commerciale",
       "time": "00:00",
       "score": 45.2,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Malyna Vibes - Arriva La @ Queen Club",
+      "line2": "Dance / Hits / Revival",
+      "time": "22:30",
+      "score": 36.1,
       "fascia": "serata",
       "family": "Commerciale"
      },
@@ -1030,9 +1174,9 @@
      },
      {
       "line1": "Naif @ Officina Panarari",
-      "line2": "House",
+      "line2": "House, Hotel Costez",
       "time": "00:00",
-      "score": 24.6,
+      "score": 36.1,
       "fascia": "serata",
       "family": "House / Elettronica"
      },
@@ -1266,6 +1410,14 @@
      "family": "Altro"
     },
     {
+     "line1": "MINT",
+     "line2": "Commerciale / House",
+     "time": "21:00",
+     "score": 34.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "Quei Bravi Ragazzi",
      "line2": "live",
      "time": "22:00",
@@ -1380,6 +1532,14 @@
      "family": "Altro"
     },
     {
+     "line1": "MINT",
+     "line2": "Commerciale / House",
+     "time": "21:00",
+     "score": 34.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "Campane d'allegrezza e a concerto @ Centro storico",
      "line2": "live",
      "time": "15:00",
@@ -1410,6 +1570,14 @@
      "line2": "Elettronica, dj_valo_afro",
      "time": "21:00",
      "score": 50.2,
+     "fascia": "preserata",
+     "family": "House / Elettronica"
+    },
+    {
+     "line1": "L'Apéritif by Earth @ Cafeteria",
+     "line2": "House Commerciale",
+     "time": "00:00",
+     "score": 41.5,
      "fascia": "preserata",
      "family": "House / Elettronica"
     },
@@ -1482,6 +1650,14 @@
      "family": "Altro"
     },
     {
+     "line1": "Concerto Gospel @ Oriocenter",
+     "line2": "live",
+     "time": "17:00",
+     "score": 48.1,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Daniele Fiamma @ Revel Treviglio",
      "line2": "comedy",
      "time": "20:30",
@@ -1502,14 +1678,6 @@
      "line2": "live",
      "time": "20:45",
      "score": 25.1,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
-    {
-     "line1": "Concerto Gospel @ Oriocenter",
-     "line2": "live",
-     "time": "17:00",
-     "score": 23.6,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -1740,35 +1908,35 @@
   "big_events": [],
   "caption_handles": [
    "@vibetheclub",
+   "@discoteca_queen",
    "@prenotazione",
    "@drusobg",
    "@ninfeasocialclub",
+   "@consumazione",
    "@nxtbergamo",
    "@bolgia.official",
+   "@capogirojoyclub",
    "@sommet_night",
    "@bloom_mezzago",
    "@afrodylanofficial",
    "@inkclub_bergamo",
-   "@discoteca_queen",
    "@desir.night",
    "@officinapanarari",
-   "@capogirojoyclub",
    "@daste_bergamo",
    "@zeroclub.bg",
-   "@consumazione",
    "@sabbiemobili_official",
    "@naif.party",
    "@circolinomalpensata_bergamo",
+   "@performance",
    "@elettronica",
    "@galactica.festival",
    "@please.nights",
    "@kellerfactory_",
    "@revel_treviglio",
+   "@baiadelrebrignano",
    "@nikita__land",
-   "@quei_bravi_ragazzi_bg",
-   "@16manu___",
-   "@importanti",
-   "@noidfamilia"
+   "@mint_lounge",
+   "@quei_bravi_ragazzi_bg"
   ],
   "hashtags": [
    "#bergamo",
