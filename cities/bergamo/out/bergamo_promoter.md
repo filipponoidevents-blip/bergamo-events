@@ -1,6 +1,6 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 01/12/2026 20:11. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 01/12/2026 21:18. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 02/01 sono ancora quasi vuote.
 
@@ -20,7 +20,7 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 02/01 sono a
 | Data | Sera | Serate | Carico | Capienza impegnata | Generi | Le più forti |
 |---|---|---|---|---|---|---|
 | 02/12 mer | media | 2 | 82.0 | 900 | Commerciale 2 | [Commerciale 360] Zero Club · Please; [Latino / Commerciale] Queen Club |
-| 04/12 ven | piena | 6 | 208.7 | 2600 | House 3, Commerciale 3 | [Commerciale] Capogiro · Jolie.Bg; [Tech House] Ninfea Social Club · Boffe; [Dance] Queen Club · DiscoDance |
+| 04/12 ven | piena | 7 | 235.4 | 2900 | House 3, Commerciale 4 | [Commerciale] Capogiro · Jolie.Bg; [Tech House] Ninfea Social Club · Boffe; [Dance] Queen Club · DiscoDance |
 | 05/12 sab | piena | 11 | 475.1 | 7500 | House 5, Commerciale 5, Altro 1 | [House] Zero Club · TALK w/ Germano Ventura; Divina Music Bar · Miss DIVINA Fulvio Facchinetti; [Techno] Bolgia · CHELINA MANUHUTU |
 | 06/12 dom | media | 2 | 63.8 | 550 | House 1, Commerciale 1 | [Commerciale] Bobadilla · Aperitivo Martini; [House] Vibe Club (theater room) · Sommet |
 | 07/12 lun (prefestivo (Immacolata)) | media | 9 | 348.1 | 5550 | House 3, Hip Hop 1, Commerciale 5 | [Techno] Bolgia · NOVAH; [Afro / Reggaeton] Druso · Afrodylan; [Commerciale] Capogiro · Spicy |

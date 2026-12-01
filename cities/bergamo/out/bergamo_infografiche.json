@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-01T20:11",
+ "generated": "2026-12-01T21:18",
  "this_week": {
   "from": "2026-11-30",
   "to": "2026-12-06",
@@ -61,6 +61,14 @@
       "line2": "Commerciale",
       "time": "22:30",
       "score": 32.5,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Tiky Klub",
+      "line2": "Commerciale / House",
+      "time": "00:00",
+      "score": 26.7,
       "fascia": "serata",
       "family": "Commerciale"
      }
@@ -509,10 +517,10 @@
    "@gemboyofficial_",
    "@jolie.bg",
    "@il_boffe",
+   "@tiky.klub",
+   "@insideout__events",
    "@nikita__land",
-   "@icksdresstoimpress",
-   "@naomiplanapadilla",
-   "@thanksmike_"
+   "@icksdresstoimpress"
   ],
   "hashtags": [
    "#bergamo",
@@ -692,6 +700,14 @@
      "family": "House / Elettronica"
     },
     {
+     "line1": "Toilet Camp: Like A Virgin @ Ninfea Social Club",
+     "line2": "Pop / Revival",
+     "time": "18:00",
+     "score": 44.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "Quei Bravi Ragazzi",
      "line2": "Commerciale / Pop",
      "time": "22:00",
@@ -729,7 +745,7 @@
      "line1": "Concerto Gospel @ Oriocenter",
      "line2": "live",
      "time": "17:00",
-     "score": 48.1,
+     "score": 50.7,
      "fascia": "preserata",
      "family": "Altro"
     },
@@ -955,6 +971,14 @@
       "line2": "Commerciale",
       "time": "22:30",
       "score": 32.5,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Tiky Klub",
+      "line2": "Commerciale / House",
+      "time": "00:00",
+      "score": 26.7,
       "fascia": "serata",
       "family": "Commerciale"
      }
@@ -1616,6 +1640,14 @@
      "family": "House / Elettronica"
     },
     {
+     "line1": "Toilet Camp: Like A Virgin @ Ninfea Social Club",
+     "line2": "Pop / Revival",
+     "time": "18:00",
+     "score": 44.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "Quei Bravi Ragazzi",
      "line2": "Commerciale / Pop",
      "time": "22:00",
@@ -1653,7 +1685,7 @@
      "line1": "Concerto Gospel @ Oriocenter",
      "line2": "live",
      "time": "17:00",
-     "score": 48.1,
+     "score": 50.7,
      "fascia": "preserata",
      "family": "Altro"
     },
@@ -1824,6 +1856,14 @@
      "family": "Altro"
     },
     {
+     "line1": "MetaMe @ Pacì Paciana",
+     "line2": "Techno",
+     "time": "21:00",
+     "score": 40.9,
+     "fascia": "preserata",
+     "family": "House / Elettronica"
+    },
+    {
      "line1": "Circolino della Malpensata",
      "line2": "Elettronica",
      "time": "21:30",
@@ -1896,6 +1936,14 @@
      "family": "Commerciale"
     },
     {
+     "line1": "Capodanno 2027 @ Ninfea Social Club",
+     "line2": "Elettronica, Birrificio Indipendente Elav",
+     "time": "19:00",
+     "score": 44.6,
+     "fascia": "preserata",
+     "family": "House / Elettronica"
+    },
+    {
      "line1": "Naif @ Officina Panarari",
      "line2": "House",
      "time": "00:00",
@@ -1907,11 +1955,11 @@
   },
   "big_events": [],
   "caption_handles": [
+   "@ninfeasocialclub",
+   "@prenotazione",
    "@vibetheclub",
    "@discoteca_queen",
-   "@prenotazione",
    "@drusobg",
-   "@ninfeasocialclub",
    "@consumazione",
    "@nxtbergamo",
    "@bolgia.official",
