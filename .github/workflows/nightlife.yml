@@ -1,0 +1,60 @@
+# Ogni 2 ore: scopre locali e profili, raccoglie gli eventi, li classifica e pubblica i calendari.
+# I file escono sul branch `feed` (stessi link della versione 1), i dati restano su main.
+name: nightlife
+on:
+  schedule: [{cron: "41 */2 * * *"}]
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["nightlife/**", "cities/*/city.yaml", "cities/*/conoscenze*.yaml", ".github/workflows/nightlife.yml"]
+permissions:
+  contents: write
+concurrency: {group: nightlife, cancel-in-progress: false}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get install -y -q tesseract-ocr tesseract-ocr-ita > /dev/null
+      - run: pip install -q -e .
+      - name: Giro completo per ogni città (dopo una modifica del programma, 3 giri a un'ora di distanza per partire più in fretta)
+        timeout-minutes: 340
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GOOGLE_PLACES_KEY: ${{ secrets.GOOGLE_PLACES_KEY }}
+          CYCLES: ${{ github.event_name == 'push' && '3' || '1' }}
+        run: |
+          git config user.name "events-bot"
+          git config user.email "events-bot@users.noreply.github.com"
+          for i in $(seq 1 "$CYCLES"); do
+            echo "::group::Giro $i di $CYCLES"
+            python -m nightlife run --city all || echo "giro $i fallito"
+            python -m nightlife compare archivio/database-v1 --city bergamo || true
+            echo "::endgroup::"
+            git add cities
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Aggiorna eventi [skip ci]"
+              git pull -q --rebase -X theirs origin main || true
+              git push -q origin HEAD:main || true
+            fi
+            if [ "$i" -lt "$CYCLES" ]; then sleep 3660; fi
+          done
+      - name: Grafiche dei post in calendario oggi (lunedì settimana, mercoledì preserata, ultima domenica il mese)
+        run: python -m nightlife posts --city all || true
+      - uses: actions/upload-artifact@v4
+        if: hashFiles('cities/*/out/post/*.png') != ''
+        with: {name: post, path: "cities/*/out/post/", retention-days: 30}
+      - name: Pubblica le uscite sul branch feed
+        run: |
+          mkdir -p /tmp/site
+          for d in cities/*/out; do cp -r "$d"/. /tmp/site/; done
+          rm -rf /tmp/site/post
+          cd /tmp/site
+          git init -q -b feed
+          git config user.name "events-bot"
+          git config user.email "events-bot@users.noreply.github.com"
+          git add -A && git commit -q -m "feed"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" feed

@@ -1,0 +1,1939 @@
+# Venue registry. Collectors match scraped venue names against `name` and `aliases`
+# to attach coordinates, province and social handles.
+#
+# Researched 2026-11-16 (Bergamo +20 km). How to read the extra fields:
+#   ig_source   website = the venue's own site links this account (strongest)
+#               search  = profile found by name on Instagram via web search, name + town match
+#               user    = given or confirmed by Filippo
+#               null    = no account confirmed; handle left blank on purpose
+#   ig_type     Instagram blocks automated profile reads, so Business/Creator status could not be
+#               checked. Brand accounts are almost always professional; confirm before relying on it.
+#   status      active | check (no recent sign of activity found) | closed
+#   km          straight-line distance from Bergamo centre (45.6983, 9.6773)
+#   tickets     ticket/listing pages that the jsonld adapter could read
+# `verified: true` only where address and handle come from the venue's own pages.
+# Coordinates are approximate (street or town level). Extra keys are ignored by the loader.
+#   fascia      serata | preserata | orari: what a night here usually is (Filippo, 2026-11-17). Used only
+#               when times, price and the post's own words don't decide (see src/bget/fascia.py).
+#               orari = mixed venue, decided by the times only.
+
+venues:
+  # =================== Clubs / discos: dance, house, techno ===================
+  - name: Bolgia
+    aliases: [Bolgia Club, Discoteca Bolgia, Bolgia Bergamo, Bolgia Summer Garden]
+    city: Osio Sopra
+    province: BG
+    address: Via Vaccarezza 8, 24040 Osio Sopra
+    lat: 45.670
+    lon: 9.588
+    km: 7.6
+    kind: club
+    fascia: serata
+    status: active        # 2026-27 season opened 5 Sep 2026; Sat 23:30-06:00, rooms Main/Garden/Lab + Summer Garden
+    genres: [techno, hard techno, tech house, house]
+    socials: {instagram: bolgia.official, facebook: bolgiaofficial, website: https://www.bolgia.it, resident_advisor: https://ra.co/clubs/5759}
+    tickets: [https://www.bolgia.it, https://xceed.me/bergamo/club/bolgia]
+    ig_source: website
+    ig_type: unknown
+    verified: true
+    notes: The region's main techno club. Reservation-only entry via bolgia.it. Press office LTC (Lorenzo Tiezzi Comunicazione).
+
+  - name: Setai Club
+    aliases: [Setai, Setai Orio, Fluid, Ex Fluid]
+    city: Orio al Serio
+    province: BG
+    address: Località Portico 21, 24050 Orio al Serio
+    lat: 45.665
+    lon: 9.695
+    km: 3.9
+    kind: club
+    fascia: serata
+    status: active
+    genres: [commercial, house]
+    socials: {instagram: setai_club_official, website: null, resident_advisor: https://ra.co/clubs/5628}
+    tickets: [https://xceed.me/bergamo/club/setai-club]
+    ig_source: user
+    ig_type: unknown
+    verified: false
+    notes: Formerly Fluid (JUICE Crew nights with Patrick Topping etc.). Also hosts School Party (@the_original_schoolparty, teen nights, low relevance).
+
+  - name: Zero Club
+    aliases: [Zero Club Bergamo, Clash Club, Circolo Ego, Cavo Club]
+    city: Bergamo
+    province: BG
+    address: Via Baschenis 9, Bergamo
+    lat: 45.693
+    lon: 9.665
+    km: 1.1
+    kind: club
+    fascia: serata
+    status: active
+    socials: {instagram: zeroclub.bg, website: null, resident_advisor: https://ra.co/clubs/72471}
+    tickets: [https://site.fourvenues.com/en/zero-club]
+    ig_source: user
+    ig_type: business (insights/boost visible)
+    verified: false
+    genres: [house, tech house, hard techno, commercial, hip hop]
+    nights: "Wed PLEASE (free); Sat main room + club room; Fri/Sat rotating crews"
+    notes: Same venue as the old Clash Club / Circolo Ego / Cavo Club (per Filippo). Tickets on Fourvenues.
+
+  - name: Nikita
+    aliases: [Nikita Disco Club, Nikita Telgate, Nikita Grumello, Costez, Costez Summer Club, El Jardin de Nikita]
+    city: Telgate
+    province: BG
+    address: Via dei Morenghi 2, Telgate (Grumello del Monte, by A4 exit)
+    lat: 45.625
+    lon: 9.852
+    km: 15.8
+    kind: club
+    fascia: serata
+    status: active        # JUICE "El Jardín de Nikita" on RA
+    genres: [house, tech house, commercial]
+    socials: {instagram: nikita__land, website: null, resident_advisor: https://ra.co/clubs/169169}
+    ig_source: user
+    ig_type: unknown
+    verified: false
+    notes: "Old handle @nikitadiscoclub was rejected by Meta; current one per Filippo is @nikita__land. Part of the Costez group (@costez_official, costez.club; old listing said @hotelcostez). JUICE Crew runs house nights here."
+
+  - name: Bobadilla
+    aliases: [Bobadilla Feeling Club, Bobadilla Dalmine]
+    city: Dalmine
+    province: BG
+    address: Via Pascolo 34, 24044 Dalmine
+    lat: 45.648
+    lon: 9.600
+    km: 8.2
+    kind: club
+    fascia: serata
+    status: active
+    genres: [commercial, latin, house]
+    socials: {instagram: bobadillafeelingclub, website: null, resident_advisor: https://ra.co/clubs/33408}
+    ig_source: user
+    ig_type: unknown
+    verified: false
+    notes: Large disco + restaurant; occasional house headliners (Darius Syrossian on RA). Mostly mainstream.
+
+  - name: Decibel Club
+    aliases: [Discoteca Decibel, Decibel Chignolo]
+    city: Chignolo d'Isola
+    province: BG
+    lat: 45.665
+    lon: 9.530
+    km: 12.0
+    kind: club
+    category: ballo_da_sala   # Filippo 2026-11-16: ballo da sala, not a club night -> off the calendar
+    status: active
+    socials: {instagram: decibel_club, website: null}
+    ig_source: user
+    verified: false
+    ig_type: unknown
+    fascia: preserata
+
+  - name: Hype Club
+    aliases: [Hype Club Cortenuova]
+    city: Cortenuova
+    province: BG
+    lat: 45.537
+    lon: 9.787
+    km: 19.9
+    kind: club
+    fascia: serata
+    status: active
+    socials: {instagram: hype.club.official, website: null}
+    ig_source: user
+    verified: false
+    ig_type: unknown
+
+  - name: Capogiro
+    aliases: [CaPoGiRo Joy Club, Capogiro Joyclub, Capogiro Curno]
+    city: Curno
+    province: BG
+    lat: 45.690
+    lon: 9.612
+    km: 5.2
+    kind: club
+    fascia: serata
+    status: check
+    genres: [commercial]
+    socials: {instagram: capogirojoyclub, website: null}
+    ig_source: user
+    ig_type: unknown
+    verified: false
+
+  - name: Tiky Klub
+    aliases: [Tiky Club, Tiky Seriate, Under Music Club, Under Seriate, Fiorenudo]
+    city: Seriate
+    province: BG
+    address: Via Nazionale 93, Seriate
+    lat: 45.680
+    lon: 9.735
+    km: 4.9
+    kind: club
+    fascia: serata
+    status: active
+    socials: {instagram: tiky.klub, website: https://tikyklub.it, resident_advisor: https://ra.co/clubs/44664}
+    ig_source: user
+    ig_type: business (Email button)
+    genres: [tech house]
+    verified: false
+    notes: "Fridays, tech house, 23:30 till late. Was Under Music Club (earlier Fiorenudo). Same building as Thanka (Saturdays)."
+
+  - name: Queen Club
+    aliases: [Discoteca Queen, Queen Seriate, Queen Disco]
+    city: Seriate
+    province: BG
+    address: Cassinone (Seriate)
+    lat: 45.680
+    lon: 9.735
+    km: 4.9
+    kind: club
+    fascia: serata
+    status: active
+    socials: {instagram: discoteca_queen, website: null}
+    ig_source: user
+    verified: false
+    ig_type: unknown
+
+  - name: Oronero
+    aliases: [Oronero Love & Music, Oro Nero Nembro]
+    city: Nembro
+    province: BG
+    lat: 45.745
+    lon: 9.760
+    km: 8.3
+    kind: club
+    fascia: serata
+    status: active
+    socials: {instagram: oroneroloveandmusic, website: null}
+    ig_source: user
+    verified: false
+    ig_type: unknown
+
+  - name: BV Rooftop
+    aliases: [BV Rooftop Brignano]
+    city: Brignano Gera d'Adda
+    province: BG
+    address: Via Provinciale per Verdello 9, 24053 Brignano Gera d'Adda
+    lat: 45.542
+    lon: 9.640
+    km: 17.6
+    kind: bar
+    fascia: preserata
+    status: active
+    genres: [house]
+    socials: {instagram: bv_rooftop, website: null, resident_advisor: https://ra.co/clubs/243276}
+    ig_source: user
+    ig_type: unknown
+    verified: false
+
+  - name: Baia del Re
+    aliases: [Baia del Re Brignano]
+    city: Brignano Gera d'Adda
+    province: BG
+    lat: 45.542
+    lon: 9.640
+    km: 17.6
+    kind: club
+    fascia: serata
+    status: active
+    socials: {instagram: baiadelrebrignano, website: https://baiadelrebrignano.it}
+    ig_source: user
+    ig_type: business
+    address: "Via Cologno 22, Brignano Gera d'Adda"
+    verified: false
+    notes: "An unnamed venue in Brignano was shut by police on 5 Nov 2025 for running as an unlicensed club (Il Giorno). Unclear if it is this one. Active again: Friday DJ nights (reggaeton, dembow, phonk)."
+
+  - name: LOFT Bergamo
+    aliases: [LOFT, Loft Azzano, LOFT Hi-Fi Bar]
+    city: Azzano San Paolo
+    province: BG
+    address: "Via Stezzano 18, Azzano San Paolo"
+    lat: 45.661
+    lon: 9.673
+    km: 4.2
+    kind: club
+    fascia: serata
+    status: active
+    genres: [house, deep house, tech house]
+    socials: {instagram: loft.bergamo, website: https://loftbergamo.com}
+    ig_source: user
+    ig_type: business ("Dance club and nightclub")
+    tickets_via: [Upass]
+    verified: false
+    notes: "Hi-Fi bar (21-23, vinyl deep house + dinner) and premium club (23-04). Nights: JUICE (Dani Vescovi, Lapo Underground), Beatmode with Logic (1-year party 20 Nov 2026), Flag (21 Nov, U-pass registration)."
+
+  # =================== Live clubs / cultural spaces with DJ nights ===================
+  - name: Edoné
+    aliases: [Edone, Edonè, Edoné Bergamo, Spazio Giovani Edonè]
+    city: Bergamo
+    province: BG
+    address: Via Agostino Gemelli 17, 24124 Bergamo
+    lat: 45.687
+    lon: 9.678
+    km: 1.3
+    kind: live_club
+    fascia: orari      # mixed venue: decided by times only (Filippo)
+    status: active
+    genres: [electronic, live, reggae/dub]
+    socials: {instagram: edonebergamo, website: null}
+    ig_source: user
+    ig_type: unknown
+    verified: false
+    notes: Hosts MiDi Motori Digitali x blo:som electronic nights and Bergamo Sunfest (reggae, Jul-Aug).
+
+  - name: Daste
+    aliases: [Daste Bergamo, Ex Centrale Daste e Spalenga, Daste e Spalenga]
+    city: Bergamo
+    province: BG
+    address: Via Daste e Spalenga 13-15, 24125 Bergamo
+    lat: 45.7005
+    lon: 9.6905
+    km: 1.1
+    kind: live_club
+    fascia: orari      # mixed venue: decided by times only (Filippo)
+    status: active
+    genres: [house, techno, live]
+    socials: {instagram: daste_bergamo, website: null, resident_advisor: https://ra.co/clubs/208117}
+    tickets: [https://xceed.me/en/bergamo/club/daste-bergamo]
+    ig_source: user
+    ig_type: unknown
+    verified: false
+    notes: Former power station. Has hosted Le Cannibale, Sabotage "Sotterranea", Utopia & Acrylic (Innervisions). Bistrot account @daste_bistro is separate.
+
+  - name: Druso
+    aliases: [Druso Circus, Druso Ranica]
+    city: Ranica
+    province: BG
+    lat: 45.724
+    lon: 9.714
+    km: 4.0
+    kind: live_club
+    fascia: orari      # mixed venue: decided by times only (Filippo)
+    status: active
+    genres: [live, party]
+    socials: {instagram: drusobg, website: null}
+    ig_source: user
+    ig_type: unknown
+    verified: false
+    notes: Mostly live and themed party nights ("Be Stupid").
+
+  - name: Polaresco
+    aliases: [Spazio Polaresco]
+    city: Bergamo
+    province: BG
+    lat: 45.709
+    lon: 9.668
+    km: 1.4
+    kind: live_club
+    fascia: orari      # mixed venue: decided by times only (Filippo)
+    status: active
+    socials: {instagram: spazio_polaresco, website: null}
+    ig_source: search
+    ig_type: unknown
+    verified: false
+
+  - name: Pacì Paciana
+    aliases: [CSA Pacì Paciana, C.S.A. Pacì Paciana, Paci Paciana]
+    city: Bergamo
+    province: BG
+    address: Via Grumello 61/c, Bergamo
+    lat: 45.690
+    lon: 9.640
+    km: 3.0
+    kind: live_club
+    category: alternative   # Filippo 2026-11-16: alternative, not techno -> off the calendar
+    status: active
+    genres: [alternative]
+    socials: {instagram: csapacipaciana, website: null, resident_advisor: https://ra.co/clubs/69109}
+    ig_source: user
+    ig_type: unknown
+    verified: false
+    notes: Social centre; underground techno/tekno nights.
+    fascia: orari
+
+  - name: Ink Club
+    aliases: [Arci Ink Club, Ink Bergamo]
+    city: Bergamo
+    province: BG
+    lat: 45.699
+    lon: 9.670
+    km: 0.6
+    kind: live_club
+    fascia: orari      # mixed venue: decided by times only (Filippo)
+    status: active
+    genres: [rock, live]
+    socials: {instagram: inkclub_bergamo, website: null}
+    ig_source: user
+    verified: false
+    ig_type: unknown
+
+  - name: Circolino della Malpensata
+    aliases: [Circolino Malpensata, Il Circolino]
+    city: Bergamo
+    province: BG
+    lat: 45.688
+    lon: 9.670
+    km: 1.3
+    kind: bar
+    fascia: preserata
+    status: active
+    genres: [live, funk]
+    socials: {instagram: circolinomalpensata_bergamo, website: null}
+    ig_source: user
+    ig_type: business ("Dive bar")
+    address: "Via Luzzatti 68, Bergamo"
+    verified: false
+    notes: "Neighbourhood bar (IG name Lino Circo). Live bands, quizzes, open mic. Concerts booked by @ducklive2010 (Duck Live)."
+
+  - name: Keller Factory
+    aliases: [Keller Curno]
+    city: Curno
+    province: BG
+    lat: 45.690
+    lon: 9.612
+    km: 5.2
+    kind: bar
+    fascia: preserata
+    status: active
+    socials: {instagram: kellerfactory_, website: https://www.newkeller.it}
+    ig_source: user
+    ig_type: business
+    verified: false
+    notes: "Dinner + bands; low relevance. Relaunched as Keller Factory 2.0 (food, music, beer)."
+
+  - name: UFO Live
+    aliases: [UFO Mozzo]
+    city: Mozzo
+    province: BG
+    lat: 45.700
+    lon: 9.610
+    km: 5.2
+    kind: live_club
+    fascia: orari      # mixed venue: decided by times only (Filippo)
+    status: active
+    socials: {instagram: ufo.spacezone51, website: null}
+    ig_source: user
+    ig_type: personal (no contact button)
+    address: "Via dell'Industria 4, Mozzo"
+    verified: false
+    notes: "Tribute bands; low relevance. Live rock music and pub: tribute bands, jam sessions."
+
+  - name: Live Club
+    aliases: [Live Club Trezzo, Live Music Club Trezzo]
+    city: Trezzo sull'Adda
+    province: MI
+    lat: 45.610
+    lon: 9.520
+    km: 15.7
+    kind: live_club
+    fascia: serata
+    capacity: 2500
+    status: active
+    socials: {instagram: liveclub, website: null}
+    ig_source: user
+    verified: false
+    notes: In Milan province but inside 20 km. Concerts plus theme parties; occasional dance acts.
+    ig_type: unknown
+
+  - name: Ninfea Social Club
+    aliases: [Ninfea Sorisole]
+    city: Sorisole
+    province: BG
+    address: Via Guglielmo Marconi 65, Sorisole
+    lat: 45.730
+    lon: 9.655
+    km: 3.9
+    kind: bar
+    fascia: preserata
+    status: active
+    genres: [reggae/dub]
+    socials: {instagram: ninfeasocialclub, website: null}
+    ig_source: user
+    verified: false
+    ig_type: unknown
+
+  # =================== Open air / festivals / big rooms ===================
+  - name: Two Festival
+    aliases: [TWO Festival Mapello, Parco di Prada]
+    city: Mapello
+    province: BG
+    address: Parco di Prada, Mapello
+    lat: 45.713
+    lon: 9.548
+    km: 10.2
+    kind: open_air
+    fascia: orari      # mixed venue: decided by times only (Filippo)
+    status: active        # 25-28 Jun 2026, house / tech house
+    genres: [house, tech house]
+    socials: {instagram: twofestival, website: null}
+    ig_source: user
+    verified: false
+    notes: The area's main summer dance festival.
+    ig_type: unknown
+
+  - name: NXT Station
+    aliases: [NXT, Piazzale degli Alpini]
+    city: Bergamo
+    province: BG
+    lat: 45.693
+    lon: 9.673
+    km: 0.7
+    kind: open_air
+    fascia: sempre preserata   # Filippo 2026-11-17: always preserata, whatever the times
+    status: active        # summer season, late May to early Sep
+    calendar_also: [live_music]   # its live nights go in the preserata post (Filippo, 2026-11-17)
+    default_start: "18:00"   # open air, rarely past midnight (Filippo); start when a post gives no time
+    socials: {instagram: nxtbergamo, website: null}
+    ig_source: user
+    verified: false
+    notes: Mixed pop/indie/rap; DJ nights at times.
+    ig_type: unknown
+
+  - name: Lazzaretto
+    aliases: [Lazzaretto Estate, Lazzaretto Bergamo]
+    city: Bergamo
+    province: BG
+    lat: 45.705
+    lon: 9.658
+    km: 1.7
+    kind: open_air
+    fascia: orari      # mixed venue: decided by times only (Filippo)
+    status: active        # Jun-Jul
+    socials: {instagram: lazzaretto_bergamo_estate, website: https://www.lazzarettoestate.it}
+    ig_source: user
+    ig_type: business ("Festival")
+    address: "Piazzale Goisis 6, Bergamo"
+    verified: false
+    notes: "City of Bergamo summer series (concerts, shows, stand-up comedy). Mostly concerts; low relevance except DJ closing nights. The handle may change each year (it says 2026 in the name)."
+
+  - name: ChorusLife
+    aliases: [ChorusLife Arena, ChorusLife Smart District]
+    city: Bergamo
+    province: BG
+    address: Via Carlo Serassi 26, Bergamo
+    lat: 45.695
+    lon: 9.695
+    km: 1.4
+    kind: arena
+    fascia: orari      # mixed venue: decided by times only (Filippo)
+    status: active
+    socials: {instagram: choruslife.bergamo, website: null, resident_advisor: https://ra.co/clubs/251441}
+    ig_source: user
+    verified: false
+
+  - name: Fiera di Bergamo
+    aliases: [Fiera Bergamo]
+    city: Bergamo
+    province: BG
+    address: Via Lunga, Bergamo
+    lat: 45.659
+    lon: 9.665
+    km: 4.5
+    kind: arena
+    fascia: orari      # mixed venue: decided by times only (Filippo)
+    status: active
+    socials: {instagram: null, website: null, resident_advisor: https://ra.co/clubs/103112}
+    ig_source: null
+    verified: false
+    notes: "Used for big one-off raves/NYE. No Instagram account of its own (per Filippo); events are posted by the promoters."
+
+
+  # =================== Added from @nightlifebergamo weekly listings (12-15 Nov 2026) ===================
+  - name: "Gres Art 671"
+    aliases: ["Gres Art", "GresArt 671", "Gres Art 671 Bergamo"]
+    city: "Bergamo"
+    province: BG
+    address: Via San Bernardino 141, Bergamo
+    lat: 45.683
+    lon: 9.660
+    km: 2.1
+    kind: live_club
+    fascia: orari      # mixed venue: decided by times only (Filippo)
+    status: active
+    genres: [house, disco]
+    socials: {instagram: gres_art_671, website: https://www.gresart671.org}
+    ig_source: user
+    ig_type: likely business (has WhatsApp/contact buttons)
+    verified: true
+    notes: "Art space run by Fondazione Pesenti. Open All nights with Le Cannibale and Utopia (13-14 Nov 2026), big sound system. Key house venue."
+
+  - name: "Barry's"
+    aliases: ["Barrys", "Barry's Bergamo"]
+    city: "Bergamo"
+    province: BG
+    address: Via per Grumello 40, 24127 Bergamo (statale Lallio)
+    lat: 45.682
+    lon: 9.640
+    km: 3.4
+    kind: bar
+    fascia: preserata
+    status: active
+    genres: [club culture]
+    socials: {instagram: barrys__, website: null}
+    ig_source: user
+    ig_type: business (Contact button)
+    verified: false
+    notes: "Brunch restaurant; Fri-Sat dinner and cocktail bar. Club Culture monthly music night (13 Nov 2026 with Ricky Frengue, from 21:00)."
+
+  - name: "Sprint"
+    aliases: ["SPRINT Bergamo"]
+    city: "Bergamo"
+    province: BG
+    address: Viale Giulio Cesare 18, Bergamo
+    lat: 45.7035
+    lon: 9.6830
+    km: 0.7
+    kind: bar
+    fascia: preserata
+    status: active
+    socials: {instagram: sprint_bergamo, website: null}
+    ig_source: user
+    ig_type: business (Contact button)
+    verified: false
+    notes: "Bottega, trattoria and Hi-Fi bar. Hi-Fi Fever DJ nights (Nov 2026: Tropicalismi, Lola G, Winstan), 21:30-01:00."
+
+  - name: "Unplug Bar"
+    aliases: ["UNPLUG", "Unplug Bergamo"]
+    city: "Bergamo"
+    province: BG
+    lat: 45.6983
+    lon: 9.6773
+    km: 0.0
+    kind: bar
+    fascia: preserata
+    status: active
+    socials: {instagram: unplug__bg, website: https://www.unplugbar.it}
+    ig_source: user
+    ig_type: business ("Cocktail bar")
+    address: "Via Broseta 57f, Bergamo"
+    verified: false
+    notes: "Seen on @nightlifebergamo. Sommet nights. Open Thu-Tue 18:00-02:00. A separate @unplugbar (11.2K followers) also exists; not confirmed which is the brand."
+
+  - name: "Casa Costez"
+    aliases: ["Casa Costez Bergamo", "Costez Dining Club"]
+    city: "Bergamo"
+    province: BG
+    lat: 45.6983
+    lon: 9.6773
+    km: 0
+    kind: club
+    fascia: serata
+    status: active
+    genres: [commercial]
+    socials: {instagram: casacostez, website: https://costez.club}
+    ig_source: user
+    ig_type: business (Contact button)
+    verified: false
+    notes: "Dining club Wed-Sat from 21:00, club from 22:30. Same group as Nikita (@costez_official). Address not confirmed."
+
+  - name: "Balzer by Night"
+    aliases: ["Balzer", "Balzer 1850"]
+    city: "Bergamo"
+    province: BG
+    address: Sentierone, Bergamo
+    lat: 45.6955
+    lon: 9.6695
+    km: 0.7
+    kind: bar
+    fascia: preserata
+    status: active
+    genres: [clubbing, jazz]
+    socials: {instagram: balzerbynight, website: null}
+    ig_source: user
+    ig_type: business (Email button)
+    verified: false
+    notes: "Historic cafe on the Sentierone with clubbing nights, DJ sets, jazz and dinner shows."
+
+  - name: "BÙ Cheese Bar"
+    aliases: ["Bu Cheese Bar", "BÙ Bergamo"]
+    city: "Bergamo"
+    province: BG
+    lat: 45.6983
+    lon: 9.6773
+    km: 0
+    kind: bar
+    fascia: preserata
+    status: active
+    socials: {instagram: bucheesebar, website: null}
+    ig_source: user
+    ig_type: business (Contact button)
+    verified: false
+    notes: "Tapas bar and restaurant with DJ party nights. Address not confirmed."
+
+  - name: "Savana King"
+    city: "Bergamo"
+    province: BG
+    lat: 45.6983
+    lon: 9.6773
+    km: 0.0
+    kind: bar
+    fascia: preserata
+    status: active
+    socials: {instagram: savana.king25, website: null}
+    ig_source: user
+    ig_type: business ("Dive bar")
+    address: "Via Baschenis 3/c, Bergamo"
+    verified: false
+    notes: "Seen on @nightlifebergamo. IG name Savanah. Hookah bar/pub; mostly Moroccan music nights; low relevance."
+
+  - name: "Cosmo Food Club"
+    aliases: ["Cosmo Bergamo"]
+    city: "Bergamo"
+    province: BG
+    lat: 45.6983
+    lon: 9.6773
+    km: 0.0
+    kind: bar
+    fascia: preserata
+    status: active
+    socials: {instagram: cosmo.food.club, website: https://cosmofoodclub.com}
+    ig_source: user
+    ig_type: business ("Product/service")
+    verified: false
+    notes: "Seen on @nightlifebergamo."
+
+  - name: "Contest Cocktail Bar"
+    aliases: ["Contest Bergamo"]
+    city: "Bergamo"
+    province: BG
+    lat: 45.6983
+    lon: 9.6773
+    km: 0.0
+    kind: bar
+    fascia: preserata
+    status: active
+    socials: {instagram: contest_bg, website: null}
+    ig_source: user
+    ig_type: business ("Lounge")
+    verified: false
+    notes: "Seen on @nightlifebergamo. Cocktail bar, aperitivo + DJ set nights."
+
+  - name: "OperaPrima Café"
+    aliases: ["OperaPrima", "Opera Prima"]
+    city: "Bergamo"
+    province: BG
+    address: "Via dei Caniana, Bergamo"
+    lat: 45.6897
+    lon: 9.6745
+    km: 1.0
+    kind: bar
+    fascia: preserata
+    status: active
+    socials: {instagram: operaprimacafe_, website: null}
+    ig_source: user
+    ig_type: personal (no contact button)
+    verified: false
+    notes: "Student café by UniBG (Via dei Caniana). Partner of UniBG Party nights at Zero Club."
+
+  - name: "Bar 30&Lode"
+    aliases: ["30 e Lode", "30&Lode"]
+    city: "Bergamo"
+    province: BG
+    lat: 45.6983
+    lon: 9.6773
+    km: 0.0
+    kind: bar
+    fascia: preserata
+    status: active
+    socials: {instagram: bar30elode, website: null}
+    ig_source: user
+    ig_type: business ("Bar")
+    address: "Via dei Caniana 3, Bergamo"
+    verified: false
+    notes: "Seen on @nightlifebergamo. Spritz parties by cento10elode. Student bar by UniBG."
+
+  - name: "Into The Woods"
+    aliases: ["Into The Woods Pitch", "Pitch Torre Boldone"]
+    city: "Torre Boldone"
+    province: BG
+    lat: 45.717
+    lon: 9.708
+    km: 3.2
+    kind: bar
+    fascia: preserata
+    status: active
+    socials: {instagram: intothewoodsbg, website: null}
+    ig_source: user
+    verified: false
+    notes: "Seen on @nightlifebergamo. Aperitivo with DJ."
+
+  - name: "Jam Live Studio"
+    aliases: ["Jam Live", "Jam Nembro"]
+    city: "Nembro"
+    province: BG
+    address: Via Lombardia 23, 24027 Nembro
+    lat: 45.745
+    lon: 9.76
+    km: 8.3
+    kind: club
+    fascia: serata
+    status: active
+    socials: {instagram: jamlivestudio, website: null}
+    ig_source: user
+    ig_type: business (Contact button)
+    verified: false
+    notes: "Seen on @nightlifebergamo. DJ sets Fri-Sun, free entry, 18+."
+
+  - name: "Cafeteria"
+    aliases: ["Cafetiera", "Cafeteria Treviolo"]
+    city: "Treviolo"
+    province: BG
+    lat: 45.672
+    lon: 9.616
+    km: 5.6
+    kind: bar
+    fascia: preserata
+    status: active
+    socials: {instagram: cafeteriatreviolo, website: null}
+    ig_source: user
+    verified: false
+    notes: "Seen on @nightlifebergamo. Aperitivo + DJ (L'Apéritif by Earth, Saturday Vibes)."
+
+  - name: "Karma Lounge"
+    aliases: ["Karma Lounge Bar"]
+    city: "Treviolo"
+    province: BG
+    lat: 45.672
+    lon: 9.616
+    km: 5.6
+    kind: bar
+    fascia: preserata
+    status: active
+    socials: {instagram: karma_lounge_official_, website: null}
+    ig_source: user
+    verified: false
+    notes: "Seen on @nightlifebergamo."
+
+  - name: "Vibe Club"
+    aliases: ["Vibe Club Treviolo"]
+    city: "Treviolo"
+    province: BG
+    lat: 45.672
+    lon: 9.616
+    km: 5.6
+    kind: club
+    fascia: serata
+    status: active
+    genres: [commercial]
+    socials: {instagram: vibetheclub, website: https://www.vibetheclub.it}
+    ig_source: user
+    ig_type: business ("Performance and event venue")
+    tickets_via: [Upass]
+    verified: false
+    notes: "Rooms: Main Room and Theater Room. Fri/Sat nights (OASI, Alive, Upside Down). Tickets on U-pass. IG says Bergamo, listings say Treviolo."
+
+  - name: "Garota de Ipanema"
+    aliases: ["Garota"]
+    city: "Curno"
+    province: BG
+    lat: 45.69
+    lon: 9.612
+    km: 5.2
+    kind: club
+    fascia: serata
+    status: active
+    genres: [latin]
+    socials: {instagram: garotadeipanemaa, website: null}
+    ig_source: user
+    ig_type: personal (no contact button)
+    address: "Via Enrico Fermi 56, Curno"
+    verified: false
+    notes: "Seen on @nightlifebergamo. Latin nights; low relevance. Latin nights Fri/Sat."
+
+  - name: "Sabbie Mobili"
+    city: "Chignolo d'Isola"
+    province: BG
+    lat: 45.665
+    lon: 9.53
+    km: 12.0
+    kind: club
+    fascia: serata
+    status: active
+    socials: {instagram: sabbiemobili_official, website: https://www.sabbiemobili.net}
+    ig_source: user
+    ig_type: business ("Dance club and nightclub")
+    verified: false
+    notes: "Seen on @nightlifebergamo. Krystal404 nights. Also hosts hard dance nights (S'Gabber, early rave/hardcore)."
+
+  - name: "Victoria Lounge Bar"
+    aliases: ["Victoria Lounge"]
+    city: "Bonate Sotto"
+    province: BG
+    lat: 45.668
+    lon: 9.557
+    km: 9.9
+    kind: bar
+    fascia: preserata
+    status: active
+    socials: {instagram: victorialoungebar_bonate, website: null}
+    ig_source: user
+    verified: false
+    notes: "Seen on @nightlifebergamo."
+
+  - name: "Bar Perlage"
+    aliases: ["Perlage"]
+    city: "Bonate Sopra"
+    province: BG
+    lat: 45.683
+    lon: 9.558
+    km: 9.4
+    kind: bar
+    fascia: preserata
+    status: active
+    socials: {instagram: barperlage, website: https://www.barperlage.it}
+    ig_source: user
+    ig_type: business
+    address: "Via Lega Lombarda 10, Bonate Sopra"
+    verified: false
+    notes: "Seen on @nightlifebergamo. Rapture nights. Friday night music."
+
+  - name: "Caffetteria Nuova Rotonda"
+    aliases: ["Nuova Rotonda"]
+    city: "Urgnano"
+    province: BG
+    lat: 45.597
+    lon: 9.693
+    km: 11.3
+    kind: bar
+    fascia: preserata
+    status: active
+    socials: {instagram: caffetteria_nuova_rotonda, website: null}
+    ig_source: user
+    verified: false
+    notes: "Seen on @nightlifebergamo."
+
+  - name: "In Croissanteria Lab"
+    aliases: ["Croissanteria Lab"]
+    city: "Carobbio degli Angeli"
+    province: BG
+    lat: 45.665
+    lon: 9.833
+    km: 12.6
+    kind: bar
+    fascia: preserata
+    status: active
+    socials: {instagram: incroissanterialab, website: https://www.incroissanteria.com}
+    ig_source: user
+    ig_type: business
+    verified: false
+    notes: "Seen on @nightlifebergamo. Side A nights. Side A vinyl sessions from 22:00."
+
+  - name: "Brina Pasticceria"
+    aliases: ["Brina"]
+    city: "Cologno al Serio"
+    province: BG
+    lat: 45.578
+    lon: 9.703
+    km: 13.5
+    kind: bar
+    status: active
+    genres: [bass]
+    socials: {instagram: brinapasticceria, website: https://www.brina1975.it}
+    ig_source: user
+    ig_type: business
+    verified: false
+    notes: "Seen on @nightlifebergamo. Gabass Subculture nights. Shops in Cologno al Serio, Caravaggio, Treviglio, Lurano. Sister venue Brina Bistrot (@brinabistrot, Via Treviglio 38, Brignano Gera d'Adda) also hosts events."
+    fascia: preserata
+
+  - name: "Delblaco Lunch & Bar"
+    aliases: ["Delblaco"]
+    city: "Lurano"
+    province: BG
+    lat: 45.565
+    lon: 9.64
+    km: 15.1
+    kind: bar
+    fascia: preserata
+    status: active
+    socials: {instagram: delblacobar, website: null}
+    ig_source: user
+    ig_type: personal (no contact button)
+    verified: false
+    notes: "Seen on @nightlifebergamo."
+
+  - name: "MINT"
+    aliases: ["Mint Chiuduno"]
+    city: "Chiuduno"
+    province: BG
+    lat: 45.647
+    lon: 9.853
+    km: 14.8
+    kind: club
+    fascia: preserata
+    status: active
+    socials: {instagram: mint_lounge, website: null}
+    ig_source: user
+    ig_type: business ("Cocktail bar"), verified
+    address: "Via Trieste 38, Chiuduno"
+    verified: false
+    notes: "Seen on @nightlifebergamo. Open Fri/Sat 21:00-03:30. Cheri Friday nights."
+
+  - name: "Arya Lounge"
+    city: "Romano di Lombardia"
+    province: BG
+    lat: 45.522
+    lon: 9.754
+    km: 20.5
+    kind: bar
+    fascia: preserata
+    status: active
+    socials: {instagram: arya.lounge, website: null}
+    ig_source: user
+    ig_type: business ("Dance club and nightclub")
+    address: "Via Balilla 66, Romano di Lombardia"
+    verified: false
+    notes: "Seen on @nightlifebergamo. Just over 20 km. Fri/Sat 21:00-03:00, also Wed/Thu/Sun nights."
+
+  - name: "Al Tabarin"
+    aliases: ["Tabarin"]
+    city: "Romano di Lombardia"
+    province: BG
+    lat: 45.522
+    lon: 9.754
+    km: 20.5
+    kind: bar
+    fascia: preserata
+    status: active
+    socials: {instagram: al_tabarin, website: null}
+    ig_source: user
+    ig_type: business ("Restaurant")
+    address: "Via Balilla 163, Romano di Lombardia"
+    verified: false
+    notes: "Seen on @nightlifebergamo. Just over 20 km. Bar/restaurant; MiuMiuu Friday nights."
+
+  - name: "Charleston"
+    aliases: ["Charleston The Club", "Charleston Treviglio"]
+    city: "Treviglio"
+    province: BG
+    lat: 45.521
+    lon: 9.593
+    km: 20.8
+    kind: club
+    fascia: serata
+    status: active
+    socials: {instagram: charleston.treviglio, website: null}
+    ig_source: user
+    ig_type: business ("Cocktail bar")
+    address: "Via Rossaro 28, Treviglio"
+    verified: false
+    notes: "Seen on @nightlifebergamo. Just over 20 km. Lounge, dinner and cocktail bar. Hosts Call Out (@call._.out)."
+
+  - name: "Officina Panarari"
+    aliases: ["Panarari"]
+    city: "Treviglio"
+    province: BG
+    lat: 45.521
+    lon: 9.593
+    km: 20.8
+    kind: bar
+    fascia: preserata
+    status: active
+    socials: {instagram: officinapanarari, website: null}
+    ig_source: user
+    ig_type: business ("Restaurant")
+    address: "Via Caravaggio 31, Treviglio"
+    verified: false
+    notes: "Seen on @nightlifebergamo. Just over 20 km. Friday events: Naif Party, Matalo (reggaeton/latin house)."
+
+  - name: "Bar San Marco"
+    aliases: ["San Marco Sarnico"]
+    city: "Sarnico"
+    province: BG
+    lat: 45.669
+    lon: 9.962
+    km: 22.4
+    kind: bar
+    fascia: preserata
+    status: active
+    socials: {instagram: bar_sanmarco, website: null}
+    ig_source: user
+    ig_type: business ("Cocktail bar")
+    verified: false
+    notes: "Seen on @nightlifebergamo. Outside 20 km. DJ nights Fri/Sat (Iconik, 16manu)."
+
+  - name: "Tassino Café"
+    aliases: ["Tassino", "Tassino Cafe"]
+    city: "Bergamo"
+    province: BG
+    address: Largo Nicolò Rezzara 6, 24122 Bergamo
+    lat: 45.697
+    lon: 9.672
+    km: 0.4
+    kind: bar
+    fascia: preserata
+    status: active
+    genres: [house]
+    socials: {instagram: tassinocafe, website: null}
+    ig_source: user
+    ig_type: personal (no contact button or category)
+    verified: false
+    notes: "Hosts utōpia nights (utopia x tassino, 24 Oct 2026, 20:00-23:00). Party nights e.g. The Box pop-up party (Fri 20 Nov, 19:00-23:00)."
+
+  - name: "Thanka"
+    aliases: ["Thanka Seriate", "Thanka Official"]
+    city: "Seriate"
+    province: BG
+    address: Via Nazionale 93, Seriate
+    lat: 45.680
+    lon: 9.735
+    km: 4.9
+    kind: club
+    fascia: serata
+    status: active
+    genres: [commercial, latin]
+    socials: {instagram: thanka.official, website: https://thanka.it}
+    ig_source: user
+    ig_type: business ("Performance and event venue")
+    verified: false
+    notes: "Saturdays (Il tuo sabato sera). Same building as Tiky Klub. Nights: Studio Legale, Noche Latina, Muchacha."
+
+  # --- Alert zone examples (outside 20 km) ---
+  - name: Fabrique
+    city: Milano
+    province: MI
+    lat: 45.444
+    lon: 9.240
+    kind: live_club
+    capacity: 3000
+    socials: {instagram: null, tiktok: null, website: null}
+    fascia: serata
+    in_posts: false   # calendar only, never in the graphics (Filippo, 2026-11-17)
+  - name: Magazzini Generali
+    city: Milano
+    province: MI
+    lat: 45.444
+    lon: 9.199
+    kind: club
+    socials: {instagram: null, tiktok: null, website: null}
+    fascia: serata
+    in_posts: false   # calendar only, never in the graphics (Filippo, 2026-11-17)
+  - name: Ippodromo SNAI San Siro
+    aliases: [Ippodromo San Siro, Ippodromo Snai La Maura]
+    city: Milano
+    province: MI
+    lat: 45.478
+    lon: 9.124
+    kind: open_air
+    capacity: 20000
+    socials: {instagram: null, tiktok: null, website: null}
+    fascia: serata
+    in_posts: false   # calendar only, never in the graphics (Filippo, 2026-11-17)
+  # =================== Aggiunti 2026-11-20 (trovati da Google Maps, approvati da Filippo) ===================
+  - name: "Niniva Risto Lounge Bar"
+    address: "Via Milano, 42A, 24011 Almè BG"
+    lat: 45.7366
+    lon: 9.60804
+    km: 6.9
+    kind: club
+    instagram: null
+    source: google
+  - name: "Bloom"
+    address: "Via Eugenio Curiel, 39, 20883 Mezzago MB"
+    lat: 45.63111
+    lon: 9.44203
+    km: 19.8
+    kind: club
+    instagram: null
+    source: google
+  - name: "Discoteca Cascina Due Torri"
+    address: "Via Guzzanica, 41, 24044 Stezzano BG"
+    lat: 45.64636
+    lon: 9.63184
+    km: 6.8
+    kind: club
+    instagram: null
+    source: google
+  - name: "Charlie"
+    address: "Via Rossaro, 28, 24047 Treviglio BG"
+    lat: 45.51243
+    lon: 9.571
+    km: 22.3
+    kind: club
+    instagram: null
+    source: google
+  - name: "CLUB 369 MILANO"
+    address: "Via Grigna, 17, 20866 Carnate MB"
+    lat: 45.65344
+    lon: 9.38103
+    km: 23.6
+    kind: club
+    instagram: null
+    source: google
+  - name: "Citta Dei Mille - Restaurant & Lounge"
+    address: "Via Martinella, 3, 24124 Torre Boldone BG"
+    lat: 45.71133
+    lon: 9.70043
+    km: 2.3
+    kind: club
+    instagram: null
+    source: google
+  - name: "VOG Summer"
+    address: "Via Pastrengo, 7/I, 24068 Seriate BG"
+    lat: 45.66899
+    lon: 9.74847
+    km: 6.4
+    kind: club
+    instagram: null
+    source: google
+  - name: "JClub"
+    address: "Via Guglielmo Marconi, 23/B, 24036 Ponte San Pietro BG"
+    lat: 45.70361
+    lon: 9.58123
+    km: 7.5
+    kind: club
+    instagram: null
+    source: google
+  - name: "Ritrovo Brasil"
+    address: "Via Guglielmo Marconi, 6, 24036 Ponte San Pietro BG"
+    lat: 45.70373
+    lon: 9.58136
+    km: 7.5
+    kind: club
+    instagram: null
+    source: google
+  - name: "BAKARY LOUNGE BAR"
+    address: "Via Leonardo Da Vinci, 1, 24020 Torre Boldone BG"
+    lat: 45.71941
+    lon: 9.71002
+    km: 3.5
+    kind: club
+    instagram: null
+    source: google
+  - name: "Terminal Club Curno"
+    address: "Via Europa, 19, 24035 Curno BG"
+    lat: 45.68084
+    lon: 9.60543
+    km: 5.9
+    kind: club
+    instagram: null
+    source: google
+  - name: "P40 Lounge Bar"
+    address: "Piazza Pontida, 40, 24122 Bergamo BG"
+    lat: 45.6931
+    lon: 9.66375
+    km: 1.2
+    kind: bar
+    instagram: null
+    source: google
+  - name: "O'Dea's Irish Pub"
+    address: "Via Borgo Palazzo, 211, 24125 Bergamo BG"
+    lat: 45.68873
+    lon: 9.70726
+    km: 2.6
+    kind: bar
+    instagram: null
+    source: google
+  - name: "The Tucans Pub"
+    address: "Via Gaetano Donizetti, 25/A, 24129 Bergamo BG"
+    lat: 45.70296
+    lon: 9.66497
+    km: 1.1
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Bar Savoy"
+    address: "Via S. Bernardino, 107, 24126 Bergamo BG"
+    lat: 45.6817
+    lon: 9.6619
+    km: 2.2
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Bar H"
+    address: "Via Giosuè Carducci, 452, 24127 Bergamo BG"
+    lat: 45.6896
+    lon: 9.64716
+    km: 2.5
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Barrier"
+    address: "P.za Giacomo Matteotti, 10, 24122 Bergamo BG"
+    lat: 45.69369
+    lon: 9.66877
+    km: 0.8
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Ai Giardini"
+    address: "Piazza della Repubblica, 2, 24122 Bergamo BG"
+    lat: 45.69772
+    lon: 9.66781
+    km: 0.7
+    kind: bar
+    instagram: null
+    source: google
+  - name: "DROP - Dalmine"
+    address: "Via Provinciale, 58, 24044 Dalmine BG"
+    lat: 45.646
+    lon: 9.61714
+    km: 7.5
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Spazio Marconi"
+    address: "Via Guglielmo Marconi, 40, 24068 Seriate BG"
+    lat: 45.68093
+    lon: 9.72848
+    km: 4.4
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Urban R-Evolution Pub"
+    address: "Via Enrico Fermi, 27, 24035 Curno BG"
+    lat: 45.68719
+    lon: 9.62197
+    km: 4.5
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Joe Koala"
+    address: "Via Leonardo Da Vinci, 35, 24040 Osio Sopra BG"
+    lat: 45.63128
+    lon: 9.57931
+    km: 10.7
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Gemp Lounge Bar"
+    address: "Via Roma, 12A, 24011 Almè BG"
+    lat: 45.74337
+    lon: 9.61583
+    km: 6.9
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Alkimia Food & Drink"
+    address: "Via Trento, 2/A, 24048 Treviolo BG"
+    lat: 45.67526
+    lon: 9.60108
+    km: 6.5
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Quei Bravi Ragazzi"
+    address: "Via Resistenza, 4, 24041 Brembate BG"
+    lat: 45.62006
+    lon: 9.54327
+    km: 13.6
+    kind: bar
+    instagram: null
+    source: google
+
+  # =================== Altri locali da Google Maps (2026-11-20, Filippo: aggiungili tutti tranne quelli per adulti) ===================
+  - name: "Divina Music Bar"
+    address: "Via Azzano San Paolo 71d, 24050, Grassobbio"
+    lat: 45.65964
+    lon: 9.71074
+    km: 5.0
+    kind: club
+    instagram: "divinabergamo"
+    source: google
+  - name: "Musicattiva"
+    address: "Via Rosmini, 8, 24055 Cologno Al Serio BG"
+    lat: 45.58225
+    lon: 9.71127
+    km: 13.2
+    kind: club
+    instagram: null
+    source: google
+  - name: "Circolo Doppio Senso"
+    address: "Via Provinciale, 114, 24021 Albino BG"
+    lat: 45.77662
+    lon: 9.8171
+    km: 13.9
+    kind: club
+    instagram: null
+    source: google
+  - name: "Hunger night"
+    address: "SP170, 27, 24040 Suisio BG"
+    lat: 45.65595
+    lon: 9.50577
+    km: 14.1
+    kind: club
+    instagram: null
+    source: google
+  - name: "Notturna Club"
+    address: "Via Don B. Ferrari, 45, 24029 Vertova BG"
+    lat: 45.80792
+    lon: 9.85314
+    km: 18.3
+    kind: club
+    instagram: null
+    source: google
+  - name: "Discoteca Dal Randa"
+    address: "Via Pasturana, 24047 Geromina BG"
+    lat: 45.53598
+    lon: 9.57789
+    km: 19.6
+    kind: club
+    instagram: null
+    source: google
+  - name: "Casablanca club"
+    address: "Via Attilio Galli, 30, 23801 Calolziocorte LC"
+    lat: 45.80187
+    lon: 9.42783
+    km: 22.5
+    kind: club
+    instagram: null
+    source: google
+  - name: "Disco Kiss"
+    address: "Via G.Marconi, 10, 24051 Antegnate BG"
+    lat: 45.48952
+    lon: 9.79697
+    km: 25.0
+    kind: club
+    instagram: null
+    source: google
+  - name: "Fashion Antegnate"
+    address: "Via G.Marconi, 8, 24051 Antegnate BG"
+    lat: 45.48951
+    lon: 9.79691
+    km: 25.0
+    kind: club
+    instagram: null
+    source: google
+  - name: "Hype Back Garden"
+    address: "Via Brescia, 24051 Antegnate BG"
+    lat: 45.49264
+    lon: 9.80696
+    km: 25.0
+    kind: club
+    instagram: null
+    source: google
+  - name: "I-Lounge"
+    address: "Via Borgo Palazzo, 34, 24125 Bergamo BG"
+    lat: 45.6977
+    lon: 9.68103
+    km: 0.3
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Bar Arkadia Bergamo"
+    address: "Via Foro Boario, 13, 24121 Bergamo BG"
+    lat: 45.69273
+    lon: 9.67737
+    km: 0.6
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Deja vu Bergamo"
+    address: "Via Borgo Santa Caterina, 24a, 24124 Bergamo BG"
+    lat: 45.70495
+    lon: 9.68046
+    km: 0.8
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Le Iris"
+    address: "V.le V. Emanuele II, 12, 24121 Bergamo BG"
+    lat: 45.69739
+    lon: 9.66672
+    km: 0.8
+    kind: bar
+    instagram: null
+    source: google
+  - name: "The Alchemist Bar Bergamo"
+    address: "Via Borgo Santa Caterina, 34/B, 24124 Bergamo BG"
+    lat: 45.70514
+    lon: 9.68119
+    km: 0.8
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Vox ristorante, pizzeria, lounge bar"
+    address: "Viale Papa Giovanni XXIII, 94, 24121 Bergamo BG"
+    lat: 45.69228
+    lon: 9.67243
+    km: 0.8
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Botep Bergamo"
+    address: "Via Gombito, 32a, 24129 Bergamo BG"
+    lat: 45.70345
+    lon: 9.66496
+    km: 1.1
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Fly Pub"
+    address: "Via Gombito, 28a, 24129 Bergamo BG"
+    lat: 45.70347
+    lon: 9.66489
+    km: 1.1
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Tony'S Cucina Bar Bottega"
+    address: "Via XX Settembre, 115, 24122 Bergamo BG"
+    lat: 45.69252
+    lon: 9.66524
+    km: 1.1
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Vacan Latin Bar"
+    address: "Via Giacomo Quarenghi, 20a, 24122 Bergamo BG"
+    lat: 45.69182
+    lon: 9.66613
+    km: 1.1
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Varadero Food & Drink"
+    address: "Via Sant'Alessandro, 31/A, 24122 Bergamo BG"
+    lat: 45.69467
+    lon: 9.66433
+    km: 1.1
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Ombra - Miscelazione, Piattini e Vini Naturali"
+    address: "Via Broseta, 5, 24122 Bergamo BG"
+    lat: 45.69283
+    lon: 9.6623
+    km: 1.3
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Varadda - Cocktail & Beer"
+    address: "Via Gianbattista Moroni, 8, 24122 Bergamo BG"
+    lat: 45.6922
+    lon: 9.66346
+    km: 1.3
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Bar Olympus"
+    address: "Via Gabriele Rosa, 10, 24125 Bergamo BG"
+    lat: 45.68972
+    lon: 9.69065
+    km: 1.4
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Mamo's"
+    address: "V. Evaristo Baschenis, 13, 24122 Bergamo BG"
+    lat: 45.68784
+    lon: 9.66568
+    km: 1.5
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Beach Bar"
+    address: "Via Palma Il Vecchio, 18 a, 24128 Bergamo BG"
+    lat: 45.69127
+    lon: 9.65951
+    km: 1.6
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Harlem Food, Drink&More"
+    address: "Via dello Statuto, 19, 24128 Bergamo BG"
+    lat: 45.69832
+    lon: 9.65583
+    km: 1.7
+    kind: bar
+    instagram: "harlem_bergamo"
+    source: google
+  - name: "Lounge Bar The Bliss"
+    address: "Via Giovanni Carnovali, 80, 24126 Bergamo BG"
+    lat: 45.68469
+    lon: 9.66587
+    km: 1.8
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Sottovoce Speakeasy"
+    address: "Via Canove, 1, 24126 Bergamo BG"
+    lat: 45.6752
+    lon: 9.67303
+    km: 2.6
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Level up cocktail bar"
+    address: "Via Antonia Ponti, 22, 24126 Bergamo BG"
+    lat: 45.67149
+    lon: 9.67667
+    km: 3.0
+    kind: bar
+    instagram: null
+    source: google
+  - name: "New Era Cocktail & Wine Bar"
+    address: "Via Piave, 36, 24052 Azzano San Paolo BG"
+    lat: 45.66342
+    lon: 9.67239
+    km: 3.9
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Cafe Noir Lounge"
+    address: "Cafè Noir, Via G.Tadino, 4 H, 24127 Bergamo BG"
+    lat: 45.67147
+    lon: 9.64236
+    km: 4.0
+    kind: bar
+    instagram: null
+    source: google
+  - name: "CAPOLINEA EAT DRINK RELAX"
+    address: "Strada al Mulino, 1, 24129 Bergamo BG"
+    lat: 45.72879
+    lon: 9.64887
+    km: 4.0
+    kind: bar
+    instagram: "capolinea_eat.drink.relax"
+    source: google
+  - name: "Moonlight"
+    address: "Via Levata, 23, 24068 Seriate BG"
+    lat: 45.6667
+    lon: 9.74137
+    km: 6.1
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Kraken Factory"
+    address: "Viale Piave, 58, 24022 Alzano Lombardo BG"
+    lat: 45.73359
+    lon: 9.7398
+    km: 6.2
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Pub La Caverna"
+    address: "via Dell'innovazione, 17, 24048 Treviolo BG"
+    lat: 45.67006
+    lon: 9.60074
+    km: 6.7
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Il Pirata Pub"
+    address: "Via Papa Giovanni XXIII, 75, 24011 Almè BG"
+    lat: 45.73856
+    lon: 9.60944
+    km: 6.9
+    kind: bar
+    instagram: "ilpiratapub"
+    source: google
+  - name: "Limbo Lounge Bar | Caffetteria, Pizzeria, Ristorante"
+    address: "Via IV Novembre, 10, 24030 Brembate di Sopra BG"
+    lat: 45.71971
+    lon: 9.57982
+    km: 7.9
+    kind: bar
+    instagram: null
+    source: google
+  - name: "2.0 Caffetteria & Lounge Bar"
+    address: "V. XXV Aprile, 16, 24030 Almenno San Bartolomeo BG"
+    lat: 45.7299
+    lon: 9.5827
+    km: 8.1
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Te daja"
+    address: "Via Liberta', 5/A, 24046 Osio Sotto BG"
+    lat: 45.61813
+    lon: 9.59311
+    km: 11.1
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Lounge Bar Sorriso Tabaccheria e Ricevitoria"
+    address: "Via G. Marconi, 3, 24021 Albino BG"
+    lat: 45.75701
+    lon: 9.79546
+    km: 11.3
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Zest Lounge Bar"
+    address: "Piazza Gian Battista Moroni, 3, 24021 Albino BG"
+    lat: 45.75822
+    lon: 9.79802
+    km: 11.5
+    kind: bar
+    instagram: null
+    source: google
+  - name: "PIJEY LOUNGE BAR"
+    address: "Via del Commercio, 110, 24059 Urgnano BG"
+    lat: 45.59052
+    lon: 9.70345
+    km: 12.2
+    kind: bar
+    instagram: null
+    source: google
+  - name: "CocktailMood"
+    address: "Via Roma, 4, 24040 Pognano BG"
+    lat: 45.5861
+    lon: 9.64039
+    km: 12.8
+    kind: bar
+    instagram: "cocktail_mood_cm"
+    source: google
+  - name: "Easy Drink and Food"
+    address: "Via Papa Giovanni XXIII, 4 C/o Centro Servizi Onda, 24042 Capriate San Gervasio BG"
+    lat: 45.62097
+    lon: 9.53177
+    km: 14.2
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Prato Alto Food Drink Musik"
+    address: "V. Serio, 39, 24021 Albino BG"
+    lat: 45.7793
+    lon: 9.82225
+    km: 14.4
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Botanic Fusion & Cocktail"
+    address: "Corso Europa, 27, 24040 Arcene BG"
+    lat: 45.57367
+    lon: 9.61408
+    km: 14.7
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Tiny Club"
+    address: "Piazza Martiri di Cefalonia, 3, 24020 Cene BG"
+    lat: 45.78046
+    lon: 9.82614
+    km: 14.7
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Barmusicmovida"
+    address: "Via Trieste, 38, 24060 Chiuduno BG"
+    lat: 45.64591
+    lon: 9.85502
+    km: 15.0
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Serendipity Cocktails & Food"
+    address: "Via Fossa Castello, 8, 23883 Brivio LC"
+    lat: 45.74208
+    lon: 9.4485
+    km: 18.4
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Pub La Nuit"
+    address: "Via Gerolamo Tiraboschi, 24017 Serina BG"
+    lat: 45.86915
+    lon: 9.72914
+    km: 19.4
+    kind: bar
+    instagram: null
+    source: google
+  - name: "The First Caffe Gintoneria & Cocktail bar"
+    address: "Via Mons.E.Bignamini, 1, 24047 Treviglio BG"
+    lat: 45.53073
+    lon: 9.5897
+    km: 19.8
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Zen Lounge Bar"
+    address: "SP101, 24058 Romano di Lombardia BG"
+    lat: 45.52795
+    lon: 9.75978
+    km: 20.0
+    kind: bar
+    instagram: null
+    source: google
+  - name: "The Baaz Bar - Lounge Bar Cividate Al Piano"
+    address: "Via Roma, 44, 24050 Cividate al Piano BG"
+    lat: 45.55519
+    lon: 9.83458
+    km: 20.1
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Mai Uguali Lounge Bar"
+    address: "Piazza Sant'Ambrogio, 3, 20877 Roncello MB"
+    lat: 45.60116
+    lon: 9.45841
+    km: 20.2
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Drink Responsibly Club: The Pub"
+    address: "Via Nazionale, 38, 24060 Spinone al Lago BG"
+    lat: 45.7633
+    lon: 9.9223
+    km: 20.3
+    kind: bar
+    instagram: "drinkresponsiblyclub"
+    source: google
+  - name: "Dama lounge bar"
+    address: "Via Duca D'Aosta, 24058 Romano di Lombardia BG"
+    lat: 45.5229
+    lon: 9.75497
+    km: 20.4
+    kind: bar
+    instagram: "bar.dama"
+    source: google
+  - name: "Lounge Garibaldi Treviglio"
+    address: "Piazza Garibaldi, 7G, 24047 Treviglio BG"
+    lat: 45.52118
+    lon: 9.59215
+    km: 20.8
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Tramonto"
+    address: "Via Milano, 30, 24047 Treviglio BG"
+    lat: 45.52277
+    lon: 9.57398
+    km: 21.1
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Gasoline Cernusco"
+    address: "Via Spluga, 49, 23870 Cernusco Lombardone LC"
+    lat: 45.69467
+    lon: 9.4042
+    km: 21.2
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Papeetebar"
+    address: "Via Spluga, 67, 23870 Cernusco Lombardone LC"
+    lat: 45.69149
+    lon: 9.40213
+    km: 21.4
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Il rava"
+    address: "Via Carlo Porta, 2, 20060 Ornago MI"
+    lat: 45.59917
+    lon: 9.4239
+    km: 22.6
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Castle Rock Pub"
+    address: "Via S. Gerolamo, 16, 23808 Vercurago LC"
+    lat: 45.80916
+    lon: 9.42652
+    km: 23.0
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Rin'z Lounge"
+    address: "Piazzale Pietro Gobetti, 20062 Cassano d'Adda MI"
+    lat: 45.52978
+    lon: 9.5056
+    km: 23.0
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Cordiale American Bar"
+    address: "Viale Giovanni XXIII, 27, 24043 Caravaggio BG"
+    lat: 45.49051
+    lon: 9.63894
+    km: 23.3
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Gliss adro"
+    address: "Via Provinciale, 46c, 25030 Adro BS"
+    lat: 45.62098
+    lon: 9.95788
+    km: 23.4
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Mocambo Art Music Bar"
+    address: "Via Marchesi, 16, 20065 Inzago MI"
+    lat: 45.53954
+    lon: 9.47984
+    km: 23.4
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Il Covo"
+    address: "SP ex SS 525 del Brembo, 2, 20065 Inzago MI"
+    lat: 45.54763
+    lon: 9.4537
+    km: 24.1
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Bar della Musica"
+    address: "Via Lazzaretto, 25, 25030 Adro BS"
+    lat: 45.61944
+    lon: 9.96835
+    km: 24.3
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Zero4 - Restaurant & Lounge Bar"
+    address: "Via Beata Vergine, 4, 24040 Misano di Gera d'Adda BG"
+    lat: 45.47913
+    lon: 9.62918
+    km: 24.7
+    kind: bar
+    instagram: null
+    source: google
+  - name: "Origami Beach"
+    address: "Via Risorgimento, 136, 25049 Clusane BS"
+    lat: 45.66522
+    lon: 9.99492
+    km: 24.9
+    kind: bar
+    instagram: null
+    source: google
+
+
+# Town -> province lookup used when a source gives only a city name.
+towns:
+  Bergamo: {province: BG, lat: 45.6983, lon: 9.6773}
+  Osio Sopra: {province: BG, lat: 45.678, lon: 9.587}
+  Ranica: {province: BG, lat: 45.724, lon: 9.714}
+  Seriate: {province: BG, lat: 45.685, lon: 9.722}
+  Dalmine: {province: BG, lat: 45.650, lon: 9.603}
+  Treviglio: {province: BG, lat: 45.521, lon: 9.593}
+  Ponte San Pietro: {province: BG, lat: 45.700, lon: 9.590}
+  Curno: {province: BG, lat: 45.690, lon: 9.612}
+  Stezzano: {province: BG, lat: 45.651, lon: 9.652}
+  Orio al Serio: {province: BG, lat: 45.671, lon: 9.693}
+  Grassobbio: {province: BG, lat: 45.657, lon: 9.726}
+  Albino: {province: BG, lat: 45.760, lon: 9.797}
+  Sarnico: {province: BG, lat: 45.669, lon: 9.962}
+  Telgate: {province: BG, lat: 45.625, lon: 9.852}
+  Grumello del Monte: {province: BG, lat: 45.636, lon: 9.874}
+  Chignolo d'Isola: {province: BG, lat: 45.665, lon: 9.530}
+  Cortenuova: {province: BG, lat: 45.537, lon: 9.787}
+  Nembro: {province: BG, lat: 45.745, lon: 9.760}
+  Brignano Gera d'Adda: {province: BG, lat: 45.542, lon: 9.640}
+  Sorisole: {province: BG, lat: 45.730, lon: 9.655}
+  Mapello: {province: BG, lat: 45.713, lon: 9.548}
+  Mozzo: {province: BG, lat: 45.700, lon: 9.610}
+  Osio Sotto: {province: BG, lat: 45.623, lon: 9.596}
+  Brembate: {province: BG, lat: 45.605, lon: 9.555}
+  Trezzo sull'Adda: {province: MI, lat: 45.610, lon: 9.520}
+  Treviolo: {province: BG, lat: 45.672, lon: 9.616}
+  Torre Boldone: {province: BG, lat: 45.717, lon: 9.708}
+  Carobbio degli Angeli: {province: BG, lat: 45.665, lon: 9.833}
+  Cologno al Serio: {province: BG, lat: 45.578, lon: 9.703}
+  Chiuduno: {province: BG, lat: 45.647, lon: 9.853}
+  Romano di Lombardia: {province: BG, lat: 45.522, lon: 9.754}
+  Bonate Sotto: {province: BG, lat: 45.668, lon: 9.557}
+  Bonate Sopra: {province: BG, lat: 45.683, lon: 9.558}
+  Urgnano: {province: BG, lat: 45.597, lon: 9.693}
+  Lurano: {province: BG, lat: 45.565, lon: 9.640}
+  Milano: {province: MI, lat: 45.4642, lon: 9.19}
+  Monza: {province: MB, lat: 45.584, lon: 9.274}
+  Brescia: {province: BS, lat: 45.5416, lon: 10.2118}
+  Lecco: {province: LC, lat: 45.856, lon: 9.393}
+  Como: {province: CO, lat: 45.808, lon: 9.085}
+  Cremona: {province: CR, lat: 45.133, lon: 10.024}
+  Lodi: {province: LO, lat: 45.314, lon: 9.503}
+  Varese: {province: VA, lat: 45.820, lon: 8.825}
+  Torino: {province: TO, lat: 45.070, lon: 7.687}
