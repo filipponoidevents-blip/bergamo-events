@@ -1,29 +1,7 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-01T21:18",
+ "generated": "2026-12-02T16:33",
  "nights": [
-  {
-   "date": "2026-12-01",
-   "weekday": "martedì",
-   "note": null,
-   "weekend_like": false,
-   "events": 0,
-   "load": 0,
-   "level": "tranquilla",
-   "capacity_taken": 0,
-   "by_family": {
-    "House / Elettronica": 0,
-    "Hip Hop / Trap": 0,
-    "Commerciale": 0,
-    "Altro": 0
-   },
-   "missing_families": [
-    "House / Elettronica",
-    "Hip Hop / Trap",
-    "Commerciale"
-   ],
-   "top": []
-  },
   {
    "date": "2026-12-02",
    "weekday": "mercoledì",
@@ -84,7 +62,7 @@
    "note": null,
    "weekend_like": true,
    "events": 7,
-   "load": 235.4,
+   "load": 239.2,
    "level": "piena",
    "capacity_taken": 2900,
    "by_family": {
@@ -812,14 +790,14 @@
    "weekday": "giovedì",
    "note": "Capodanno (veglione)",
    "weekend_like": true,
-   "events": 3,
-   "load": 75.9,
+   "events": 4,
+   "load": 96.7,
    "level": "media",
-   "capacity_taken": 900,
+   "capacity_taken": 1100,
    "by_family": {
     "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
-    "Commerciale": 1,
+    "Commerciale": 2,
     "Altro": 1
    },
    "missing_families": [
@@ -835,6 +813,11 @@
      "title": "[Revival] Keller Factory",
      "score": 24.3,
      "capacity": 400
+    },
+    {
+     "title": "[Latino / Revival] Decibel Club · Serata Latina Con Dj Negrito",
+     "score": 20.8,
+     "capacity": 200
     },
     {
      "title": "Via Rossaro, 28",
@@ -2148,6 +2131,28 @@
   {
    "date": "2027-02-28",
    "weekday": "domenica",
+   "note": null,
+   "weekend_like": false,
+   "events": 0,
+   "load": 0,
+   "level": "non ancora annunciata",
+   "capacity_taken": 0,
+   "by_family": {
+    "House / Elettronica": 0,
+    "Hip Hop / Trap": 0,
+    "Commerciale": 0,
+    "Altro": 0
+   },
+   "missing_families": [
+    "House / Elettronica",
+    "Hip Hop / Trap",
+    "Commerciale"
+   ],
+   "top": []
+  },
+  {
+   "date": "2027-03-01",
+   "weekday": "lunedì",
    "note": null,
    "weekend_like": false,
    "events": 0,
