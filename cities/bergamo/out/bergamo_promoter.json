@@ -1,39 +1,7 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-02T16:33",
+ "generated": "2026-12-03T18:36",
  "nights": [
-  {
-   "date": "2026-12-02",
-   "weekday": "mercoledì",
-   "note": null,
-   "weekend_like": false,
-   "events": 2,
-   "load": 82.0,
-   "level": "media",
-   "capacity_taken": 900,
-   "by_family": {
-    "House / Elettronica": 0,
-    "Hip Hop / Trap": 0,
-    "Commerciale": 2,
-    "Altro": 0
-   },
-   "missing_families": [
-    "House / Elettronica",
-    "Hip Hop / Trap"
-   ],
-   "top": [
-    {
-     "title": "[Commerciale 360] Zero Club · Please",
-     "score": 46.3,
-     "capacity": 500
-    },
-    {
-     "title": "[Latino / Commerciale] Queen Club",
-     "score": 35.7,
-     "capacity": 400
-    }
-   ]
-  },
   {
    "date": "2026-12-03",
    "weekday": "giovedì",
@@ -61,15 +29,15 @@
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 7,
-   "load": 239.2,
+   "events": 8,
+   "load": 271.9,
    "level": "piena",
-   "capacity_taken": 2900,
+   "capacity_taken": 3200,
    "by_family": {
     "House / Elettronica": 3,
     "Hip Hop / Trap": 0,
     "Commerciale": 4,
-    "Altro": 0
+    "Altro": 1
    },
    "missing_families": [
     "Hip Hop / Trap"
@@ -96,9 +64,9 @@
      "capacity": 500
     },
     {
-     "title": "[Commerciale] Baia del Re · BAIA",
-     "score": 32.5,
-     "capacity": 500
+     "title": "[Rock] Druso · Lamante",
+     "score": 32.7,
+     "capacity": 300
     }
    ]
   },
@@ -277,44 +245,53 @@
    "weekday": "giovedì",
    "note": null,
    "weekend_like": false,
-   "events": 0,
-   "load": 0,
-   "level": "tranquilla",
-   "capacity_taken": 0,
+   "events": 1,
+   "load": 66.0,
+   "level": "media",
+   "capacity_taken": 3000,
    "by_family": {
-    "House / Elettronica": 0,
+    "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
     "Altro": 0
    },
    "missing_families": [
-    "House / Elettronica",
     "Hip Hop / Trap",
     "Commerciale"
    ],
-   "top": []
+   "top": [
+    {
+     "title": "[Techno, Hard Techno] Bolgia · Galactica Festival",
+     "score": 66.0,
+     "capacity": 3000
+    }
+   ]
   },
   {
    "date": "2026-12-11",
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 1,
-   "load": 31.8,
-   "level": "libera",
-   "capacity_taken": 500,
+   "events": 2,
+   "load": 71.7,
+   "level": "media",
+   "capacity_taken": 1000,
    "by_family": {
-    "House / Elettronica": 0,
+    "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
     "Altro": 1
    },
    "missing_families": [
-    "House / Elettronica",
     "Hip Hop / Trap",
     "Commerciale"
    ],
    "top": [
+    {
+     "title": "[House] Zero Club",
+     "score": 39.9,
+     "capacity": 500
+    },
     {
      "title": "[Indie / Rock] Teatro Miela · Speciale Promo",
      "score": 31.8,
@@ -671,7 +648,7 @@
    "note": "festivo (Santo Stefano)",
    "weekend_like": true,
    "events": 2,
-   "load": 115.8,
+   "load": 135.8,
    "level": "media",
    "capacity_taken": 3900,
    "by_family": {
@@ -686,8 +663,8 @@
    ],
    "top": [
     {
-     "title": "[Techno, Hard Techno] Bolgia · Galactica Festival",
-     "score": 66.0,
+     "title": "[Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999",
+     "score": 86.0,
      "capacity": 3000
     },
     {
@@ -790,12 +767,12 @@
    "weekday": "giovedì",
    "note": "Capodanno (veglione)",
    "weekend_like": true,
-   "events": 4,
-   "load": 96.7,
-   "level": "media",
-   "capacity_taken": 1100,
+   "events": 5,
+   "load": 182.7,
+   "level": "piena",
+   "capacity_taken": 4100,
    "by_family": {
-    "House / Elettronica": 1,
+    "House / Elettronica": 2,
     "Hip Hop / Trap": 0,
     "Commerciale": 2,
     "Altro": 1
@@ -804,6 +781,11 @@
     "Hip Hop / Trap"
    ],
    "top": [
+    {
+     "title": "[Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999",
+     "score": 86.0,
+     "capacity": 3000
+    },
     {
      "title": "[Melodic House] Daste · utōpia",
      "score": 43.9,
@@ -831,22 +813,27 @@
    "weekday": "venerdì",
    "note": "festivo (Capodanno)",
    "weekend_like": true,
-   "events": 0,
-   "load": 0,
-   "level": "libera",
-   "capacity_taken": 0,
+   "events": 1,
+   "load": 86.0,
+   "level": "media",
+   "capacity_taken": 3000,
    "by_family": {
-    "House / Elettronica": 0,
+    "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
     "Altro": 0
    },
    "missing_families": [
-    "House / Elettronica",
     "Hip Hop / Trap",
     "Commerciale"
    ],
-   "top": []
+   "top": [
+    {
+     "title": "[Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999",
+     "score": 86.0,
+     "capacity": 3000
+    }
+   ]
   },
   {
    "date": "2027-01-02",
@@ -854,7 +841,7 @@
    "note": null,
    "weekend_like": true,
    "events": 2,
-   "load": 98.7,
+   "load": 118.7,
    "level": "media",
    "capacity_taken": 3300,
    "by_family": {
@@ -869,8 +856,8 @@
    ],
    "top": [
     {
-     "title": "[Techno, Hard Techno] Bolgia · Galactica Festival",
-     "score": 66.0,
+     "title": "[Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999",
+     "score": 86.0,
      "capacity": 3000
     },
     {
@@ -2153,6 +2140,28 @@
   {
    "date": "2027-03-01",
    "weekday": "lunedì",
+   "note": null,
+   "weekend_like": false,
+   "events": 0,
+   "load": 0,
+   "level": "non ancora annunciata",
+   "capacity_taken": 0,
+   "by_family": {
+    "House / Elettronica": 0,
+    "Hip Hop / Trap": 0,
+    "Commerciale": 0,
+    "Altro": 0
+   },
+   "missing_families": [
+    "House / Elettronica",
+    "Hip Hop / Trap",
+    "Commerciale"
+   ],
+   "top": []
+  },
+  {
+   "date": "2027-03-02",
+   "weekday": "martedì",
    "note": null,
    "weekend_like": false,
    "events": 0,
