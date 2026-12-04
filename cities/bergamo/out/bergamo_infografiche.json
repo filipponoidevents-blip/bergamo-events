@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-03T18:36",
+ "generated": "2026-12-04T09:57",
  "this_week": {
   "from": "2026-11-30",
   "to": "2026-12-06",
@@ -53,6 +53,14 @@
       "line2": "Dance",
       "time": "22:30",
       "score": 36.1,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Jam Live Studio",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 34.2,
       "fascia": "serata",
       "family": "Commerciale"
      },
@@ -171,10 +179,26 @@
       "family": "House / Elettronica"
      },
      {
+      "line1": "Code @ Druso",
+      "line2": "Hard Techno, SHEN",
+      "time": "22:30",
+      "score": 36.7,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
       "line1": "Sommet @ Vibe Club",
       "line2": "House",
       "time": "00:00",
       "score": 35.5,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
+      "line1": "NØID @ DNA PROJECT",
+      "line2": "House, esotic_event",
+      "time": "23:30",
+      "score": 25.9,
       "fascia": "serata",
       "family": "House / Elettronica"
      },
@@ -209,10 +233,10 @@
    "Altro": {
     "2026-12-04": [
      {
-      "line1": "Lamante @ Druso",
-      "line2": "Rock",
-      "time": "22:00",
-      "score": 32.7,
+      "line1": "Next Step @ DNA PROJECT",
+      "line2": "",
+      "time": "22:30",
+      "score": 9.8,
       "fascia": "serata",
       "family": "Altro"
      }
@@ -342,6 +366,14 @@
      "family": "Altro"
     },
     {
+     "line1": "Lamante @ Druso",
+     "line2": "Rock",
+     "time": "22:00",
+     "score": 49.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Keller Factory",
      "line2": "live",
      "time": "00:00",
@@ -456,14 +488,6 @@
      "family": "Hip Hop / Trap"
     },
     {
-     "line1": "NØID @ DNA PROJECT",
-     "line2": "House, Esotic Wave",
-     "time": "00:00",
-     "score": 47.4,
-     "fascia": "preserata",
-     "family": "House / Elettronica"
-    },
-    {
      "line1": "BSK Sound @ Tassino Café",
      "line2": "Tech House, BSK Crew",
      "time": "20:00",
@@ -488,10 +512,10 @@
      "family": "Commerciale"
     },
     {
-     "line1": "Matteo Coluccia @ Circolino della Malpensata",
-     "line2": "Indie / Rock",
+     "line1": "Duck Live @ Circolino della Malpensata",
+     "line2": "Indie / Rock, Matteo Coluccia",
      "time": "21:30",
-     "score": 36.2,
+     "score": 41.4,
      "fascia": "preserata",
      "family": "Altro"
     },
@@ -562,6 +586,14 @@
      "family": "House / Elettronica"
     },
     {
+     "line1": "Druso",
+     "line2": "Rock",
+     "time": "00:00",
+     "score": 49.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "L'Apéritif by Earth @ Cafeteria",
      "line2": "House Commerciale",
      "time": "00:00",
@@ -606,6 +638,8 @@
    "@discoteca_queen",
    "@kellerfactory_",
    "@desir.night",
+   "@drusobg",
+   "@importanti",
    "@inkclub_bergamo",
    "@zeroclub.bg",
    "@please.nights",
@@ -614,19 +648,17 @@
    "@cafeteriatreviolo",
    "@capogirojoyclub",
    "@baiadelrebrignano",
+   "@dnaproject__",
    "@nikita__land",
    "@mint_lounge",
    "@officinapanarari",
+   "@esotic_event",
    "@daste_bergamo",
    "@dj_valo_afro",
    "@berghem_freestyle",
    "@dani_cibbi",
    "@fede_rich_goat",
-   "@emozioni.in.fiore",
-   "@alonic_shakti",
-   "@bar30elode",
-   "@cento10elode",
-   "@protagonista"
+   "@emozioni.in.fiore"
   ],
   "hashtags": [
    "#bergamo",
@@ -1021,6 +1053,14 @@
      "family": "House / Elettronica"
     },
     {
+     "line1": "Le Cannibale @ Via Binda 29, Milano",
+     "line2": "House",
+     "time": "11:00",
+     "score": 52.2,
+     "fascia": "preserata",
+     "family": "House / Elettronica"
+    },
+    {
      "line1": "Queen Club",
      "line2": "Commerciale",
      "time": "19:00",
@@ -1033,6 +1073,30 @@
      "line2": "Jazz",
      "time": "00:00",
      "score": 35.7,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Note di Luce @ Chiesa parrocchiale di Sant’Anna",
+     "line2": "live",
+     "time": "20:45",
+     "score": 27.1,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "L'Atalanta Fugiens Ensemble suona per S. Lucia @ Chiesa dell'Adorazione - Istituto Suore Sacramentine",
+     "line2": "live",
+     "time": "16:00",
+     "score": 26.3,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Concerto Joy to the World @ Piazza Umberto I",
+     "line2": "live",
+     "time": "16:00",
+     "score": 19.1,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -1131,6 +1195,14 @@
       "line2": "Dance",
       "time": "22:30",
       "score": 36.1,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Jam Live Studio",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 34.2,
       "fascia": "serata",
       "family": "Commerciale"
      },
@@ -1329,10 +1401,26 @@
       "family": "House / Elettronica"
      },
      {
+      "line1": "Code @ Druso",
+      "line2": "Hard Techno, SHEN",
+      "time": "22:30",
+      "score": 36.7,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
       "line1": "Sommet @ Vibe Club",
       "line2": "House",
       "time": "00:00",
       "score": 35.5,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
+      "line1": "NØID @ DNA PROJECT",
+      "line2": "House, esotic_event",
+      "time": "23:30",
+      "score": 25.9,
       "fascia": "serata",
       "family": "House / Elettronica"
      },
@@ -1487,10 +1575,10 @@
    "Altro": {
     "2026-12-04": [
      {
-      "line1": "Lamante @ Druso",
-      "line2": "Rock",
-      "time": "22:00",
-      "score": 32.7,
+      "line1": "Next Step @ DNA PROJECT",
+      "line2": "",
+      "time": "22:30",
+      "score": 9.8,
       "fascia": "serata",
       "family": "Altro"
      }
@@ -1672,6 +1760,14 @@
      "family": "Altro"
     },
     {
+     "line1": "Lamante @ Druso",
+     "line2": "Rock",
+     "time": "22:00",
+     "score": 49.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Keller Factory",
      "line2": "live",
      "time": "00:00",
@@ -1786,14 +1882,6 @@
      "family": "Hip Hop / Trap"
     },
     {
-     "line1": "NØID @ DNA PROJECT",
-     "line2": "House, Esotic Wave",
-     "time": "00:00",
-     "score": 47.4,
-     "fascia": "preserata",
-     "family": "House / Elettronica"
-    },
-    {
      "line1": "BSK Sound @ Tassino Café",
      "line2": "Tech House, BSK Crew",
      "time": "20:00",
@@ -1818,10 +1906,10 @@
      "family": "Commerciale"
     },
     {
-     "line1": "Matteo Coluccia @ Circolino della Malpensata",
-     "line2": "Indie / Rock",
+     "line1": "Duck Live @ Circolino della Malpensata",
+     "line2": "Indie / Rock, Matteo Coluccia",
      "time": "21:30",
-     "score": 36.2,
+     "score": 41.4,
      "fascia": "preserata",
      "family": "Altro"
     },
@@ -1890,6 +1978,14 @@
      "score": 50.2,
      "fascia": "preserata",
      "family": "House / Elettronica"
+    },
+    {
+     "line1": "Druso",
+     "line2": "Rock",
+     "time": "00:00",
+     "score": 49.8,
+     "fascia": "preserata",
+     "family": "Altro"
     },
     {
      "line1": "L'Apéritif by Earth @ Cafeteria",
@@ -2144,6 +2240,14 @@
      "family": "House / Elettronica"
     },
     {
+     "line1": "Le Cannibale @ Via Binda 29, Milano",
+     "line2": "House",
+     "time": "11:00",
+     "score": 52.2,
+     "fascia": "preserata",
+     "family": "House / Elettronica"
+    },
+    {
      "line1": "Queen Club",
      "line2": "Commerciale",
      "time": "19:00",
@@ -2156,6 +2260,30 @@
      "line2": "Jazz",
      "time": "00:00",
      "score": 35.7,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Note di Luce @ Chiesa parrocchiale di Sant’Anna",
+     "line2": "live",
+     "time": "20:45",
+     "score": 27.1,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "L'Atalanta Fugiens Ensemble suona per S. Lucia @ Chiesa dell'Adorazione - Istituto Suore Sacramentine",
+     "line2": "live",
+     "time": "16:00",
+     "score": 26.3,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Concerto Joy to the World @ Piazza Umberto I",
+     "line2": "live",
+     "time": "16:00",
+     "score": 19.1,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -2171,6 +2299,14 @@
     }
    ],
    "2026-12-18": [
+    {
+     "line1": "Druso",
+     "line2": "Rock",
+     "time": "00:00",
+     "score": 49.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
     {
      "line1": "Bro taste the summer",
      "line2": "comedy",
@@ -2276,6 +2412,16 @@
      "family": "Commerciale"
     }
    ],
+   "2026-12-26": [
+    {
+     "line1": "Sue L @ Druso",
+     "line2": "Rock / Pop",
+     "time": "17:30",
+     "score": 49.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    }
+   ],
    "2026-12-31": [
     {
      "line1": "Capogiro",
@@ -2305,10 +2451,10 @@
   },
   "big_events": [],
   "caption_handles": [
+   "@drusobg",
    "@prenotazione",
    "@ninfeasocialclub",
    "@vibetheclub",
-   "@drusobg",
    "@decibel_club",
    "@bolgia.official",
    "@consumazione",
@@ -2323,6 +2469,7 @@
    "@inkclub_bergamo",
    "@zeroclub.bg",
    "@desir.night",
+   "@importanti",
    "@officinapanarari",
    "@daste_bergamo",
    "@nikita__land",
@@ -2333,8 +2480,7 @@
    "@elettronica",
    "@mattia_trani.official",
    "@please.nights",
-   "@choruslife.bergamo",
-   "@cento10elode"
+   "@choruslife.bergamo"
   ],
   "hashtags": [
    "#bergamo",
@@ -2409,6 +2555,16 @@
    }
   },
   "preserate": {
+   "2027-01-03": [
+    {
+     "line1": "Druso",
+     "line2": "Revival / Rock",
+     "time": "00:00",
+     "score": 49.8,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    }
+   ],
    "2027-01-08": [
     {
      "line1": "Druso",
@@ -2445,13 +2601,15 @@
    "@drusobg",
    "@bolgia.official",
    "@galactica.festival",
+   "@onlynumbers_uju",
+   "@myss.keta",
+   "@aerea000",
    "@mattia_trani.official",
    "@gianni_dibernardo",
    "@sanem.musiic",
-   "@andrea__slvg",
-   "@hiraku______",
-   "@999999999_live",
-   "@alignment__official",
+   "@gaiser_official",
+   "@touch.of.devil",
+   "@500hp_metalband",
    "@bloom_mezzago",
    "@oroneroloveandmusic",
    "@metempsicosi_official",

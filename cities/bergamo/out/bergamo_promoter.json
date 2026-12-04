@@ -1,42 +1,20 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-03T18:36",
+ "generated": "2026-12-04T09:57",
  "nights": [
-  {
-   "date": "2026-12-03",
-   "weekday": "giovedì",
-   "note": null,
-   "weekend_like": false,
-   "events": 0,
-   "load": 0,
-   "level": "tranquilla",
-   "capacity_taken": 0,
-   "by_family": {
-    "House / Elettronica": 0,
-    "Hip Hop / Trap": 0,
-    "Commerciale": 0,
-    "Altro": 0
-   },
-   "missing_families": [
-    "House / Elettronica",
-    "Hip Hop / Trap",
-    "Commerciale"
-   ],
-   "top": []
-  },
   {
    "date": "2026-12-04",
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 8,
-   "load": 271.9,
+   "events": 9,
+   "load": 283.2,
    "level": "piena",
-   "capacity_taken": 3200,
+   "capacity_taken": 3550,
    "by_family": {
     "House / Elettronica": 3,
     "Hip Hop / Trap": 0,
-    "Commerciale": 4,
+    "Commerciale": 5,
     "Altro": 1
    },
    "missing_families": [
@@ -64,9 +42,9 @@
      "capacity": 500
     },
     {
-     "title": "[Rock] Druso · Lamante",
-     "score": 32.7,
-     "capacity": 300
+     "title": "[Commerciale] Jam Live Studio",
+     "score": 34.2,
+     "capacity": 600
     }
    ]
   },
@@ -75,12 +53,12 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 11,
-   "load": 475.1,
+   "events": 13,
+   "load": 537.7,
    "level": "piena",
-   "capacity_taken": 7500,
+   "capacity_taken": 7850,
    "by_family": {
-    "House / Elettronica": 5,
+    "House / Elettronica": 7,
     "Hip Hop / Trap": 0,
     "Commerciale": 5,
     "Altro": 1
@@ -2162,6 +2140,28 @@
   {
    "date": "2027-03-02",
    "weekday": "martedì",
+   "note": null,
+   "weekend_like": false,
+   "events": 0,
+   "load": 0,
+   "level": "non ancora annunciata",
+   "capacity_taken": 0,
+   "by_family": {
+    "House / Elettronica": 0,
+    "Hip Hop / Trap": 0,
+    "Commerciale": 0,
+    "Altro": 0
+   },
+   "missing_families": [
+    "House / Elettronica",
+    "Hip Hop / Trap",
+    "Commerciale"
+   ],
+   "top": []
+  },
+  {
+   "date": "2027-03-03",
+   "weekday": "mercoledì",
    "note": null,
    "weekend_like": false,
    "events": 0,
