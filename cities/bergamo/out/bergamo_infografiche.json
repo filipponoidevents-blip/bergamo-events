@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-04T19:34",
+ "generated": "2026-12-05T02:45",
  "this_week": {
   "from": "2026-11-30",
   "to": "2026-12-06",
@@ -111,6 +111,14 @@
       "line2": "Commerciale 360",
       "time": "00:00",
       "score": 43.2,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Bobadilla",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 38.1,
       "fascia": "serata",
       "family": "Commerciale"
      },
@@ -504,6 +512,14 @@
      "family": "Hip Hop / Trap"
     },
     {
+     "line1": "Live Club",
+     "line2": "Latino / Reggaeton",
+     "time": "00:00",
+     "score": 46.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "BSK Sound @ Tassino Café",
      "line2": "Tech House, BSK Crew",
      "time": "20:00",
@@ -694,6 +710,38 @@
    "2026-12-12"
   ],
   "serate_by_family": {
+   "Altro": {
+    "2026-12-07": [
+     {
+      "line1": "Miss DIVINA Fulvio Facchinetti @ Divina Music Bar",
+      "line2": "",
+      "time": "00:00",
+      "score": 60.6,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
+    "2026-12-11": [
+     {
+      "line1": "Speciale Promo @ Teatro Miela",
+      "line2": "Indie / Rock",
+      "time": "21:00",
+      "score": 31.8,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
+    "2026-12-12": [
+     {
+      "line1": "Bucolic Party @ Ink Club",
+      "line2": "Altro",
+      "time": "21:30",
+      "score": 29.7,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ]
+   },
    "House / Elettronica": {
     "2026-12-07": [
      {
@@ -755,6 +803,14 @@
       "line2": "House, Germano Ventura",
       "time": "00:00",
       "score": 66.3,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
+      "line1": "BSK Sound @ Capogiro",
+      "line2": "Tech House, BSK Crew, elysium",
+      "time": "00:00",
+      "score": 31.5,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -833,28 +889,6 @@
       "score": 38.7,
       "fascia": "serata",
       "family": "Hip Hop / Trap"
-     }
-    ]
-   },
-   "Altro": {
-    "2026-12-11": [
-     {
-      "line1": "Speciale Promo @ Teatro Miela",
-      "line2": "Indie / Rock",
-      "time": "21:00",
-      "score": 31.8,
-      "fascia": "serata",
-      "family": "Altro"
-     }
-    ],
-    "2026-12-12": [
-     {
-      "line1": "Bucolic Party @ Ink Club",
-      "line2": "Altro",
-      "time": "21:30",
-      "score": 29.7,
-      "fascia": "serata",
-      "family": "Altro"
      }
     ]
    }
@@ -1034,6 +1068,14 @@
      "score": 35.7,
      "fascia": "preserata",
      "family": "Altro"
+    },
+    {
+     "line1": "Quei Bravi Ragazzi",
+     "line2": "live",
+     "time": "22:00",
+     "score": 27.2,
+     "fascia": "preserata",
+     "family": "Altro"
     }
    ],
    "2026-12-12": [
@@ -1112,6 +1154,14 @@
      "family": "Altro"
     },
     {
+     "line1": "Crocevia @ Via Borgo Santa Caterina, 1a",
+     "line2": "dj set",
+     "time": "18:00",
+     "score": 31.6,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Note di Luce @ Chiesa parrocchiale di Sant’Anna",
      "line2": "live",
      "time": "20:45",
@@ -1145,19 +1195,22 @@
    "@inkclub_bergamo",
    "@consumazione",
    "@zeroclub.bg",
+   "@prenotazione",
+   "@capogirojoyclub",
    "@contributo",
    "@sabbiemobili_official",
    "@vibetheclub",
    "@theboxbergamo",
+   "@quei_bravi_ragazzi_bg",
    "@performance",
-   "@prenotazione",
    "@coreografie",
    "@bloom_mezzago",
    "@elettronica",
+   "@divinabergamo",
+   "@missdivina1",
    "@drusobg",
    "@afrodylanofficial",
    "@jolly_club_mantova_",
-   "@capogirojoyclub",
    "@spicy.italy",
    "@ny.vek.wor.ld",
    "@marlonmostaceromendoza",
@@ -1165,10 +1218,7 @@
    "@itrees_sound",
    "@allucanbeats",
    "@miri.__.fiuto",
-   "@lav_bergamo",
-   "@officinapanarari",
-   "@naif.party",
-   "@hotelcostez__official"
+   "@lav_bergamo"
   ],
   "hashtags": [
    "#bergamo",
@@ -1289,6 +1339,14 @@
       "line2": "Commerciale 360",
       "time": "00:00",
       "score": 43.2,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Bobadilla",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 38.1,
       "fascia": "serata",
       "family": "Commerciale"
      },
@@ -1567,6 +1625,14 @@
       "score": 66.3,
       "fascia": "serata",
       "family": "House / Elettronica"
+     },
+     {
+      "line1": "BSK Sound @ Capogiro",
+      "line2": "Tech House, BSK Crew, elysium",
+      "time": "00:00",
+      "score": 31.5,
+      "fascia": "serata",
+      "family": "House / Elettronica"
      }
     ],
     "2026-12-19": [
@@ -1646,6 +1712,16 @@
      }
     ],
     "2026-12-05": [
+     {
+      "line1": "Miss DIVINA Fulvio Facchinetti @ Divina Music Bar",
+      "line2": "",
+      "time": "00:00",
+      "score": 60.6,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
+    "2026-12-07": [
      {
       "line1": "Miss DIVINA Fulvio Facchinetti @ Divina Music Bar",
       "line2": "",
@@ -1952,6 +2028,14 @@
      "family": "Hip Hop / Trap"
     },
     {
+     "line1": "Live Club",
+     "line2": "Latino / Reggaeton",
+     "time": "00:00",
+     "score": 46.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "BSK Sound @ Tassino Café",
      "line2": "Tech House, BSK Crew",
      "time": "20:00",
@@ -2264,6 +2348,14 @@
      "score": 35.7,
      "fascia": "preserata",
      "family": "Altro"
+    },
+    {
+     "line1": "Quei Bravi Ragazzi",
+     "line2": "live",
+     "time": "22:00",
+     "score": 27.2,
+     "fascia": "preserata",
+     "family": "Altro"
     }
    ],
    "2026-12-12": [
@@ -2338,6 +2430,14 @@
      "line2": "Jazz",
      "time": "00:00",
      "score": 35.7,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Crocevia @ Via Borgo Santa Caterina, 1a",
+     "line2": "dj set",
+     "time": "18:00",
+     "score": 31.6,
      "fascia": "preserata",
      "family": "Altro"
     },
@@ -2454,6 +2554,14 @@
      "score": 35.7,
      "fascia": "preserata",
      "family": "Altro"
+    },
+    {
+     "line1": "Revel Treviglio",
+     "line2": "aperitivo",
+     "time": "19:30",
+     "score": 27.7,
+     "fascia": "preserata",
+     "family": "Altro"
     }
    ],
    "2026-12-25": [
@@ -2539,9 +2647,9 @@
    "@discoteca_queen",
    "@inkclub_bergamo",
    "@nxtbergamo",
+   "@capogirojoyclub",
    "@zeroclub.bg",
    "@kellerfactory_",
-   "@capogirojoyclub",
    "@sommet_night",
    "@bloom_mezzago",
    "@afrodylanofficial",
@@ -2553,12 +2661,12 @@
    "@daste_bergamo",
    "@performance",
    "@please.nights",
+   "@revel_treviglio",
    "@ny.vek.wor.ld",
    "@smok_rhymes",
    "@itrees_sound",
    "@miri.__.fiuto",
-   "@lav_bergamo",
-   "@allucanbeats"
+   "@lav_bergamo"
   ],
   "hashtags": [
    "#bergamo",
@@ -2658,7 +2766,7 @@
      "line1": "utōpia @ Orobia Climbing",
      "line2": "Melodic House",
      "time": "21:30",
-     "score": 38.9,
+     "score": 59.6,
      "fascia": "preserata",
      "family": "House / Elettronica"
     },
@@ -2666,7 +2774,7 @@
      "line1": "utōpia @ Orobia Climbing",
      "line2": "Melodic House, second room",
      "time": "21:30",
-     "score": 38.9,
+     "score": 59.6,
      "fascia": "preserata",
      "family": "House / Elettronica"
     }
@@ -2697,13 +2805,14 @@
    "@drusobg",
    "@bolgia.official",
    "@galactica.festival",
+   "@alignment__official",
    "@onlynumbers_uju",
    "@myss.keta",
+   "@alarico___",
+   "@zapravka_music",
    "@aerea000",
    "@mattia_trani.official",
-   "@pisapia_it",
-   "@gianni_dibernardo",
-   "@sanem.musiic",
+   "@orobiaclimbing",
    "@utopia.direction",
    "@touch.of.devil",
    "@500hp_metalband",
