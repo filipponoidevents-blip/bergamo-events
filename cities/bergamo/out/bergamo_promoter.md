@@ -1,6 +1,6 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 05/12/2026 02:45. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 05/12/2026 11:16. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 02/01 sono ancora quasi vuote.
 
@@ -19,9 +19,9 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 02/01 sono a
 
 | Data | Sera | Serate | Carico | Capienza impegnata | Generi | Le più forti |
 |---|---|---|---|---|---|---|
-| 05/12 sab | piena | 14 | 575.8 | 8350 | House 7, Commerciale 6, Altro 1 | [House] Zero Club · TALK w/ Germano Ventura; Divina Music Bar · Miss DIVINA Fulvio Facchinetti; [Techno] Bolgia · CHELINA MANUHUTU |
+| 05/12 sab | piena | 16 | 656.2 | 10050 | House 7, Commerciale 8, Altro 1 | [House] Zero Club · TALK w/ Germano Ventura; Divina Music Bar · Miss DIVINA Fulvio Facchinetti; [Techno] Bolgia · CHELINA MANUHUTU |
 | 06/12 dom | media | 2 | 63.8 | 550 | House 1, Commerciale 1 | [Commerciale] Bobadilla · Aperitivo Martini; [House] Vibe Club (theater room) · Sommet |
-| 07/12 lun (prefestivo (Immacolata)) | media | 10 | 408.7 | 6500 | House 3, Hip Hop 1, Commerciale 5, Altro 1 | Divina Music Bar · Miss DIVINA Fulvio Facchinetti; [Techno] Bolgia · NOVAH; [Afro / Reggaeton] Druso · Afrodylan |
+| 07/12 lun (prefestivo (Immacolata)) | media | 11 | 449.3 | 7500 | House 3, Hip Hop 1, Commerciale 6, Altro 1 | Divina Music Bar · Miss DIVINA Fulvio Facchinetti; [Techno] Bolgia · NOVAH; [Afro / Reggaeton] Druso · Afrodylan |
 | 08/12 mar (festivo (Immacolata)) | tranquilla | 1 | 29.0 | 100 | Commerciale 1 | [Commerciale] Easy Drink and Food · cento10elode |
 | 09/12 mer | tranquilla | 1 | 46.3 | 500 | Commerciale 1 | [Commerciale 360] Zero Club · Please |
 | 10/12 gio | media | 1 | 66.0 | 3000 | House 1 | [Techno, Hard Techno] Bolgia · Galactica Festival |

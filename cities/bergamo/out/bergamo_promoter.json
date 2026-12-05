@@ -1,20 +1,20 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-05T02:45",
+ "generated": "2026-12-05T11:16",
  "nights": [
   {
    "date": "2026-12-05",
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 14,
-   "load": 575.8,
+   "events": 16,
+   "load": 656.2,
    "level": "piena",
-   "capacity_taken": 8350,
+   "capacity_taken": 10050,
    "by_family": {
     "House / Elettronica": 7,
     "Hip Hop / Trap": 0,
-    "Commerciale": 6,
+    "Commerciale": 8,
     "Altro": 1
    },
    "missing_families": [
@@ -84,14 +84,14 @@
    "weekday": "lunedì",
    "note": "prefestivo (Immacolata)",
    "weekend_like": true,
-   "events": 10,
-   "load": 408.7,
+   "events": 11,
+   "load": 449.3,
    "level": "media",
-   "capacity_taken": 6500,
+   "capacity_taken": 7500,
    "by_family": {
     "House / Elettronica": 3,
     "Hip Hop / Trap": 1,
-    "Commerciale": 5,
+    "Commerciale": 6,
     "Altro": 1
    },
    "missing_families": [],
@@ -117,9 +117,9 @@
      "capacity": 600
     },
     {
-     "title": "[Hip Hop / Commerciale] Ink Club · Nyvek",
-     "score": 38.7,
-     "capacity": 200
+     "title": "[Commerciale] Thanka",
+     "score": 40.6,
+     "capacity": 1000
     }
    ]
   },
