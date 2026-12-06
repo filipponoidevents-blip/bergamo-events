@@ -1,6 +1,6 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-06T14:01",
+ "generated": "2026-12-06T22:09",
  "nights": [
   {
    "date": "2026-12-06",
@@ -168,15 +168,15 @@
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 2,
-   "load": 72.1,
+   "events": 3,
+   "load": 98.0,
    "level": "media",
-   "capacity_taken": 1000,
+   "capacity_taken": 1550,
    "by_family": {
     "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
-    "Altro": 1
+    "Altro": 2
    },
    "missing_families": [
     "Hip Hop / Trap",
@@ -192,6 +192,11 @@
      "title": "[Indie / Rock] Teatro Miela · Speciale Promo",
      "score": 32.2,
      "capacity": 500
+    },
+    {
+     "title": "[Altro] Ninfea Social Club · Bucolic Party",
+     "score": 25.9,
+     "capacity": 550
     }
    ]
   },
@@ -351,18 +356,17 @@
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 1,
-   "load": 43.0,
-   "level": "libera",
-   "capacity_taken": 1000,
+   "events": 2,
+   "load": 68.9,
+   "level": "media",
+   "capacity_taken": 1550,
    "by_family": {
-    "House / Elettronica": 0,
+    "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
     "Commerciale": 1,
     "Altro": 0
    },
    "missing_families": [
-    "House / Elettronica",
     "Hip Hop / Trap"
    ],
    "top": [
@@ -370,6 +374,11 @@
      "title": "[Commerciale] Nikita",
      "score": 43.0,
      "capacity": 1000
+    },
+    {
+     "title": "[Tech House] Ninfea Social Club · Club Culture w/ BTMNT",
+     "score": 25.9,
+     "capacity": 550
     }
    ]
   },
