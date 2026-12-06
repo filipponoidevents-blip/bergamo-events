@@ -21778,10 +21778,10 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 50,
-   "events_same_night": 1,
-   "same_family": 0,
-   "strongest_rival": "Sommet @ Vibe Club"
+   "capacity_same_night": 550,
+   "events_same_night": 2,
+   "same_family": 1,
+   "strongest_rival": "Aperitivo Martini @ Bobadilla"
   },
   "confidence": 0.55,
   "date": "2026-12-06",
@@ -21798,18 +21798,18 @@
   "handles": [],
   "headliner": null,
   "id": "2026-12-06-bobadilla",
-  "image": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/922418474_122208859322838514_3788049740143566650_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=LAyppL-vsJgQ7kNvwGCsuyP&_nc_oc=Adp0-157rkrYpyQuqhrymcyljrjFmDEaoCCFsTjdpjjxt1qXLkohjQOHnkn5Vsv9-WY&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ImezF055HB3-Ko4shJmUfg&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQW-E30ijXic94jsf1D07JukRS-dj4C5ySMeMCoe1oiD8g&oe=6B150FEA",
+  "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/943639330_17927123799453485_650647181365956423_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=VtwZ1XEQT54Q7kNvwHXQS4U&_nc_oc=Adq7gHbHBLGjFkyjz7hUOF4Ko0FBk5FZ896ojyuUwcYhZ1VG6NOI-b7Ki8ct4ktv1CE&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vyKjRD9mfzZgF_uTgkxHdw&_nc_tpa=Q5bMBQLTWSrIMR4T4S1X1L2sVJBaPGVp2rPXV17JhS0_y2LvATqj5LsoPPXKikPmzCUhM2p7iQWro3tLwQ&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQVdUnVdEfZDsnwzStOp5b5KUy7zqVAZGnMUQE3_d_z7qA&oe=6B1B366B",
   "in_posts": true,
   "km": 9.1,
-  "lead_days": 5,
+  "lead_days": 2,
   "nightlife": true,
   "party": "Aperitivo Martini",
-  "posted": "2026-12-01T16:00+00:00",
+  "posted": "2026-12-04T16:01+00:00",
   "price": null,
-  "promoter_followers": 2365,
+  "promoter_followers": 2370,
   "promoter_instagram": "aperitivomartini",
   "promoter_name": "Aperitivo Martini",
-  "rank_in_night": 1,
+  "rank_in_night": 2,
   "room": null,
   "scope": "zona",
   "score": 43.9,
@@ -21828,7 +21828,7 @@
   "tickets": null,
   "type": "dj set",
   "urls": [
-   "https://www.instagram.com/p/DgaW9sADOGZ/"
+   "https://www.instagram.com/reel/DgiFbcYEUyK/"
   ],
   "venue": "Bobadilla",
   "venue_followers": 31738,
@@ -21837,7 +21837,7 @@
   "venue_type": "club",
   "weekday": "domenica"
  },
- "2026-12-06-cafeteria": {
+ "2026-12-06-cafeteria-pre": {
   "address": "Viale Europa, 32, 24048 Treviolo BG",
   "brand": null,
   "capacity": 100,
@@ -21849,15 +21849,15 @@
    "same_family": 1,
    "strongest_rival": "Alive @ Vibe Club"
   },
-  "confidence": 0.55,
+  "confidence": 0.85,
   "date": "2026-12-06",
   "day_note": null,
-  "end": null,
-  "entry": null,
+  "end": "21:00",
+  "entry": "a pagamento",
   "family": "House / Elettronica",
   "fascia": "preserata",
-  "fascia_why": "locale di solito preserata",
-  "first_seen": "2026-12-01",
+  "fascia_why": "inizia alle 18:30",
+  "first_seen": "2026-12-06",
   "genre": "House Commerciale",
   "genre_source": "promoter (conoscenze)",
   "guests": [
@@ -21872,36 +21872,37 @@
    "alessiosielii"
   ],
   "headliner": null,
-  "id": "2026-12-06-cafeteria",
-  "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/935355400_17968763913198291_2060015759093914719_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fH5-0LqJ3qAQ7kNvwE9xo_b&_nc_oc=Ado4D5hTeTeM_UJTgCgcESRUxQeStgsdumhsKz5GMM4Y_Y6Ta6uk0ZK887vlJC7MF7E&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=4OGAfrncYk_N4dzZbrqnsA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVJt8da9OXaucmIT4BytNvBETaFRuuDtf_dKBPw3CXU0w&oe=6B14EB8F",
+  "id": "2026-12-06-cafeteria-pre",
+  "image": "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m86/AQPp0yGwRxzjA0qaei7WisKZvP-GAMvPDzbb7UC7ZgrTRUt5GQqVvgZGHOQQ8HN0s5dopLhQTbYGX00SN-IJZuPCeG1yLqxk_5VC5CE.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=6ReOig5w8PgQ7kNvwG7C2bl&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTU0Mzc5NjYwNzc0NTcyMiwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjoyMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=1f6d62ace68c3c4&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zM0I0MTVCNEI4NkM0OEY4QjkzNjI5N0NBOTcwMDRCQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzIzMjQxMDc2MEJBQzQyMEU4RkIyQ0RFNEY4RjhGNjM5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb0-seG5YS-BRUCKAJDMywXQDfVP3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=c1Hkk_QsCxetUXiIrPu-qg&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8PQlUs7xvwpYsQlBe3e5PSqk_1q39pZZts78hvy-Ye4ttJywX85s6hSiuWzaByzr3TAHbc6NV6VpLb0mgWqDWeYTI8ph27VBR1bXpJ24nj_VBll-aurcPbmqvycE4nsAUxQ&oh=00_AQXfssKD8ZE_TLc3BHbAL8v-ynZq_AEjLDWXL6rRyeLh5g&oe=6B172EF3",
   "in_posts": true,
   "km": 4.0,
   "lead_days": 5,
   "nightlife": true,
   "party": "L'Apéritif by Earth",
   "posted": "2026-12-01T11:24+00:00",
-  "price": null,
-  "promoter_followers": 1134,
+  "price": 5,
+  "promoter_followers": 1138,
   "promoter_instagram": "earth_ofc",
   "promoter_name": "L'Apéritif by Earth",
   "rank_in_night": 5,
   "room": null,
   "scope": "zona",
-  "score": 41.5,
+  "score": 41.9,
   "score_parts": {
    "capacity": 1.7,
    "distance": 8.4,
-   "promoter": 1.5,
+   "promoter": 1.6,
    "venue_followers": 4.5
   },
   "sources": [
    "instagram-promoter"
   ],
-  "start": null,
+  "start": "18:30",
   "status": "pubblicato",
   "tickets": null,
-  "type": "dj set",
+  "type": "aperitivo",
   "urls": [
+   "https://www.instagram.com/reel/DgieiVvIFoY/",
    "https://www.instagram.com/p/DgZ3cmgiBqb/"
   ],
   "venue": "Cafeteria",
@@ -22962,8 +22963,8 @@
   "capacity_source": "stima",
   "city": "Treviolo",
   "competition": {
-   "capacity_same_night": 500,
-   "events_same_night": 1,
+   "capacity_same_night": 1000,
+   "events_same_night": 2,
    "same_family": 0,
    "strongest_rival": "Aperitivo Martini @ Bobadilla"
   },
@@ -23001,7 +23002,7 @@
   "promoter_followers": 522,
   "promoter_instagram": "sommet_night",
   "promoter_name": "Sommet",
-  "rank_in_night": 2,
+  "rank_in_night": 3,
   "room": "theater room",
   "scope": "zona",
   "score": 19.9,
@@ -23355,7 +23356,7 @@
   "party": "Spicy",
   "posted": "2026-11-27T17:59+00:00",
   "price": null,
-  "promoter_followers": 4066,
+  "promoter_followers": 4056,
   "promoter_instagram": "spicy.italy",
   "promoter_name": "Spicy",
   "rank_in_night": 4,
@@ -23379,7 +23380,9 @@
   "type": "dj set",
   "urls": [
    "https://www.instagram.com/p/DgVQySsEW_V/",
-   "https://www.instagram.com/p/DgQQ-QpB4q-/"
+   "https://www.instagram.com/p/DgQQ-QpB4q-/",
+   "https://www.instagram.com/reel/Dgmmb33IiHC/",
+   "https://www.instagram.com/p/DgdCHoxCKHC/"
   ],
   "venue": "Capogiro",
   "venue_followers": 17879,
@@ -23789,7 +23792,7 @@
   "party": "Afrodylan",
   "posted": "2026-11-22T17:30+00:00",
   "price": 10,
-  "promoter_followers": 12191,
+  "promoter_followers": 12232,
   "promoter_instagram": "afrodylanofficial",
   "promoter_name": "Afrodylan",
   "rank_in_night": 3,
@@ -24723,7 +24726,7 @@
   "handles": [],
   "headliner": null,
   "id": "2026-12-07-sabbie_mobili-sala_1",
-  "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/930797181_18650775310007907_3312221849655895919_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2AoYo11zo6oQ7kNvwEe7gyZ&_nc_oc=AdoxLgdo-reiG7dyUQyPEmGI_5sU5vIm_N303UwsUrD35ZAu61Rn985BeLpqqpKd5sY&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=lJWn43V5KJOq8G2semHZiA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQW2bAMTVjz1zy39cu-ia3ILOH8SsRspHsA0okBIESo7Qg&oe=6B14FF8D",
+  "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/930797181_18650775310007907_3312221849655895919_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=uSaQX_VGfCUQ7kNvwG_WFBS&_nc_oc=AdpDJTv1FI7ZPg6whh-AJbmSGuqLx6KduSe6EowLiy06ZE0a3gdnIFNGCwaL7zaj-Tg&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=bNP6Y3qTJ3uN3ZxxA9bQhw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVWB7BHBremjR5quTVSYqtue_7ScrZs0d99qW4Tqx8vBg&oe=6B1B268D",
   "in_posts": true,
   "km": 12.5,
   "lead_days": 9,
@@ -24756,7 +24759,7 @@
    "https://www.instagram.com/p/DgRKAPaqACD/"
   ],
   "venue": "Sabbie Mobili",
-  "venue_followers": 7857,
+  "venue_followers": 7886,
   "venue_instagram": "sabbiemobili_official",
   "venue_known": true,
   "venue_type": "club",
@@ -24789,7 +24792,7 @@
   "handles": [],
   "headliner": null,
   "id": "2026-12-07-sabbie_mobili-sala_2",
-  "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/930797181_18650775310007907_3312221849655895919_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2AoYo11zo6oQ7kNvwEe7gyZ&_nc_oc=AdoxLgdo-reiG7dyUQyPEmGI_5sU5vIm_N303UwsUrD35ZAu61Rn985BeLpqqpKd5sY&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=lJWn43V5KJOq8G2semHZiA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQW2bAMTVjz1zy39cu-ia3ILOH8SsRspHsA0okBIESo7Qg&oe=6B14FF8D",
+  "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/930797181_18650775310007907_3312221849655895919_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=uSaQX_VGfCUQ7kNvwG_WFBS&_nc_oc=AdpDJTv1FI7ZPg6whh-AJbmSGuqLx6KduSe6EowLiy06ZE0a3gdnIFNGCwaL7zaj-Tg&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=bNP6Y3qTJ3uN3ZxxA9bQhw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVWB7BHBremjR5quTVSYqtue_7ScrZs0d99qW4Tqx8vBg&oe=6B1B268D",
   "in_posts": true,
   "km": 12.5,
   "lead_days": 9,
@@ -24822,7 +24825,7 @@
    "https://www.instagram.com/p/DgRKAPaqACD/"
   ],
   "venue": "Sabbie Mobili",
-  "venue_followers": 7857,
+  "venue_followers": 7886,
   "venue_instagram": "sabbiemobili_official",
   "venue_known": true,
   "venue_type": "club",
@@ -26172,11 +26175,11 @@
   "confidence": 0.95,
   "date": "2026-12-08",
   "day_note": "festivo (Immacolata)",
-  "end": null,
+  "end": "22:00",
   "entry": null,
   "family": "Altro",
   "fascia": "preserata",
-  "fascia_why": "inizia alle 17:00",
+  "fascia_why": "inizia alle 09:00",
   "first_seen": "2026-12-01",
   "genre": null,
   "genre_source": null,
@@ -26194,7 +26197,7 @@
   ],
   "headliner": null,
   "id": "2026-12-08-oriocenter-pre",
-  "image": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/931425074_1473282971600057_7105234465547427826_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=W_CrfHZ8yDIQ7kNvwGFOmDS&_nc_oc=AdoInzYElOCSyoXXeQkHX9Gsn44zsKDspZgvad7sNb7bPeI2QXbORLHihxTAipiQf5s&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=6_lxQg8f2ALuZpZeR5vMEA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXbM1r4yS_H5uic3W5QUc9QTsMFSk16chB_5o_ownNheA&oe=6B14F304",
+  "image": "https://scontent-iad3-2.cdninstagram.com/v/t39.30808-6/931315641_1477870897807931_7208012999832120523_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=IU-7deEk5xUQ7kNvwHC-65w&_nc_oc=Adqhxx0VRDPywKGBbga0WA3i90x5_gsGbLXT9j-PzXk4H0QHEPzGiMLmqnXEjiNSJZ8&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=bwFVxuOr-6m8mzkMiD6S3Q&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWZanJ4T_wmwrn6oQ70hn78eHgNMlEkqR5r3HpRVHQ4FA&oe=6B1B2E76",
   "in_posts": true,
   "km": 4.0,
   "lead_days": 8,
@@ -26208,30 +26211,89 @@
   "rank_in_night": 2,
   "room": null,
   "scope": "zona",
-  "score": 50.7,
+  "score": 51.0,
   "score_parts": {
    "capacity": 3.4,
    "distance": 8.4,
    "promoter": 0.0,
-   "venue_followers": 8.2
+   "venue_followers": 8.3
   },
   "sources": [
    "agenda",
    "instagram-locale"
   ],
-  "start": "17:00",
+  "start": "09:00",
   "status": "pubblicato",
   "tickets": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/orio-al-serio/concerto-gospel_308105/",
   "type": "live",
   "urls": [
+   "https://www.instagram.com/p/DgiKWPDBYDs/",
    "https://www.instagram.com/p/DgXF2K4FDhd/",
    "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/orio-al-serio/concerto-gospel_308105/"
   ],
   "venue": "Oriocenter",
-  "venue_followers": 39349,
+  "venue_followers": 39584,
   "venue_instagram": "oriocenter",
   "venue_known": true,
   "venue_type": "bar",
+  "weekday": "martedì"
+ },
+ "2026-12-08-paci_paciana-pre": {
+  "address": "Via Grumello 61/c, Bergamo",
+  "brand": null,
+  "capacity": null,
+  "capacity_source": null,
+  "city": "Bergamo",
+  "confidence": 0.7,
+  "date": "2026-12-08",
+  "day_note": "festivo (Immacolata)",
+  "end": null,
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 18:30",
+  "first_seen": "2026-12-06",
+  "genre": "Alternative",
+  "genre_source": "locale (conoscenze)",
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2026-12-08-paci_paciana-pre",
+  "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/938690005_18664912051056454_5064903251436632542_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=N-tQoTvX-YwQ7kNvwHwLdtp&_nc_oc=AdriKOavVPVUWdIDBVAM1tEpsgPIb4wMBv5IJ0rUeEPbqirNAtyMCSPNu0oP9e3EDHQ&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=whcnmEhJ1l3HNQ_DgATjTA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVDejwE2Vi9epptTJTbWTK5tl4Tu_udPt-fTPxsl-BCTw&oe=6B1B4F99",
+  "in_posts": true,
+  "km": 3.0,
+  "lead_days": 5,
+  "nightlife": false,
+  "party": null,
+  "posted": "2026-12-03T12:10+00:00",
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "room": null,
+  "scope": "zona",
+  "score": 40.9,
+  "score_parts": {
+   "capacity": 0.0,
+   "distance": 8.8,
+   "promoter": 0.0,
+   "venue_followers": 6.3
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": "18:30",
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "culture",
+  "urls": [
+   "https://www.instagram.com/p/DgfF-8uKE5q/"
+  ],
+  "venue": "Pacì Paciana",
+  "venue_followers": 13993,
+  "venue_instagram": "csapacipaciana",
+  "venue_known": true,
+  "venue_type": "live_club",
   "weekday": "martedì"
  },
  "2026-12-08-revel_treviglio-pre": {
@@ -26535,7 +26597,7 @@
   ],
   "headliner": null,
   "id": "2026-12-09-gres_art_671",
-  "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/928221968_18004149522034022_3535339125229174571_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=UbQywlNfytcQ7kNvwFv5CZF&_nc_oc=Adovj9QWYOJyvyTmE0tXEDDqz5gfszcv7aDa4hSeSrei54jDnM2C2rE5k6hyL4L2ojk&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uLuayKytydeKQUpwYPVe2w&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXYeomYZR4mPQcWyOQSl2nFa-TA38jYB63RBHjr0Fv9-Q&oe=6B14F623",
+  "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/928221968_18004149522034022_3535339125229174571_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZVtxSK6eV3kQ7kNvwGdz0S8&_nc_oc=AdppUE97LaiA7jhsTK7_u0Jn18b7G4h15WUGauPBGFzDEXuG3F_9mymgcRWjvkw15O8&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZUbRaGiwnXYH5puaPSgQoA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXFpfso_e9r4u2HcqMKarMw3g9D4afSaGJXrmOtx0TExw&oe=6B1B5563",
   "in_posts": true,
   "km": 2.6,
   "lead_days": 16,
@@ -26566,7 +26628,7 @@
    "https://www.instagram.com/p/DgF3fReCNcq/"
   ],
   "venue": "Gres Art 671",
-  "venue_followers": 21406,
+  "venue_followers": 21516,
   "venue_instagram": "gres_art_671",
   "venue_known": true,
   "venue_type": "live_club",
@@ -26951,7 +27013,7 @@
   "handles": [],
   "headliner": null,
   "id": "2026-12-10-gres_art_671-pre",
-  "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/931974525_18004392693034022_4219821533083412863_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=40Od2UlDQCoQ7kNvwGQe4l3&_nc_oc=AdqF0dQdTJPeSMOjn-7-skcTsEvXtf6ZAks2w9eT014Q9-LZpcnZTq9k48WJWUy6SZs&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uLuayKytydeKQUpwYPVe2w&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXNBJwSeKppTC8iGRHeZ6h2cPRdx4lIBxmV0bvjm2IViw&oe=6B151B35",
+  "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/931974525_18004392693034022_4219821533083412863_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=1obpHtkLuCoQ7kNvwGqXywg&_nc_oc=Adq7CWq9bxsAnk9ZSdoeXq9Kkmj3emoq2VcQOhcSRNcqAIWaFuvTmZYz9WJWtZN6-lI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZUbRaGiwnXYH5puaPSgQoA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXkHbLUr7amugkHksDhkKZPoO7XV8__44uLPxuRojuTnQ&oe=6B1B4235",
   "in_posts": true,
   "km": 2.6,
   "lead_days": 55,
@@ -26983,7 +27045,7 @@
    "https://www.instagram.com/p/DejRCa8DDRT/"
   ],
   "venue": "Gres Art 671",
-  "venue_followers": 21406,
+  "venue_followers": 21516,
   "venue_instagram": "gres_art_671",
   "venue_known": true,
   "venue_type": "live_club",
@@ -28549,7 +28611,7 @@
   "handles": [],
   "headliner": null,
   "id": "2026-12-12-paci_paciana",
-  "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/916887079_18660668767056454_3829533265611098341_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0u8K012eDIoQ7kNvwE_ay4C&_nc_oc=AdoxLDA9bUJPdWIsa6MZCELCerm7tOWTy9WztBFmw4fR7wQkDiZCYD8nr209GbaBTQ8&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=j43tQjxuoiUzjwUnVXsoBQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUS4L8XM78Mz7iVppSmpjTaebDzG-SwbzV_d0401Q02ag&oe=6B1503E9",
+  "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/916887079_18660668767056454_3829533265611098341_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=8rlAiF6dFdAQ7kNvwGs6YRS&_nc_oc=Ado5a6CQPHZrQiOfw6HiyQnCXYk93y5KkZK1s-hd5JQSEUKDPugBEmBSWpvksYU5DbQ&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=whcnmEhJ1l3HNQ_DgATjTA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVciHtt83C2BD0AW-njauFOobcuOXIu5S5PCqw3DuquMw&oe=6B1B2AE9",
   "in_posts": true,
   "km": 3.0,
   "lead_days": 24,
@@ -28581,7 +28643,7 @@
    "https://www.instagram.com/p/Df4z469opzQ/"
   ],
   "venue": "Pacì Paciana",
-  "venue_followers": 13966,
+  "venue_followers": 13993,
   "venue_instagram": "csapacipaciana",
   "venue_known": true,
   "venue_type": "live_club",
@@ -30115,23 +30177,23 @@
   "genre_source": null,
   "guests": [
    {
+    "followers": 20982,
+    "instagram": "grenoble_em",
+    "level": null,
+    "name": "GEM - Alpine Business School"
+   },
+   {
     "followers": null,
     "instagram": "competenze",
     "level": null,
     "name": "competenze"
-   },
-   {
-    "followers": null,
-    "instagram": "grenoble_em",
-    "level": null,
-    "name": "grenoble_em"
    }
   ],
   "handles": [
    "competenze",
    "grenoble_em"
   ],
-  "headliner": null,
+  "headliner": "GEM - Alpine Business School",
   "id": "2026-12-18-spazio_eventi_kilometro_rosso",
   "image": "https://scontent-sjc6-1.cdninstagram.com/v/t39.30808-6/929822312_1574107738067059_7317852510620254588_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=BVH7yrtDFbEQ7kNvwG7Qxe6&_nc_oc=AdotK-oiYxwzH7D3_w2Bj2lUwmqvqfWp_CLpPUaJnT9qI_4aQvsu5_hxAaq2VyIMWAI&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=C5AKqo3ToTGD8yJ6HydRww&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVNPoryQMwCfzJE5BWwr846I-eXn6Xeeru4NFlLrq8KuA&oe=6B19B676",
   "in_posts": true,
@@ -30815,7 +30877,7 @@
   ],
   "headliner": "Arturo Colombo",
   "id": "2026-12-19-paci_paciana-pre",
-  "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/938956096_18664359637056454_710743549358977321_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ARn9il4sL0gQ7kNvwE2CmuY&_nc_oc=AdrkoNqOTj2fse2V2uFJ0m-WvjjCn7OVsZDgqW1QhJ_GaITd2laZI9EST907TQJJ3TA&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=j43tQjxuoiUzjwUnVXsoBQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQV3GP4VncSCNJ2aZwS5vEhJuU7qxKlFGYHPHPM_vvvmmQ&oe=6B14FF57",
+  "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/938956096_18664359637056454_710743549358977321_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=clv7r9Nu_UgQ7kNvwEq2-HR&_nc_oc=Adpb4NN1u-GIy13-QGTSnKIxnQQPL9YuiL879gqN0Cyzotq1RxMvFObnPMNyLhbcEOU&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=whcnmEhJ1l3HNQ_DgATjTA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUBC8l4QAzLzbGzJSCvTc4HTlZ5EvrIPm28mQmsPvBuVQ&oe=6B1B2657",
   "in_posts": true,
   "km": 3.0,
   "lead_days": 18,
@@ -30847,7 +30909,7 @@
    "https://www.instagram.com/p/DgZ85eFIET5/"
   ],
   "venue": "Pacì Paciana",
-  "venue_followers": 13966,
+  "venue_followers": 13993,
   "venue_instagram": "csapacipaciana",
   "venue_known": true,
   "venue_type": "live_club",
@@ -33632,7 +33694,7 @@
   "handles": [],
   "headliner": null,
   "id": "2027-01-01-paci_paciana",
-  "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/885053780_18655304089056454_7737579295610603209_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=WAparNIAMqsQ7kNvwFXCF6h&_nc_oc=AdoJCdTZhl2P9Yog--UmEcQOuu_fkV-D4Feo6Ny2kUEI_5rgM-xTwVp7I2wt6WSGqmM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=j43tQjxuoiUzjwUnVXsoBQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQULATs1yREc8VyNbBRrjPL6eoO_MB1244Krh4lHhj9wBA&oe=6B150F7C",
+  "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/885053780_18655304089056454_7737579295610603209_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=gjC0HQkgGNkQ7kNvwGrVGO-&_nc_oc=Adqg-WdhUWes_EUk9AeCLfp36ps3tMdtN00bD74omwRQrpEtSz2iaW44twk9nHv_KDI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=whcnmEhJ1l3HNQ_DgATjTA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUWvHiGaswIp1IL9NHlP5msDefs4-mQmItOBNrMJ9n8Xg&oe=6B1B367C",
   "in_posts": true,
   "km": 3.0,
   "lead_days": 59,
@@ -33663,7 +33725,7 @@
    "https://www.instagram.com/p/DfSS_5boF6a/"
   ],
   "venue": "Pacì Paciana",
-  "venue_followers": 13966,
+  "venue_followers": 13993,
   "venue_instagram": "csapacipaciana",
   "venue_known": true,
   "venue_type": "live_club",
@@ -34125,10 +34187,10 @@
     "name": "Andrea Vaccaro"
    },
    {
-    "followers": null,
+    "followers": 2079,
     "instagram": "lorenzobani_",
     "level": null,
-    "name": "lorenzobani_"
+    "name": "renzyno TM"
    },
    {
     "followers": null,
@@ -34344,7 +34406,7 @@
    "https://www.instagram.com/p/Df_3jsUigsQ/"
   ],
   "venue": "Gres Art 671",
-  "venue_followers": 21406,
+  "venue_followers": 21516,
   "venue_instagram": "gres_art_671",
   "venue_known": true,
   "venue_type": "live_club",
@@ -34669,7 +34731,7 @@
   "handles": [],
   "headliner": null,
   "id": "2027-02-02-paci_paciana",
-  "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/885053780_18655304089056454_7737579295610603209_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=WAparNIAMqsQ7kNvwFXCF6h&_nc_oc=AdoJCdTZhl2P9Yog--UmEcQOuu_fkV-D4Feo6Ny2kUEI_5rgM-xTwVp7I2wt6WSGqmM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=j43tQjxuoiUzjwUnVXsoBQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQULATs1yREc8VyNbBRrjPL6eoO_MB1244Krh4lHhj9wBA&oe=6B150F7C",
+  "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/885053780_18655304089056454_7737579295610603209_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=gjC0HQkgGNkQ7kNvwGrVGO-&_nc_oc=Adqg-WdhUWes_EUk9AeCLfp36ps3tMdtN00bD74omwRQrpEtSz2iaW44twk9nHv_KDI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=whcnmEhJ1l3HNQ_DgATjTA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUWvHiGaswIp1IL9NHlP5msDefs4-mQmItOBNrMJ9n8Xg&oe=6B1B367C",
   "in_posts": true,
   "km": 3.0,
   "lead_days": 91,
@@ -34700,7 +34762,7 @@
    "https://www.instagram.com/p/DfSS_5boF6a/"
   ],
   "venue": "Pacì Paciana",
-  "venue_followers": 13966,
+  "venue_followers": 13993,
   "venue_instagram": "csapacipaciana",
   "venue_known": true,
   "venue_type": "live_club",
