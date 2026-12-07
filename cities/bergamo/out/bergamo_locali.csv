@@ -1,7 +1,7 @@
 ﻿nome;tipo;indirizzo;comune;km;instagram;follower;capienza;capienza_fonte;voto;voto_auto;fonti
 Casa Costez;club;;Bergamo;0.0;casacostez;6689;300;;6;;conoscenze
 BÙ Cheese Bar;bar;;Bergamo;0.0;bucheesebar;6842;;;3;;conoscenze
-Savana King;bar;Via Baschenis 3/c, Bergamo;Bergamo;0.0;savana.king25;193;;;3;;conoscenze
+Savana King;bar;Via Baschenis 3/c, Bergamo;Bergamo;0.0;savana.king25;192;;;3;;conoscenze
 Cosmo Food Club;bar;;Bergamo;0.0;cosmo.food.club;2358;;;3;;conoscenze
 Marienplatz;bar;via Pignolo 37, Bergamo;Bergamo;0.2;;;100;stima;;1.7;eventi
 I-Lounge;bar;Via Borgo Palazzo, 34, 24125 Bergamo BG;;0.3;;;100;stima;;1.7;google
@@ -67,6 +67,7 @@ Circolino della Malpensata;bar;Via Luigi Luzzatti, 6b, 24126 Bergamo BG;;1.5;cir
 Mamo's;bar;V. Evaristo Baschenis, 13, 24122 Bergamo BG;;1.5;mamos.bg;;100;stima;;1.7;google
 Zero Club;club;V. Evaristo Baschenis, 9, 24122 Bergamo BG;;1.5;zeroclub.bg;20812;500;stima;7;6.7;google
 Beach Bar;bar;Via Palma Il Vecchio, 18 a, 24128 Bergamo BG;;1.6;;;100;stima;;1.7;google
+Scuola di Danza | BMusic School;bar;Via J.Palma il Vecchio - 49a, BG;Bergamo;1.6;b.musicschool;12120;100;stima;;3.5;instagram
 Caffe Cittadella - Bergamo;bar;L.go Colle Aperto, 2, 24129 Bergamo BG;;1.7;;;100;stima;;1.7;google
 Druso Circus;club;Via Guido Galimberti 6, 24124, Bergamo;Bergamo;1.7;;;500;stima;;4.1;osm
 Harlem Food, Drink&More;bar;Via dello Statuto, 19, 24128 Bergamo BG;;1.7;harlem_bergamo;6273;100;stima;;3.2;google
@@ -74,8 +75,8 @@ Ink Club;live_club;Via Giosuè Carducci 4/b, 24127;;1.7;inkclub_bergamo;14761;20
 La Marianna - Bergamo;bar;L.go Colle Aperto, 4, 24129 Bergamo BG;;1.7;lamarianna.it;;100;stima;;1.7;google
 Unplug Bar;bar;Via Broseta, 57f, 24128 Bergamo BG;;1.7;unplug__bg;3236;50;stima;3;2.2;google
 Lazzaretto;open_air;Piazzale Goisis 6, Bergamo;Bergamo;1.7;lazzaretto_bergamo_estate;11519;2000;;6;;conoscenze
-Bar 30&Lode;bar;Via dei Caniana, 3, 24100 Bergamo BG;;1.8;bar30elode;1175;100;stima;3;1.7;google
-Edoné;live_club;Via Agostino Gemelli, 17, 24124 Bergamo BG;;1.8;edonebergamo;29946;{'summer': 3000, 'winter': 100};stima;5;4.5;google
+Bar 30&Lode;bar;Via dei Caniana, 3, 24100 Bergamo BG;;1.8;bar30elode;1176;100;stima;3;1.7;google
+Edoné;live_club;Via Agostino Gemelli, 17, 24124 Bergamo BG;;1.8;edonebergamo;29937;{'summer': 3000, 'winter': 100};stima;5;4.5;google
 Lounge Bar The Bliss;bar;Via Giovanni Carnovali, 80, 24126 Bergamo BG;;1.8;;;100;stima;;1.7;google
 Bar Savoy;bar;Via S. Bernardino, 107, 24126 Bergamo BG;;2.2;;;100;stima;;1.7;google
 Citta Dei Mille - Restaurant & Lounge;club;Via Martinella, 3, 24124 Torre Boldone BG;;2.3;;;500;stima;;4.1;google
@@ -98,7 +99,7 @@ INARI CANTU;bar;;Bergamo;3.2;;;100;stima;;1.7;eventi
 Pasticceria Norma;bar;Via Italia, 81, 24068 Seriate BG;;3.4;;;100;stima;;1.7;google
 BAKARY LOUNGE BAR;club;Via Leonardo Da Vinci, 1, 24020 Torre Boldone BG;;3.5;bakaryloungebar;154;300;stima;;3.7;google
 Polaresco;live_club;Via del Polaresco, 15, 24129 Bergamo BG;;3.5;spazio_polaresco;;{'summer': 1000, 'winter': 200};stima;5;3.5;google
-Bro taste the summer;bar;Via dell’industria 6;Bergamo;3.6;bro__eat_drinks;14473;150;stima;;3.9;instagram
+Bro taste the summer;bar;Via dell’industria 6;Bergamo;3.6;bro__eat_drinks;14520;150;stima;;3.9;instagram
 Caffe Bazzini dal 1987 -Caffetteria Enoteca Cucina Gelateria;bar;Via Guglielmo Mattioli, 14/C, 24129 Bergamo BG;;3.6;;;100;stima;;1.7;google
 Contest Cocktail Bar;bar;Via Vincenzo Bellini, 47, 24129 Bergamo BG;;3.7;contest_bg;3926;50;stima;3;2.4;google
 Chiesa della Madonna del Bosco (Bergamo - Astino);bar;V. Madonna del Bosco, 58, 24129 Bergamo BG;;3.8;madonnadelboscobergamo;;100;stima;;1.7;eventi
@@ -162,7 +163,7 @@ Queen Club;club;Via Levata, 18, 24068 Cassinone BG;;6.2;discoteca_queen;17600;40
 PalaZanica;live_club;;;6.3;;;400;stima;;3.5;osm
 VOG Summer;club;Via Pastrengo, 7/I, 24068 Seriate BG;;6.4;;;500;stima;;4.1;google
 Alkimia Food & Drink;bar;Via Trento, 2/A, 24048 Treviolo BG;;6.5;;;100;stima;;1.7;google
-Morlacchi - Premiata Pasticceria Artigianale;bar;Via Padergnone, 6, 24050 Zanica BG;;6.5;pasticceria_morlacchi;19375;150;stima;;4.1;google
+Morlacchi - Premiata Pasticceria Artigianale;bar;Via Padergnone, 6, 24050 Zanica BG;;6.5;pasticceria_morlacchi;19413;150;stima;;4.1;google
 Chocolat Bistrot;bar;Via Libertà, 74, 24040 Paladina BG;;6.7;;;100;stima;;1.7;google
 Pub La Caverna;bar;via Dell'innovazione, 17, 24048 Treviolo BG;;6.7;;;100;stima;;1.7;google
 Alborghetti Events | musica e intrattenimento;live_club;Via Raffaello Sanzio, 45, 24036 Ponte San Pietro BG;;6.8;;;400;stima;;3.5;google
@@ -179,7 +180,7 @@ Ritrovo Brasil;club;Via Guglielmo Marconi, 6, 24036 Ponte San Pietro BG;;7.5;;;5
 Bar Marconi C.P. Di Cinesi Patrizia Snc;bar;Largo Guglielmo Marconi, 8, 24060 Brusaporto BG;;7.6;;;100;stima;;1.7;google
 Limbo Lounge Bar | Caffetteria, Pizzeria, Ristorante;bar;Via IV Novembre, 10, 24030 Brembate di Sopra BG;;7.9;limbo_bar.ristorante.pizzeria;962;50;stima;;1.6;google
 Loto Cafe;bar;Via Sorte, 43, 24030 Brembate di Sopra BG;;7.9;lotocafe;1024;50;stima;;1.6;google
-Jam Live Studio;club;Via Lombardia, 23, 24027 Nembro BG;;8.0;jamlivestudio;6033;600;stima;6;5.6;google
+Jam Live Studio;club;Via Lombardia, 23, 24027 Nembro BG;;8.0;jamlivestudio;6058;600;stima;6;5.6;google
 MG2 Pasticceria Caffetteria;bar;Via IV Novembre, 14, 24030 Brembate di Sopra BG;;8.0;mg2gambabrembate;;100;stima;;1.7;google
 2.0 Caffetteria & Lounge Bar;bar;V. XXV Aprile, 16, 24030 Almenno San Bartolomeo BG;;8.1;;;100;stima;;1.7;google
 Auditorium Modernissimo;bar;Piazza Libertà, Nembro;Nembro;8.1;;;100;stima;;1.7;eventi
@@ -258,7 +259,7 @@ Botanic Fusion & Cocktail;bar;Corso Europa, 27, 24040 Arcene BG;;14.7;;;100;stim
 Tiny Club;bar;Piazza Martiri di Cefalonia, 3, 24020 Cene BG;;14.7;;;100;stima;;1.7;google
 Barmusicmovida;bar;Via Trieste, 38, 24060 Chiuduno BG;;15.0;;;100;stima;;1.7;google
 MINT;club;Via Trieste, 38, 24060 Chiuduno BG;;15.0;mint_lounge;15439;200;stima;6;6.5;google
-Delblaco Lunch & Bar;bar;;Lurano;15.1;delblacobar;544;;;3;;conoscenze
+Delblaco Lunch & Bar;bar;;Lurano;15.1;delblacobar;546;;;3;;conoscenze
 Bar On Off;bar;Via S. Rocco, 988, 24033 Calusco d'Adda BG;;15.2;;;100;stima;;1.7;google
 Le cave del ceppo;live_club;;;15.5;;;400;stima;;3.5;osm
 Societa Operaia del Mutuo Soccorso;live_club;Piazza Santo Stefano, 2, 20056 Trezzo sull'Adda MI;;15.5;;;400;stima;;3.5;google
@@ -271,7 +272,7 @@ Posto Fisso Cocktail Bar;bar;Via Marinai, 8, 24050 Palosco BG;;17.0;bar_posto_fi
 Zoom Cafe;bar;Via Vittorio Emanuele II, 1123, 24033 Calusco d'Adda BG;;17.0;;;100;stima;;1.7;google
 PROSSIMO APPUNTAMENTO: BRESCIA PIAZZA TEBALDO BRUSATO;bar;Piazza Visconti;Brignano Gera d'Adda;17.4;;;100;stima;;1.7;eventi
 BV Rooftop;bar;Via Provinciale per Verdello, 9, 24053 Brignano Gera d'Adda BG;;17.5;bv_rooftop;11334;750;stima;3;6.1;google
-La Pasticceria di Dario;bar;Via Roma, 206, 24064 Grumello del Monte BG;;17.6;lapasticceriadidario;25430;200;stima;;4.4;google
+La Pasticceria di Dario;bar;Via Roma, 206, 24064 Grumello del Monte BG;;17.6;lapasticceriadidario;25454;200;stima;;4.4;google
 Officina Caffe;bar;Via dei Mille, 188, 24060 Tagliuno BG;;17.6;;;100;stima;;1.7;google
 Baia del Re;club;Via Cologno 22, Brignano Gera d'Adda;Brignano Gera d'Adda;17.6;baiadelrebrignano;4294;500;;6;;conoscenze
 Aguadecoco;bar;Via Treviglio, 22, 24053 Brignano Gera d'Adda BG;;17.8;;;100;stima;;1.7;google
@@ -311,7 +312,7 @@ Dama lounge bar;bar;Via Duca D'Aosta, 24058 Romano di Lombardia BG;;20.4;bar.dam
 Giancarlo;bar;Via Monsignor Ambrogio Portaluppi, 75, 24047 Treviglio BG;;20.4;;;100;stima;;1.7;google
 Centro Salesiano don Bosco, sala Mons. Rainoni;bar;Viale Partigiano 27, Treviglio;Treviglio;20.5;;;100;stima;;1.7;eventi
 Sweetandsour;live_club;Via Marco Biagi, 20060 Pozzo d'Adda MI;;20.5;legal;;400;stima;;3.5;google
-Al Tabarin;bar;Via Balilla 163, Romano di Lombardia;Romano di Lombardia;20.5;al_tabarin;830;;;3;;conoscenze
+Al Tabarin;bar;Via Balilla 163, Romano di Lombardia;Romano di Lombardia;20.5;al_tabarin;834;;;3;;conoscenze
 EGO BAR CAFFE&LOUNGE DRINK;bar;Via G. Verdi, 15, 24060 Villongo BG;;20.6;;;100;stima;;1.7;google
 Jammin Vinyl Bar;bar;Piazzetta Tullio e Ildebrando Santagiuliana, 2, 24047 Treviglio BG;;20.6;;;100;stima;;1.7;google
 Caffe Milano;bar;Piazza Luciano Manara, 7, 24047 Treviglio BG;;20.7;;;100;stima;;1.7;google
@@ -321,7 +322,7 @@ Officina Panarari;bar;Via Caravaggio 31, Treviglio;Treviglio;20.8;officinapanara
 Tramonto;bar;Via Milano, 30, 24047 Treviglio BG;;21.1;;;100;stima;;1.7;google
 Gasoline Cernusco;bar;Via Spluga, 49, 23870 Cernusco Lombardone LC;;21.2;whatsapp;5544047;200;stima;;5.2;google
 Circolo Arci Ass. Amici Tino;bar;Unnamed Road, 23881 Aizurro LC;;21.3;;;100;stima;;1.7;google
-Paolo Riva;bar;Viale Alcide de Gasperi, 14/E, 24047 Treviglio BG;;21.3;paolorivapasticceria;11470;100;stima;;3.5;google
+Paolo Riva;bar;Viale Alcide de Gasperi, 14/E, 24047 Treviglio BG;;21.3;paolorivapasticceria;11496;100;stima;;3.5;google
 Papeetebar;bar;Via Spluga, 67, 23870 Cernusco Lombardone LC;;21.4;;;100;stima;;1.7;google
 Pasticceria Golosa;bar;Via Michelangelo Buonarroti, 1, 20881 Bernareggio MB;;21.7;;;100;stima;;1.7;google
 Revel Treviglio;bar;Via Roggia Vignola, 9, 24047 Treviglio BG;;21.7;revel_treviglio;18268;150;stima;;4.1;google
@@ -333,7 +334,7 @@ Charleston;club;Via Rossaro, 28, 24047 Treviglio BG;;22.3;charleston.treviglio;2
 Charlie;club;Via Rossaro, 28, 24047 Treviglio BG;;22.3;;;500;stima;;4.1;google
 Circolo Arci Spazio Condiviso;bar;Piazza Regazzoni, 7, 23801 Calolziocorte LC;;22.3;;;100;stima;;1.7;google
 Via Rossaro, 28;bar;Via Rossaro, 28, 24047 Treviglio BG;;22.3;;;100;stima;;1.7;eventi
-Bar San Marco;bar;;Sarnico;22.4;bar_sanmarco;2112;;;3;;conoscenze
+Bar San Marco;bar;;Sarnico;22.4;bar_sanmarco;2117;;;3;;conoscenze
 Casablanca club;club;Via Attilio Galli, 30, 23801 Calolziocorte LC;;22.5;;;500;stima;;4.1;google
 Spazio Fabrizio De Andre;live_club;Via Giacomo Matteotti, 1, 23875 Osnago LC;;22.5;;;400;stima;;3.5;google
 Arci Ornago Fabrizio de Andre;live_club;Via Carlo Porta, 2, 20060 Ornago MI;;22.6;;;400;stima;;3.5;google
@@ -377,7 +378,7 @@ Casa per la Pace Milano;live_club;;Milano;46.3;casa_per_la_pace_milano;2219;250;
 Justme Milano;bar;;Milano;46.6;justme.milano;112826;200;stima;;5.2;instagram
 Magazzini Generali;club;;Milano;46.8;;;;;10;;conoscenze
 Via Bergognone 34, Milano;bar;Via Bergognone 34;Milano;48.4;;;100;stima;;1.7;eventi
-bluesquare;bar;via Tortona 33, Milan;Milano;48.7;bluesquare.milano;18287;150;stima;;4.1;instagram
+bluesquare;bar;via Tortona 33, Milan;Milano;48.7;bluesquare.milano;18395;150;stima;;4.1;instagram
 Ippodromo SNAI San Siro;open_air;;Milano;49.5;;;20000;;10;;conoscenze
 Inari Sushi Garbagnate;bar;Via Leonardo da Vinci, 29, 20024 Garbagnate Milanese MI;;49.8;inarisushigarbagnate;6272;100;stima;;3.2;eventi
 Spazio Teatro 89;live_club;;Milano;50.9;spazioteatro89;4822;400;stima;;4.8;instagram

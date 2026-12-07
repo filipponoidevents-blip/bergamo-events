@@ -1,6 +1,6 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 07/12/2026 03:53. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 07/12/2026 16:15. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 02/01 sono ancora quasi vuote.
 
@@ -19,7 +19,7 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 02/01 sono a
 
 | Data | Sera | Serate | Carico | Capienza impegnata | Generi | Le più forti |
 |---|---|---|---|---|---|---|
-| 07/12 lun (prefestivo (Immacolata)) | media | 12 | 489.3 | 8000 | House 4, Hip Hop 1, Commerciale 6, Altro 1 | Divina Music Bar · Miss DIVINA Fulvio Facchinetti; [Techno] Bolgia · NOVAH; [Afro / Reggaeton] Druso · Afrodylan |
+| 07/12 lun (prefestivo (Immacolata)) | media | 12 | 502.3 | 8000 | House 4, Hip Hop 1, Commerciale 6, Altro 1 | Divina Music Bar · Miss DIVINA Fulvio Facchinetti; [Techno] Bolgia · NOVAH; [Afro / Reggaeton] Druso · Afrodylan |
 | 08/12 mar (festivo (Immacolata)) | tranquilla | 1 | 29.0 | 100 | Commerciale 1 | [Commerciale] Easy Drink and Food · cento10elode |
 | 09/12 mer | media | 2 | 82.0 | 900 | Commerciale 2 | [Commerciale 360] Zero Club · Please; [Latino / Commerciale] Queen Club |
 | 10/12 gio | media | 1 | 66.0 | 3000 | House 1 | [Techno, Hard Techno] Bolgia · Galactica Festival |
