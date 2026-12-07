@@ -1,49 +1,18 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-06T22:09",
+ "generated": "2026-12-07T03:53",
  "nights": [
-  {
-   "date": "2026-12-06",
-   "weekday": "domenica",
-   "note": null,
-   "weekend_like": false,
-   "events": 2,
-   "load": 63.8,
-   "level": "media",
-   "capacity_taken": 550,
-   "by_family": {
-    "House / Elettronica": 1,
-    "Hip Hop / Trap": 0,
-    "Commerciale": 1,
-    "Altro": 0
-   },
-   "missing_families": [
-    "Hip Hop / Trap"
-   ],
-   "top": [
-    {
-     "title": "[Commerciale] Bobadilla · Aperitivo Martini",
-     "score": 43.9,
-     "capacity": 500
-    },
-    {
-     "title": "[House] Vibe Club (theater room) · Sommet",
-     "score": 19.9,
-     "capacity": 50
-    }
-   ]
-  },
   {
    "date": "2026-12-07",
    "weekday": "lunedì",
    "note": "prefestivo (Immacolata)",
    "weekend_like": true,
-   "events": 11,
-   "load": 449.4,
+   "events": 12,
+   "load": 489.3,
    "level": "media",
-   "capacity_taken": 7500,
+   "capacity_taken": 8000,
    "by_family": {
-    "House / Elettronica": 3,
+    "House / Elettronica": 4,
     "Hip Hop / Trap": 1,
     "Commerciale": 6,
     "Altro": 1
@@ -168,23 +137,27 @@
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 3,
-   "load": 98.0,
+   "events": 5,
+   "load": 166.6,
    "level": "media",
-   "capacity_taken": 1550,
+   "capacity_taken": 2650,
    "by_family": {
-    "House / Elettronica": 1,
+    "House / Elettronica": 2,
     "Hip Hop / Trap": 0,
-    "Commerciale": 0,
+    "Commerciale": 1,
     "Altro": 2
    },
    "missing_families": [
-    "Hip Hop / Trap",
-    "Commerciale"
+    "Hip Hop / Trap"
    ],
    "top": [
     {
-     "title": "[House] Zero Club",
+     "title": "[Commerciale] Nikita",
+     "score": 43.0,
+     "capacity": 1000
+    },
+    {
+     "title": "[House] Zero Club · Aegeebergamo Erasmus Party",
      "score": 39.9,
      "capacity": 500
     },
@@ -197,6 +170,11 @@
      "title": "[Altro] Ninfea Social Club · Bucolic Party",
      "score": 25.9,
      "capacity": 550
+    },
+    {
+     "title": "[House] Zero Club (club room) · Karma.It_",
+     "score": 25.6,
+     "capacity": 100
     }
    ]
   },
@@ -205,19 +183,17 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 4,
-   "load": 189.0,
+   "events": 6,
+   "load": 270.9,
    "level": "piena",
-   "capacity_taken": 3950,
+   "capacity_taken": 5050,
    "by_family": {
-    "House / Elettronica": 2,
+    "House / Elettronica": 3,
     "Hip Hop / Trap": 1,
-    "Commerciale": 0,
+    "Commerciale": 1,
     "Altro": 1
    },
-   "missing_families": [
-    "Commerciale"
-   ],
+   "missing_families": [],
    "top": [
     {
      "title": "[Hard Techno] Bolgia · Hidden Hell w/ VLADIMIR CAUCHEMAR",
@@ -225,9 +201,14 @@
      "capacity": 3000
     },
     {
-     "title": "[American Hip Hop] Zero Club · Step Up w/ Germano Ventura",
-     "score": 55.9,
+     "title": "[House] Zero Club · NØID w/ Germano Ventura",
+     "score": 66.3,
      "capacity": 500
+    },
+    {
+     "title": "[Commerciale 360] Nikita · Enter the Void",
+     "score": 45.9,
+     "capacity": 1000
     },
     {
      "title": "[Tech House] Capogiro (elysium) · BSK Sound w/ BSK Crew",
@@ -312,22 +293,27 @@
    "weekday": "mercoledì",
    "note": null,
    "weekend_like": false,
-   "events": 0,
-   "load": 0,
+   "events": 1,
+   "load": 45.9,
    "level": "tranquilla",
-   "capacity_taken": 0,
+   "capacity_taken": 500,
    "by_family": {
     "House / Elettronica": 0,
     "Hip Hop / Trap": 0,
-    "Commerciale": 0,
+    "Commerciale": 1,
     "Altro": 0
    },
    "missing_families": [
     "House / Elettronica",
-    "Hip Hop / Trap",
-    "Commerciale"
+    "Hip Hop / Trap"
    ],
-   "top": []
+   "top": [
+    {
+     "title": "[Commerciale 360] Zero Club · Please",
+     "score": 45.9,
+     "capacity": 500
+    }
+   ]
   },
   {
    "date": "2026-12-17",
@@ -356,12 +342,12 @@
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 2,
-   "load": 68.9,
+   "events": 3,
+   "load": 108.8,
    "level": "media",
-   "capacity_taken": 1550,
+   "capacity_taken": 2050,
    "by_family": {
-    "House / Elettronica": 1,
+    "House / Elettronica": 2,
     "Hip Hop / Trap": 0,
     "Commerciale": 1,
     "Altro": 0
@@ -376,6 +362,11 @@
      "capacity": 1000
     },
     {
+     "title": "[House] Zero Club · Levelsitaly",
+     "score": 39.9,
+     "capacity": 500
+    },
+    {
      "title": "[Tech House] Ninfea Social Club · Club Culture w/ BTMNT",
      "score": 25.9,
      "capacity": 550
@@ -387,20 +378,17 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 2,
-   "load": 112.8,
+   "events": 4,
+   "load": 185.9,
    "level": "media",
-   "capacity_taken": 3000,
+   "capacity_taken": 3600,
    "by_family": {
     "House / Elettronica": 2,
-    "Hip Hop / Trap": 0,
-    "Commerciale": 0,
+    "Hip Hop / Trap": 1,
+    "Commerciale": 1,
     "Altro": 0
    },
-   "missing_families": [
-    "Hip Hop / Trap",
-    "Commerciale"
-   ],
+   "missing_families": [],
    "top": [
     {
      "title": "[Techno, Hard Techno] Bolgia · Galactica Festival",
@@ -411,6 +399,16 @@
      "title": "[Techno, Hard Techno] Fiera di Bergamo · Galactica Festival w/ MATTIA TRANI",
      "score": 46.8,
      "capacity": null
+    },
+    {
+     "title": "[Hip Hop / Trap] Zero Club · Premiere",
+     "score": 45.5,
+     "capacity": 500
+    },
+    {
+     "title": "[Commerciale] Zero Club (club room) · The Circle",
+     "score": 27.6,
+     "capacity": 100
     }
    ]
   },
@@ -463,78 +461,93 @@
    "weekday": "martedì",
    "note": null,
    "weekend_like": false,
-   "events": 0,
-   "load": 0,
+   "events": 1,
+   "load": 39.9,
    "level": "tranquilla",
-   "capacity_taken": 0,
+   "capacity_taken": 500,
    "by_family": {
-    "House / Elettronica": 0,
+    "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
     "Altro": 0
    },
    "missing_families": [
-    "House / Elettronica",
     "Hip Hop / Trap",
     "Commerciale"
    ],
-   "top": []
+   "top": [
+    {
+     "title": "[House] Zero Club · The.Aloha.Aloha",
+     "score": 39.9,
+     "capacity": 500
+    }
+   ]
   },
   {
    "date": "2026-12-23",
    "weekday": "mercoledì",
    "note": null,
    "weekend_like": false,
-   "events": 0,
-   "load": 0,
+   "events": 1,
+   "load": 45.9,
    "level": "tranquilla",
-   "capacity_taken": 0,
+   "capacity_taken": 500,
    "by_family": {
     "House / Elettronica": 0,
     "Hip Hop / Trap": 0,
-    "Commerciale": 0,
+    "Commerciale": 1,
     "Altro": 0
    },
    "missing_families": [
     "House / Elettronica",
-    "Hip Hop / Trap",
-    "Commerciale"
+    "Hip Hop / Trap"
    ],
-   "top": []
+   "top": [
+    {
+     "title": "[Commerciale 360] Zero Club · Please",
+     "score": 45.9,
+     "capacity": 500
+    }
+   ]
   },
   {
    "date": "2026-12-24",
    "weekday": "giovedì",
    "note": "Vigilia di Natale",
    "weekend_like": false,
-   "events": 0,
-   "load": 0,
+   "events": 1,
+   "load": 45.9,
    "level": "tranquilla",
-   "capacity_taken": 0,
+   "capacity_taken": 500,
    "by_family": {
     "House / Elettronica": 0,
     "Hip Hop / Trap": 0,
-    "Commerciale": 0,
+    "Commerciale": 1,
     "Altro": 0
    },
    "missing_families": [
     "House / Elettronica",
-    "Hip Hop / Trap",
-    "Commerciale"
+    "Hip Hop / Trap"
    ],
-   "top": []
+   "top": [
+    {
+     "title": "[Commerciale 360] Zero Club · Please",
+     "score": 45.9,
+     "capacity": 500
+    }
+   ]
   },
   {
    "date": "2026-12-25",
    "weekday": "venerdì",
    "note": "prefestivo (Santo Stefano)",
    "weekend_like": true,
-   "events": 2,
-   "load": 139.5,
+   "events": 3,
+   "load": 191.2,
    "level": "media",
-   "capacity_taken": 3400,
+   "capacity_taken": 3900,
    "by_family": {
-    "House / Elettronica": 1,
+    "House / Elettronica": 2,
     "Hip Hop / Trap": 0,
     "Commerciale": 1,
     "Altro": 0
@@ -549,6 +562,11 @@
      "capacity": 3000
     },
     {
+     "title": "[Hard Techno] Zero Club · Hidden Hell",
+     "score": 51.7,
+     "capacity": 500
+    },
+    {
      "title": "[Afro / Reggaeton] Queen Club · Afrodylan",
      "score": 47.7,
      "capacity": 400
@@ -560,18 +578,17 @@
    "weekday": "sabato",
    "note": "festivo (Santo Stefano)",
    "weekend_like": true,
-   "events": 2,
-   "load": 135.8,
+   "events": 4,
+   "load": 211.3,
    "level": "media",
-   "capacity_taken": 3900,
+   "capacity_taken": 4500,
    "by_family": {
-    "House / Elettronica": 1,
-    "Hip Hop / Trap": 0,
+    "House / Elettronica": 2,
+    "Hip Hop / Trap": 1,
     "Commerciale": 0,
     "Altro": 1
    },
    "missing_families": [
-    "Hip Hop / Trap",
     "Commerciale"
    ],
    "top": [
@@ -584,6 +601,16 @@
      "title": "[Rock / Jazz] Bloom · Charlie Cinelli",
      "score": 49.8,
      "capacity": 900
+    },
+    {
+     "title": "[Hip Hop / Trap] Zero Club · CRØMA",
+     "score": 45.1,
+     "capacity": 500
+    },
+    {
+     "title": "[Tech House] Zero Club (club room) · Bar Florio",
+     "score": 30.4,
+     "capacity": 100
     }
    ]
   },
@@ -592,22 +619,27 @@
    "weekday": "domenica",
    "note": null,
    "weekend_like": false,
-   "events": 0,
-   "load": 0,
+   "events": 1,
+   "load": 39.9,
    "level": "tranquilla",
-   "capacity_taken": 0,
+   "capacity_taken": 500,
    "by_family": {
-    "House / Elettronica": 0,
+    "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
     "Altro": 0
    },
    "missing_families": [
-    "House / Elettronica",
     "Hip Hop / Trap",
     "Commerciale"
    ],
-   "top": []
+   "top": [
+    {
+     "title": "[House] Zero Club · Tba",
+     "score": 39.9,
+     "capacity": 500
+    }
+   ]
   },
   {
    "date": "2026-12-28",
@@ -658,41 +690,44 @@
    "weekday": "mercoledì",
    "note": null,
    "weekend_like": false,
-   "events": 0,
-   "load": 0,
+   "events": 1,
+   "load": 45.9,
    "level": "tranquilla",
-   "capacity_taken": 0,
+   "capacity_taken": 500,
    "by_family": {
     "House / Elettronica": 0,
     "Hip Hop / Trap": 0,
-    "Commerciale": 0,
+    "Commerciale": 1,
     "Altro": 0
    },
    "missing_families": [
     "House / Elettronica",
-    "Hip Hop / Trap",
-    "Commerciale"
+    "Hip Hop / Trap"
    ],
-   "top": []
+   "top": [
+    {
+     "title": "[Commerciale 360] Zero Club · Please",
+     "score": 45.9,
+     "capacity": 500
+    }
+   ]
   },
   {
    "date": "2026-12-31",
    "weekday": "giovedì",
    "note": "Capodanno (veglione)",
    "weekend_like": true,
-   "events": 6,
-   "load": 210.8,
+   "events": 8,
+   "load": 292.0,
    "level": "piena",
-   "capacity_taken": 4200,
+   "capacity_taken": 4800,
    "by_family": {
-    "House / Elettronica": 3,
-    "Hip Hop / Trap": 0,
+    "House / Elettronica": 4,
+    "Hip Hop / Trap": 1,
     "Commerciale": 2,
     "Altro": 1
    },
-   "missing_families": [
-    "Hip Hop / Trap"
-   ],
+   "missing_families": [],
    "top": [
     {
      "title": "[Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999",
@@ -700,24 +735,24 @@
      "capacity": 3000
     },
     {
+     "title": "[House] Zero Club · NØID",
+     "score": 50.3,
+     "capacity": 500
+    },
+    {
      "title": "[Melodic House] Daste · utōpia",
      "score": 43.9,
      "capacity": 400
     },
     {
-     "title": "[Melodic Techno] Tassino Café · The Box",
-     "score": 28.1,
+     "title": "[Hip Hop / Trap] Zero Club (club room) · CRØMA",
+     "score": 30.9,
      "capacity": 100
     },
     {
-     "title": "[Revival] Keller Factory",
-     "score": 24.3,
-     "capacity": 400
-    },
-    {
-     "title": "[Latino / Revival] Decibel Club · Serata Latina Con Dj Negrito",
-     "score": 20.8,
-     "capacity": 200
+     "title": "[Melodic Techno] Tassino Café · The Box",
+     "score": 28.1,
+     "capacity": 100
     }
    ]
   },
@@ -2141,6 +2176,28 @@
   {
    "date": "2027-03-05",
    "weekday": "venerdì",
+   "note": null,
+   "weekend_like": true,
+   "events": 0,
+   "load": 0,
+   "level": "non ancora annunciata",
+   "capacity_taken": 0,
+   "by_family": {
+    "House / Elettronica": 0,
+    "Hip Hop / Trap": 0,
+    "Commerciale": 0,
+    "Altro": 0
+   },
+   "missing_families": [
+    "House / Elettronica",
+    "Hip Hop / Trap",
+    "Commerciale"
+   ],
+   "top": []
+  },
+  {
+   "date": "2027-03-06",
+   "weekday": "sabato",
    "note": null,
    "weekend_like": true,
    "events": 0,
