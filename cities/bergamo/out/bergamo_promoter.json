@@ -1,6 +1,6 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-08T05:30",
+ "generated": "2026-12-08T19:06",
  "nights": [
   {
    "date": "2026-12-08",
@@ -93,12 +93,12 @@
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 6,
-   "load": 176.4,
+   "events": 7,
+   "load": 227.9,
    "level": "media",
-   "capacity_taken": 2700,
+   "capacity_taken": 3200,
    "by_family": {
-    "House / Elettronica": 2,
+    "House / Elettronica": 3,
     "Hip Hop / Trap": 0,
     "Commerciale": 1,
     "Altro": 3
@@ -108,9 +108,14 @@
    ],
    "top": [
     {
-     "title": "[Commerciale] Nikita",
-     "score": 43.0,
+     "title": "[Commerciale] Nikita · Viper",
+     "score": 52.5,
      "capacity": 1000
+    },
+    {
+     "title": "[Tech House / Minimal] Vibe Club · Offline",
+     "score": 42.0,
+     "capacity": 500
     },
     {
      "title": "[House] Zero Club · Aegeebergamo Erasmus Party",
@@ -126,11 +131,6 @@
      "title": "[Altro] Ninfea Social Club · Bucolic Party",
      "score": 25.9,
      "capacity": 550
-    },
-    {
-     "title": "[House] Zero Club (club room) · Karma.It_",
-     "score": 25.6,
-     "capacity": 100
     }
    ]
   },
@@ -139,12 +139,12 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 6,
-   "load": 270.9,
+   "events": 7,
+   "load": 312.9,
    "level": "piena",
-   "capacity_taken": 5050,
+   "capacity_taken": 5550,
    "by_family": {
-    "House / Elettronica": 3,
+    "House / Elettronica": 4,
     "Hip Hop / Trap": 1,
     "Commerciale": 1,
     "Altro": 1
@@ -167,14 +167,14 @@
      "capacity": 1000
     },
     {
+     "title": "[Tech House / Minimal] Vibe Club · Offline",
+     "score": 42.0,
+     "capacity": 500
+    },
+    {
      "title": "[Tech House] Capogiro (elysium) · BSK Sound w/ BSK Crew",
      "score": 31.6,
      "capacity": 250
-    },
-    {
-     "title": "[Altro] Ink Club · Bucolic Party",
-     "score": 29.7,
-     "capacity": 200
     }
    ]
   },
