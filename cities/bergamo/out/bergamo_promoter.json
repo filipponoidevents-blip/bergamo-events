@@ -1,51 +1,7 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-07T16:15",
+ "generated": "2026-12-08T05:30",
  "nights": [
-  {
-   "date": "2026-12-07",
-   "weekday": "lunedì",
-   "note": "prefestivo (Immacolata)",
-   "weekend_like": true,
-   "events": 12,
-   "load": 502.3,
-   "level": "media",
-   "capacity_taken": 8000,
-   "by_family": {
-    "House / Elettronica": 4,
-    "Hip Hop / Trap": 1,
-    "Commerciale": 6,
-    "Altro": 1
-   },
-   "missing_families": [],
-   "top": [
-    {
-     "title": "Divina Music Bar · Miss DIVINA Fulvio Facchinetti",
-     "score": 60.6,
-     "capacity": 950
-    },
-    {
-     "title": "[Techno] Bolgia · NOVAH",
-     "score": 60.0,
-     "capacity": 3000
-    },
-    {
-     "title": "[Afro / Reggaeton] Druso · Afrodylan",
-     "score": 58.1,
-     "capacity": 300
-    },
-    {
-     "title": "[House] Zero Club · Elbunnyclub",
-     "score": 52.9,
-     "capacity": 500
-    },
-    {
-     "title": "[Commerciale] Capogiro · Spicy",
-     "score": 45.3,
-     "capacity": 600
-    }
-   ]
-  },
   {
    "date": "2026-12-08",
    "weekday": "martedì",
@@ -137,15 +93,15 @@
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 5,
-   "load": 166.6,
+   "events": 6,
+   "load": 176.4,
    "level": "media",
-   "capacity_taken": 2650,
+   "capacity_taken": 2700,
    "by_family": {
     "House / Elettronica": 2,
     "Hip Hop / Trap": 0,
     "Commerciale": 1,
-    "Altro": 2
+    "Altro": 3
    },
    "missing_families": [
     "Hip Hop / Trap"
@@ -379,7 +335,7 @@
    "note": null,
    "weekend_like": true,
    "events": 4,
-   "load": 185.9,
+   "load": 189.1,
    "level": "media",
    "capacity_taken": 3600,
    "by_family": {
@@ -396,8 +352,8 @@
      "capacity": 3000
     },
     {
-     "title": "[Techno, Hard Techno] Fiera di Bergamo · Galactica Festival w/ MATTIA TRANI",
-     "score": 46.8,
+     "title": "[Techno, Hard Techno] Fiera di Bergamo · Galactica Festival w/ HOLY PRIEST",
+     "score": 50.0,
      "capacity": null
     },
     {
@@ -2200,6 +2156,28 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
+   "events": 0,
+   "load": 0,
+   "level": "non ancora annunciata",
+   "capacity_taken": 0,
+   "by_family": {
+    "House / Elettronica": 0,
+    "Hip Hop / Trap": 0,
+    "Commerciale": 0,
+    "Altro": 0
+   },
+   "missing_families": [
+    "House / Elettronica",
+    "Hip Hop / Trap",
+    "Commerciale"
+   ],
+   "top": []
+  },
+  {
+   "date": "2027-03-07",
+   "weekday": "domenica",
+   "note": null,
+   "weekend_like": false,
    "events": 0,
    "load": 0,
    "level": "non ancora annunciata",

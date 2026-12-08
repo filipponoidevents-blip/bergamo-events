@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-07T16:15",
+ "generated": "2026-12-08T05:30",
  "this_week": {
   "from": "2026-12-07",
   "to": "2026-12-13",
@@ -47,6 +47,14 @@
       "line2": "Altro",
       "time": "00:00",
       "score": 25.9,
+      "fascia": "serata",
+      "family": "Altro"
+     },
+     {
+      "line1": "Next Step @ DNA PROJECT",
+      "line2": "DAVE",
+      "time": "22:30",
+      "score": 9.8,
       "fascia": "serata",
       "family": "Altro"
      }
@@ -384,6 +392,14 @@
      "family": "Hip Hop / Trap"
     },
     {
+     "line1": "La Plaza",
+     "line2": "aperitivo",
+     "time": "07:00",
+     "score": 34.0,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Daniele Fiamma @ Revel Treviglio",
      "line2": "comedy",
      "time": "20:30",
@@ -713,9 +729,9 @@
      },
      {
       "line1": "Galactica Festival @ Fiera di Bergamo",
-      "line2": "Techno, Hard Techno, MATTIA TRANI",
+      "line2": "Techno, Hard Techno, HOLY PRIEST",
       "time": "20:00",
-      "score": 46.8,
+      "score": 50.0,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -746,6 +762,14 @@
     }
    ],
    "2026-12-17": [
+    {
+     "line1": "Harlem Gospel Choir @ ChorusLife",
+     "line2": "Live",
+     "time": "21:00",
+     "score": 56.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
     {
      "line1": "Billy Cobham The Italian Trio @ Druso",
      "line2": "Jazz",
@@ -833,10 +857,10 @@
    ],
    "2026-12-20": [
     {
-     "line1": "Code @ Scuola di Danza | BMusic School",
+     "line1": "Code @ Druso",
      "line2": "Hard Techno",
      "time": "20:30",
-     "score": 50.0,
+     "score": 55.8,
      "fascia": "preserata",
      "family": "House / Elettronica"
     },
@@ -858,6 +882,7 @@
    "@ninfeasocialclub",
    "@galactica.festival",
    "@please.nights",
+   "@choruslife.bergamo",
    "@nikita__land",
    "@performance",
    "@elettronica",
@@ -866,9 +891,9 @@
    "@drinkresponsiblyclub",
    "@bolgia.official",
    "@estrazione",
+   "@holypriest",
    "@mattia_trani.official",
    "@parabellum_hard",
-   "@holypriest",
    "@premiere.premiere",
    "@the.circlehub",
    "@nxtbergamo",
@@ -880,8 +905,7 @@
    "@artu.ro.col",
    "@carlo_manti",
    "@hoxan606",
-   "@to_on.tv",
-   "@post.terapia.vhs"
+   "@to_on.tv"
   ],
   "hashtags": [
    "#bergamo",
@@ -1461,9 +1485,9 @@
      },
      {
       "line1": "Galactica Festival @ Fiera di Bergamo",
-      "line2": "Techno, Hard Techno, MATTIA TRANI",
+      "line2": "Techno, Hard Techno, HOLY PRIEST",
       "time": "20:00",
-      "score": 46.8,
+      "score": 50.0,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -1604,6 +1628,14 @@
       "line2": "Altro",
       "time": "00:00",
       "score": 25.9,
+      "fascia": "serata",
+      "family": "Altro"
+     },
+     {
+      "line1": "Next Step @ DNA PROJECT",
+      "line2": "DAVE",
+      "time": "22:30",
+      "score": 9.8,
       "fascia": "serata",
       "family": "Altro"
      }
@@ -2197,6 +2229,14 @@
      "family": "Hip Hop / Trap"
     },
     {
+     "line1": "La Plaza",
+     "line2": "aperitivo",
+     "time": "07:00",
+     "score": 34.0,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Daniele Fiamma @ Revel Treviglio",
      "line2": "comedy",
      "time": "20:30",
@@ -2427,6 +2467,14 @@
    ],
    "2026-12-17": [
     {
+     "line1": "Harlem Gospel Choir @ ChorusLife",
+     "line2": "Live",
+     "time": "21:00",
+     "score": 56.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Billy Cobham The Italian Trio @ Druso",
      "line2": "Jazz",
      "time": "21:30",
@@ -2513,10 +2561,10 @@
    ],
    "2026-12-20": [
     {
-     "line1": "Code @ Scuola di Danza | BMusic School",
+     "line1": "Code @ Druso",
      "line2": "Hard Techno",
      "time": "20:30",
-     "score": 50.0,
+     "score": 55.8,
      "fascia": "preserata",
      "family": "House / Elettronica"
     },
@@ -2665,6 +2713,7 @@
    "@nikita__land",
    "@galactica.festival",
    "@desir.night",
+   "@dnaproject__",
    "@thanka.official",
    "@importanti",
    "@marlonmostaceromendoza",
@@ -2674,8 +2723,7 @@
    "@bloom_mezzago",
    "@performance",
    "@elettronica",
-   "@cafeteriatreviolo",
-   "@revel_treviglio"
+   "@choruslife.bergamo"
   ],
   "hashtags": [
    "#bergamo",
@@ -2803,6 +2851,16 @@
      "line1": "tricarico @ Druso",
      "line2": "Rock",
      "time": "18:00",
+     "score": 49.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    }
+   ],
+   "2027-01-31": [
+    {
+     "line1": "Druso",
+     "line2": "Rock",
+     "time": "00:00",
      "score": 49.8,
      "fascia": "preserata",
      "family": "Altro"
