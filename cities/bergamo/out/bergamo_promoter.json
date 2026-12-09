@@ -1,6 +1,6 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-09T05:07",
+ "generated": "2026-12-09T21:45",
  "nights": [
   {
    "date": "2026-12-09",
@@ -390,21 +390,26 @@
    "weekday": "martedì",
    "note": null,
    "weekend_like": false,
-   "events": 1,
-   "load": 39.9,
-   "level": "tranquilla",
-   "capacity_taken": 500,
+   "events": 2,
+   "load": 90.5,
+   "level": "media",
+   "capacity_taken": 1000,
    "by_family": {
     "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
-    "Altro": 0
+    "Altro": 1
    },
    "missing_families": [
     "Hip Hop / Trap",
     "Commerciale"
    ],
    "top": [
+    {
+     "title": "[School Party] Vibe Club · Alive",
+     "score": 50.6,
+     "capacity": 500
+    },
     {
      "title": "[House] Zero Club · The.Aloha.Aloha",
      "score": 39.9,

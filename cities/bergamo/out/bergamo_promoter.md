@@ -1,6 +1,6 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 09/12/2026 05:07. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 09/12/2026 21:45. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 02/01 sono ancora quasi vuote.
 
@@ -26,7 +26,7 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 02/01 sono a
 | 16/12 mer | tranquilla | 1 | 45.9 | 500 | Commerciale 1 | [Commerciale 360] Zero Club · Please |
 | 18/12 ven | media | 3 | 108.8 | 2050 | House 2, Commerciale 1 | [Commerciale] Nikita; [House] Zero Club · Levelsitaly; [Tech House] Ninfea Social Club · Club Culture w/ BTMNT |
 | 19/12 sab | media | 4 | 189.1 | 3600 | House 2, Hip Hop 1, Commerciale 1 | [Techno, Hard Techno] Bolgia · Galactica Festival; [Techno, Hard Techno] Fiera di Bergamo · Galactica Festival w/ HOLY PRIEST; [Hip Hop / Trap] Zero Club · Premiere |
-| 22/12 mar | tranquilla | 1 | 39.9 | 500 | House 1 | [House] Zero Club · The.Aloha.Aloha |
+| 22/12 mar | media | 2 | 90.5 | 1000 | House 1, Altro 1 | [School Party] Vibe Club · Alive; [House] Zero Club · The.Aloha.Aloha |
 | 23/12 mer | tranquilla | 1 | 45.9 | 500 | Commerciale 1 | [Commerciale 360] Zero Club · Please |
 | 24/12 gio (Vigilia di Natale) | tranquilla | 1 | 45.9 | 500 | Commerciale 1 | [Commerciale 360] Zero Club · Please |
 | 25/12 ven (prefestivo (Santo Stefano)) | media | 3 | 191.2 | 3900 | House 2, Commerciale 1 | [Hard Techno] Bolgia · Hidden Hell w/ VLADIMIR CAUCHEMAR; [Hard Techno] Zero Club · Hidden Hell; [Afro / Reggaeton] Queen Club · Afrodylan |
