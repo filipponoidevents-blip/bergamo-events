@@ -1,12 +1,12 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 08/12/2026 19:06. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 09/12/2026 05:07. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 02/01 sono ancora quasi vuote.
 
 ## Le prossime sere da weekend più libere
 
-- **venerdì 11/12**: 7 serate, carico 227.9, manca Hip Hop / Trap
+- **venerdì 11/12**: 8 serate, carico 305.7, manca Hip Hop / Trap
 - **venerdì 18/12**: 3 serate, carico 108.8, manca Hip Hop / Trap
 - **sabato 19/12**: 4 serate, carico 189.1
 - **venerdì 25/12** · prefestivo (Santo Stefano): 3 serate, carico 191.2, manca Hip Hop / Trap
@@ -19,11 +19,10 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 02/01 sono a
 
 | Data | Sera | Serate | Carico | Capienza impegnata | Generi | Le più forti |
 |---|---|---|---|---|---|---|
-| 08/12 mar (festivo (Immacolata)) | tranquilla | 1 | 29.0 | 100 | Commerciale 1 | [Commerciale] Easy Drink and Food · cento10elode |
 | 09/12 mer | media | 2 | 82.0 | 900 | Commerciale 2 | [Commerciale 360] Zero Club · Please; [Latino / Commerciale] Queen Club |
 | 10/12 gio | media | 1 | 66.0 | 3000 | House 1 | [Techno, Hard Techno] Bolgia · Galactica Festival |
-| 11/12 ven | media | 7 | 227.9 | 3200 | House 3, Commerciale 1, Altro 3 | [Commerciale] Nikita · Viper; [Tech House / Minimal] Vibe Club · Offline; [House] Zero Club · Aegeebergamo Erasmus Party |
-| 12/12 sab | piena | 7 | 312.9 | 5550 | House 4, Hip Hop 1, Commerciale 1, Altro 1 | [Hard Techno] Bolgia · Hidden Hell w/ VLADIMIR CAUCHEMAR; [House] Zero Club · NØID w/ Germano Ventura; [Commerciale 360] Nikita · Enter the Void |
+| 11/12 ven | media | 8 | 305.7 | 4150 | House 3, Commerciale 1, Altro 4 | Divina Music Bar · Miss DIVINA Fulvio Facchinetti; [Tech House / Minimal] Vibe Club · Offline w/ WHEATS; [Commerciale] Nikita · Viper |
+| 12/12 sab | piena | 8 | 390.7 | 6500 | House 4, Hip Hop 1, Commerciale 1, Altro 2 | [Hard Techno] Bolgia · Hidden Hell w/ VLADIMIR CAUCHEMAR; [House] Zero Club · NØID w/ Germano Ventura; Divina Music Bar · Miss DIVINA Fulvio Facchinetti |
 | 16/12 mer | tranquilla | 1 | 45.9 | 500 | Commerciale 1 | [Commerciale 360] Zero Club · Please |
 | 18/12 ven | media | 3 | 108.8 | 2050 | House 2, Commerciale 1 | [Commerciale] Nikita; [House] Zero Club · Levelsitaly; [Tech House] Ninfea Social Club · Club Culture w/ BTMNT |
 | 19/12 sab | media | 4 | 189.1 | 3600 | House 2, Hip Hop 1, Commerciale 1 | [Techno, Hard Techno] Bolgia · Galactica Festival; [Techno, Hard Techno] Fiera di Bergamo · Galactica Festival w/ HOLY PRIEST; [Hip Hop / Trap] Zero Club · Premiere |

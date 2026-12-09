@@ -1,34 +1,7 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-08T19:06",
+ "generated": "2026-12-09T05:07",
  "nights": [
-  {
-   "date": "2026-12-08",
-   "weekday": "martedì",
-   "note": "festivo (Immacolata)",
-   "weekend_like": false,
-   "events": 1,
-   "load": 29.0,
-   "level": "tranquilla",
-   "capacity_taken": 100,
-   "by_family": {
-    "House / Elettronica": 0,
-    "Hip Hop / Trap": 0,
-    "Commerciale": 1,
-    "Altro": 0
-   },
-   "missing_families": [
-    "House / Elettronica",
-    "Hip Hop / Trap"
-   ],
-   "top": [
-    {
-     "title": "[Commerciale] Easy Drink and Food · cento10elode",
-     "score": 29.0,
-     "capacity": 100
-    }
-   ]
-  },
   {
    "date": "2026-12-09",
    "weekday": "mercoledì",
@@ -93,29 +66,34 @@
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 7,
-   "load": 227.9,
+   "events": 8,
+   "load": 305.7,
    "level": "media",
-   "capacity_taken": 3200,
+   "capacity_taken": 4150,
    "by_family": {
     "House / Elettronica": 3,
     "Hip Hop / Trap": 0,
     "Commerciale": 1,
-    "Altro": 3
+    "Altro": 4
    },
    "missing_families": [
     "Hip Hop / Trap"
    ],
    "top": [
     {
+     "title": "Divina Music Bar · Miss DIVINA Fulvio Facchinetti",
+     "score": 60.6,
+     "capacity": 950
+    },
+    {
+     "title": "[Tech House / Minimal] Vibe Club · Offline w/ WHEATS",
+     "score": 59.2,
+     "capacity": 500
+    },
+    {
      "title": "[Commerciale] Nikita · Viper",
      "score": 52.5,
      "capacity": 1000
-    },
-    {
-     "title": "[Tech House / Minimal] Vibe Club · Offline",
-     "score": 42.0,
-     "capacity": 500
     },
     {
      "title": "[House] Zero Club · Aegeebergamo Erasmus Party",
@@ -126,11 +104,6 @@
      "title": "[Indie / Rock] Teatro Miela · Speciale Promo",
      "score": 32.2,
      "capacity": 500
-    },
-    {
-     "title": "[Altro] Ninfea Social Club · Bucolic Party",
-     "score": 25.9,
-     "capacity": 550
     }
    ]
   },
@@ -139,15 +112,15 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 7,
-   "load": 312.9,
+   "events": 8,
+   "load": 390.7,
    "level": "piena",
-   "capacity_taken": 5550,
+   "capacity_taken": 6500,
    "by_family": {
     "House / Elettronica": 4,
     "Hip Hop / Trap": 1,
     "Commerciale": 1,
-    "Altro": 1
+    "Altro": 2
    },
    "missing_families": [],
    "top": [
@@ -162,19 +135,19 @@
      "capacity": 500
     },
     {
-     "title": "[Commerciale 360] Nikita · Enter the Void",
-     "score": 45.9,
-     "capacity": 1000
+     "title": "Divina Music Bar · Miss DIVINA Fulvio Facchinetti",
+     "score": 60.6,
+     "capacity": 950
     },
     {
-     "title": "[Tech House / Minimal] Vibe Club · Offline",
-     "score": 42.0,
+     "title": "[Tech House / Minimal] Vibe Club · Offline w/ WHEATS",
+     "score": 59.2,
      "capacity": 500
     },
     {
-     "title": "[Tech House] Capogiro (elysium) · BSK Sound w/ BSK Crew",
-     "score": 31.6,
-     "capacity": 250
+     "title": "[Commerciale 360] Nikita · Enter the Void",
+     "score": 45.9,
+     "capacity": 1000
     }
    ]
   },
@@ -2176,6 +2149,28 @@
   {
    "date": "2027-03-07",
    "weekday": "domenica",
+   "note": null,
+   "weekend_like": false,
+   "events": 0,
+   "load": 0,
+   "level": "non ancora annunciata",
+   "capacity_taken": 0,
+   "by_family": {
+    "House / Elettronica": 0,
+    "Hip Hop / Trap": 0,
+    "Commerciale": 0,
+    "Altro": 0
+   },
+   "missing_families": [
+    "House / Elettronica",
+    "Hip Hop / Trap",
+    "Commerciale"
+   ],
+   "top": []
+  },
+  {
+   "date": "2027-03-08",
+   "weekday": "lunedì",
    "note": null,
    "weekend_like": false,
    "events": 0,
