@@ -27249,6 +27249,72 @@
   "venue_type": "club",
   "weekday": "mercoledì"
  },
+ "2026-12-10-bloom": {
+  "address": "Via Eugenio Curiel, 39, 20883 Mezzago MB",
+  "brand": null,
+  "capacity": 900,
+  "capacity_source": "stima",
+  "city": "Mezzago",
+  "competition": {
+   "capacity_same_night": 3000,
+   "events_same_night": 1,
+   "same_family": 0,
+   "strongest_rival": "Galactica Festival @ Bolgia"
+  },
+  "confidence": 0.85,
+  "date": "2026-12-10",
+  "day_note": null,
+  "end": null,
+  "entry": "a pagamento",
+  "family": "Altro",
+  "fascia": "serata",
+  "fascia_why": "grande evento",
+  "first_seen": "2026-12-10",
+  "genre": "Rock / Jazz",
+  "genre_source": "locale (abitudine)",
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2026-12-10-bloom",
+  "image": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/946360323_18658577578014819_8018765602189788931_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=LtMyJkMOrosQ7kNvwEsQPpE&_nc_oc=Ado4OxBtPfJIcU467Sqaa8MTwtPEgJ8aScy1c9l8-aiptBudqkjXxCSV_BomgmA0mJ0&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=beTIlpn0ImIRY2hjruE1MA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUY4mDavOkOkJo7-2J6nNXmTvJ9IBxhVkvre_Go3ytIyQ&oe=6B204236",
+  "in_posts": true,
+  "km": 19.8,
+  "lead_days": 3,
+  "nightlife": true,
+  "party": "Fjord",
+  "posted": "2026-12-07T10:24+00:00",
+  "price": 4,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "rank_in_night": 2,
+  "room": null,
+  "scope": "zona",
+  "score": 40.0,
+  "score_parts": {
+   "capacity": 7.1,
+   "guest": 0.0,
+   "promoter": 0.0,
+   "venue": 6.5,
+   "venue_followers": 6.6
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": "17:30",
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "festival",
+  "urls": [
+   "https://www.instagram.com/p/DgpNXUaCAd7/"
+  ],
+  "venue": "Bloom",
+  "venue_followers": 16634,
+  "venue_instagram": "bloom_mezzago",
+  "venue_known": true,
+  "venue_type": "club",
+  "weekday": "giovedì"
+ },
  "2026-12-10-bolgia": {
   "address": "Via Vaccarezza 8",
   "brand": null,
@@ -27256,10 +27322,10 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 0,
-   "events_same_night": 0,
+   "capacity_same_night": 900,
+   "events_same_night": 1,
    "same_family": 0,
-   "strongest_rival": null
+   "strongest_rival": "Fjord @ Bloom"
   },
   "confidence": 0.6,
   "date": "2026-12-10",
@@ -27868,7 +27934,7 @@
    "https://www.instagram.com/reel/DgTjIdpAC1P/"
   ],
   "venue": "Teatro Miela",
-  "venue_followers": 8139,
+  "venue_followers": 8180,
   "venue_instagram": "teatromiela_trieste",
   "venue_known": true,
   "venue_type": "live_club",
@@ -27881,19 +27947,19 @@
   "capacity_source": "stima",
   "city": "Mezzago",
   "competition": {
-   "capacity_same_night": 2300,
-   "events_same_night": 5,
-   "same_family": 3,
-   "strongest_rival": "NXT Station @ NXT Station"
+   "capacity_same_night": 4150,
+   "events_same_night": 8,
+   "same_family": 4,
+   "strongest_rival": "Miss DIVINA Fulvio Facchinetti @ Divina Music Bar"
   },
   "confidence": 0.9,
   "date": "2026-12-11",
   "day_note": null,
   "end": null,
-  "entry": "gratis",
+  "entry": "a pagamento",
   "family": "Altro",
-  "fascia": "preserata",
-  "fascia_why": "ingresso gratuito",
+  "fascia": "serata",
+  "fascia_why": "grande evento",
   "first_seen": "2026-11-20",
   "genre": "Rock / Jazz",
   "genre_source": "locale (abitudine)",
@@ -27901,39 +27967,41 @@
   "handles": [],
   "headliner": null,
   "id": "2026-12-11-bloom",
-  "image": "https://scontent-dfw6-2.cdninstagram.com/v/t51.82787-15/902024908_18651686068014819_8162259761330011643_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=M8Mk86_p-9EQ7kNvwF6sgJg&_nc_oc=AdrTBdDBySs74xK2mBdChu-LrMoIZZPp8Uy8hDEGmmT9LC7GpRpjVcdAoogHKmEokT0&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=CwI0oXkK9W-hijhPaHShtQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWYn3PJnejlJHXhoZ1kzVEM3Sgr66LJQS010Sqczq5pHA&oe=6B1A6196",
+  "image": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/946360323_18658577578014819_8018765602189788931_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=LtMyJkMOrosQ7kNvwEsQPpE&_nc_oc=Ado4OxBtPfJIcU467Sqaa8MTwtPEgJ8aScy1c9l8-aiptBudqkjXxCSV_BomgmA0mJ0&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=beTIlpn0ImIRY2hjruE1MA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUY4mDavOkOkJo7-2J6nNXmTvJ9IBxhVkvre_Go3ytIyQ&oe=6B204236",
   "in_posts": true,
   "km": 19.8,
   "lead_days": 27,
   "nightlife": true,
-  "party": null,
+  "party": "Fjord",
   "posted": "2026-11-14T13:00+00:00",
-  "price": 0,
+  "price": 4,
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 5,
+  "rank_in_night": 4,
   "room": null,
   "scope": "zona",
-  "score": 35.7,
+  "score": 40.0,
   "score_parts": {
    "capacity": 7.1,
-   "distance": 2.1,
+   "guest": 0.0,
    "promoter": 0.0,
+   "venue": 6.5,
    "venue_followers": 6.6
   },
   "sources": [
    "instagram-locale"
   ],
-  "start": null,
+  "start": "17:30",
   "status": "pubblicato",
   "tickets": null,
-  "type": "live",
+  "type": "festival",
   "urls": [
+   "https://www.instagram.com/p/DgpNXUaCAd7/",
    "https://www.instagram.com/p/DfuQcKlMqJT/"
   ],
   "venue": "Bloom",
-  "venue_followers": 16568,
+  "venue_followers": 16634,
   "venue_instagram": "bloom_mezzago",
   "venue_known": true,
   "venue_type": "club",
@@ -28013,9 +28081,9 @@
   "capacity_source": "stima",
   "city": "Grassobbio",
   "competition": {
-   "capacity_same_night": 3200,
-   "events_same_night": 7,
-   "same_family": 3,
+   "capacity_same_night": 4100,
+   "events_same_night": 8,
+   "same_family": 4,
    "strongest_rival": "Offline @ Vibe Club"
   },
   "confidence": 0.7,
@@ -28089,9 +28157,9 @@
   "capacity_source": "stima",
   "city": "Bergamo",
   "competition": {
-   "capacity_same_night": 4100,
-   "events_same_night": 7,
-   "same_family": 3,
+   "capacity_same_night": 5000,
+   "events_same_night": 8,
+   "same_family": 4,
    "strongest_rival": "Miss DIVINA Fulvio Facchinetti @ Divina Music Bar"
   },
   "confidence": 0.95,
@@ -28139,7 +28207,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 8,
+  "rank_in_night": 9,
   "room": null,
   "scope": "zona",
   "score": 9.8,
@@ -28197,7 +28265,7 @@
   ],
   "headliner": null,
   "id": "2026-12-11-il_pirata_pub-pre",
-  "image": "https://scontent-dfw6-1.cdninstagram.com/v/t51.82787-15/924391023_18119964542037334_8391350090830400703_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=NmR23gn4PAEQ7kNvwH6earf&_nc_oc=AdoyU46LHCSLwqREdiaqAMQ_iP91k1Vm5ercttUDKSDbKpLlIrMdKHxTL3SxvG2DOxI&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Asy15peMPIpLEDQT8WVQeA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUBLl0P5WN5V7bnl3E54dwCaivMwxkIl0bCXlhARy2imA&oe=6B1A332E",
+  "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/924391023_18119964542037334_8391350090830400703_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=SlUuHeD72d8Q7kNvwHM57s2&_nc_oc=AdrcKnF7Y8vgFTw-e49wCFtU5_K-7YtNLYz5w_4UZUbKdHr4iqcVRaEIwU7byWYr1uE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ku41TCugZm8O6VvsYggTGg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWIVoemfSnVvx9-rPtCq-pDjRIt0fgyfdupMCNP1pNJhQ&oe=6B205A2E",
   "in_posts": true,
   "km": 6.9,
   "lead_days": 17,
@@ -28228,7 +28296,7 @@
    "https://www.instagram.com/p/DgI6lEEDLmt/"
   ],
   "venue": "Il Pirata Pub",
-  "venue_followers": 1920,
+  "venue_followers": 1925,
   "venue_instagram": "ilpiratapub",
   "venue_known": true,
   "venue_type": "bar",
@@ -28241,8 +28309,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 3000,
-   "events_same_night": 5,
+   "capacity_same_night": 2100,
+   "events_same_night": 4,
    "same_family": 1,
    "strongest_rival": "NXT Station @ NXT Station"
   },
@@ -28307,8 +28375,8 @@
   "capacity_source": "stima",
   "city": "Grumello del Monte",
   "competition": {
-   "capacity_same_night": 3150,
-   "events_same_night": 7,
+   "capacity_same_night": 4050,
+   "events_same_night": 8,
    "same_family": 0,
    "strongest_rival": "Miss DIVINA Fulvio Facchinetti @ Divina Music Bar"
   },
@@ -28373,9 +28441,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 3600,
-   "events_same_night": 7,
-   "same_family": 3,
+   "capacity_same_night": 4500,
+   "events_same_night": 8,
+   "same_family": 4,
    "strongest_rival": "Miss DIVINA Fulvio Facchinetti @ Divina Music Bar"
   },
   "confidence": 0.9,
@@ -28422,7 +28490,7 @@
   "promoter_followers": 334,
   "promoter_instagram": "bucolic.party",
   "promoter_name": "Bucolic Party",
-  "rank_in_night": 6,
+  "rank_in_night": 7,
   "room": null,
   "scope": "zona",
   "score": 25.9,
@@ -28457,8 +28525,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 2200,
-   "events_same_night": 5,
+   "capacity_same_night": 1300,
+   "events_same_night": 4,
    "same_family": 1,
    "strongest_rival": "Noche Latina @ Thanka"
   },
@@ -28531,9 +28599,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 3100,
-   "events_same_night": 5,
-   "same_family": 3,
+   "capacity_same_night": 2200,
+   "events_same_night": 4,
+   "same_family": 2,
    "strongest_rival": "NXT Station @ NXT Station"
   },
   "confidence": 0.9,
@@ -28562,7 +28630,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 6,
+  "rank_in_night": 5,
   "room": null,
   "scope": "zona",
   "score": 27.2,
@@ -28596,9 +28664,9 @@
   "capacity_source": null,
   "city": "Bergamo",
   "competition": {
-   "capacity_same_night": 3200,
-   "events_same_night": 5,
-   "same_family": 3,
+   "capacity_same_night": 2300,
+   "events_same_night": 4,
+   "same_family": 2,
    "strongest_rival": "NXT Station @ NXT Station"
   },
   "confidence": 0.95,
@@ -28670,9 +28738,9 @@
   "capacity_source": "stima",
   "city": "Bergamo",
   "competition": {
-   "capacity_same_night": 3650,
-   "events_same_night": 7,
-   "same_family": 3,
+   "capacity_same_night": 4550,
+   "events_same_night": 8,
+   "same_family": 4,
    "strongest_rival": "Miss DIVINA Fulvio Facchinetti @ Divina Music Bar"
   },
   "confidence": 0.9,
@@ -28690,7 +28758,7 @@
   "handles": [],
   "headliner": null,
   "id": "2026-12-11-teatro_miela",
-  "image": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/910849364_18460718362192980_8281663450866765971_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=hfyueP1lJEUQ7kNvwE-dDqc&_nc_oc=Adqd_EMN5tZIeyKiWrrircfxeTmCWf5bSB8p3A7abgRcSLe8k4y8PX_1-KYEmu7dGt8&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=XRGCz4Ah7Sz3SKc5XUAQIQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXs01db5ecPBTdYz_mvgJN_qZm7I3UazUJ3S-I5e20B6w&oe=6B1A4674",
+  "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/910849364_18460718362192980_8281663450866765971_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=kG1uVhfsSyMQ7kNvwGm_Cxi&_nc_oc=AdoMnzkoCvkwGVrFAF2krp-QlqEf8BgiDy7-jDs9h-QSfPvW1Ll2Pv2osaW8mKckAqA&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=IqoG7cYyTh8OswUXJiDa5Q&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWGlsbgk0UfEQ0KxH2d0LuA4R90pbunK1gilmjfaUUONA&oe=6B206D74",
   "in_posts": true,
   "km": 0.6,
   "lead_days": 22,
@@ -28701,7 +28769,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 5,
+  "rank_in_night": 6,
   "room": null,
   "scope": "zona",
   "score": 32.2,
@@ -28726,7 +28794,7 @@
    "https://www.instagram.com/reel/DgfDhsFgqKn/"
   ],
   "venue": "Teatro Miela",
-  "venue_followers": 8139,
+  "venue_followers": 8180,
   "venue_instagram": "teatromiela_trieste",
   "venue_known": true,
   "venue_type": "live_club",
@@ -28739,9 +28807,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 2200,
-   "events_same_night": 5,
-   "same_family": 3,
+   "capacity_same_night": 1300,
+   "events_same_night": 4,
+   "same_family": 2,
    "strongest_rival": "NXT Station @ NXT Station"
   },
   "confidence": 0.95,
@@ -28804,8 +28872,8 @@
   "capacity_source": "stima",
   "city": "Treviolo",
   "competition": {
-   "capacity_same_night": 3650,
-   "events_same_night": 7,
+   "capacity_same_night": 4550,
+   "events_same_night": 8,
    "same_family": 2,
    "strongest_rival": "Miss DIVINA Fulvio Facchinetti @ Divina Music Bar"
   },
@@ -28887,8 +28955,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 4050,
-   "events_same_night": 7,
+   "capacity_same_night": 4950,
+   "events_same_night": 8,
    "same_family": 2,
    "strongest_rival": "Miss DIVINA Fulvio Facchinetti @ Divina Music Bar"
   },
@@ -28920,7 +28988,7 @@
   "promoter_followers": null,
   "promoter_instagram": "karma.it_",
   "promoter_name": null,
-  "rank_in_night": 7,
+  "rank_in_night": 8,
   "room": "club room",
   "scope": "zona",
   "score": 25.6,
@@ -28955,8 +29023,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 3650,
-   "events_same_night": 7,
+   "capacity_same_night": 4550,
+   "events_same_night": 8,
    "same_family": 2,
    "strongest_rival": "Miss DIVINA Fulvio Facchinetti @ Divina Music Bar"
   },
@@ -28995,7 +29063,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 4,
+  "rank_in_night": 5,
   "room": "main room",
   "scope": "zona",
   "score": 39.9,
@@ -29089,6 +29157,72 @@
   "venue_type": "bar",
   "weekday": "sabato"
  },
+ "2026-12-12-bloom": {
+  "address": "Via Eugenio Curiel, 39, 20883 Mezzago MB",
+  "brand": null,
+  "capacity": 900,
+  "capacity_source": "stima",
+  "city": "Mezzago",
+  "competition": {
+   "capacity_same_night": 6500,
+   "events_same_night": 8,
+   "same_family": 2,
+   "strongest_rival": "Hidden Hell @ Bolgia"
+  },
+  "confidence": 0.85,
+  "date": "2026-12-12",
+  "day_note": null,
+  "end": null,
+  "entry": "a pagamento",
+  "family": "Altro",
+  "fascia": "serata",
+  "fascia_why": "grande evento",
+  "first_seen": "2026-12-10",
+  "genre": "Rock / Jazz",
+  "genre_source": "locale (abitudine)",
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2026-12-12-bloom",
+  "image": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/946360323_18658577578014819_8018765602189788931_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=LtMyJkMOrosQ7kNvwEsQPpE&_nc_oc=Ado4OxBtPfJIcU467Sqaa8MTwtPEgJ8aScy1c9l8-aiptBudqkjXxCSV_BomgmA0mJ0&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=beTIlpn0ImIRY2hjruE1MA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUY4mDavOkOkJo7-2J6nNXmTvJ9IBxhVkvre_Go3ytIyQ&oe=6B204236",
+  "in_posts": true,
+  "km": 19.8,
+  "lead_days": 5,
+  "nightlife": true,
+  "party": "Fjord",
+  "posted": "2026-12-07T10:24+00:00",
+  "price": 4,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "rank_in_night": 6,
+  "room": null,
+  "scope": "zona",
+  "score": 40.0,
+  "score_parts": {
+   "capacity": 7.1,
+   "guest": 0.0,
+   "promoter": 0.0,
+   "venue": 6.5,
+   "venue_followers": 6.6
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": "17:30",
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "festival",
+  "urls": [
+   "https://www.instagram.com/p/DgpNXUaCAd7/"
+  ],
+  "venue": "Bloom",
+  "venue_followers": 16634,
+  "venue_instagram": "bloom_mezzago",
+  "venue_known": true,
+  "venue_type": "club",
+  "weekday": "sabato"
+ },
  "2026-12-12-bolgia": {
   "address": "Via Vaccarezza 8",
   "brand": null,
@@ -29096,8 +29230,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 3500,
-   "events_same_night": 7,
+   "capacity_same_night": 4400,
+   "events_same_night": 8,
    "same_family": 3,
    "strongest_rival": "NØID @ Zero Club"
   },
@@ -29185,8 +29319,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 6250,
-   "events_same_night": 7,
+   "capacity_same_night": 7150,
+   "events_same_night": 8,
    "same_family": 3,
    "strongest_rival": "Hidden Hell @ Bolgia"
   },
@@ -29250,7 +29384,7 @@
   "promoter_followers": 1757,
   "promoter_instagram": "bsk.sound",
   "promoter_name": "BSK Sound",
-  "rank_in_night": 6,
+  "rank_in_night": 7,
   "room": "elysium",
   "scope": "zona",
   "score": 31.6,
@@ -29476,9 +29610,9 @@
   "capacity_source": "stima",
   "city": "Grassobbio",
   "competition": {
-   "capacity_same_night": 5550,
-   "events_same_night": 7,
-   "same_family": 1,
+   "capacity_same_night": 6450,
+   "events_same_night": 8,
+   "same_family": 2,
    "strongest_rival": "Hidden Hell @ Bolgia"
   },
   "confidence": 0.7,
@@ -29618,9 +29752,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 6300,
-   "events_same_night": 7,
-   "same_family": 1,
+   "capacity_same_night": 7200,
+   "events_same_night": 8,
+   "same_family": 2,
    "strongest_rival": "Hidden Hell @ Bolgia"
   },
   "confidence": 0.95,
@@ -29667,7 +29801,7 @@
   "promoter_followers": 334,
   "promoter_instagram": "bucolic.party",
   "promoter_name": "Bucolic Party",
-  "rank_in_night": 7,
+  "rank_in_night": 8,
   "room": null,
   "scope": "zona",
   "score": 29.7,
@@ -29850,8 +29984,8 @@
   "capacity_source": "stima",
   "city": "Grumello del Monte",
   "competition": {
-   "capacity_same_night": 5500,
-   "events_same_night": 7,
+   "capacity_same_night": 6400,
+   "events_same_night": 8,
    "same_family": 0,
    "strongest_rival": "Hidden Hell @ Bolgia"
   },
@@ -30269,6 +30403,64 @@
   "venue_type": "bar",
   "weekday": "sabato"
  },
+ "2026-12-12-teatro_miela-pre": {
+  "address": null,
+  "brand": null,
+  "capacity": 500,
+  "capacity_source": "stima",
+  "city": "Bergamo",
+  "confidence": 0.9,
+  "date": "2026-12-12",
+  "day_note": null,
+  "end": null,
+  "entry": "a pagamento",
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 20:30",
+  "first_seen": "2026-12-10",
+  "genre": null,
+  "genre_source": null,
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2026-12-12-teatro_miela-pre",
+  "image": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/946065229_18463590070192980_1372388742038778613_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=saT0TIY8LCIQ7kNvwFePHCi&_nc_oc=AdrAyUEz8SKVebwRF05H6Br8VFJXQYgnfQGiszm4yUdcosuZit4ZgR2UM-iS5WV2fiw&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=IqoG7cYyTh8OswUXJiDa5Q&_nc_tpa=Q5bMBQLxUA7xeMvVr2mZypCKboYU_tw6_F6QeJsYkWjO_Sv5vzlaGfUnc5tCz_9R9SVXU77MHR1rNeWTAg&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQUXpYh0miYA7ys2LkLW-2azUQOly5ogfMBvAPCbK6J5rA&oe=6B204E23",
+  "in_posts": true,
+  "km": 0.6,
+  "lead_days": 3,
+  "nightlife": false,
+  "party": null,
+  "posted": "2026-12-09T11:30+00:00",
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "room": null,
+  "scope": "zona",
+  "score": 48.8,
+  "score_parts": {
+   "capacity": 5.6,
+   "distance": 9.8,
+   "promoter": 0.0,
+   "venue_followers": 5.3
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": "20:30",
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "culture",
+  "urls": [
+   "https://www.instagram.com/reel/DgueSPpoHHB/"
+  ],
+  "venue": "Teatro Miela",
+  "venue_followers": 8180,
+  "venue_instagram": "teatromiela_trieste",
+  "venue_known": true,
+  "venue_type": "live_club",
+  "weekday": "sabato"
+ },
  "2026-12-12-teatro_sociale_citta_alta-pre": {
   "address": "Via Bartolomeo Colleoni, 4,, Bergamo",
   "brand": null,
@@ -30334,8 +30526,8 @@
   "capacity_source": "stima",
   "city": "Treviolo",
   "competition": {
-   "capacity_same_night": 6000,
-   "events_same_night": 7,
+   "capacity_same_night": 6900,
+   "events_same_night": 8,
    "same_family": 3,
    "strongest_rival": "Hidden Hell @ Bolgia"
   },
@@ -30417,8 +30609,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 6400,
-   "events_same_night": 7,
+   "capacity_same_night": 7300,
+   "events_same_night": 8,
    "same_family": 0,
    "strongest_rival": "Hidden Hell @ Bolgia"
   },
@@ -30450,7 +30642,7 @@
   "promoter_followers": 357,
   "promoter_instagram": "we.are.stepup",
   "promoter_name": "Step Up",
-  "rank_in_night": 8,
+  "rank_in_night": 9,
   "room": "club room",
   "scope": "zona",
   "score": 25.6,
@@ -30485,8 +30677,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 6000,
-   "events_same_night": 7,
+   "capacity_same_night": 6900,
+   "events_same_night": 8,
    "same_family": 3,
    "strongest_rival": "Hidden Hell @ Bolgia"
   },
@@ -30587,6 +30779,73 @@
   "venue_type": "club",
   "weekday": "sabato"
  },
+ "2026-12-13-bar_pasticceria_dolci_sogni-pre": {
+  "address": "Via Antonio Locatelli, 7a, 24027 Nembro BG",
+  "brand": null,
+  "capacity": 50,
+  "capacity_source": "stima",
+  "city": null,
+  "confidence": 0.95,
+  "date": "2026-12-13",
+  "day_note": null,
+  "end": null,
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 15:00",
+  "first_seen": "2026-12-10",
+  "genre": null,
+  "genre_source": null,
+  "guests": [
+   {
+    "followers": null,
+    "instagram": "particolare",
+    "level": null,
+    "name": "particolare"
+   }
+  ],
+  "handles": [
+   "particolare"
+  ],
+  "headliner": null,
+  "id": "2026-12-13-bar_pasticceria_dolci_sogni-pre",
+  "image": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/945581573_18237170521322430_3663101343926690826_n.webp?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=jHO4ASLmpXUQ7kNvwFZHHQp&_nc_oc=AdqfixWTMgw2UU1LbqiQNMBiD7ZBbwBwnF3cRCLr8GFgwAYJIphJ4w2YTOQ0aCakWHg&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=oOaapwiuGgz2cLz0UVGaRw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWlzPV4b9_gX0tJ0zSbFQ5Hw2W02h1QgNrr-jJmS1891A&oe=6B2054B9",
+  "in_posts": true,
+  "km": 8.8,
+  "lead_days": 5,
+  "nightlife": false,
+  "party": "C'E Posto Per Te!",
+  "posted": "2026-12-08T10:18+00:00",
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "room": null,
+  "scope": "zona",
+  "score": 17.8,
+  "score_parts": {
+   "capacity": 0.0,
+   "distance": 6.5,
+   "promoter": 0.0,
+   "venue_followers": 0.5
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": "15:00",
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "evento",
+  "urls": [
+   "https://www.instagram.com/p/DgrxYPRt_EQ/"
+  ],
+  "venue": "Bar Pasticceria Dolci sogni",
+  "venue_followers": 659,
+  "venue_instagram": "dolcisogni_coop",
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "domenica"
+ },
  "2026-12-13-bloom-pre": {
   "address": "Via Eugenio Curiel, 39, 20883 Mezzago MB",
   "brand": null,
@@ -30631,7 +30890,7 @@
   ],
   "headliner": "Italian Blues River",
   "id": "2026-12-13-bloom-pre",
-  "image": "https://scontent-dfw5-2.cdninstagram.com/v/t51.82787-15/926937798_18655546030014819_271895110224167302_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2d-BMdvIzLcQ7kNvwEbguyO&_nc_oc=AdogE7-bcFGI9_sfFediOB5LZr3hOwDAGicnr1La9HcEktbsfvBavaxyDpC7XP6ekyg&_nc_zt=23&_nc_ht=scontent-dfw5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=CwI0oXkK9W-hijhPaHShtQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVOAGe-xJWrXqO33VHQ9x5xUfYqqldku_mDoA8wXnz-pQ&oe=6B1A45FC",
+  "image": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/926937798_18655546030014819_271895110224167302_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=i2laty6Osz8Q7kNvwEvxdeT&_nc_oc=AdpifXknIpN_pCDZNoe1A8Ii_Ufkkp7bFE-Y5xkVbDHnz2H-yJKCkZ6ulcFMq-yM0zs&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=beTIlpn0ImIRY2hjruE1MA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUviJqiqWtaeJO8w74J31prHVqUhMqbVrSXASEnxsUvUQ&oe=6B206CFC",
   "in_posts": true,
   "km": 19.8,
   "lead_days": 17,
@@ -30662,7 +30921,7 @@
    "https://www.instagram.com/p/DgNSXcMMfBQ/"
   ],
   "venue": "Bloom",
-  "venue_followers": 16568,
+  "venue_followers": 16634,
   "venue_instagram": "bloom_mezzago",
   "venue_known": true,
   "venue_type": "club",
@@ -30675,9 +30934,9 @@
   "capacity_source": "stima",
   "city": "Bergamo",
   "competition": {
-   "capacity_same_night": 2050,
-   "events_same_night": 7,
-   "same_family": 4,
+   "capacity_same_night": 1650,
+   "events_same_night": 6,
+   "same_family": 3,
    "strongest_rival": "The Box @ Daste"
   },
   "confidence": 0.8,
@@ -30740,9 +30999,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 2050,
-   "events_same_night": 7,
-   "same_family": 4,
+   "capacity_same_night": 1650,
+   "events_same_night": 6,
+   "same_family": 3,
    "strongest_rival": "The Box @ Daste"
   },
   "confidence": 0.8,
@@ -30804,7 +31063,7 @@
   "capacity": 200,
   "capacity_source": "stima",
   "city": "Bergamo",
-  "confidence": 0.99,
+  "confidence": 0.95,
   "date": "2026-12-13",
   "day_note": null,
   "end": "22:00",
@@ -30816,12 +31075,6 @@
   "genre": "Live",
   "genre_source": "locale (conoscenze)",
   "guests": [
-   {
-    "followers": null,
-    "instagram": "ohana_dog_club",
-    "level": null,
-    "name": "ohana_dog_club"
-   },
    {
     "followers": null,
     "instagram": "prenotazione",
@@ -30883,8 +31136,8 @@
   "capacity_source": "conoscenze",
   "city": "Bergamo",
   "competition": {
-   "capacity_same_night": 1750,
-   "events_same_night": 7,
+   "capacity_same_night": 1350,
+   "events_same_night": 6,
    "same_family": 1,
    "strongest_rival": "Queen Club @ Queen Club"
   },
@@ -30960,8 +31213,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 1600,
-   "events_same_night": 7,
+   "capacity_same_night": 1200,
+   "events_same_night": 6,
    "same_family": 1,
    "strongest_rival": "The Box @ Daste"
   },
@@ -31041,9 +31294,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 2050,
-   "events_same_night": 7,
-   "same_family": 4,
+   "capacity_same_night": 1650,
+   "events_same_night": 6,
+   "same_family": 3,
    "strongest_rival": "The Box @ Daste"
   },
   "confidence": 0.8,
@@ -31106,8 +31359,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 1750,
-   "events_same_night": 7,
+   "capacity_same_night": 1350,
+   "events_same_night": 6,
    "same_family": 0,
    "strongest_rival": "The Box @ Daste"
   },
@@ -31175,20 +31428,14 @@
  "2026-12-13-tae_teatro-pre": {
   "address": "Via M.Polo, 34, 24047 Treviglio BG",
   "brand": null,
-  "capacity": 400,
+  "capacity": 250,
   "capacity_source": "stima",
   "city": null,
-  "competition": {
-   "capacity_same_night": 1750,
-   "events_same_night": 7,
-   "same_family": 4,
-   "strongest_rival": "The Box @ Daste"
-  },
-  "confidence": 0.8,
+  "confidence": 0.95,
   "date": "2026-12-13",
   "day_note": null,
   "end": null,
-  "entry": null,
+  "entry": "a pagamento",
   "family": "Altro",
   "fascia": "preserata",
   "fascia_why": "inizia alle 16:30",
@@ -31199,40 +31446,43 @@
   "handles": [],
   "headliner": null,
   "id": "2026-12-13-tae_teatro-pre",
-  "image": null,
+  "image": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/928497234_18123015545060025_2110267209928144273_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ApBePM5qDKwQ7kNvwF7vw7C&_nc_oc=AdobANFMuI1ypL4qIKKM98GVSlexao2zoP3cdt7hEong91vWMgwlIT7CvRKi9Mn_-lQ&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=11ZRHeBEML3b-1XwjDOtiQ&_nc_tpa=Q5bMBQLhnUH6IdmiQ5iv2o3pHNCri-VOUtYJ8dxgCreqQFArPWY_xUkDMdo0rQ48br5oWQh8TAY_a9LaUA&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQWXRtWeEeKkaSqLuP8VAx0ADaC8ZBaP8eW3soTAlR-gOQ&oe=6B2058E7",
   "in_posts": true,
   "km": 20.1,
-  "lead_days": null,
-  "nightlife": true,
+  "lead_days": 18,
+  "nightlife": false,
   "party": "Attacchi di swing Uno spettacolo di musica e comicita",
-  "posted": null,
-  "price": null,
+  "posted": "2026-11-25T11:01+00:00",
+  "price": 8,
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 8,
   "room": null,
   "scope": "zona",
-  "score": 12.6,
+  "score": 15.9,
   "score_parts": {
-   "capacity": 5.1,
+   "capacity": 3.9,
    "distance": 2.0,
    "promoter": 0.0,
-   "venue_followers": 0.0
+   "venue_followers": 1.7
   },
   "sources": [
-   "agenda"
+   "agenda",
+   "instagram-locale"
   ],
   "start": "16:30",
   "status": "pubblicato",
   "tickets": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/treviglio/attacchi-di-swing-uno-spettacolo-di-musica-e-comicita_308353/",
-  "type": "comedy",
+  "type": "culture",
   "urls": [
+   "https://www.instagram.com/reel/DgKX7iQF1bH/",
+   "https://www.instagram.com/reel/DgnfKhiIOAV/",
+   "https://www.instagram.com/reel/Dgu9slViVgQ/",
    "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/treviglio/attacchi-di-swing-uno-spettacolo-di-musica-e-comicita_308353/"
   ],
   "venue": "TAE Teatro",
-  "venue_followers": null,
-  "venue_instagram": null,
+  "venue_followers": 1254,
+  "venue_instagram": "tae.teatro",
   "venue_known": true,
   "venue_type": "live_club",
   "weekday": "domenica"
@@ -31244,9 +31494,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 2050,
-   "events_same_night": 7,
-   "same_family": 4,
+   "capacity_same_night": 1650,
+   "events_same_night": 6,
+   "same_family": 3,
    "strongest_rival": "The Box @ Daste"
   },
   "confidence": 0.95,
@@ -31399,7 +31649,7 @@
   ],
   "headliner": null,
   "id": "2026-12-15-bloom-pre",
-  "image": "https://scontent-dfw5-3.cdninstagram.com/v/t51.82787-15/929691450_18654977605014819_311560236856941151_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=7uiUPDV20GQQ7kNvwHI675n&_nc_oc=AdqNOXVlbkW86LxeeRvVYec-BTrQ38_J1DkRMqzw2OktgMKXzIh_3RNmmuPhdvbUl9E&_nc_zt=23&_nc_ht=scontent-dfw5-3.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=CwI0oXkK9W-hijhPaHShtQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVk1eSm3Sy3DVOeAjkDIGk-6WM0xyTPFfsiWvd1-Bdurg&oe=6B1A554A",
+  "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/929691450_18654977605014819_311560236856941151_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=vpymgUbN21sQ7kNvwHWz8kA&_nc_oc=AdrTWtIcdpmNE0NEOja2svHhLWJH_gx_vEgMapTuzQRf4-WS_dg_9pA1bSQErkA6j8k&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=beTIlpn0ImIRY2hjruE1MA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQU8XVt2UOA_JFxEQBl_5s6PqnmtPqszdp6SYpmqB37UnQ&oe=6B20440A",
   "in_posts": true,
   "km": 19.8,
   "lead_days": 21,
@@ -31430,7 +31680,7 @@
    "https://www.instagram.com/p/DgIO9H9sFKs/"
   ],
   "venue": "Bloom",
-  "venue_followers": 16568,
+  "venue_followers": 16634,
   "venue_instagram": "bloom_mezzago",
   "venue_known": true,
   "venue_type": "club",
@@ -31985,7 +32235,7 @@
    "https://www.instagram.com/p/DfzmeKnjdUh/"
   ],
   "venue": "Parco pubblico - Martiri della Liberta Iracheni Vittime del Terrorismo",
-  "venue_followers": 162336,
+  "venue_followers": 162729,
   "venue_instagram": "comune_milano",
   "venue_known": true,
   "venue_type": "bar",
@@ -32059,10 +32309,10 @@
   "venue_type": "club",
   "weekday": "mercoledì"
  },
- "2026-12-17-basilica_di_san_martino-pre": {
+ "2026-12-17-basilica_di_san_martino_vescovo-pre": {
   "address": "P.zza Caduti Partigiani, 8, 24022 Alzano Lombardo BG",
   "brand": null,
-  "capacity": 100,
+  "capacity": 50,
   "capacity_source": "stima",
   "city": null,
   "confidence": 0.8,
@@ -32073,13 +32323,13 @@
   "family": "Altro",
   "fascia": "preserata",
   "fascia_why": "inizia alle 21:00",
-  "first_seen": "2026-12-09",
+  "first_seen": "2026-12-10",
   "genre": null,
   "genre_source": null,
   "guests": [],
   "handles": [],
   "headliner": null,
-  "id": "2026-12-17-basilica_di_san_martino-pre",
+  "id": "2026-12-17-basilica_di_san_martino_vescovo-pre",
   "image": null,
   "in_posts": true,
   "km": 5.7,
@@ -32093,12 +32343,12 @@
   "promoter_name": null,
   "room": null,
   "scope": "zona",
-  "score": 21.8,
+  "score": 21.1,
   "score_parts": {
-   "capacity": 1.7,
+   "capacity": 0.0,
    "distance": 7.7,
    "promoter": 0.0,
-   "venue_followers": 0.0
+   "venue_followers": 0.6
   },
   "sources": [
    "agenda"
@@ -32111,8 +32361,8 @@
    "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/treviglio/concerto-di-natale-110-e-note_308447/"
   ],
   "venue": "Basilica di San Martino Vescovo",
-  "venue_followers": null,
-  "venue_instagram": null,
+  "venue_followers": 701,
+  "venue_instagram": "museo_san_martino",
   "venue_known": true,
   "venue_type": "bar",
   "weekday": "giovedì"
@@ -32390,7 +32640,7 @@
   "venue_type": "bar",
   "weekday": "venerdì"
  },
- "2026-12-18-chiesa_parrocchiale_san_giuliano-pre": {
+ "2026-12-18-chiesa_prepositurale_parrocchia_di_san_giuliano_martire-pre": {
   "address": "Piazza S. Giuliano, 24021 Albino BG",
   "brand": null,
   "capacity": 100,
@@ -32410,13 +32660,13 @@
   "family": "Altro",
   "fascia": "preserata",
   "fascia_why": "inizia alle 21:00",
-  "first_seen": "2026-12-09",
+  "first_seen": "2026-12-10",
   "genre": null,
   "genre_source": null,
   "guests": [],
   "handles": [],
   "headliner": null,
-  "id": "2026-12-18-chiesa_parrocchiale_san_giuliano-pre",
+  "id": "2026-12-18-chiesa_prepositurale_parrocchia_di_san_giuliano_martire-pre",
   "image": null,
   "in_posts": true,
   "km": 11.3,
@@ -32622,7 +32872,7 @@
   "handles": [],
   "headliner": null,
   "id": "2026-12-18-drink_responsibly_club_the_pub-pre",
-  "image": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/939297809_18059534150811135_4504141411729775100_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=3GJNeMWXWSIQ7kNvwEOP0sl&_nc_oc=AdqcxQJ0ETzVuBpq5GGlltd8tTKsEf7U98GgHrxm03ignXj1wiCVhPZIsC2Nj5Zs_Ic&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=_N8UsOxH7MosnHbv4vDRrA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWLNYoGrfk5uhzXE5ByD9RDAF_gG8k7qaWD9-AjmEv7Yg&oe=6B1A367D",
+  "image": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/939297809_18059534150811135_4504141411729775100_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6P1sxfccy74Q7kNvwEeinhc&_nc_oc=AdoXqqqPdCW0qUWdD_mi6Yeu-ucZhccDZM4wK2yV63zjN827uQ-wMhE179XfIDaFH2w&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=76_MhAlzbcGgBegOUH-4jg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUFzG0bwvEEwX9S6ZpG8gstP_AtW92AupxhWNtQ6Pca0A&oe=6B205D7D",
   "in_posts": true,
   "km": 20.3,
   "lead_days": 15,
@@ -32654,7 +32904,7 @@
    "https://www.instagram.com/p/DgfxsmkRjVI/"
   ],
   "venue": "Drink Responsibly Club: The Pub",
-  "venue_followers": 2159,
+  "venue_followers": 2172,
   "venue_instagram": "drinkresponsiblyclub",
   "venue_known": true,
   "venue_type": "bar",
@@ -32946,7 +33196,7 @@
   "venue_type": "open_air",
   "weekday": "venerdì"
  },
- "2026-12-18-santuario_della_madonna_delle_lacrime-pre": {
+ "2026-12-18-santuario_madonna_delle_lacrime-pre": {
   "address": "Via Fratelli Galliari, 24047 Treviglio BG",
   "brand": null,
   "capacity": 100,
@@ -32960,13 +33210,13 @@
   "family": "Altro",
   "fascia": "preserata",
   "fascia_why": "inizia alle 20:45",
-  "first_seen": "2026-12-09",
+  "first_seen": "2026-12-10",
   "genre": null,
   "genre_source": null,
   "guests": [],
   "handles": [],
   "headliner": null,
-  "id": "2026-12-18-santuario_della_madonna_delle_lacrime-pre",
+  "id": "2026-12-18-santuario_madonna_delle_lacrime-pre",
   "image": null,
   "in_posts": true,
   "km": 20.8,
@@ -33191,7 +33441,7 @@
   ],
   "headliner": "VINTAGE VIOLENCE",
   "id": "2026-12-19-bloom",
-  "image": "https://scontent-dfw6-1.cdninstagram.com/v/t51.82787-15/918033859_18653384167014819_8598601925095312184_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=v6lv8yHun_8Q7kNvwHGhvyf&_nc_oc=Adr9nColRHoBoqRx5Wg8LkGm4y1LSrrBMuT-7i4FqqH9nlW-FX7ftj-qxosuUPXMMxw&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=CwI0oXkK9W-hijhPaHShtQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVKGkAFhud33gRpToI9Vdi6613ZBKyEDRuv5uAZOXXDIw&oe=6B1A4CB8",
+  "image": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/918033859_18653384167014819_8598601925095312184_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Fng_ByaAvYkQ7kNvwE_043M&_nc_oc=AdrnxobAqapWizHyucGcJhGubmX7u7NvvZK9szSHNhqQGf4GzywONcYn5Ptd636fAII&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=beTIlpn0ImIRY2hjruE1MA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQU-Ho3g0G12vYxKi8sdOSKWmyuLlhJXbKU3lgYWY-sQ5Q&oe=6B203B78",
   "in_posts": true,
   "km": 19.8,
   "lead_days": 30,
@@ -33222,7 +33472,7 @@
    "https://www.instagram.com/p/Df68bdYjA2X/"
   ],
   "venue": "Bloom",
-  "venue_followers": 16568,
+  "venue_followers": 16634,
   "venue_instagram": "bloom_mezzago",
   "venue_known": true,
   "venue_type": "club",
@@ -33303,13 +33553,143 @@
   "venue_type": "club",
   "weekday": "sabato"
  },
+ "2026-12-19-chiesa_parrocchiale_dei_santi_filippo_e_giacomo_apostoli-pre": {
+  "address": "Pl. Chiesa, 6, 24020 Selvino BG",
+  "brand": null,
+  "capacity": 100,
+  "capacity_source": "stima",
+  "city": null,
+  "competition": {
+   "capacity_same_night": 2550,
+   "events_same_night": 7,
+   "same_family": 3,
+   "strongest_rival": "NXT Station @ NXT Station"
+  },
+  "confidence": 0.8,
+  "date": "2026-12-19",
+  "day_note": null,
+  "end": null,
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 20:30",
+  "first_seen": "2026-12-10",
+  "genre": null,
+  "genre_source": null,
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2026-12-19-chiesa_parrocchiale_dei_santi_filippo_e_giacomo_apostoli-pre",
+  "image": null,
+  "in_posts": true,
+  "km": 11.1,
+  "lead_days": null,
+  "nightlife": true,
+  "party": "Concerto di Natale",
+  "posted": null,
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "rank_in_night": 8,
+  "room": null,
+  "scope": "zona",
+  "score": 16.6,
+  "score_parts": {
+   "capacity": 1.7,
+   "distance": 5.6,
+   "promoter": 0.0,
+   "venue_followers": 0.0
+  },
+  "sources": [
+   "agenda"
+  ],
+  "start": "20:30",
+  "status": "pubblicato",
+  "tickets": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/spinone-al-lago/concerto_308154/",
+  "type": "live",
+  "urls": [
+   "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/spinone-al-lago/concerto_308154/"
+  ],
+  "venue": "Chiesa Parrocchiale dei Santi Filippo e Giacomo Apostoli",
+  "venue_followers": null,
+  "venue_instagram": null,
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "sabato"
+ },
+ "2026-12-19-chiesa_parrocchiale_di_san_giovanni_battista-pre": {
+  "address": "Via Orio, 2, 24126 Bergamo BG",
+  "brand": null,
+  "capacity": 100,
+  "capacity_source": "stima",
+  "city": null,
+  "competition": {
+   "capacity_same_night": 2550,
+   "events_same_night": 7,
+   "same_family": 3,
+   "strongest_rival": "NXT Station @ NXT Station"
+  },
+  "confidence": 0.8,
+  "date": "2026-12-19",
+  "day_note": null,
+  "end": null,
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 20:30",
+  "first_seen": "2026-12-10",
+  "genre": null,
+  "genre_source": null,
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2026-12-19-chiesa_parrocchiale_di_san_giovanni_battista-pre",
+  "image": null,
+  "in_posts": true,
+  "km": 2.0,
+  "lead_days": null,
+  "nightlife": true,
+  "party": "Serata delle campanine",
+  "posted": null,
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "rank_in_night": 7,
+  "room": null,
+  "scope": "zona",
+  "score": 25.6,
+  "score_parts": {
+   "capacity": 1.7,
+   "distance": 9.2,
+   "promoter": 0.0,
+   "venue_followers": 0.0
+  },
+  "sources": [
+   "agenda"
+  ],
+  "start": "20:30",
+  "status": "pubblicato",
+  "tickets": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/fuipiano-valle-imagna/scopri-fuipiano-valle-imagna-eventi-2026-2027_308349/",
+  "type": "live",
+  "urls": [
+   "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/fuipiano-valle-imagna/scopri-fuipiano-valle-imagna-eventi-2026-2027_308349/"
+  ],
+  "venue": "Chiesa Parrocchiale di San Giovanni Battista in Campagnola",
+  "venue_followers": null,
+  "venue_instagram": null,
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "sabato"
+ },
  "2026-12-19-choruslife-pre": {
   "address": "Via Carlo Serassi, 26, Bergamo",
   "brand": null,
   "capacity": 200,
   "capacity_source": "stima",
   "city": "Bergamo",
-  "confidence": 0.9,
+  "confidence": 0.95,
   "date": "2026-12-19",
   "day_note": null,
   "end": "15:00",
@@ -33331,19 +33711,19 @@
   "km": 1.2,
   "lead_days": 72,
   "nightlife": false,
-  "party": null,
+  "party": "Miraje community",
   "posted": "2026-10-08T11:10+00:00",
   "price": null,
-  "promoter_followers": null,
-  "promoter_instagram": null,
-  "promoter_name": null,
+  "promoter_followers": 870,
+  "promoter_instagram": "miraje.community",
+  "promoter_name": "MiRAje",
   "room": null,
   "scope": "zona",
-  "score": 56.8,
+  "score": 59.8,
   "score_parts": {
    "capacity": 3.4,
    "distance": 9.5,
-   "promoter": 0.0,
+   "promoter": 1.0,
    "venue_followers": 9.3
   },
   "sources": [
@@ -33431,8 +33811,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 2350,
-   "events_same_night": 5,
+   "capacity_same_night": 2550,
+   "events_same_night": 7,
    "same_family": 2,
    "strongest_rival": "NXT Station @ NXT Station"
   },
@@ -33506,9 +33886,9 @@
   "capacity_source": "stima",
   "city": "Ranica",
   "competition": {
-   "capacity_same_night": 2150,
-   "events_same_night": 5,
-   "same_family": 1,
+   "capacity_same_night": 2350,
+   "events_same_night": 7,
+   "same_family": 3,
    "strongest_rival": "NXT Station @ NXT Station"
   },
   "confidence": 0.75,
@@ -33729,8 +34109,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 1900,
-   "events_same_night": 5,
+   "capacity_same_night": 2100,
+   "events_same_night": 7,
    "same_family": 2,
    "strongest_rival": "NXT Station @ NXT Station"
   },
@@ -33805,8 +34185,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 1450,
-   "events_same_night": 5,
+   "capacity_same_night": 1650,
+   "events_same_night": 7,
    "same_family": 0,
    "strongest_rival": "Discopasta Social Club @ Ninfea Social Club"
   },
@@ -33870,8 +34250,8 @@
   "capacity_source": null,
   "city": "Bergamo",
   "competition": {
-   "capacity_same_night": 2450,
-   "events_same_night": 5,
+   "capacity_same_night": 2650,
+   "events_same_night": 7,
    "same_family": 2,
    "strongest_rival": "NXT Station @ NXT Station"
   },
@@ -33912,7 +34292,7 @@
     "name": "TOON.TV"
    },
    {
-    "followers": null,
+    "followers": 90,
     "instagram": "post.terapia.vhs",
     "level": null,
     "name": "post.terapia.vhs"
@@ -33965,6 +34345,64 @@
   "venue_type": "live_club",
   "weekday": "sabato"
  },
+ "2026-12-19-sala_della_comunita_oratorio_di_bottanuco-pre": {
+  "address": "Via A. Locatelli, Via Roma, 24040 Bottanuco BG",
+  "brand": null,
+  "capacity": 100,
+  "capacity_source": "stima",
+  "city": null,
+  "confidence": 0.8,
+  "date": "2026-12-19",
+  "day_note": null,
+  "end": null,
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 20:45",
+  "first_seen": "2026-12-10",
+  "genre": "Rock / Pop",
+  "genre_source": "post",
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2026-12-19-sala_della_comunita_oratorio_di_bottanuco-pre",
+  "image": null,
+  "in_posts": true,
+  "km": 14.9,
+  "lead_days": null,
+  "nightlife": false,
+  "party": "Henry's friends choir",
+  "posted": null,
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "room": null,
+  "scope": "zona",
+  "score": 12.6,
+  "score_parts": {
+   "capacity": 1.7,
+   "distance": 4.0,
+   "promoter": 0.0,
+   "venue_followers": 0.0
+  },
+  "sources": [
+   "agenda"
+  ],
+  "start": "20:45",
+  "status": "pubblicato",
+  "tickets": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bottanuco/henrys-friends-choir-concerto-natalizio_308106/",
+  "type": "evento",
+  "urls": [
+   "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bottanuco/henrys-friends-choir-concerto-natalizio_308106/"
+  ],
+  "venue": "Sala della comunita",
+  "venue_followers": null,
+  "venue_instagram": null,
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "sabato"
+ },
  "2026-12-19-teatro_miela-pre": {
   "address": null,
   "brand": null,
@@ -33972,9 +34410,9 @@
   "capacity_source": "stima",
   "city": "Bergamo",
   "competition": {
-   "capacity_same_night": 1950,
-   "events_same_night": 5,
-   "same_family": 1,
+   "capacity_same_night": 2150,
+   "events_same_night": 7,
+   "same_family": 3,
    "strongest_rival": "NXT Station @ NXT Station"
   },
   "confidence": 0.95,
@@ -34001,7 +34439,7 @@
   ],
   "headliner": "Francesco Fanucchi",
   "id": "2026-12-19-teatro_miela-pre",
-  "image": "https://scontent-dfw6-1.cdninstagram.com/v/t51.82787-15/920665352_18461162062192980_1097341396279051509_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=-N6XNyV3f8kQ7kNvwGnHb2J&_nc_oc=Adrhc2k-TGxbW9eSGBMWYBx-ri3wKEPpBCoNS-TmxiBcQ_OuSkFIW1hNXCFsP6GIK1w&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=XRGCz4Ah7Sz3SKc5XUAQIQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVTvNtTeQ0OIc0thtwvV14Lu7lDeosC_kuO7rRz4BMKXg&oe=6B1A5CA4",
+  "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/920665352_18461162062192980_1097341396279051509_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=myS8NVv0lhMQ7kNvwGdPMV_&_nc_oc=AdqocdOUTaEWq-IDy-kNAtwGnJBdmA0UlAbGfDqKrbeYgit-SiTzr7fG-imeEBkIsEs&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=IqoG7cYyTh8OswUXJiDa5Q&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWNzrOrufhZOL1QCA54zSOU33UxadQZdxzMqotYQKEytA&oe=6B204B64",
   "in_posts": true,
   "km": 0.6,
   "lead_days": 27,
@@ -34033,7 +34471,7 @@
    "https://www.instagram.com/p/DgClljYIq5t/"
   ],
   "venue": "Teatro Miela",
-  "venue_followers": 8139,
+  "venue_followers": 8180,
   "venue_instagram": "teatromiela_trieste",
   "venue_known": true,
   "venue_type": "live_club",
@@ -34091,6 +34529,64 @@
    "https://www.instagram.com/p/Df4eRawMpH5/"
   ],
   "venue": "Teatro Sala della Comunita , viale Betelli, 1, Dalmine (Bg)",
+  "venue_followers": null,
+  "venue_instagram": null,
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "sabato"
+ },
+ "2026-12-19-teatro_sociale_citta_alta-pre": {
+  "address": "Via Bartolomeo Colleoni, 4,, Bergamo",
+  "brand": null,
+  "capacity": 100,
+  "capacity_source": "stima",
+  "city": "Bergamo",
+  "confidence": 0.8,
+  "date": "2026-12-19",
+  "day_note": null,
+  "end": null,
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 18:00",
+  "first_seen": "2026-12-10",
+  "genre": null,
+  "genre_source": null,
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2026-12-19-teatro_sociale_citta_alta-pre",
+  "image": null,
+  "in_posts": true,
+  "km": 1.3,
+  "lead_days": null,
+  "nightlife": false,
+  "party": "Messiah",
+  "posted": null,
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "room": null,
+  "scope": "zona",
+  "score": 26.3,
+  "score_parts": {
+   "capacity": 1.7,
+   "distance": 9.5,
+   "promoter": 0.0,
+   "venue_followers": 0.0
+  },
+  "sources": [
+   "agenda"
+  ],
+  "start": "18:00",
+  "status": "pubblicato",
+  "tickets": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/messiah_297153/",
+  "type": "culture",
+  "urls": [
+   "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/messiah_297153/"
+  ],
+  "venue": "Teatro Sociale, Citta Alta",
   "venue_followers": null,
   "venue_instagram": null,
   "venue_known": true,
@@ -34718,16 +35214,16 @@
   "genre_source": "promoter (conoscenze)",
   "guests": [
    {
-    "followers": null,
+    "followers": 487767,
     "instagram": "neima_ezza",
     "level": null,
-    "name": "neima_ezza"
+    "name": "Neima Ezza"
    }
   ],
   "handles": [
    "neima_ezza"
   ],
-  "headliner": null,
+  "headliner": "Neima Ezza",
   "id": "2026-12-22-vibe_club",
   "image": "https://scontent-sea5-2.cdninstagram.com/o1/v/t2/f2/m86/AQPJKbSgRyuvaisch9C5dArs_qpqcSHYtHFZceO0aLMQvgJbEtGDSgrKMEXaNZOcbpgRtlmQW6SdXnMnF9yF5XFcHID2EYyRczgbYJY.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_ohc=LgK2ASpwFIkQ7kNvwH1eL1W&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE4ODM3MzYyMzcwMTk3NSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo1NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=ed20a85c6023740a&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9ENTk4NDMwREY5Qjk0MTUyOEVERkI1NTFBMTNBQTNBN192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Y5NDMwOEM0QTk3RDRCMDBCOEY3Q0NFOUJCOTY4NTAwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACauh5y7ubScBBUCKAJDMywXQEzzMzMzMzMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=_ZYp8-6F64eGR5VQZ-JqXA&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Ux20ITdNxPvqT2u8H5ODZ9mR-z87n_qubpkwtuCZKEV4lp8MWoFYd7SIXdamCaFzKr5iIarAkCJV-fM41r6XRS5GfL9Hz-65pyqLJcom3HoriTmZs4LAJnCjLIqJ7hihukTe&oh=00_AQUmI0Bk2c6QoVuuOqa3sbSPPeqdg-3MxDZiPw5HfiicIg&oe=6B1BA023",
   "in_posts": true,
@@ -34743,10 +35239,10 @@
   "rank_in_night": 1,
   "room": null,
   "scope": "zona",
-  "score": 50.6,
+  "score": 70.7,
   "score_parts": {
    "capacity": 5.6,
-   "guest": 0.0,
+   "guest": 10.0,
    "promoter": 7.7,
    "venue": 6,
    "venue_followers": 5.9
@@ -34879,7 +35375,7 @@
   ],
   "headliner": null,
   "id": "2026-12-23-bloom",
-  "image": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/911722826_18653680888014819_7795550786552629878_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=uG5AuEH5brkQ7kNvwEprnM1&_nc_oc=AdrM6kFWGYCs61rdVtavS2hXIylHhWXika6N7cq_NPMktmcvuE1kM3PTC2Bkd1RBikQ&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=CwI0oXkK9W-hijhPaHShtQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXk9eVD7-lKemPT_uhS3pTX6Zgkvmi_OucFma-KDvWcpQ&oe=6B1A5562",
+  "image": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/911722826_18653680888014819_7795550786552629878_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=SyLmN5odJAEQ7kNvwG6rC3H&_nc_oc=AdqzmCBMswlLpFtLiibQO4-WeKtih7JVQB2NmlKKk29P6d3yWlXI53fJWDJap7gwbHs&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=beTIlpn0ImIRY2hjruE1MA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUitbkJ6GhydhG4kT4PgqEMF_hK0UhKHwRVLWV_lJDd0g&oe=6B204422",
   "in_posts": true,
   "km": 19.8,
   "lead_days": 33,
@@ -34911,7 +35407,7 @@
    "https://www.instagram.com/p/Df9kko-DDDk/"
   ],
   "venue": "Bloom",
-  "venue_followers": 16568,
+  "venue_followers": 16634,
   "venue_instagram": "bloom_mezzago",
   "venue_known": true,
   "venue_type": "club",
@@ -36137,7 +36633,7 @@
   ],
   "headliner": "Charlie Cinelli",
   "id": "2026-12-26-bloom",
-  "image": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/920751148_18654051682014819_1068101407112407515_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=QsGyOjBspNIQ7kNvwFpKQ5b&_nc_oc=AdoIjjVcLsO7iBgzwWW-I2Qlak_gQDXCIJB7PavE2RO9bz5GItc7ot2BYc2r12YCWAk&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=CwI0oXkK9W-hijhPaHShtQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWet5IeTrac_48oykyjW7al3yNFKe6L5qwx6duSHmFWhw&oe=6B1A52CD",
+  "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/920751148_18654051682014819_1068101407112407515_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=1-mLa1lux24Q7kNvwGoah1g&_nc_oc=AdoZ8u1f_KrMhRySCrZOQdB5ggND30SywTqu1Erd_iRqTCcLZquzbtgILwExROiXOmI&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=beTIlpn0ImIRY2hjruE1MA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWzsEM2VbTt0wfjowx7eB5grCAPJI4EdF3wT_POqCgPIw&oe=6B20418D",
   "in_posts": true,
   "km": 19.8,
   "lead_days": 35,
@@ -36170,7 +36666,7 @@
    "https://www.instagram.com/p/DgAdkQOMPyW/"
   ],
   "venue": "Bloom",
-  "venue_followers": 16568,
+  "venue_followers": 16634,
   "venue_instagram": "bloom_mezzago",
   "venue_known": true,
   "venue_type": "club",
@@ -37680,7 +38176,7 @@
   "handles": [],
   "headliner": null,
   "id": "2026-12-31-into_the_woods",
-  "image": "https://scontent-dfw5-3.cdninstagram.com/o1/v/t2/f2/m86/AQOX9PTGp041Cjwlm7AZ_CF28-lOXcHpV4C6Gu3cpXxdMUOee8WuMa_YLjCSMdtvuNONGJwxs-an8eul1X74AcW0EizlNKP5cuS6AiA.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-dfw5-3.cdninstagram.com&_nc_ohc=YmPXx2IiLjIQ7kNvwEHfuFD&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE0NjUyOTY2NDY2MDU0MiwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=95f32a9c59817566&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wNkQxMkU1QTc5NzA0OThGOEE3RUMxNkVCQkM1RDRCN192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzBCQjNFRTc2MjI4MjRBRjNCMUY1NTUyNkQ3RjgxNDAxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb80JfW57CJBBUCKAJDMywXQDrVP3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=iVWZZKiJWpjX3b2OUXpAaQ&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5TK0DmTdn8h8Wq7iMjJv-HIHOTGbsVOrUxeDM8OeUlQtz0C_AeLRDo30dDS7oQ2K1qnKrrqsm8Vol5vFYqYb7EdCd5upqzv2nJzVklvmLHZV5RKu7sExw7xUUdHhNWDSToe&oh=00_AQVTomR454wsi09X_DAZgVNW-4duHTuqOX3XH2DMYavKsg&oe=6B166662",
+  "image": "https://scontent-sea5-2.cdninstagram.com/o1/v/t2/f2/m86/AQOX9PTGp041Cjwlm7AZ_CF28-lOXcHpV4C6Gu3cpXxdMUOee8WuMa_YLjCSMdtvuNONGJwxs-an8eul1X74AcW0EizlNKP5cuS6AiA.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_ohc=RI3RYWbfGE8Q7kNvwEEpFIa&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE0NjUyOTY2NDY2MDU0MiwiYXNzZXRfYWdlX2RheXMiOjUsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=95f32a9c59817566&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wNkQxMkU1QTc5NzA0OThGOEE3RUMxNkVCQkM1RDRCN192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzBCQjNFRTc2MjI4MjRBRjNCMUY1NTUyNkQ3RjgxNDAxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb80JfW57CJBBUCKAJDMywXQDrVP3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=cRy8e4tqOdYYpeE24iQvIQ&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1d16GV3NZEz8LTIVFv_vSChVH5M8zBl-0Xu0BxHWaju3nKFK8voYEZAjSXQQqAIXRAwE-gNoffA8oyGNoLXl7sRJzt1_cteoAPorQlb19Qv6s-VrnOpHZBoMsxHw9qYEHc4&oh=00_AQUQqrREin4ltqtgdJ9SKz2BG0kHRokbsJ4yQoLYUdQDdg&oe=6B1C5522",
   "in_posts": true,
   "km": 2.6,
   "lead_days": 27,
@@ -37712,7 +38208,7 @@
    "https://www.instagram.com/reel/Dgh89UjIP1D/"
   ],
   "venue": "Into The Woods",
-  "venue_followers": 33301,
+  "venue_followers": 33321,
   "venue_instagram": "intothewoodsbg",
   "venue_known": true,
   "venue_type": "bar",
@@ -38998,6 +39494,87 @@
   "venue_type": "bar",
   "weekday": "mercoledì"
  },
+ "2027-01-08-bloom": {
+  "address": "Via Eugenio Curiel, 39, 20883 Mezzago MB",
+  "brand": null,
+  "capacity": 900,
+  "capacity_source": "stima",
+  "city": "Mezzago",
+  "competition": {
+   "capacity_same_night": 300,
+   "events_same_night": 1,
+   "same_family": 0,
+   "strongest_rival": "Druso @ Druso"
+  },
+  "confidence": 0.9,
+  "date": "2027-01-08",
+  "day_note": null,
+  "end": null,
+  "entry": "gratis",
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "ingresso gratuito",
+  "first_seen": "2026-12-10",
+  "genre": "Rock / Jazz",
+  "genre_source": "locale (abitudine)",
+  "guests": [
+   {
+    "followers": null,
+    "instagram": "protagonista",
+    "level": null,
+    "name": "protagonista"
+   },
+   {
+    "followers": null,
+    "instagram": "pat_passiteatrali",
+    "level": null,
+    "name": "pat_passiteatrali"
+   }
+  ],
+  "handles": [
+   "pat_passiteatrali",
+   "protagonista"
+  ],
+  "headliner": null,
+  "id": "2027-01-08-bloom",
+  "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/950012130_18659406421014819_7614287285834671039_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=BQQWVFuvsJcQ7kNvwHaLqca&_nc_oc=AdpqcQQ2sFFFzJ8_k_rqUAArBYTmOU4vLZCN1RguSUb8Eu9smZz58iS5zH0kvRbuRrY&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=beTIlpn0ImIRY2hjruE1MA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWGlTz8NObOoplaJGuY9ZUp4AcgqE12R6bW4srwNUmjrQ&oe=6B203CB4",
+  "in_posts": true,
+  "km": 19.8,
+  "lead_days": 29,
+  "nightlife": true,
+  "party": null,
+  "posted": "2026-12-10T09:12+00:00",
+  "price": 0,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "rank_in_night": 2,
+  "room": null,
+  "scope": "zona",
+  "score": 35.7,
+  "score_parts": {
+   "capacity": 7.1,
+   "distance": 2.1,
+   "promoter": 0.0,
+   "venue_followers": 6.6
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": null,
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "dj set",
+  "urls": [
+   "https://www.instagram.com/p/DgwzCFlB7bI/"
+  ],
+  "venue": "Bloom",
+  "venue_followers": 16634,
+  "venue_instagram": "bloom_mezzago",
+  "venue_known": true,
+  "venue_type": "club",
+  "weekday": "venerdì"
+ },
  "2027-01-08-druso-pre": {
   "address": "Via Antonio Locatelli 17, 24020, Ranica",
   "brand": null,
@@ -39005,10 +39582,10 @@
   "capacity_source": "stima",
   "city": "Ranica",
   "competition": {
-   "capacity_same_night": 0,
-   "events_same_night": 0,
+   "capacity_same_night": 900,
+   "events_same_night": 1,
    "same_family": 0,
-   "strongest_rival": null
+   "strongest_rival": "Bloom @ Bloom"
   },
   "confidence": 0.95,
   "date": "2027-01-08",
@@ -39065,6 +39642,103 @@
   "venue_known": true,
   "venue_type": "live_club",
   "weekday": "venerdì"
+ },
+ "2027-01-09-bloom": {
+  "address": "Via Eugenio Curiel, 39, 20883 Mezzago MB",
+  "brand": null,
+  "capacity": 900,
+  "capacity_source": "stima",
+  "city": "Mezzago",
+  "competition": {
+   "capacity_same_night": 0,
+   "events_same_night": 0,
+   "same_family": 0,
+   "strongest_rival": null
+  },
+  "confidence": 0.9,
+  "date": "2027-01-09",
+  "day_note": null,
+  "end": null,
+  "entry": "a pagamento",
+  "family": "Altro",
+  "fascia": "serata",
+  "fascia_why": "ingresso a pagamento o in lista",
+  "first_seen": "2026-12-10",
+  "genre": "Rock / Hard Techno",
+  "genre_source": "post",
+  "guests": [
+   {
+    "followers": null,
+    "instagram": "baliba_festival",
+    "level": null,
+    "name": "baliba_festival"
+   },
+   {
+    "followers": null,
+    "instagram": "amo_noise",
+    "level": null,
+    "name": "amo_noise"
+   },
+   {
+    "followers": null,
+    "instagram": "alternative",
+    "level": null,
+    "name": "alternative"
+   },
+   {
+    "followers": null,
+    "instagram": "about.rude",
+    "level": null,
+    "name": "about.rude"
+   }
+  ],
+  "handles": [
+   "about.rude",
+   "alternative",
+   "amo_noise",
+   "baliba_festival",
+   "bloom_mezzago"
+  ],
+  "headliner": null,
+  "id": "2027-01-09-bloom",
+  "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/947900267_18658816000014819_2970047106031918458_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=051Rpcu-6ukQ7kNvwEg0Fyi&_nc_oc=AdqwpDhGs2LU9fQrIBx1_pE3jTI3XTbk8Xu3b_qipfJaKltDQKClH6AQxTkkxk411dU&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=beTIlpn0ImIRY2hjruE1MA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWt8oVi4lJXvL1GXm-QZx6JoMS41OCIvs7LjaVGoqpfYQ&oe=6B2065DD",
+  "in_posts": true,
+  "km": 19.8,
+  "lead_days": 32,
+  "nightlife": true,
+  "party": null,
+  "posted": "2026-12-08T10:09+00:00",
+  "price": 10,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "rank_in_night": 1,
+  "room": null,
+  "scope": "zona",
+  "score": 40.0,
+  "score_parts": {
+   "capacity": 7.1,
+   "guest": 0.0,
+   "promoter": 0.0,
+   "venue": 6.5,
+   "venue_followers": 6.6
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": null,
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "live",
+  "urls": [
+   "https://www.instagram.com/p/DgrwaeiCNEC/"
+  ],
+  "venue": "Bloom",
+  "venue_followers": 16634,
+  "venue_instagram": "bloom_mezzago",
+  "venue_known": true,
+  "venue_type": "club",
+  "weekday": "sabato"
  },
  "2027-01-09-orobia_climbing-main_room-pre": {
   "address": "Via Trento, 26, 24035 Curno BG",
@@ -39416,7 +40090,7 @@
   ],
   "headliner": null,
   "id": "2027-01-15-bloom",
-  "image": "https://scontent-dfw6-1.cdninstagram.com/v/t51.82787-15/916918391_18652886239014819_72885029480389872_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=zkbz-fQ2Y6YQ7kNvwHG2s3s&_nc_oc=AdqJ1VAyhQo4DG37wWNLFJq_0T-_sc7TLvhykzpHO9ANyHnAF8tuPYGa4azGqkezCWc&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=CwI0oXkK9W-hijhPaHShtQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWCk4hNmfV64xMF-u_h2c6kuPAHSworYNk6mw6Ro-YK-Q&oe=6B1A5BF2",
+  "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/916918391_18652886239014819_72885029480389872_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Az3c7B-_Yo0Q7kNvwHMqUZn&_nc_oc=AdriyT5-ibiIRknzfRybXe8qc-EPnCv0CiglpcXsV6Om40ihY8LLymalBAPJBRUVkaM&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=beTIlpn0ImIRY2hjruE1MA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWT-JlqCWnqhUzcllocTCxwqCJYTrD6BbOfafEHgh7PyQ&oe=6B204AB2",
   "in_posts": true,
   "km": 19.8,
   "lead_days": 59,
@@ -39449,7 +40123,7 @@
    "https://www.instagram.com/p/Df2ZEqYsXo3/"
   ],
   "venue": "Bloom",
-  "venue_followers": 16568,
+  "venue_followers": 16634,
   "venue_instagram": "bloom_mezzago",
   "venue_known": true,
   "venue_type": "club",
@@ -40240,7 +40914,7 @@
   ],
   "headliner": null,
   "id": "2027-03-13-bloom",
-  "image": "https://scontent-dfw5-3.cdninstagram.com/v/t51.82787-15/926586183_18655789687014819_6511925429886788759_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=pIHLitJA7McQ7kNvwGninLW&_nc_oc=Adpxw5pTN0Dbt4U4bQb-g0zLqlUXO3xASWEb1_WMQ4dlQApgMTqULU55Lg2qeB3S-NA&_nc_zt=23&_nc_ht=scontent-dfw5-3.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=CwI0oXkK9W-hijhPaHShtQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQW0HHrnDa4sN8jqg3cE7Wsk3NDDPIWEysd3e03MI-IjJg&oe=6B1A36BD",
+  "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/926586183_18655789687014819_6511925429886788759_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=h1TdnbDxf80Q7kNvwFZPIRL&_nc_oc=Adrv59XA01eoFN_n6w8omJHzFQx6yjlXoAl5xFAk53efnEDN_wgaU7RgouzsoWN4jXk&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=beTIlpn0ImIRY2hjruE1MA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWNFGR_YsV_BDa2Mcc0VQCfgu39RAI_Z0pHEIWTKb6JgQ&oe=6B205DBD",
   "in_posts": true,
   "km": 19.8,
   "lead_days": 106,
@@ -40273,7 +40947,7 @@
    "https://www.instagram.com/p/DgPwMEvM_cm/"
   ],
   "venue": "Bloom",
-  "venue_followers": 16568,
+  "venue_followers": 16634,
   "venue_instagram": "bloom_mezzago",
   "venue_known": true,
   "venue_type": "club",
@@ -40439,7 +41113,7 @@
   "handles": [],
   "headliner": null,
   "id": "2027-04-04-muretto_di_bergamo",
-  "image": "https://scontent-dfw5-2.cdninstagram.com/o1/v/t2/f2/m86/AQMbDbkX5Uq7ASxHQTsTiUlCfVe3Rqy5zvVDzXPlvrn_lFRjSrvQdiP4OYiXB2NC47Puz6jV37IJf9NKkqJbtusGTzMh8rn6tKAamJY.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-dfw5-2.cdninstagram.com&_nc_ohc=zA82128dztIQ7kNvwEYKuoZ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTg0ODE4NTcwOTUzOTMzLCJhc3NldF9hZ2VfZGF5cyI6MTAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=e6349d93c03ba581&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84QjIyRUE0NDdBNDI0RjVCOUQyNUU1NzdEMzRCNTE2MV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzk2OEVEQjdDREMyQjQ5QzQ4QjEyMEZCQkI0MTdGQThCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaak7iR_uu_AxUCKAJDMywXQELIcrAgxJwYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=K0t3dLssbH3vE2bc2WXJ-A&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9ujtV5k-gUZvjidu5DfzkbBZLssScJzgghaC4wbNgfzpBcVw-N647FOgoKsbT-OI-C5knt2335cxfKHV1t3__sHFK8HvJoRVnRilboqtMzpUb08b7f-fM7xA8zU9RJ4HNl7&oh=00_AQVG5aYRZrBhyojaPA6QfbAgRUPHmo2zQZZ8hRql8EHd-w&oe=6B16519A",
+  "image": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQMbDbkX5Uq7ASxHQTsTiUlCfVe3Rqy5zvVDzXPlvrn_lFRjSrvQdiP4OYiXB2NC47Puz6jV37IJf9NKkqJbtusGTzMh8rn6tKAamJY.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=hlRFX8kXUdgQ7kNvwFOqcle&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTg0ODE4NTcwOTUzOTMzLCJhc3NldF9hZ2VfZGF5cyI6MTQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=e6349d93c03ba581&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84QjIyRUE0NDdBNDI0RjVCOUQyNUU1NzdEMzRCNTE2MV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzk2OEVEQjdDREMyQjQ5QzQ4QjEyMEZCQkI0MTdGQThCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaak7iR_uu_AxUCKAJDMywXQELIcrAgxJwYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=xfRFj9K7ikd2s05slCuCLw&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxLXAn97y0TC2a-w1lhUgE6Lefwn957GmAihokFPwWmUxPuvX7UHX_v7nDzKG6jS5A4aD2Q-4jL-hKYvHU4C9qZ3kRMge0jnGfwBygDLXNJ_qGMzTVAtWST0R59r82jiyt9z&oh=00_AQVhhfoTeN5FURZ78Qlb1J8vltK3IpoXj1tpiXL_J6WVJA&oe=6B1C789A",
   "in_posts": true,
   "km": 0.6,
   "lead_days": 130,
@@ -40470,7 +41144,7 @@
    "https://www.instagram.com/reel/DgLPhnNi_Bp/"
   ],
   "venue": "MURETTO DI BERGAMO",
-  "venue_followers": 16488,
+  "venue_followers": 16553,
   "venue_instagram": "berghem_freestyle",
   "venue_known": true,
   "venue_type": "bar",
@@ -41180,7 +41854,7 @@
   "handles": [],
   "headliner": null,
   "id": "2027-09-01-pasticceria_bardoni",
-  "image": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/926657532_18136599929499712_4210641196870856246_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=GalEvmlXySgQ7kNvwGmzUro&_nc_oc=AdqDKpXhD87-E8UX3hUCjZjS5iNZrfgcQCc2LQOC076z_nHNH6P4iD7PQYYRB5_YSqE&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Y1BjInjf7x8mQvcacGK5jA&_nc_tpa=Q5bMBQIOTes5M_f66u9_xsmw4Vf09M9rA8c6VP3bUkYDATE-drTWYGJRmQUEYfbHfax3GFJplDhFFst35g&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQWFFmePIWthGNN7xhp0RCNalS-VbZ6FjYfsgKAtN_1gLw&oe=6B1A373D",
+  "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/926657532_18136599929499712_4210641196870856246_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=MeuRFu_jTHgQ7kNvwHS-kYu&_nc_oc=AdqhRxKpQ2Z53drbiLAiSmL64gtSpA2JmNcXaUCewG8cancUzOYJpajTSciwA1pVzac&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=TxOOp-bhPCi7poIxqu_aVQ&_nc_tpa=Q5bMBQKk9k4g66eGl_ro9bzFiCCAFpN1TzQHeWbiB7JrMcT2WgBtPt0IlEoIhdgDa_dvBpmG0AlAURWqog&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQXO6svxk5E_KNkwSqefAHqxxYGxDJPkUN_WhQzhA4xrmA&oe=6B205E3D",
   "in_posts": true,
   "km": 6.9,
   "lead_days": 273,
@@ -41211,7 +41885,7 @@
    "https://www.instagram.com/reel/DgdCprzHeNm/"
   ],
   "venue": "Pasticceria Bardoni",
-  "venue_followers": 1909,
+  "venue_followers": 1917,
   "venue_instagram": "bardoni_pasticceria",
   "venue_known": true,
   "venue_type": "bar",
@@ -41238,7 +41912,7 @@
   "handles": [],
   "headliner": null,
   "id": "2027-09-02-pasticceria_bardoni",
-  "image": "https://scontent-dfw6-2.cdninstagram.com/v/t51.82787-15/927317244_18136706513499712_4292648366583004404_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=LVenPginqBEQ7kNvwGbm1d2&_nc_oc=AdpdroxhPaGDXQGEQqZDKTUVzMAq4O7UVSRMESIaN2mTOvv6TLyoW-0t4AI-J1DQKQs&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Y1BjInjf7x8mQvcacGK5jA&_nc_tpa=Q5bMBQJYa0t-Bu4nz22765ivEm2aMWbqtN5RtHJcb-H-Fik-_ZZ8hSOJY40m0gK7goZwc1K16GzmNRFnyw&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQWf1UqWpqbOBjOcaNBufAIchzxQv6cERXk-e4IapFtFkA&oe=6B1A63DF",
+  "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/927317244_18136706513499712_4292648366583004404_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=_DinwrIwtZkQ7kNvwGuMJ_K&_nc_oc=AdpPFO3yrmswV2Aea8T8qJ0JmJ9SagV8RrlFIWOoejYzrecon12qhyldGduZod6Jc0c&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=TxOOp-bhPCi7poIxqu_aVQ&_nc_tpa=Q5bMBQLTEZC8SfnzesPIdx4cBL544to0TchiujUiW-5HPiJJ6wOq3ZL3cr6NfefDcaPUEa3M6Oeg2e-r5Q&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQXTzRpEtLUXHAIU9jOgOLaocL9ZmmzO4iNNB33qc6yEHQ&oe=6B20529F",
   "in_posts": true,
   "km": 6.9,
   "lead_days": 273,
@@ -41269,7 +41943,7 @@
    "https://www.instagram.com/reel/DgfkAFtFPFN/"
   ],
   "venue": "Pasticceria Bardoni",
-  "venue_followers": 1909,
+  "venue_followers": 1917,
   "venue_instagram": "bardoni_pasticceria",
   "venue_known": true,
   "venue_type": "bar",
@@ -41305,7 +41979,7 @@
   ],
   "headliner": null,
   "id": "2027-09-03-pasticceria_bardoni",
-  "image": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/942836314_18136805999499712_7771075590247362592_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=QabIRBLUp7IQ7kNvwG567E6&_nc_oc=AdrpSk6jCNdMTCr3tTHyvhGJtZLuovWfoFtLLMNX2IrjnTZ_waoquoxD26C1by7xi5A&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Y1BjInjf7x8mQvcacGK5jA&_nc_tpa=Q5bMBQIN3j7IwPdX2UuR12foqVHrKdIxRsQ5uL8d4m8dPQBPLb0SmILe1tZJWe9tPjIN8PSOErTLklD22Q&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQWKdf7L86nre_ubTqZmP_D3g2tTDYgKg57dE4fi0vaRwg&oe=6B1A486B",
+  "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/942836314_18136805999499712_7771075590247362592_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=FaOm893DRnsQ7kNvwERZOYx&_nc_oc=Ado32YEgQgyyhOz4_eotIAji6rGqhwtLjGXOkMCfKCREL7uOjelUhivhKmtmhGC2cSM&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=TxOOp-bhPCi7poIxqu_aVQ&_nc_tpa=Q5bMBQLnufwxM_OxESwOmFHzETLy4uq3QxwvkJ0ZH2RsD1hahvn4AugR6vBMq7pIW55ycW9U-eYrcrY0Og&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQWhhAIUFEiFOLei4KKWoeUVqCR1kpUm7Ce71QGi7x1_VA&oe=6B206F6B",
   "in_posts": true,
   "km": 6.9,
   "lead_days": 273,
@@ -41336,10 +42010,193 @@
    "https://www.instagram.com/reel/DgiHHv0xnsb/"
   ],
   "venue": "Pasticceria Bardoni",
-  "venue_followers": 1909,
+  "venue_followers": 1917,
   "venue_instagram": "bardoni_pasticceria",
   "venue_known": true,
   "venue_type": "bar",
   "weekday": "venerdì"
+ },
+ "2027-09-04-pasticceria_bardoni": {
+  "address": "L.go Pablo Picasso, 1, 24030 Paladina BG",
+  "brand": null,
+  "capacity": 50,
+  "capacity_source": "stima",
+  "city": null,
+  "confidence": 0.8,
+  "date": "2027-09-04",
+  "day_note": null,
+  "end": null,
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "tipo di evento: evento",
+  "first_seen": "2026-12-10",
+  "genre": null,
+  "genre_source": null,
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2027-09-04-pasticceria_bardoni",
+  "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/944780426_18136989176499712_4310698325290558952_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=JKxpfyfQKFoQ7kNvwFCj4Ds&_nc_oc=AdqI6WvBTQWS6mJqvzfqLDkVhyasVLc8hZ_AGjfyoVD91MpjTdNsr3s4Den1oplUbyI&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=TxOOp-bhPCi7poIxqu_aVQ&_nc_tpa=Q5bMBQIOTxGN_xuWAGahwnuwo_KYqsjUS4PxgSFOkbaDGaQ_fIp2L3XKGb83G3qEFauBPV3_NQzza0ZoLA&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUN_MdRBiJy_tYcV5ck2-_uHCAN4ms7cdcbrCIgaQUSQA&oe=6B206159",
+  "in_posts": true,
+  "km": 6.9,
+  "lead_days": 272,
+  "nightlife": false,
+  "party": null,
+  "posted": "2026-12-06T10:01+00:00",
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "room": null,
+  "scope": "zona",
+  "score": 25.5,
+  "score_parts": {
+   "capacity": 0.0,
+   "distance": 7.2,
+   "promoter": 0.0,
+   "venue_followers": 2.5
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": null,
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "evento",
+  "urls": [
+   "https://www.instagram.com/reel/DgmlzIxsTuE/"
+  ],
+  "venue": "Pasticceria Bardoni",
+  "venue_followers": 1917,
+  "venue_instagram": "bardoni_pasticceria",
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "sabato"
+ },
+ "2027-09-05-pasticceria_bardoni": {
+  "address": "L.go Pablo Picasso, 1, 24030 Paladina BG",
+  "brand": null,
+  "capacity": 50,
+  "capacity_source": "stima",
+  "city": null,
+  "confidence": 0.9,
+  "date": "2027-09-05",
+  "day_note": null,
+  "end": null,
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "tipo di evento: evento",
+  "first_seen": "2026-12-10",
+  "genre": null,
+  "genre_source": null,
+  "guests": [
+   {
+    "followers": null,
+    "instagram": "cioccolato",
+    "level": null,
+    "name": "cioccolato"
+   }
+  ],
+  "handles": [
+   "cioccolato"
+  ],
+  "headliner": null,
+  "id": "2027-09-05-pasticceria_bardoni",
+  "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/943302587_18137111171499712_7190714650433760258_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=lW-UG19FfrMQ7kNvwEi8wuf&_nc_oc=AdpB4XOhz3QiSCcy_kU8QpFSUp8mKQOpjIA8vrnp6A6J481cx2l9XMJRQ2CCx7F-2ek&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=TxOOp-bhPCi7poIxqu_aVQ&_nc_tpa=Q5bMBQK2m-cHvC8_ZP620Vwrcf7Zl4s4KlVYjyFXaPYHOjb1DAgdel7rsT9tty3x4Daqi7_7vRhHgCk1hA&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQW9XvodZcMNOznVyJBdqrpY8UCsiAXwly-6OzWB0Vkpdw&oe=6B20556B",
+  "in_posts": true,
+  "km": 6.9,
+  "lead_days": 272,
+  "nightlife": false,
+  "party": "Quasi",
+  "posted": "2026-12-07T13:10+00:00",
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "room": null,
+  "scope": "zona",
+  "score": 25.5,
+  "score_parts": {
+   "capacity": 0.0,
+   "distance": 7.2,
+   "promoter": 0.0,
+   "venue_followers": 2.5
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": null,
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "evento",
+  "urls": [
+   "https://www.instagram.com/reel/DgpgTh0sDaQ/"
+  ],
+  "venue": "Pasticceria Bardoni",
+  "venue_followers": 1917,
+  "venue_instagram": "bardoni_pasticceria",
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "domenica"
+ },
+ "2027-09-06-pasticceria_bardoni": {
+  "address": "L.go Pablo Picasso, 1, 24030 Paladina BG",
+  "brand": null,
+  "capacity": 50,
+  "capacity_source": "stima",
+  "city": null,
+  "confidence": 0.8,
+  "date": "2027-09-06",
+  "day_note": null,
+  "end": null,
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "tipo di evento: evento",
+  "first_seen": "2026-12-10",
+  "genre": null,
+  "genre_source": null,
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2027-09-06-pasticceria_bardoni",
+  "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/945969090_18137205932499712_8662985630374951385_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=RmixJQXtY2cQ7kNvwFjTElq&_nc_oc=AdoEVnpC48J7e_-mM0MK3Fsfgy4fE7MOmV_xFR2o2mVeD8NKT86SDsPP_4X5ROQUCso&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=TxOOp-bhPCi7poIxqu_aVQ&_nc_tpa=Q5bMBQK-SXbD7ieb6aKCaLSOfVWu4F6sAvz_SyqE-8DGFnxCHryQ-_OAVro2zplWeppfEDtidLKLOg2Ubw&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUYUwDh3Tvgnjyawot4eGnCCI4emEgcRRYz6myVvqTa3Q&oe=6B2057C0",
+  "in_posts": true,
+  "km": 6.9,
+  "lead_days": 272,
+  "nightlife": false,
+  "party": null,
+  "posted": "2026-12-08T09:12+00:00",
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "room": null,
+  "scope": "zona",
+  "score": 25.5,
+  "score_parts": {
+   "capacity": 0.0,
+   "distance": 7.2,
+   "promoter": 0.0,
+   "venue_followers": 2.5
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": null,
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "evento",
+  "urls": [
+   "https://www.instagram.com/reel/Dgrp3PGhfnH/"
+  ],
+  "venue": "Pasticceria Bardoni",
+  "venue_followers": 1917,
+  "venue_instagram": "bardoni_pasticceria",
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "lunedì"
  }
 }

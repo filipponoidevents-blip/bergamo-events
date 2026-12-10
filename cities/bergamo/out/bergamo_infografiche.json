@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-09T21:45",
+ "generated": "2026-12-10T10:55",
  "this_week": {
   "from": "2026-12-07",
   "to": "2026-12-13",
@@ -33,12 +33,30 @@
       "family": "Altro"
      }
     ],
+    "2026-12-10": [
+     {
+      "line1": "Fjord @ Bloom",
+      "line2": "Rock / Jazz",
+      "time": "17:30",
+      "score": 40.0,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
     "2026-12-11": [
      {
       "line1": "Miss DIVINA Fulvio Facchinetti @ Divina Music Bar",
       "line2": "",
       "time": "00:00",
       "score": 60.6,
+      "fascia": "serata",
+      "family": "Altro"
+     },
+     {
+      "line1": "Fjord @ Bloom",
+      "line2": "Rock / Jazz",
+      "time": "17:30",
+      "score": 40.0,
       "fascia": "serata",
       "family": "Altro"
      },
@@ -73,6 +91,14 @@
       "line2": "",
       "time": "00:00",
       "score": 60.6,
+      "fascia": "serata",
+      "family": "Altro"
+     },
+     {
+      "line1": "Fjord @ Bloom",
+      "line2": "Rock / Jazz",
+      "time": "17:30",
+      "score": 40.0,
       "fascia": "serata",
       "family": "Altro"
      },
@@ -526,14 +552,6 @@
      "family": "Altro"
     },
     {
-     "line1": "Bloom",
-     "line2": "Rock / Jazz",
-     "time": "00:00",
-     "score": 35.7,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
-    {
      "line1": "Quei Bravi Ragazzi",
      "line2": "live",
      "time": "22:00",
@@ -680,14 +698,6 @@
      "score": 19.1,
      "fascia": "preserata",
      "family": "Altro"
-    },
-    {
-     "line1": "Attacchi di swing Uno spettacolo di musica e comicita @ TAE Teatro",
-     "line2": "Jazz",
-     "time": "16:30",
-     "score": 12.6,
-     "fascia": "preserata",
-     "family": "Altro"
     }
    ]
   },
@@ -704,6 +714,7 @@
    "@inkclub_bergamo",
    "@consumazione",
    "@ninfeasocialclub",
+   "@bloom_mezzago",
    "@capogirojoyclub",
    "@thanka.official",
    "@contributo",
@@ -721,8 +732,7 @@
    "@bucolic.party",
    "@coreografie",
    "@elettronica",
-   "@lapasticceriadidario",
-   "@drusobg"
+   "@lapasticceriadidario"
   ],
   "hashtags": [
    "#bergamo",
@@ -959,6 +969,22 @@
      "score": 36.2,
      "fascia": "preserata",
      "family": "House / Elettronica"
+    },
+    {
+     "line1": "Serata delle campanine @ Chiesa Parrocchiale di San Giovanni Battista in Campagnola",
+     "line2": "live",
+     "time": "20:30",
+     "score": 25.6,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Concerto di Natale @ Chiesa Parrocchiale dei Santi Filippo e Giacomo Apostoli",
+     "line2": "live",
+     "time": "20:30",
+     "score": 16.6,
+     "fascia": "preserata",
+     "family": "Altro"
     }
    ],
    "2026-12-20": [
@@ -1736,12 +1762,30 @@
       "family": "Altro"
      }
     ],
+    "2026-12-10": [
+     {
+      "line1": "Fjord @ Bloom",
+      "line2": "Rock / Jazz",
+      "time": "17:30",
+      "score": 40.0,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
     "2026-12-11": [
      {
       "line1": "Miss DIVINA Fulvio Facchinetti @ Divina Music Bar",
       "line2": "",
       "time": "00:00",
       "score": 60.6,
+      "fascia": "serata",
+      "family": "Altro"
+     },
+     {
+      "line1": "Fjord @ Bloom",
+      "line2": "Rock / Jazz",
+      "time": "17:30",
+      "score": 40.0,
       "fascia": "serata",
       "family": "Altro"
      },
@@ -1780,6 +1824,14 @@
       "family": "Altro"
      },
      {
+      "line1": "Fjord @ Bloom",
+      "line2": "Rock / Jazz",
+      "time": "17:30",
+      "score": 40.0,
+      "fascia": "serata",
+      "family": "Altro"
+     },
+     {
       "line1": "Bucolic Party @ Ink Club",
       "line2": "Altro",
       "time": "21:30",
@@ -1791,9 +1843,9 @@
     "2026-12-22": [
      {
       "line1": "Alive @ Vibe Club",
-      "line2": "School Party",
+      "line2": "School Party, Neima Ezza",
       "time": "00:00",
-      "score": 50.6,
+      "score": 70.7,
       "fascia": "serata",
       "family": "Altro"
      }
@@ -2479,14 +2531,6 @@
      "family": "Altro"
     },
     {
-     "line1": "Bloom",
-     "line2": "Rock / Jazz",
-     "time": "00:00",
-     "score": 35.7,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
-    {
      "line1": "Quei Bravi Ragazzi",
      "line2": "live",
      "time": "22:00",
@@ -2633,14 +2677,6 @@
      "score": 19.1,
      "fascia": "preserata",
      "family": "Altro"
-    },
-    {
-     "line1": "Attacchi di swing Uno spettacolo di musica e comicita @ TAE Teatro",
-     "line2": "Jazz",
-     "time": "16:30",
-     "score": 12.6,
-     "fascia": "preserata",
-     "family": "Altro"
     }
    ],
    "2026-12-14": [
@@ -2779,6 +2815,22 @@
      "score": 36.2,
      "fascia": "preserata",
      "family": "House / Elettronica"
+    },
+    {
+     "line1": "Serata delle campanine @ Chiesa Parrocchiale di San Giovanni Battista in Campagnola",
+     "line2": "live",
+     "time": "20:30",
+     "score": 25.6,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Concerto di Natale @ Chiesa Parrocchiale dei Santi Filippo e Giacomo Apostoli",
+     "line2": "live",
+     "time": "20:30",
+     "score": 16.6,
+     "fascia": "preserata",
+     "family": "Altro"
     }
    ],
    "2026-12-20": [
@@ -2929,6 +2981,7 @@
    "@nxtbergamo",
    "@inkclub_bergamo",
    "@capogirojoyclub",
+   "@bloom_mezzago",
    "@afrodylanofficial",
    "@kellerfactory_",
    "@sommet_night",
@@ -2944,8 +2997,7 @@
    "@divinabergamo",
    "@missdivina1",
    "@daste_bergamo",
-   "@circolinomalpensata_bergamo",
-   "@bloom_mezzago"
+   "@circolinomalpensata_bergamo"
   ],
   "hashtags": [
    "#bergamo",
@@ -2960,6 +3012,7 @@
   "dates_with_serate": [
    "2027-01-01",
    "2027-01-02",
+   "2027-01-09",
    "2027-01-15",
    "2027-01-23"
   ],
@@ -3007,6 +3060,16 @@
       "family": "Altro"
      }
     ],
+    "2027-01-09": [
+     {
+      "line1": "Bloom",
+      "line2": "Rock / Hard Techno",
+      "time": "00:00",
+      "score": 40.0,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
     "2027-01-15": [
      {
       "line1": "Bloom",
@@ -3038,6 +3101,14 @@
      "score": 49.8,
      "fascia": "preserata",
      "family": "House / Elettronica"
+    },
+    {
+     "line1": "Bloom",
+     "line2": "Rock / Jazz",
+     "time": "00:00",
+     "score": 35.7,
+     "fascia": "preserata",
+     "family": "Altro"
     }
    ],
    "2027-01-09": [
@@ -3092,6 +3163,7 @@
   "big_events": [],
   "caption_handles": [
    "@drusobg",
+   "@bloom_mezzago",
    "@bolgia.official",
    "@galactica.festival",
    "@alignment__official",
@@ -3105,17 +3177,21 @@
    "@utopia.direction",
    "@touch.of.devil",
    "@500hp_metalband",
+   "@protagonista",
+   "@pat_passiteatrali",
+   "@baliba_festival",
+   "@amo_noise",
+   "@alternative",
+   "@about.rude",
    "@and.vcr",
    "@lorenzobani_",
    "@kubrick23",
    "@analogica_milano",
-   "@bloom_mezzago",
    "@disponibilita",
    "@oroneroloveandmusic",
    "@metempsicosi_official",
    "@joykitikonti_",
-   "@principe_maurice",
-   "@tricarico_official"
+   "@principe_maurice"
   ],
   "hashtags": [
    "#bergamo",
