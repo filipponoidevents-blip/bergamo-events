@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-10T10:55",
+ "generated": "2026-12-11T06:15",
  "this_week": {
   "from": "2026-12-07",
   "to": "2026-12-13",
@@ -305,6 +305,14 @@
       "score": 52.5,
       "fascia": "serata",
       "family": "Commerciale"
+     },
+     {
+      "line1": "DiscoDance @ Queen Club",
+      "line2": "Dance",
+      "time": "22:30",
+      "score": 36.1,
+      "fascia": "serata",
+      "family": "Commerciale"
      }
     ],
     "2026-12-12": [
@@ -313,6 +321,22 @@
       "line2": "Commerciale 360",
       "time": "00:00",
       "score": 45.9,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Capogiro",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 37.3,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Chewing Gum @ Queen Club",
+      "line2": "Commerciale",
+      "time": "22:30",
+      "score": 36.1,
       "fascia": "serata",
       "family": "Commerciale"
      }
@@ -536,9 +560,17 @@
      "family": "Altro"
     },
     {
+     "line1": "Tonino Carotone @ Druso",
+     "line2": "Rock",
+     "time": "22:00",
+     "score": 49.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Cheri @ MINT",
      "line2": "Commerciale",
-     "time": "00:00",
+     "time": "21:00",
      "score": 47.2,
      "fascia": "preserata",
      "family": "Commerciale"
@@ -568,6 +600,14 @@
      "score": 58.6,
      "fascia": "preserata",
      "family": "Commerciale"
+    },
+    {
+     "line1": "Apericena A Buffet @ LOFT Bergamo",
+     "line2": "House",
+     "time": "21:00",
+     "score": 43.6,
+     "fascia": "preserata",
+     "family": "House / Elettronica"
     },
     {
      "line1": "Rude Night Chapter 01 @ Pacì Paciana",
@@ -600,6 +640,14 @@
      "score": 34.8,
      "fascia": "preserata",
      "family": "Altro"
+    },
+    {
+     "line1": "Sommet @ Unplug Bar",
+     "line2": "House, VIII. Deslumbre",
+     "time": "00:00",
+     "score": 34.0,
+     "fascia": "preserata",
+     "family": "House / Elettronica"
     },
     {
      "line1": "Revel Treviglio",
@@ -652,6 +700,14 @@
      "family": "House / Elettronica"
     },
     {
+     "line1": "Flaco Biondini, Ellade Bandini e Nik Mazzucconi @ Druso",
+     "line2": "Rock",
+     "time": "18:00",
+     "score": 49.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Queen Club",
      "line2": "Commerciale",
      "time": "19:00",
@@ -698,27 +754,37 @@
      "score": 19.1,
      "fascia": "preserata",
      "family": "Altro"
+    },
+    {
+     "line1": "Concerto di Natale Christmas 'n' Roll @ Oratorio di Casnigo",
+     "line2": "live",
+     "time": "16:30",
+     "score": 7.8,
+     "fascia": "preserata",
+     "family": "Altro"
     }
    ]
   },
   "big_events": [],
   "caption_handles": [
-   "@zeroclub.bg",
-   "@prenotazione",
    "@discoteca_queen",
+   "@zeroclub.bg",
+   "@consumazione",
+   "@prenotazione",
    "@vibetheclub",
    "@nxtbergamo",
    "@divinabergamo",
    "@missdivina1",
    "@bolgia.official",
+   "@drusobg",
+   "@capogirojoyclub",
    "@inkclub_bergamo",
-   "@consumazione",
    "@ninfeasocialclub",
    "@bloom_mezzago",
-   "@capogirojoyclub",
    "@thanka.official",
    "@contributo",
    "@sabbiemobili_official",
+   "@sommet_night",
    "@theboxbergamo",
    "@quei_bravi_ragazzi_bg",
    "@easy_drinkandfood",
@@ -730,9 +796,7 @@
    "@pezza_band",
    "@nikita__land",
    "@bucolic.party",
-   "@coreografie",
-   "@elettronica",
-   "@lapasticceriadidario"
+   "@coreografie"
   ],
   "hashtags": [
    "#bergamo",
@@ -756,6 +820,14 @@
       "line2": "Commerciale 360",
       "time": "00:00",
       "score": 45.9,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Queen Club",
+      "line2": "Latino / Commerciale",
+      "time": "00:00",
+      "score": 35.7,
       "fascia": "serata",
       "family": "Commerciale"
      }
@@ -971,7 +1043,7 @@
      "family": "House / Elettronica"
     },
     {
-     "line1": "Serata delle campanine @ Chiesa Parrocchiale di San Giovanni Battista in Campagnola",
+     "line1": "Concerto di Natale @ Chiesa Parrocchiale di San Giovanni Battista in Campagnola",
      "line2": "live",
      "time": "20:30",
      "score": 25.6,
@@ -979,15 +1051,23 @@
      "family": "Altro"
     },
     {
-     "line1": "Concerto di Natale @ Chiesa Parrocchiale dei Santi Filippo e Giacomo Apostoli",
+     "line1": "Concerto natalizio del Premiato Corpo Musicale @ Centro storico",
      "line2": "live",
-     "time": "20:30",
-     "score": 16.6,
+     "time": "15:00",
+     "score": 3.0,
      "fascia": "preserata",
      "family": "Altro"
     }
    ],
    "2026-12-20": [
+    {
+     "line1": "Concerto del Corpo Musicale Elia Astori di Nese @ ChorusLife",
+     "line2": "Live",
+     "time": "10:00",
+     "score": 56.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
     {
      "line1": "Code @ Druso",
      "line2": "Hard Techno",
@@ -1003,6 +1083,14 @@
      "score": 44.0,
      "fascia": "preserata",
      "family": "Altro"
+    },
+    {
+     "line1": "Concerto Gospel @ Piazza Umberto I",
+     "line2": "live",
+     "time": "15:30",
+     "score": 19.1,
+     "fascia": "preserata",
+     "family": "Altro"
     }
    ]
   },
@@ -1010,12 +1098,13 @@
   "caption_handles": [
    "@zeroclub.bg",
    "@drusobg",
+   "@choruslife.bergamo",
    "@prenotazione",
    "@ninfeasocialclub",
    "@galactica.festival",
    "@arya.lounge",
    "@please.nights",
-   "@choruslife.bergamo",
+   "@discoteca_queen",
    "@nikita__land",
    "@performance",
    "@elettronica",
@@ -1036,8 +1125,7 @@
    "@francesco_fanucchi_",
    "@csapacipaciana",
    "@artu.ro.col",
-   "@carlo_manti",
-   "@hoxan606"
+   "@carlo_manti"
   ],
   "hashtags": [
    "#bergamo",
@@ -1304,6 +1392,14 @@
       "score": 52.5,
       "fascia": "serata",
       "family": "Commerciale"
+     },
+     {
+      "line1": "DiscoDance @ Queen Club",
+      "line2": "Dance",
+      "time": "22:30",
+      "score": 36.1,
+      "fascia": "serata",
+      "family": "Commerciale"
      }
     ],
     "2026-12-12": [
@@ -1314,6 +1410,22 @@
       "score": 45.9,
       "fascia": "serata",
       "family": "Commerciale"
+     },
+     {
+      "line1": "Capogiro",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 37.3,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Chewing Gum @ Queen Club",
+      "line2": "Commerciale",
+      "time": "22:30",
+      "score": 36.1,
+      "fascia": "serata",
+      "family": "Commerciale"
      }
     ],
     "2026-12-16": [
@@ -1322,6 +1434,14 @@
       "line2": "Commerciale 360",
       "time": "00:00",
       "score": 45.9,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Queen Club",
+      "line2": "Latino / Commerciale",
+      "time": "00:00",
+      "score": 35.7,
       "fascia": "serata",
       "family": "Commerciale"
      }
@@ -1661,9 +1781,17 @@
      },
      {
       "line1": "Hidden Hell @ Zero Club",
-      "line2": "Hard Techno",
+      "line2": "Hard Techno, KYMERA (IT)",
       "time": "00:00",
-      "score": 51.7,
+      "score": 61.7,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
+      "line1": "Hidden Hell @ Zero Club",
+      "line2": "Hard Techno, club room",
+      "time": "00:00",
+      "score": 37.5,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -2515,9 +2643,17 @@
      "family": "Altro"
     },
     {
+     "line1": "Tonino Carotone @ Druso",
+     "line2": "Rock",
+     "time": "22:00",
+     "score": 49.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Cheri @ MINT",
      "line2": "Commerciale",
-     "time": "00:00",
+     "time": "21:00",
      "score": 47.2,
      "fascia": "preserata",
      "family": "Commerciale"
@@ -2547,6 +2683,14 @@
      "score": 58.6,
      "fascia": "preserata",
      "family": "Commerciale"
+    },
+    {
+     "line1": "Apericena A Buffet @ LOFT Bergamo",
+     "line2": "House",
+     "time": "21:00",
+     "score": 43.6,
+     "fascia": "preserata",
+     "family": "House / Elettronica"
     },
     {
      "line1": "Rude Night Chapter 01 @ Pacì Paciana",
@@ -2579,6 +2723,14 @@
      "score": 34.8,
      "fascia": "preserata",
      "family": "Altro"
+    },
+    {
+     "line1": "Sommet @ Unplug Bar",
+     "line2": "House, VIII. Deslumbre",
+     "time": "00:00",
+     "score": 34.0,
+     "fascia": "preserata",
+     "family": "House / Elettronica"
     },
     {
      "line1": "Revel Treviglio",
@@ -2631,6 +2783,14 @@
      "family": "House / Elettronica"
     },
     {
+     "line1": "Flaco Biondini, Ellade Bandini e Nik Mazzucconi @ Druso",
+     "line2": "Rock",
+     "time": "18:00",
+     "score": 49.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Queen Club",
      "line2": "Commerciale",
      "time": "19:00",
@@ -2675,6 +2835,14 @@
      "line2": "live",
      "time": "16:00",
      "score": 19.1,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Concerto di Natale Christmas 'n' Roll @ Oratorio di Casnigo",
+     "line2": "live",
+     "time": "16:30",
+     "score": 7.8,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -2817,7 +2985,7 @@
      "family": "House / Elettronica"
     },
     {
-     "line1": "Serata delle campanine @ Chiesa Parrocchiale di San Giovanni Battista in Campagnola",
+     "line1": "Concerto di Natale @ Chiesa Parrocchiale di San Giovanni Battista in Campagnola",
      "line2": "live",
      "time": "20:30",
      "score": 25.6,
@@ -2825,15 +2993,23 @@
      "family": "Altro"
     },
     {
-     "line1": "Concerto di Natale @ Chiesa Parrocchiale dei Santi Filippo e Giacomo Apostoli",
+     "line1": "Concerto natalizio del Premiato Corpo Musicale @ Centro storico",
      "line2": "live",
-     "time": "20:30",
-     "score": 16.6,
+     "time": "15:00",
+     "score": 3.0,
      "fascia": "preserata",
      "family": "Altro"
     }
    ],
    "2026-12-20": [
+    {
+     "line1": "Concerto del Corpo Musicale Elia Astori di Nese @ ChorusLife",
+     "line2": "Live",
+     "time": "10:00",
+     "score": 56.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
     {
      "line1": "Code @ Druso",
      "line2": "Hard Techno",
@@ -2847,6 +3023,14 @@
      "line2": "dj set",
      "time": "00:00",
      "score": 44.0,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Concerto Gospel @ Piazza Umberto I",
+     "line2": "live",
+     "time": "15:30",
+     "score": 19.1,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -2969,24 +3153,25 @@
   "big_events": [],
   "caption_handles": [
    "@zeroclub.bg",
-   "@prenotazione",
    "@drusobg",
-   "@ninfeasocialclub",
-   "@vibetheclub",
+   "@prenotazione",
    "@discoteca_queen",
+   "@ninfeasocialclub",
    "@consumazione",
+   "@vibetheclub",
    "@decibel_club",
    "@bolgia.official",
    "@please.nights",
    "@nxtbergamo",
-   "@inkclub_bergamo",
    "@capogirojoyclub",
+   "@inkclub_bergamo",
+   "@sommet_night",
    "@bloom_mezzago",
    "@afrodylanofficial",
    "@kellerfactory_",
-   "@sommet_night",
    "@nikita__land",
    "@galactica.festival",
+   "@choruslife.bergamo",
    "@revel_treviglio",
    "@desir.night",
    "@dnaproject__",
@@ -2996,8 +3181,7 @@
    "@officinapanarari",
    "@divinabergamo",
    "@missdivina1",
-   "@daste_bergamo",
-   "@circolinomalpensata_bergamo"
+   "@daste_bergamo"
   ],
   "hashtags": [
    "#bergamo",
@@ -3062,10 +3246,10 @@
     ],
     "2027-01-09": [
      {
-      "line1": "Bloom",
+      "line1": "RUDE @ Bloom",
       "line2": "Rock / Hard Techno",
       "time": "00:00",
-      "score": 40.0,
+      "score": 40.8,
       "fascia": "serata",
       "family": "Altro"
      }
@@ -3103,7 +3287,7 @@
      "family": "House / Elettronica"
     },
     {
-     "line1": "Bloom",
+     "line1": "PaT - Passi Teatrali @ Bloom",
      "line2": "Rock / Jazz",
      "time": "00:00",
      "score": 35.7,
@@ -3177,12 +3361,11 @@
    "@utopia.direction",
    "@touch.of.devil",
    "@500hp_metalband",
-   "@protagonista",
    "@pat_passiteatrali",
-   "@baliba_festival",
+   "@protagonista",
+   "@about.rude",
    "@amo_noise",
    "@alternative",
-   "@about.rude",
    "@and.vcr",
    "@lorenzobani_",
    "@kubrick23",
@@ -3191,7 +3374,8 @@
    "@oroneroloveandmusic",
    "@metempsicosi_official",
    "@joykitikonti_",
-   "@principe_maurice"
+   "@principe_maurice",
+   "@tricarico_official"
   ],
   "hashtags": [
    "#bergamo",

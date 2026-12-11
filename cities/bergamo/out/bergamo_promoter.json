@@ -1,52 +1,20 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-10T10:55",
+ "generated": "2026-12-11T06:15",
  "nights": [
-  {
-   "date": "2026-12-10",
-   "weekday": "giovedì",
-   "note": null,
-   "weekend_like": false,
-   "events": 2,
-   "load": 106.0,
-   "level": "media",
-   "capacity_taken": 3900,
-   "by_family": {
-    "House / Elettronica": 1,
-    "Hip Hop / Trap": 0,
-    "Commerciale": 0,
-    "Altro": 1
-   },
-   "missing_families": [
-    "Hip Hop / Trap",
-    "Commerciale"
-   ],
-   "top": [
-    {
-     "title": "[Techno, Hard Techno] Bolgia · Galactica Festival",
-     "score": 66.0,
-     "capacity": 3000
-    },
-    {
-     "title": "[Rock / Jazz] Bloom · Fjord",
-     "score": 40.0,
-     "capacity": 900
-    }
-   ]
-  },
   {
    "date": "2026-12-11",
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 9,
-   "load": 345.7,
-   "level": "media",
-   "capacity_taken": 5050,
+   "events": 10,
+   "load": 381.8,
+   "level": "piena",
+   "capacity_taken": 5450,
    "by_family": {
     "House / Elettronica": 3,
     "Hip Hop / Trap": 0,
-    "Commerciale": 1,
+    "Commerciale": 2,
     "Altro": 5
    },
    "missing_families": [
@@ -85,14 +53,14 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 9,
-   "load": 430.7,
+   "events": 11,
+   "load": 504.1,
    "level": "piena",
-   "capacity_taken": 7400,
+   "capacity_taken": 8400,
    "by_family": {
     "House / Elettronica": 4,
     "Hip Hop / Trap": 1,
-    "Commerciale": 1,
+    "Commerciale": 3,
     "Altro": 3
    },
    "missing_families": [],
@@ -195,14 +163,14 @@
    "weekday": "mercoledì",
    "note": null,
    "weekend_like": false,
-   "events": 1,
-   "load": 45.9,
-   "level": "tranquilla",
-   "capacity_taken": 500,
+   "events": 2,
+   "load": 81.6,
+   "level": "media",
+   "capacity_taken": 900,
    "by_family": {
     "House / Elettronica": 0,
     "Hip Hop / Trap": 0,
-    "Commerciale": 1,
+    "Commerciale": 2,
     "Altro": 0
    },
    "missing_families": [
@@ -214,6 +182,11 @@
      "title": "[Commerciale 360] Zero Club · Please",
      "score": 45.9,
      "capacity": 500
+    },
+    {
+     "title": "[Latino / Commerciale] Queen Club",
+     "score": 35.7,
+     "capacity": 400
     }
    ]
   },
@@ -449,12 +422,12 @@
    "weekday": "venerdì",
    "note": "prefestivo (Santo Stefano)",
    "weekend_like": true,
-   "events": 3,
-   "load": 191.2,
+   "events": 4,
+   "load": 238.7,
    "level": "media",
-   "capacity_taken": 3900,
+   "capacity_taken": 4000,
    "by_family": {
-    "House / Elettronica": 2,
+    "House / Elettronica": 3,
     "Hip Hop / Trap": 0,
     "Commerciale": 1,
     "Altro": 0
@@ -469,14 +442,19 @@
      "capacity": 3000
     },
     {
-     "title": "[Hard Techno] Zero Club · Hidden Hell",
-     "score": 51.7,
+     "title": "[Hard Techno] Zero Club · Hidden Hell w/ KYMERA (IT)",
+     "score": 61.7,
      "capacity": 500
     },
     {
      "title": "[Afro / Reggaeton] Queen Club · Afrodylan",
      "score": 47.7,
      "capacity": 400
+    },
+    {
+     "title": "[Hard Techno] Zero Club (club room) · Hidden Hell",
+     "score": 37.5,
+     "capacity": 100
     }
    ]
   },
@@ -860,7 +838,7 @@
    "note": null,
    "weekend_like": true,
    "events": 1,
-   "load": 40.0,
+   "load": 40.8,
    "level": "non ancora annunciata",
    "capacity_taken": 900,
    "by_family": {
@@ -876,8 +854,8 @@
    ],
    "top": [
     {
-     "title": "[Rock / Hard Techno] Bloom",
-     "score": 40.0,
+     "title": "[Rock / Hard Techno] Bloom · RUDE",
+     "score": 40.8,
      "capacity": 900
     }
    ]
@@ -2177,6 +2155,28 @@
   {
    "date": "2027-03-09",
    "weekday": "martedì",
+   "note": null,
+   "weekend_like": false,
+   "events": 0,
+   "load": 0,
+   "level": "non ancora annunciata",
+   "capacity_taken": 0,
+   "by_family": {
+    "House / Elettronica": 0,
+    "Hip Hop / Trap": 0,
+    "Commerciale": 0,
+    "Altro": 0
+   },
+   "missing_families": [
+    "House / Elettronica",
+    "Hip Hop / Trap",
+    "Commerciale"
+   ],
+   "top": []
+  },
+  {
+   "date": "2027-03-10",
+   "weekday": "mercoledì",
    "note": null,
    "weekend_like": false,
    "events": 0,

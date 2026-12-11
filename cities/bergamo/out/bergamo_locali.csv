@@ -6,6 +6,7 @@ Cosmo Food Club;bar;;Bergamo;0.0;cosmo.food.club;2358;;;3;;conoscenze
 Marienplatz;bar;via Pignolo 37, Bergamo;Bergamo;0.2;;;100;stima;;1.7;eventi
 I-Lounge;bar;Via Borgo Palazzo, 34, 24125 Bergamo BG;;0.3;;;100;stima;;1.7;google
 Circolo Artistico Bergamasco;live_club;Via Malj Tabajani, 4, 24121 Bergamo BG;;0.4;;;400;stima;;3.5;google
+Chiesa dei Santi Bartolomeo e Stefano;bar;Largo Bortolo Belotti, 1, 24121 Bergamo BG;;0.5;;;100;stima;;1.7;eventi
 Chiesa parrocchiale di Sant’Anna;bar;Via Borgo Palazzo, 49, 24125 Bergamo BG;;0.5;;;100;stima;;1.7;eventi
 Via Binda 29, Milano;bar;Via Binda 29;Bergamo;0.5;;;100;stima;;1.7;eventi
 Bar Arkadia Bergamo;bar;Via Foro Boario, 13, 24121 Bergamo BG;;0.6;;;100;stima;;1.7;google
@@ -75,7 +76,7 @@ Harlem Food, Drink&More;bar;Via dello Statuto, 19, 24128 Bergamo BG;;1.7;harlem_
 Ink Club;live_club;Via Giosuè Carducci 4/b, 24127;;1.7;inkclub_bergamo;14773;200;stima;5;5.8;osm, google
 La Marianna - Bergamo;bar;L.go Colle Aperto, 4, 24129 Bergamo BG;;1.7;lamarianna.it;;100;stima;;1.7;google
 Unplug Bar;bar;Via Broseta, 57f, 24128 Bergamo BG;;1.7;unplug__bg;3236;50;stima;3;2.2;google
-Lazzaretto;open_air;Piazzale Goisis 6, Bergamo;Bergamo;1.7;lazzaretto_bergamo_estate;11519;2000;;6;;conoscenze
+Lazzaretto;open_air;Piazzale Goisis 6, Bergamo;Bergamo;1.7;lazzaretto_bergamo_estate;11518;2000;;6;;conoscenze
 Bar 30&Lode;bar;Via dei Caniana, 3, 24100 Bergamo BG;;1.8;bar30elode;1176;100;stima;3;1.7;google
 Edoné;live_club;Via Agostino Gemelli, 17, 24124 Bergamo BG;;1.8;edonebergamo;29937;{'summer': 3000, 'winter': 100};stima;5;4.5;google
 Lounge Bar The Bliss;bar;Via Giovanni Carnovali, 80, 24126 Bergamo BG;;1.8;;;100;stima;;1.7;google
@@ -122,7 +123,7 @@ via Palestro 14, Milano;bar;via Palestro 14;Azzano San Paolo;4.2;;;100;stima;;1.
 Barry's;bar;Via per Grumello, 57, 24127 Bergamo BG;;4.3;barrys__;9745;100;stima;3;1.7;google
 Karma Lounge;bar;Viale Europa, 2/M, 24048 Treviolo BG;;4.3;karma_lounge_official_;5170;500;stima;3;4.1;google
 LATIN FLAG;bar;Via Corso Roma 1 ,Seriate;Seriate;4.3;latin_flag;1238;50;stima;;1.7;instagram
-LOFT Bergamo;club;Via Stezzano, 18, 24052 Azzano San Paolo BG;;4.3;loft.bergamo;11000;200;stima;6;6.1;google
+LOFT Bergamo;club;Via Stezzano, 18, 24052 Azzano San Paolo BG;;4.3;loft.bergamo;11119;200;stima;6;6.1;google
 Cineteatro Gavazzeni;bar;Via Carlo Cattaneo, 1, 24068 Seriate BG;;4.4;cineteatrogavazzeni;4668;100;stima;;3.0;eventi
 Dolce Pausa;bar;Via Donadoni, 1, 24066 Pedrengo BG;;4.4;;;100;stima;;1.7;google
 Spazio Marconi;bar;Via Guglielmo Marconi, 40, 24068 Seriate BG;;4.4;;;100;stima;;1.7;google
@@ -136,7 +137,7 @@ PDF Motociclette;bar;Via per Grumello, 61, 24127 Bergamo BG;;4.6;;;100;stima;;1.
 Spazio Eventi Kilometro Rosso;live_club;Via Stezzano, 87, 24126 Bergamo BG;;4.6;kilometrorosso;6506;450;stima;;5.1;google
 Caffelatte;bar;Viale Fratelli Kennedy, 18, 24066 Pedrengo BG;;4.7;;;100;stima;;1.7;google
 Morotti Monica Maria;bar;Viale Fratelli Kennedy, 18, 24066 Pedrengo BG;;4.7;;;100;stima;;1.7;google
-Capogiro;club;Via Trento, 14, 24035 Curno BG;;4.8;capogirojoyclub;17879;600;stima;6;4.1;osm, google
+Capogiro;club;Via Trento, 14, 24035 Curno BG;;4.8;capogirojoyclub;17917;600;stima;6;4.1;osm, google
 Pasticceria Florian;bar;Viale Fratelli Kennedy, 29, 24066 Pedrengo BG;;4.8;;;100;stima;;1.7;google
 Ploom Reseller - Bar Breakfast;bar;Via Martiri della Libertà, 9C, 24010 Sorisole BG;;4.8;;;100;stima;;1.7;google
 The Bros Pastry Lab;bar;Via IV Novembre, 10, 24040 Lallio BG;;4.9;;;100;stima;;1.7;google
@@ -164,7 +165,7 @@ Moonlight;bar;Via Levata, 23, 24068 Seriate BG;;6.1;;;100;stima;;1.7;google
 Forneria Cortinovis. Panetteria, caffetteria, aperitivi, pasticceria;bar;Via Monte Negrone, 2/A, 24020 Negrone BG;;6.2;;;100;stima;;1.7;google
 Inno's Cafe;bar;Corso Europa Unita, 2, 24030 Valbrembo BG;;6.2;;;100;stima;;1.7;google
 Kraken Factory;bar;Viale Piave, 58, 24022 Alzano Lombardo BG;;6.2;krakenfactory.it;;100;stima;;1.7;google
-Queen Club;club;Via Levata, 18, 24068 Cassinone BG;;6.2;discoteca_queen;17600;400;stima;6;4.1;google
+Queen Club;club;Via Levata, 18, 24068 Cassinone BG;;6.2;discoteca_queen;17839;400;stima;6;4.1;google
 PalaZanica;live_club;;;6.3;;;400;stima;;3.5;osm
 VOG Summer;club;Via Pastrengo, 7/I, 24068 Seriate BG;;6.4;;;500;stima;;4.1;google
 Alkimia Food & Drink;bar;Via Trento, 2/A, 24048 Treviolo BG;;6.5;;;100;stima;;1.7;google
@@ -263,9 +264,9 @@ Circolo Arci;live_club;Via Banzolini Storti, 2, 24060 Chiuduno BG;;14.5;;;400;st
 D'Oc Cafe' 56 Di Innocenti Claudia;bar;VIA PAPA GIOVANNI XXIII, 56, 24040 Bottanuco BG;;14.5;;;100;stima;;1.7;google
 Botanic Fusion & Cocktail;bar;Corso Europa, 27, 24040 Arcene BG;;14.7;;;100;stima;;1.7;google
 Tiny Club;bar;Piazza Martiri di Cefalonia, 3, 24020 Cene BG;;14.7;;;100;stima;;1.7;google
-Sala della comunita;bar;Via A. Locatelli, Via Roma, 24040 Bottanuco BG;;14.9;;;100;stima;;1.7;eventi
+Sala della comunita;bar;Via A. Locatelli, Via Roma, 24040 Bottanuco BG;;14.9;amicidelteatrobottanuco;76;50;stima;;1.2;eventi
 Barmusicmovida;bar;Via Trieste, 38, 24060 Chiuduno BG;;15.0;;;100;stima;;1.7;google
-MINT;club;Via Trieste, 38, 24060 Chiuduno BG;;15.0;mint_lounge;15439;200;stima;6;6.5;google
+MINT;club;Via Trieste, 38, 24060 Chiuduno BG;;15.0;mint_lounge;15432;200;stima;6;6.5;google
 Delblaco Lunch & Bar;bar;;Lurano;15.1;delblacobar;546;;;3;;conoscenze
 Bar On Off;bar;Via S. Rocco, 988, 24033 Calusco d'Adda BG;;15.2;;;100;stima;;1.7;google
 Le cave del ceppo;live_club;;;15.5;;;400;stima;;3.5;osm
@@ -299,6 +300,7 @@ Mais - Pasticceria Gelateria Caffetteria;bar;Via Italia, 48, 20874 Busnago MB;;1
 Discoteca Dal Randa;club;Via Pasturana, 24047 Geromina BG;;19.6;;;500;stima;;4.1;google
 Circolo Cooperativo A.R.C.A. Di Ricreazione E Cultura Soc. Coop. A R.L;live_club;Piazza 26 Aprile, n1, 25037 Pontoglio BS;;19.7;;;400;stima;;3.5;google
 Hype Club;club;Via Giosuè Carducci, 2, 24050 Cortenuova BG;;19.7;hype.club.official;24434;500;stima;6;4.1;google
+Oratorio di Casnigo;bar;Via G. Garibaldi, 16, 24020 Casnigo BG;;19.7;;;100;stima;;1.7;eventi
 Bloom;club;Via Eugenio Curiel, 39, 20883 Mezzago MB;Mezzago;19.8;bloom_mezzago;16634;900;stima;;6.5;google, instagram
 Circolo Fratellanza Casnigo;bar;;Casnigo;19.8;circolofratellanza;852;50;stima;;1.5;instagram
 Societa di Mutuo Soccorso Circolo Fratellanza;live_club;Via Trento, 10, 24020 Casnigo BG;;19.8;;;400;stima;;3.5;google
