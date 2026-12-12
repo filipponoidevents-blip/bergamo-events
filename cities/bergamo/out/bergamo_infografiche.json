@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-11T06:15",
+ "generated": "2026-12-12T00:04",
  "this_week": {
   "from": "2026-12-07",
   "to": "2026-12-13",
@@ -19,7 +19,8 @@
    "2026-12-09",
    "2026-12-10",
    "2026-12-11",
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-13"
   ],
   "serate_by_family": {
    "Altro": {
@@ -317,6 +318,14 @@
     ],
     "2026-12-12": [
      {
+      "line1": "Merci @ Setai Club",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 47.1,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
       "line1": "Enter the Void @ Nikita",
       "line2": "Commerciale 360",
       "time": "00:00",
@@ -337,6 +346,32 @@
       "line2": "Commerciale",
       "time": "22:30",
       "score": 36.1,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Sabbie Explosion @ Sabbie Mobili",
+      "line2": "Afro",
+      "time": "23:30",
+      "score": 34.2,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "BAIA @ Baia del Re",
+      "line2": "Commerciale",
+      "time": "22:30",
+      "score": 32.5,
+      "fascia": "serata",
+      "family": "Commerciale"
+     }
+    ],
+    "2026-12-13": [
+     {
+      "line1": "Aperitivo Martini @ Bobadilla",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 43.9,
       "fascia": "serata",
       "family": "Commerciale"
      }
@@ -602,6 +637,14 @@
      "family": "Commerciale"
     },
     {
+     "line1": "Step Up @ Zero Club",
+     "line2": "American Hip Hop",
+     "time": "12:00",
+     "score": 52.9,
+     "fascia": "preserata",
+     "family": "Hip Hop / Trap"
+    },
+    {
      "line1": "Apericena A Buffet @ LOFT Bergamo",
      "line2": "House",
      "time": "21:00",
@@ -754,22 +797,14 @@
      "score": 19.1,
      "fascia": "preserata",
      "family": "Altro"
-    },
-    {
-     "line1": "Concerto di Natale Christmas 'n' Roll @ Oratorio di Casnigo",
-     "line2": "live",
-     "time": "16:30",
-     "score": 7.8,
-     "fascia": "preserata",
-     "family": "Altro"
     }
    ]
   },
   "big_events": [],
   "caption_handles": [
-   "@discoteca_queen",
    "@zeroclub.bg",
    "@consumazione",
+   "@discoteca_queen",
    "@prenotazione",
    "@vibetheclub",
    "@nxtbergamo",
@@ -779,11 +814,11 @@
    "@drusobg",
    "@capogirojoyclub",
    "@inkclub_bergamo",
+   "@sabbiemobili_official",
    "@ninfeasocialclub",
    "@bloom_mezzago",
    "@thanka.official",
    "@contributo",
-   "@sabbiemobili_official",
    "@sommet_night",
    "@theboxbergamo",
    "@quei_bravi_ragazzi_bg",
@@ -860,6 +895,14 @@
       "line2": "House",
       "time": "00:00",
       "score": 39.9,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
+      "line1": "Hardcore Night @ Sabbie Mobili",
+      "line2": "Hard Techno, sala 2",
+      "time": "23:30",
+      "score": 27.0,
       "fascia": "serata",
       "family": "House / Elettronica"
      },
@@ -961,6 +1004,14 @@
      "family": "Altro"
     },
     {
+     "line1": "Pacì Paciana",
+     "line2": "Rock",
+     "time": "00:00",
+     "score": 40.9,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Natale 1914 @ Chiesa di San Michele al Pozzo Bianco",
      "line2": "live",
      "time": "21:00",
@@ -989,6 +1040,14 @@
      "line2": "Jazz / Rock",
      "time": "21:00",
      "score": 13.2,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Note di bellezza - La Dolce Vita Ensemble in concerto @ Auditorium SAME",
+     "line2": "live",
+     "time": "21:00",
+     "score": 7.3,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -1041,6 +1100,14 @@
      "score": 36.2,
      "fascia": "preserata",
      "family": "House / Elettronica"
+    },
+    {
+     "line1": "Concerto natalizio con l'Ensemble vocale Calycanthus @ Chiesa di Santa Teresa di Lisieux",
+     "line2": "live",
+     "time": "21:00",
+     "score": 26.1,
+     "fascia": "preserata",
+     "family": "Altro"
     },
     {
      "line1": "Concerto di Natale @ Chiesa Parrocchiale di San Giovanni Battista in Campagnola",
@@ -1101,12 +1168,14 @@
    "@choruslife.bergamo",
    "@prenotazione",
    "@ninfeasocialclub",
+   "@csapacipaciana",
    "@galactica.festival",
    "@arya.lounge",
    "@please.nights",
    "@discoteca_queen",
    "@nikita__land",
    "@performance",
+   "@sabbiemobili_official",
    "@elettronica",
    "@bro__eat_drinks",
    "@protagonista",
@@ -1123,9 +1192,7 @@
    "@marlonmostaceromendoza",
    "@teatromiela_trieste",
    "@francesco_fanucchi_",
-   "@csapacipaciana",
-   "@artu.ro.col",
-   "@carlo_manti"
+   "@artu.ro.col"
   ],
   "hashtags": [
    "#bergamo",
@@ -1148,6 +1215,7 @@
    "2026-12-10",
    "2026-12-11",
    "2026-12-12",
+   "2026-12-13",
    "2026-12-16",
    "2026-12-18",
    "2026-12-19",
@@ -1404,6 +1472,14 @@
     ],
     "2026-12-12": [
      {
+      "line1": "Merci @ Setai Club",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 47.1,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
       "line1": "Enter the Void @ Nikita",
       "line2": "Commerciale 360",
       "time": "00:00",
@@ -1424,6 +1500,32 @@
       "line2": "Commerciale",
       "time": "22:30",
       "score": 36.1,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Sabbie Explosion @ Sabbie Mobili",
+      "line2": "Afro",
+      "time": "23:30",
+      "score": 34.2,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "BAIA @ Baia del Re",
+      "line2": "Commerciale",
+      "time": "22:30",
+      "score": 32.5,
+      "fascia": "serata",
+      "family": "Commerciale"
+     }
+    ],
+    "2026-12-13": [
+     {
+      "line1": "Aperitivo Martini @ Bobadilla",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 43.9,
       "fascia": "serata",
       "family": "Commerciale"
      }
@@ -1734,6 +1836,14 @@
       "family": "House / Elettronica"
      },
      {
+      "line1": "Hardcore Night @ Sabbie Mobili",
+      "line2": "Hard Techno, sala 2",
+      "time": "23:30",
+      "score": 27.0,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
       "line1": "Club Culture @ Ninfea Social Club",
       "line2": "Tech House, BTMNT",
       "time": "21:00",
@@ -1781,9 +1891,9 @@
      },
      {
       "line1": "Hidden Hell @ Zero Club",
-      "line2": "Hard Techno, KYMERA (IT)",
+      "line2": "Hard Techno, Purple Mash",
       "time": "00:00",
-      "score": 61.7,
+      "score": 63.1,
       "fascia": "serata",
       "family": "House / Elettronica"
      },
@@ -2685,6 +2795,14 @@
      "family": "Commerciale"
     },
     {
+     "line1": "Step Up @ Zero Club",
+     "line2": "American Hip Hop",
+     "time": "12:00",
+     "score": 52.9,
+     "fascia": "preserata",
+     "family": "Hip Hop / Trap"
+    },
+    {
      "line1": "Apericena A Buffet @ LOFT Bergamo",
      "line2": "House",
      "time": "21:00",
@@ -2837,14 +2955,6 @@
      "score": 19.1,
      "fascia": "preserata",
      "family": "Altro"
-    },
-    {
-     "line1": "Concerto di Natale Christmas 'n' Roll @ Oratorio di Casnigo",
-     "line2": "live",
-     "time": "16:30",
-     "score": 7.8,
-     "fascia": "preserata",
-     "family": "Altro"
     }
    ],
    "2026-12-14": [
@@ -2903,6 +3013,14 @@
      "family": "Altro"
     },
     {
+     "line1": "Pacì Paciana",
+     "line2": "Rock",
+     "time": "00:00",
+     "score": 40.9,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Natale 1914 @ Chiesa di San Michele al Pozzo Bianco",
      "line2": "live",
      "time": "21:00",
@@ -2931,6 +3049,14 @@
      "line2": "Jazz / Rock",
      "time": "21:00",
      "score": 13.2,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Note di bellezza - La Dolce Vita Ensemble in concerto @ Auditorium SAME",
+     "line2": "live",
+     "time": "21:00",
+     "score": 7.3,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -2985,6 +3111,14 @@
      "family": "House / Elettronica"
     },
     {
+     "line1": "Concerto natalizio con l'Ensemble vocale Calycanthus @ Chiesa di Santa Teresa di Lisieux",
+     "line2": "live",
+     "time": "21:00",
+     "score": 26.1,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Concerto di Natale @ Chiesa Parrocchiale di San Giovanni Battista in Campagnola",
      "line2": "live",
      "time": "20:30",
@@ -3031,6 +3165,16 @@
      "line2": "live",
      "time": "15:30",
      "score": 19.1,
+     "fascia": "preserata",
+     "family": "Altro"
+    }
+   ],
+   "2026-12-21": [
+    {
+     "line1": "Elevazione musicale natalizia @ Chiesa Parrocchiale di San Lorenzo Martire",
+     "line2": "dj set",
+     "time": "20:30",
+     "score": 25.6,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -3155,9 +3299,9 @@
    "@zeroclub.bg",
    "@drusobg",
    "@prenotazione",
+   "@consumazione",
    "@discoteca_queen",
    "@ninfeasocialclub",
-   "@consumazione",
    "@vibetheclub",
    "@decibel_club",
    "@bolgia.official",
@@ -3170,6 +3314,7 @@
    "@afrodylanofficial",
    "@kellerfactory_",
    "@nikita__land",
+   "@sabbiemobili_official",
    "@galactica.festival",
    "@choruslife.bergamo",
    "@revel_treviglio",
@@ -3180,8 +3325,7 @@
    "@marlonmostaceromendoza",
    "@officinapanarari",
    "@divinabergamo",
-   "@missdivina1",
-   "@daste_bergamo"
+   "@missdivina1"
   ],
   "hashtags": [
    "#bergamo",

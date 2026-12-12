@@ -1,66 +1,20 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-11T06:15",
+ "generated": "2026-12-12T00:04",
  "nights": [
-  {
-   "date": "2026-12-11",
-   "weekday": "venerdì",
-   "note": null,
-   "weekend_like": true,
-   "events": 10,
-   "load": 381.8,
-   "level": "piena",
-   "capacity_taken": 5450,
-   "by_family": {
-    "House / Elettronica": 3,
-    "Hip Hop / Trap": 0,
-    "Commerciale": 2,
-    "Altro": 5
-   },
-   "missing_families": [
-    "Hip Hop / Trap"
-   ],
-   "top": [
-    {
-     "title": "Divina Music Bar · Miss DIVINA Fulvio Facchinetti",
-     "score": 60.6,
-     "capacity": 950
-    },
-    {
-     "title": "[Tech House / Minimal] Vibe Club · Offline w/ WHEATS",
-     "score": 59.2,
-     "capacity": 500
-    },
-    {
-     "title": "[Commerciale] Nikita · Viper",
-     "score": 52.5,
-     "capacity": 1000
-    },
-    {
-     "title": "[Rock / Jazz] Bloom · Fjord",
-     "score": 40.0,
-     "capacity": 900
-    },
-    {
-     "title": "[House] Zero Club · Aegeebergamo Erasmus Party",
-     "score": 39.9,
-     "capacity": 500
-    }
-   ]
-  },
   {
    "date": "2026-12-12",
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 11,
-   "load": 504.1,
+   "events": 14,
+   "load": 617.9,
    "level": "piena",
-   "capacity_taken": 8400,
+   "capacity_taken": 10100,
    "by_family": {
     "House / Elettronica": 4,
     "Hip Hop / Trap": 1,
-    "Commerciale": 3,
+    "Commerciale": 6,
     "Altro": 3
    },
    "missing_families": [],
@@ -86,9 +40,9 @@
      "capacity": 500
     },
     {
-     "title": "[Commerciale 360] Nikita · Enter the Void",
-     "score": 45.9,
-     "capacity": 1000
+     "title": "[Commerciale] Setai Club · Merci",
+     "score": 47.1,
+     "capacity": 700
     }
    ]
   },
@@ -97,22 +51,27 @@
    "weekday": "domenica",
    "note": null,
    "weekend_like": false,
-   "events": 0,
-   "load": 0,
+   "events": 1,
+   "load": 43.9,
    "level": "tranquilla",
-   "capacity_taken": 0,
+   "capacity_taken": 500,
    "by_family": {
     "House / Elettronica": 0,
     "Hip Hop / Trap": 0,
-    "Commerciale": 0,
+    "Commerciale": 1,
     "Altro": 0
    },
    "missing_families": [
     "House / Elettronica",
-    "Hip Hop / Trap",
-    "Commerciale"
+    "Hip Hop / Trap"
    ],
-   "top": []
+   "top": [
+    {
+     "title": "[Commerciale] Bobadilla · Aperitivo Martini",
+     "score": 43.9,
+     "capacity": 500
+    }
+   ]
   },
   {
    "date": "2026-12-14",
@@ -217,12 +176,12 @@
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 3,
-   "load": 108.8,
+   "events": 4,
+   "load": 135.8,
    "level": "media",
-   "capacity_taken": 2050,
+   "capacity_taken": 2550,
    "by_family": {
-    "House / Elettronica": 2,
+    "House / Elettronica": 3,
     "Hip Hop / Trap": 0,
     "Commerciale": 1,
     "Altro": 0
@@ -239,6 +198,11 @@
     {
      "title": "[House] Zero Club · Levelsitaly",
      "score": 39.9,
+     "capacity": 500
+    },
+    {
+     "title": "[Hard Techno] Sabbie Mobili (sala 2) · Hardcore Night",
+     "score": 27.0,
      "capacity": 500
     },
     {
@@ -423,7 +387,7 @@
    "note": "prefestivo (Santo Stefano)",
    "weekend_like": true,
    "events": 4,
-   "load": 238.7,
+   "load": 240.1,
    "level": "media",
    "capacity_taken": 4000,
    "by_family": {
@@ -442,8 +406,8 @@
      "capacity": 3000
     },
     {
-     "title": "[Hard Techno] Zero Club · Hidden Hell w/ KYMERA (IT)",
-     "score": 61.7,
+     "title": "[Hard Techno] Zero Club · Hidden Hell w/ Purple Mash",
+     "score": 63.1,
      "capacity": 500
     },
     {
@@ -2177,6 +2141,28 @@
   {
    "date": "2027-03-10",
    "weekday": "mercoledì",
+   "note": null,
+   "weekend_like": false,
+   "events": 0,
+   "load": 0,
+   "level": "non ancora annunciata",
+   "capacity_taken": 0,
+   "by_family": {
+    "House / Elettronica": 0,
+    "Hip Hop / Trap": 0,
+    "Commerciale": 0,
+    "Altro": 0
+   },
+   "missing_families": [
+    "House / Elettronica",
+    "Hip Hop / Trap",
+    "Commerciale"
+   ],
+   "top": []
+  },
+  {
+   "date": "2027-03-11",
+   "weekday": "giovedì",
    "note": null,
    "weekend_like": false,
    "events": 0,
