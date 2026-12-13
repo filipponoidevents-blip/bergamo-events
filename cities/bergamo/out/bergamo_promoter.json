@@ -1,20 +1,20 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-13T06:44",
+ "generated": "2026-12-13T22:18",
  "nights": [
   {
    "date": "2026-12-13",
    "weekday": "domenica",
    "note": null,
    "weekend_like": false,
-   "events": 1,
-   "load": 43.9,
-   "level": "tranquilla",
-   "capacity_taken": 500,
+   "events": 2,
+   "load": 78.1,
+   "level": "media",
+   "capacity_taken": 1100,
    "by_family": {
     "House / Elettronica": 0,
     "Hip Hop / Trap": 0,
-    "Commerciale": 1,
+    "Commerciale": 2,
     "Altro": 0
    },
    "missing_families": [
@@ -26,6 +26,11 @@
      "title": "[Commerciale] Bobadilla · Aperitivo Martini",
      "score": 43.9,
      "capacity": 500
+    },
+    {
+     "title": "[Commerciale] Jam Live Studio",
+     "score": 34.2,
+     "capacity": 600
     }
    ]
   },
@@ -347,14 +352,14 @@
    "weekday": "venerdì",
    "note": "prefestivo (Santo Stefano)",
    "weekend_like": true,
-   "events": 4,
-   "load": 240.1,
+   "events": 5,
+   "load": 287.9,
    "level": "media",
-   "capacity_taken": 4000,
+   "capacity_taken": 4600,
    "by_family": {
     "House / Elettronica": 3,
     "Hip Hop / Trap": 0,
-    "Commerciale": 1,
+    "Commerciale": 2,
     "Altro": 0
    },
    "missing_families": [
@@ -370,6 +375,11 @@
      "title": "[Hard Techno] Zero Club · Hidden Hell w/ Purple Mash",
      "score": 63.1,
      "capacity": 500
+    },
+    {
+     "title": "[Commerciale] Jam Live Studio · Andrea Zanetti - Jack Sparrow",
+     "score": 47.8,
+     "capacity": 600
     },
     {
      "title": "[Afro / Reggaeton] Queen Club · Afrodylan",
@@ -527,12 +537,12 @@
    "weekday": "giovedì",
    "note": "Capodanno (veglione)",
    "weekend_like": true,
-   "events": 8,
-   "load": 292.0,
+   "events": 9,
+   "load": 331.7,
    "level": "piena",
-   "capacity_taken": 4800,
+   "capacity_taken": 4900,
    "by_family": {
-    "House / Elettronica": 4,
+    "House / Elettronica": 5,
     "Hip Hop / Trap": 1,
     "Commerciale": 2,
     "Altro": 1
@@ -555,13 +565,13 @@
      "capacity": 400
     },
     {
-     "title": "[Hip Hop / Trap] Zero Club (club room) · CRØMA",
-     "score": 30.9,
+     "title": "[Melodic House] Edoné · utōpia",
+     "score": 39.7,
      "capacity": 100
     },
     {
-     "title": "[Melodic Techno] Tassino Café · The Box",
-     "score": 28.1,
+     "title": "[Hip Hop / Trap] Zero Club (club room) · CRØMA",
+     "score": 30.9,
      "capacity": 100
     }
    ]

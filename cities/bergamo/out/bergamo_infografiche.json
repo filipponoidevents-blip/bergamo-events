@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-13T06:44",
+ "generated": "2026-12-13T22:18",
  "this_week": {
   "from": "2026-12-07",
   "to": "2026-12-13",
@@ -372,6 +372,14 @@
       "line2": "Commerciale",
       "time": "00:00",
       "score": 43.9,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Jam Live Studio",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 34.2,
       "fascia": "serata",
       "family": "Commerciale"
      }
@@ -1142,6 +1150,14 @@
      "family": "House / Elettronica"
     },
     {
+     "line1": "Bric-a-Brac @ Auditorium San Sisto",
+     "line2": "Revival / Rock",
+     "time": "20:00",
+     "score": 35.4,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "Concerto natalizio con l'Ensemble vocale Calycanthus @ Chiesa di Santa Teresa di Lisieux",
      "line2": "live",
      "time": "21:00",
@@ -1214,6 +1230,7 @@
    "@zeroclub.bg",
    "@drusobg",
    "@choruslife.bergamo",
+   "@performance",
    "@prenotazione",
    "@ninfeasocialclub",
    "@oasi.night",
@@ -1224,7 +1241,6 @@
    "@discoteca_queen",
    "@kellerfactory_",
    "@nikita__land",
-   "@performance",
    "@sabbiemobili_official",
    "@elettronica",
    "@leonardo.musik",
@@ -1576,6 +1592,14 @@
       "score": 43.9,
       "fascia": "serata",
       "family": "Commerciale"
+     },
+     {
+      "line1": "Jam Live Studio",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 34.2,
+      "fascia": "serata",
+      "family": "Commerciale"
      }
     ],
     "2026-12-16": [
@@ -1637,6 +1661,14 @@
      }
     ],
     "2026-12-25": [
+     {
+      "line1": "Andrea Zanetti - Jack Sparrow @ Jam Live Studio",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 47.8,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
      {
       "line1": "Afrodylan @ Queen Club",
       "line2": "Afro / Reggaeton",
@@ -2012,6 +2044,14 @@
       "line2": "Melodic House",
       "time": "23:00",
       "score": 43.9,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
+      "line1": "utōpia @ Edoné",
+      "line2": "Melodic House",
+      "time": "23:00",
+      "score": 39.7,
       "fascia": "serata",
       "family": "House / Elettronica"
      },
@@ -3199,6 +3239,14 @@
      "family": "House / Elettronica"
     },
     {
+     "line1": "Bric-a-Brac @ Auditorium San Sisto",
+     "line2": "Revival / Rock",
+     "time": "20:00",
+     "score": 35.4,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "Concerto natalizio con l'Ensemble vocale Calycanthus @ Chiesa di Santa Teresa di Lisieux",
      "line2": "live",
      "time": "21:00",
@@ -3359,6 +3407,14 @@
      "score": 67.8,
      "fascia": "preserata",
      "family": "Commerciale"
+    },
+    {
+     "line1": "Al Tabarin",
+     "line2": "dj set",
+     "time": "00:00",
+     "score": 7.5,
+     "fascia": "preserata",
+     "family": "Altro"
     }
    ],
    "2026-12-26": [
@@ -3403,6 +3459,14 @@
      "score": 30.9,
      "fascia": "preserata",
      "family": "House / Elettronica"
+    },
+    {
+     "line1": "Al Tabarin",
+     "line2": "dj set",
+     "time": "00:00",
+     "score": 7.5,
+     "fascia": "preserata",
+     "family": "Altro"
     }
    ]
   },
@@ -3427,6 +3491,7 @@
    "@afrodylanofficial",
    "@nikita__land",
    "@sabbiemobili_official",
+   "@performance",
    "@galactica.festival",
    "@choruslife.bergamo",
    "@cafeteriatreviolo",
@@ -3436,8 +3501,7 @@
    "@thanka.official",
    "@importanti",
    "@marlonmostaceromendoza",
-   "@officinapanarari",
-   "@divinabergamo"
+   "@officinapanarari"
   ],
   "hashtags": [
    "#bergamo",
