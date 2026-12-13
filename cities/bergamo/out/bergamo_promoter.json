@@ -1,51 +1,7 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-12T15:12",
+ "generated": "2026-12-13T06:44",
  "nights": [
-  {
-   "date": "2026-12-12",
-   "weekday": "sabato",
-   "note": null,
-   "weekend_like": true,
-   "events": 14,
-   "load": 617.9,
-   "level": "piena",
-   "capacity_taken": 10100,
-   "by_family": {
-    "House / Elettronica": 4,
-    "Hip Hop / Trap": 1,
-    "Commerciale": 6,
-    "Altro": 3
-   },
-   "missing_families": [],
-   "top": [
-    {
-     "title": "[Hard Techno] Bolgia · Hidden Hell w/ VLADIMIR CAUCHEMAR",
-     "score": 71.8,
-     "capacity": 3000
-    },
-    {
-     "title": "[House] Zero Club · NØID w/ Germano Ventura",
-     "score": 66.3,
-     "capacity": 500
-    },
-    {
-     "title": "Divina Music Bar · Miss DIVINA Fulvio Facchinetti",
-     "score": 60.6,
-     "capacity": 950
-    },
-    {
-     "title": "[Tech House / Minimal] Vibe Club · Offline w/ WHEATS",
-     "score": 59.2,
-     "capacity": 500
-    },
-    {
-     "title": "[Commerciale] Setai Club · Merci",
-     "score": 47.1,
-     "capacity": 700
-    }
-   ]
-  },
   {
    "date": "2026-12-13",
    "weekday": "domenica",
@@ -176,12 +132,12 @@
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 4,
-   "load": 136.0,
+   "events": 5,
+   "load": 154.3,
    "level": "media",
-   "capacity_taken": 2550,
+   "capacity_taken": 2850,
    "by_family": {
-    "House / Elettronica": 3,
+    "House / Elettronica": 4,
     "Hip Hop / Trap": 0,
     "Commerciale": 1,
     "Altro": 0
@@ -209,6 +165,11 @@
      "title": "[Tech House] Ninfea Social Club · Club Culture w/ BTMNT",
      "score": 26.1,
      "capacity": 550
+    },
+    {
+     "title": "[Tech House] OASI · OASI",
+     "score": 18.3,
+     "capacity": 300
     }
    ]
   },
@@ -2165,6 +2126,28 @@
    "weekday": "giovedì",
    "note": null,
    "weekend_like": false,
+   "events": 0,
+   "load": 0,
+   "level": "non ancora annunciata",
+   "capacity_taken": 0,
+   "by_family": {
+    "House / Elettronica": 0,
+    "Hip Hop / Trap": 0,
+    "Commerciale": 0,
+    "Altro": 0
+   },
+   "missing_families": [
+    "House / Elettronica",
+    "Hip Hop / Trap",
+    "Commerciale"
+   ],
+   "top": []
+  },
+  {
+   "date": "2027-03-12",
+   "weekday": "venerdì",
+   "note": null,
+   "weekend_like": true,
    "events": 0,
    "load": 0,
    "level": "non ancora annunciata",

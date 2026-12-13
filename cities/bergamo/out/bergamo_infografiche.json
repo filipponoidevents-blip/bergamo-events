@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-12T15:12",
+ "generated": "2026-12-13T06:44",
  "this_week": {
   "from": "2026-12-07",
   "to": "2026-12-13",
@@ -735,6 +735,14 @@
      "family": "Commerciale"
     },
     {
+     "line1": "Flaco Biondini, Ellade Bandini e Nik Mazzucconi @ Druso",
+     "line2": "Rock",
+     "time": "18:00",
+     "score": 49.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Queen Club",
      "line2": "Commerciale",
      "time": "19:00",
@@ -759,10 +767,58 @@
      "family": "House / Elettronica"
     },
     {
+     "line1": "Unplug Bar",
+     "line2": "live",
+     "time": "17:00",
+     "score": 33.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Crocevia @ Via Borgo Santa Caterina, 1a",
      "line2": "dj set",
      "time": "18:00",
      "score": 31.6,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Decibel Club",
+     "line2": "Latino, sala 1",
+     "time": "21:30",
+     "score": 30.9,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
+     "line1": "Decibel Club",
+     "line2": "Latino, sala 2",
+     "time": "21:30",
+     "score": 30.9,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
+     "line1": "Note di Luce @ Chiesa parrocchiale di Sant’Anna",
+     "line2": "live",
+     "time": "20:45",
+     "score": 27.1,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "L'Atalanta Fugiens Ensemble suona per S. Lucia @ Chiesa dell'Adorazione - Istituto Suore Sacramentine",
+     "line2": "live",
+     "time": "16:00",
+     "score": 26.3,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Concerto Joy to the World @ Piazza Umberto I",
+     "line2": "live",
+     "time": "16:00",
+     "score": 19.1,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -779,12 +835,13 @@
    "@divinabergamo",
    "@missdivina1",
    "@bolgia.official",
+   "@drusobg",
    "@capogirojoyclub",
    "@inkclub_bergamo",
    "@sabbiemobili_official",
+   "@decibel_club",
    "@ninfeasocialclub",
    "@bloom_mezzago",
-   "@drusobg",
    "@thanka.official",
    "@contributo",
    "@sommet_night",
@@ -798,8 +855,7 @@
    "@offline.raw",
    "@wheats_dj",
    "@pezza_band",
-   "@nikita__land",
-   "@bucolic.party"
+   "@nikita__land"
   ],
   "hashtags": [
    "#bergamo",
@@ -881,6 +937,14 @@
       "score": 26.1,
       "fascia": "serata",
       "family": "House / Elettronica"
+     },
+     {
+      "line1": "OASI @ OASI",
+      "line2": "Tech House",
+      "time": "23:30",
+      "score": 18.3,
+      "fascia": "serata",
+      "family": "House / Elettronica"
      }
     ],
     "2026-12-19": [
@@ -934,6 +998,14 @@
      "score": 42.9,
      "fascia": "preserata",
      "family": "Altro"
+    },
+    {
+     "line1": "Natale 1914 @ Auditorium F. De Andre",
+     "line2": "live",
+     "time": "20:45",
+     "score": 27.1,
+     "fascia": "preserata",
+     "family": "Altro"
     }
    ],
    "2026-12-17": [
@@ -980,10 +1052,42 @@
      "family": "Altro"
     },
     {
+     "line1": "Natale 1914 @ Chiesa di San Michele al Pozzo Bianco",
+     "line2": "live",
+     "time": "21:00",
+     "score": 26.6,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Philosophical performance @ Circolo Arci",
+     "line2": "Jazz",
+     "time": "21:00",
+     "score": 18.1,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Concerto di Natale in Parrocchia S. Giuliano @ Chiesa Prepositurale Parrocchia di San Giuliano Martire",
+     "line2": "live",
+     "time": "21:00",
+     "score": 16.3,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Live Music Al Drc! @ Drink Responsibly Club: The Pub",
      "line2": "Jazz / Rock",
      "time": "21:00",
      "score": 13.2,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Note di bellezza - La Dolce Vita Ensemble in concerto @ Auditorium SAME",
+     "line2": "live",
+     "time": "21:00",
+     "score": 7.3,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -1036,9 +1140,41 @@
      "score": 36.2,
      "fascia": "preserata",
      "family": "House / Elettronica"
+    },
+    {
+     "line1": "Concerto natalizio con l'Ensemble vocale Calycanthus @ Chiesa di Santa Teresa di Lisieux",
+     "line2": "live",
+     "time": "21:00",
+     "score": 26.1,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Concerto di Natale @ Chiesa Parrocchiale di San Giovanni Battista in Campagnola",
+     "line2": "live",
+     "time": "20:30",
+     "score": 25.6,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Concerto natalizio del Premiato Corpo Musicale @ Centro storico",
+     "line2": "live",
+     "time": "15:00",
+     "score": 3.0,
+     "fascia": "preserata",
+     "family": "Altro"
     }
    ],
    "2026-12-20": [
+    {
+     "line1": "Concerto del Corpo Musicale Elia Astori di Nese @ ChorusLife",
+     "line2": "Live",
+     "time": "10:00",
+     "score": 56.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
     {
      "line1": "Code @ Druso",
      "line2": "Hard Techno",
@@ -1054,6 +1190,22 @@
      "score": 44.0,
      "fascia": "preserata",
      "family": "Altro"
+    },
+    {
+     "line1": "Decibel Club",
+     "line2": "Latino",
+     "time": "14:30",
+     "score": 30.9,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
+     "line1": "Concerto Gospel @ Piazza Umberto I",
+     "line2": "live",
+     "time": "15:30",
+     "score": 19.1,
+     "fascia": "preserata",
+     "family": "Altro"
     }
    ]
   },
@@ -1061,19 +1213,21 @@
   "caption_handles": [
    "@zeroclub.bg",
    "@drusobg",
+   "@choruslife.bergamo",
    "@prenotazione",
    "@ninfeasocialclub",
+   "@oasi.night",
    "@csapacipaciana",
    "@galactica.festival",
    "@arya.lounge",
    "@please.nights",
    "@discoteca_queen",
    "@kellerfactory_",
-   "@choruslife.bergamo",
    "@nikita__land",
    "@performance",
    "@sabbiemobili_official",
    "@elettronica",
+   "@leonardo.musik",
    "@bro__eat_drinks",
    "@protagonista",
    "@drinkresponsiblyclub",
@@ -1086,9 +1240,7 @@
    "@the.circlehub",
    "@nxtbergamo",
    "@discopastasc",
-   "@marlonmostaceromendoza",
-   "@viticoltorivalpontida",
-   "@teatromiela_trieste"
+   "@marlonmostaceromendoza"
   ],
   "hashtags": [
    "#bergamo",
@@ -1744,6 +1896,14 @@
       "line2": "Tech House, BTMNT",
       "time": "21:00",
       "score": 26.1,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
+      "line1": "OASI @ OASI",
+      "line2": "Tech House",
+      "time": "23:30",
+      "score": 18.3,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -2789,6 +2949,14 @@
      "family": "Commerciale"
     },
     {
+     "line1": "Flaco Biondini, Ellade Bandini e Nik Mazzucconi @ Druso",
+     "line2": "Rock",
+     "time": "18:00",
+     "score": 49.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Queen Club",
      "line2": "Commerciale",
      "time": "19:00",
@@ -2813,10 +2981,58 @@
      "family": "House / Elettronica"
     },
     {
+     "line1": "Unplug Bar",
+     "line2": "live",
+     "time": "17:00",
+     "score": 33.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Crocevia @ Via Borgo Santa Caterina, 1a",
      "line2": "dj set",
      "time": "18:00",
      "score": 31.6,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Decibel Club",
+     "line2": "Latino, sala 1",
+     "time": "21:30",
+     "score": 30.9,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
+     "line1": "Decibel Club",
+     "line2": "Latino, sala 2",
+     "time": "21:30",
+     "score": 30.9,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
+     "line1": "Note di Luce @ Chiesa parrocchiale di Sant’Anna",
+     "line2": "live",
+     "time": "20:45",
+     "score": 27.1,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "L'Atalanta Fugiens Ensemble suona per S. Lucia @ Chiesa dell'Adorazione - Istituto Suore Sacramentine",
+     "line2": "live",
+     "time": "16:00",
+     "score": 26.3,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Concerto Joy to the World @ Piazza Umberto I",
+     "line2": "live",
+     "time": "16:00",
+     "score": 19.1,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -2837,6 +3053,14 @@
      "line2": "comedy",
      "time": "21:00",
      "score": 42.9,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Natale 1914 @ Auditorium F. De Andre",
+     "line2": "live",
+     "time": "20:45",
+     "score": 27.1,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -2885,10 +3109,42 @@
      "family": "Altro"
     },
     {
+     "line1": "Natale 1914 @ Chiesa di San Michele al Pozzo Bianco",
+     "line2": "live",
+     "time": "21:00",
+     "score": 26.6,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Philosophical performance @ Circolo Arci",
+     "line2": "Jazz",
+     "time": "21:00",
+     "score": 18.1,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Concerto di Natale in Parrocchia S. Giuliano @ Chiesa Prepositurale Parrocchia di San Giuliano Martire",
+     "line2": "live",
+     "time": "21:00",
+     "score": 16.3,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Live Music Al Drc! @ Drink Responsibly Club: The Pub",
      "line2": "Jazz / Rock",
      "time": "21:00",
      "score": 13.2,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Note di bellezza - La Dolce Vita Ensemble in concerto @ Auditorium SAME",
+     "line2": "live",
+     "time": "21:00",
+     "score": 7.3,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -2941,9 +3197,41 @@
      "score": 36.2,
      "fascia": "preserata",
      "family": "House / Elettronica"
+    },
+    {
+     "line1": "Concerto natalizio con l'Ensemble vocale Calycanthus @ Chiesa di Santa Teresa di Lisieux",
+     "line2": "live",
+     "time": "21:00",
+     "score": 26.1,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Concerto di Natale @ Chiesa Parrocchiale di San Giovanni Battista in Campagnola",
+     "line2": "live",
+     "time": "20:30",
+     "score": 25.6,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Concerto natalizio del Premiato Corpo Musicale @ Centro storico",
+     "line2": "live",
+     "time": "15:00",
+     "score": 3.0,
+     "fascia": "preserata",
+     "family": "Altro"
     }
    ],
    "2026-12-20": [
+    {
+     "line1": "Concerto del Corpo Musicale Elia Astori di Nese @ ChorusLife",
+     "line2": "Live",
+     "time": "10:00",
+     "score": 56.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
     {
      "line1": "Code @ Druso",
      "line2": "Hard Techno",
@@ -2957,6 +3245,32 @@
      "line2": "dj set",
      "time": "00:00",
      "score": 44.0,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Decibel Club",
+     "line2": "Latino",
+     "time": "14:30",
+     "score": 30.9,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
+     "line1": "Concerto Gospel @ Piazza Umberto I",
+     "line2": "live",
+     "time": "15:30",
+     "score": 19.1,
+     "fascia": "preserata",
+     "family": "Altro"
+    }
+   ],
+   "2026-12-21": [
+    {
+     "line1": "Elevazione musicale natalizia @ Chiesa Parrocchiale di San Lorenzo Martire",
+     "line2": "dj set",
+     "time": "20:30",
+     "score": 25.6,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -3095,14 +3409,14 @@
   "big_events": [],
   "caption_handles": [
    "@zeroclub.bg",
-   "@prenotazione",
    "@drusobg",
+   "@prenotazione",
    "@consumazione",
    "@discoteca_queen",
    "@ninfeasocialclub",
    "@vibetheclub",
-   "@kellerfactory_",
    "@decibel_club",
+   "@kellerfactory_",
    "@bolgia.official",
    "@inkclub_bergamo",
    "@please.nights",
@@ -3114,6 +3428,7 @@
    "@nikita__land",
    "@sabbiemobili_official",
    "@galactica.festival",
+   "@choruslife.bergamo",
    "@cafeteriatreviolo",
    "@revel_treviglio",
    "@desir.night",
@@ -3122,8 +3437,7 @@
    "@importanti",
    "@marlonmostaceromendoza",
    "@officinapanarari",
-   "@divinabergamo",
-   "@missdivina1"
+   "@divinabergamo"
   ],
   "hashtags": [
    "#bergamo",
@@ -3253,6 +3567,14 @@
      "score": 59.6,
      "fascia": "preserata",
      "family": "House / Elettronica"
+    },
+    {
+     "line1": "Circolino della Malpensata",
+     "line2": "Rock",
+     "time": "21:30",
+     "score": 36.2,
+     "fascia": "preserata",
+     "family": "Altro"
     }
    ],
    "2027-01-17": [
@@ -3312,12 +3634,12 @@
    "@lorenzobani_",
    "@kubrick23",
    "@analogica_milano",
+   "@circolinomalpensata_bergamo",
+   "@serp.wav",
+   "@pochissimo",
    "@disponibilita",
    "@oroneroloveandmusic",
-   "@metempsicosi_official",
-   "@joykitikonti_",
-   "@principe_maurice",
-   "@tricarico_official"
+   "@metempsicosi_official"
   ],
   "hashtags": [
    "#bergamo",
