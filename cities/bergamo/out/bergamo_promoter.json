@@ -1,39 +1,7 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-13T22:18",
+ "generated": "2026-12-14T10:19",
  "nights": [
-  {
-   "date": "2026-12-13",
-   "weekday": "domenica",
-   "note": null,
-   "weekend_like": false,
-   "events": 2,
-   "load": 78.1,
-   "level": "media",
-   "capacity_taken": 1100,
-   "by_family": {
-    "House / Elettronica": 0,
-    "Hip Hop / Trap": 0,
-    "Commerciale": 2,
-    "Altro": 0
-   },
-   "missing_families": [
-    "House / Elettronica",
-    "Hip Hop / Trap"
-   ],
-   "top": [
-    {
-     "title": "[Commerciale] Bobadilla · Aperitivo Martini",
-     "score": 43.9,
-     "capacity": 500
-    },
-    {
-     "title": "[Commerciale] Jam Live Studio",
-     "score": 34.2,
-     "capacity": 600
-    }
-   ]
-  },
   {
    "date": "2026-12-14",
    "weekday": "lunedì",
@@ -183,12 +151,12 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 4,
-   "load": 189.1,
+   "events": 5,
+   "load": 237.1,
    "level": "media",
-   "capacity_taken": 3600,
+   "capacity_taken": 6600,
    "by_family": {
-    "House / Elettronica": 2,
+    "House / Elettronica": 3,
     "Hip Hop / Trap": 1,
     "Commerciale": 1,
     "Altro": 0
@@ -204,6 +172,11 @@
      "title": "[Techno, Hard Techno] Fiera di Bergamo · Galactica Festival w/ HOLY PRIEST",
      "score": 50.0,
      "capacity": null
+    },
+    {
+     "title": "[Techno] Bolgia (lab room)",
+     "score": 48.0,
+     "capacity": 3000
     },
     {
      "title": "[Hip Hop / Trap] Zero Club · Premiere",
@@ -325,15 +298,15 @@
    "weekday": "giovedì",
    "note": "Vigilia di Natale",
    "weekend_like": false,
-   "events": 1,
-   "load": 45.9,
+   "events": 2,
+   "load": 56.1,
    "level": "tranquilla",
-   "capacity_taken": 500,
+   "capacity_taken": 550,
    "by_family": {
     "House / Elettronica": 0,
     "Hip Hop / Trap": 0,
     "Commerciale": 1,
-    "Altro": 0
+    "Altro": 1
    },
    "missing_families": [
     "House / Elettronica",
@@ -344,6 +317,11 @@
      "title": "[Commerciale 360] Zero Club · Please",
      "score": 45.9,
      "capacity": 500
+    },
+    {
+     "title": "La Sosta Cafe · La Super Vigilia",
+     "score": 10.2,
+     "capacity": 50
     }
    ]
   },
@@ -537,23 +515,18 @@
    "weekday": "giovedì",
    "note": "Capodanno (veglione)",
    "weekend_like": true,
-   "events": 9,
-   "load": 331.7,
+   "events": 8,
+   "load": 245.7,
    "level": "piena",
-   "capacity_taken": 4900,
+   "capacity_taken": 1900,
    "by_family": {
-    "House / Elettronica": 5,
+    "House / Elettronica": 4,
     "Hip Hop / Trap": 1,
     "Commerciale": 2,
     "Altro": 1
    },
    "missing_families": [],
    "top": [
-    {
-     "title": "[Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999",
-     "score": 86.0,
-     "capacity": 3000
-    },
     {
      "title": "[House] Zero Club · NØID",
      "score": 50.3,
@@ -572,6 +545,11 @@
     {
      "title": "[Hip Hop / Trap] Zero Club (club room) · CRØMA",
      "score": 30.9,
+     "capacity": 100
+    },
+    {
+     "title": "[Melodic Techno] Tassino Café · The Box",
+     "score": 28.1,
      "capacity": 100
     }
    ]
@@ -2174,6 +2152,33 @@
     "Commerciale"
    ],
    "top": []
+  },
+  {
+   "date": "2027-03-13",
+   "weekday": "sabato",
+   "note": null,
+   "weekend_like": true,
+   "events": 1,
+   "load": 40.0,
+   "level": "non ancora annunciata",
+   "capacity_taken": 900,
+   "by_family": {
+    "House / Elettronica": 1,
+    "Hip Hop / Trap": 0,
+    "Commerciale": 0,
+    "Altro": 0
+   },
+   "missing_families": [
+    "Hip Hop / Trap",
+    "Commerciale"
+   ],
+   "top": [
+    {
+     "title": "[Hard Techno / Elettronica] Bloom",
+     "score": 40.0,
+     "capacity": 900
+    }
+   ]
   }
  ]
 }
