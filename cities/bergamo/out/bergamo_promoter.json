@@ -1,29 +1,7 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-14T10:19",
+ "generated": "2026-12-15T08:02",
  "nights": [
-  {
-   "date": "2026-12-14",
-   "weekday": "lunedì",
-   "note": null,
-   "weekend_like": false,
-   "events": 0,
-   "load": 0,
-   "level": "tranquilla",
-   "capacity_taken": 0,
-   "by_family": {
-    "House / Elettronica": 0,
-    "Hip Hop / Trap": 0,
-    "Commerciale": 0,
-    "Altro": 0
-   },
-   "missing_families": [
-    "House / Elettronica",
-    "Hip Hop / Trap",
-    "Commerciale"
-   ],
-   "top": []
-  },
   {
    "date": "2026-12-15",
    "weekday": "martedì",
@@ -105,12 +83,12 @@
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 5,
-   "load": 154.3,
+   "events": 6,
+   "load": 192.3,
    "level": "media",
-   "capacity_taken": 2850,
+   "capacity_taken": 3350,
    "by_family": {
-    "House / Elettronica": 4,
+    "House / Elettronica": 5,
     "Hip Hop / Trap": 0,
     "Commerciale": 1,
     "Altro": 0
@@ -130,6 +108,11 @@
      "capacity": 500
     },
     {
+     "title": "[Tech House] Vibe Club · OASI",
+     "score": 35.5,
+     "capacity": 500
+    },
+    {
      "title": "[Hard Techno] Sabbie Mobili (sala 2) · Hardcore Night",
      "score": 27.0,
      "capacity": 500
@@ -138,11 +121,6 @@
      "title": "[Tech House] Ninfea Social Club · Club Culture w/ BTMNT",
      "score": 26.1,
      "capacity": 550
-    },
-    {
-     "title": "[Tech House] OASI · OASI",
-     "score": 18.3,
-     "capacity": 300
     }
    ]
   },
@@ -151,12 +129,12 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 5,
-   "load": 237.1,
-   "level": "media",
-   "capacity_taken": 6600,
+   "events": 6,
+   "load": 272.6,
+   "level": "piena",
+   "capacity_taken": 7100,
    "by_family": {
-    "House / Elettronica": 3,
+    "House / Elettronica": 4,
     "Hip Hop / Trap": 1,
     "Commerciale": 1,
     "Altro": 0
@@ -184,9 +162,9 @@
      "capacity": 500
     },
     {
-     "title": "[Commerciale] Zero Club (club room) · The Circle",
-     "score": 27.6,
-     "capacity": 100
+     "title": "[Tech House] Vibe Club · OASI",
+     "score": 35.5,
+     "capacity": 500
     }
    ]
   },
@@ -2179,6 +2157,28 @@
      "capacity": 900
     }
    ]
+  },
+  {
+   "date": "2027-03-14",
+   "weekday": "domenica",
+   "note": null,
+   "weekend_like": false,
+   "events": 0,
+   "load": 0,
+   "level": "non ancora annunciata",
+   "capacity_taken": 0,
+   "by_family": {
+    "House / Elettronica": 0,
+    "Hip Hop / Trap": 0,
+    "Commerciale": 0,
+    "Altro": 0
+   },
+   "missing_families": [
+    "House / Elettronica",
+    "Hip Hop / Trap",
+    "Commerciale"
+   ],
+   "top": []
   }
  ]
 }

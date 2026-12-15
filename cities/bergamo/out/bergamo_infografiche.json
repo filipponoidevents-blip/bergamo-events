@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-14T10:19",
+ "generated": "2026-12-15T08:02",
  "this_week": {
   "from": "2026-12-14",
   "to": "2026-12-20",
@@ -70,6 +70,14 @@
       "family": "House / Elettronica"
      },
      {
+      "line1": "OASI @ Vibe Club",
+      "line2": "Tech House",
+      "time": "00:00",
+      "score": 35.5,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
       "line1": "Hardcore Night @ Sabbie Mobili",
       "line2": "Hard Techno, sala 2",
       "time": "23:30",
@@ -87,9 +95,9 @@
      },
      {
       "line1": "OASI @ OASI",
-      "line2": "Tech House",
+      "line2": "Tech House, Leonardo Quarto",
       "time": "23:30",
-      "score": 18.3,
+      "score": 20.8,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -116,6 +124,14 @@
       "line2": "Techno, lab room",
       "time": "23:30",
       "score": 48.0,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
+      "line1": "OASI @ Vibe Club",
+      "line2": "Tech House",
+      "time": "00:00",
+      "score": 35.5,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -191,6 +207,14 @@
      "family": "Altro"
     },
     {
+     "line1": "NØID @ Unplug Bar",
+     "line2": "House",
+     "time": "21:00",
+     "score": 49.4,
+     "fascia": "preserata",
+     "family": "House / Elettronica"
+    },
+    {
      "line1": "Bro taste the summer",
      "line2": "comedy",
      "time": "00:00",
@@ -229,6 +253,14 @@
      "score": 16.3,
      "fascia": "preserata",
      "family": "Altro"
+    },
+    {
+     "line1": "Arya Lounge",
+     "line2": "Commerciale",
+     "time": "22:00",
+     "score": 13.8,
+     "fascia": "preserata",
+     "family": "Commerciale"
     },
     {
      "line1": "Live Music Al Drc! @ Drink Responsibly Club: The Pub",
@@ -313,10 +345,34 @@
      "family": "Altro"
     },
     {
-     "line1": "Concerto di Natale @ Chiesa Parrocchiale di San Giovanni Battista in Campagnola",
+     "line1": "Serata delle campanine @ Chiesa Parrocchiale di San Giovanni Battista in Campagnola",
      "line2": "live",
      "time": "20:30",
      "score": 25.6,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Siamo Piccolo Principe @ Chiesa Parrocchiale Santi Sette Fratelli Martiri",
+     "line2": "live",
+     "time": "20:30",
+     "score": 23.1,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Natale in coro @ Basilica di San Martino Vescovo",
+     "line2": "live",
+     "time": "17:15",
+     "score": 21.1,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Aria di Natale @ Chiesa Parrocchiale Santi Gervasio e Protasio Martiri",
+     "line2": "live",
+     "time": "20:45",
+     "score": 12.6,
      "fascia": "preserata",
      "family": "Altro"
     },
@@ -384,15 +440,16 @@
   "caption_handles": [
    "@zeroclub.bg",
    "@drusobg",
+   "@oasi.night",
+   "@arya.lounge",
    "@choruslife.bergamo",
    "@performance",
    "@prenotazione",
+   "@vibetheclub",
    "@ninfeasocialclub",
-   "@oasi.night",
    "@csapacipaciana",
    "@bolgia.official",
    "@galactica.festival",
-   "@arya.lounge",
    "@please.nights",
    "@discoteca_queen",
    "@kellerfactory_",
@@ -400,6 +457,8 @@
    "@sabbiemobili_official",
    "@elettronica",
    "@leonardo.musik",
+   "@unplug__bg",
+   "@noidfamilia",
    "@bro__eat_drinks",
    "@protagonista",
    "@drinkresponsiblyclub",
@@ -408,10 +467,7 @@
    "@mattia_trani.official",
    "@parabellum_hard",
    "@premiere.premiere",
-   "@the.circlehub",
-   "@nxtbergamo",
-   "@discopastasc",
-   "@marlonmostaceromendoza"
+   "@the.circlehub"
   ],
   "hashtags": [
    "#bergamo",
@@ -641,6 +697,14 @@
      "line2": "aperitivo",
      "time": "19:30",
      "score": 27.7,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Acqua e fuoco @ Auditorium Benvenuto e Mario Cuminetti",
+     "line2": "live",
+     "time": "21:00",
+     "score": 21.1,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -1389,6 +1453,14 @@
       "family": "House / Elettronica"
      },
      {
+      "line1": "OASI @ Vibe Club",
+      "line2": "Tech House",
+      "time": "00:00",
+      "score": 35.5,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
       "line1": "Hardcore Night @ Sabbie Mobili",
       "line2": "Hard Techno, sala 2",
       "time": "23:30",
@@ -1406,9 +1478,9 @@
      },
      {
       "line1": "OASI @ OASI",
-      "line2": "Tech House",
+      "line2": "Tech House, Leonardo Quarto",
       "time": "23:30",
-      "score": 18.3,
+      "score": 20.8,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -1435,6 +1507,14 @@
       "line2": "Techno, lab room",
       "time": "23:30",
       "score": 48.0,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
+      "line1": "OASI @ Vibe Club",
+      "line2": "Tech House",
+      "time": "00:00",
+      "score": 35.5,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -2616,6 +2696,14 @@
      "family": "Altro"
     },
     {
+     "line1": "NØID @ Unplug Bar",
+     "line2": "House",
+     "time": "21:00",
+     "score": 49.4,
+     "fascia": "preserata",
+     "family": "House / Elettronica"
+    },
+    {
      "line1": "Bro taste the summer",
      "line2": "comedy",
      "time": "00:00",
@@ -2654,6 +2742,14 @@
      "score": 16.3,
      "fascia": "preserata",
      "family": "Altro"
+    },
+    {
+     "line1": "Arya Lounge",
+     "line2": "Commerciale",
+     "time": "22:00",
+     "score": 13.8,
+     "fascia": "preserata",
+     "family": "Commerciale"
     },
     {
      "line1": "Live Music Al Drc! @ Drink Responsibly Club: The Pub",
@@ -2738,10 +2834,34 @@
      "family": "Altro"
     },
     {
-     "line1": "Concerto di Natale @ Chiesa Parrocchiale di San Giovanni Battista in Campagnola",
+     "line1": "Serata delle campanine @ Chiesa Parrocchiale di San Giovanni Battista in Campagnola",
      "line2": "live",
      "time": "20:30",
      "score": 25.6,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Siamo Piccolo Principe @ Chiesa Parrocchiale Santi Sette Fratelli Martiri",
+     "line2": "live",
+     "time": "20:30",
+     "score": 23.1,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Natale in coro @ Basilica di San Martino Vescovo",
+     "line2": "live",
+     "time": "17:15",
+     "score": 21.1,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Aria di Natale @ Chiesa Parrocchiale Santi Gervasio e Protasio Martiri",
+     "line2": "live",
+     "time": "20:45",
+     "score": 12.6,
      "fascia": "preserata",
      "family": "Altro"
     },
@@ -2864,6 +2984,14 @@
      "score": 27.7,
      "fascia": "preserata",
      "family": "Altro"
+    },
+    {
+     "line1": "Acqua e fuoco @ Auditorium Benvenuto e Mario Cuminetti",
+     "line2": "live",
+     "time": "21:00",
+     "score": 21.1,
+     "fascia": "preserata",
+     "family": "Altro"
     }
    ],
    "2026-12-25": [
@@ -2974,10 +3102,10 @@
    "@zeroclub.bg",
    "@drusobg",
    "@prenotazione",
+   "@vibetheclub",
    "@consumazione",
    "@discoteca_queen",
    "@ninfeasocialclub",
-   "@vibetheclub",
    "@decibel_club",
    "@bolgia.official",
    "@kellerfactory_",
@@ -2996,11 +3124,11 @@
    "@cafeteriatreviolo",
    "@revel_treviglio",
    "@desir.night",
+   "@arya.lounge",
    "@dnaproject__",
    "@thanka.official",
    "@importanti",
-   "@marlonmostaceromendoza",
-   "@officinapanarari"
+   "@marlonmostaceromendoza"
   ],
   "hashtags": [
    "#bergamo",
