@@ -1,6 +1,6 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-16T04:03",
+ "generated": "2026-12-16T15:44",
  "nights": [
   {
    "date": "2026-12-16",
@@ -107,14 +107,14 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 7,
-   "load": 306.1,
+   "events": 10,
+   "load": 434.4,
    "level": "piena",
-   "capacity_taken": 7500,
+   "capacity_taken": 11500,
    "by_family": {
     "House / Elettronica": 4,
     "Hip Hop / Trap": 1,
-    "Commerciale": 2,
+    "Commerciale": 5,
     "Altro": 0
    },
    "missing_families": [],
@@ -123,6 +123,11 @@
      "title": "[Techno, Hard Techno] Bolgia · Galactica Festival",
      "score": 66.0,
      "capacity": 3000
+    },
+    {
+     "title": "[Commerciale / Revival] Live Club · Zarro Night",
+     "score": 50.4,
+     "capacity": 2500
     },
     {
      "title": "[Techno, Hard Techno] Fiera di Bergamo · Galactica Festival w/ HOLY PRIEST",
@@ -137,11 +142,6 @@
     {
      "title": "[Hip Hop / Trap] Zero Club · Premiere",
      "score": 45.5,
-     "capacity": 500
-    },
-    {
-     "title": "[Tech House] Vibe Club · OASI",
-     "score": 35.5,
      "capacity": 500
     }
    ]
@@ -337,19 +337,17 @@
    "weekday": "sabato",
    "note": "festivo (Santo Stefano)",
    "weekend_like": true,
-   "events": 4,
-   "load": 211.3,
+   "events": 5,
+   "load": 245.0,
    "level": "media",
-   "capacity_taken": 4500,
+   "capacity_taken": 4900,
    "by_family": {
     "House / Elettronica": 2,
     "Hip Hop / Trap": 1,
-    "Commerciale": 0,
+    "Commerciale": 1,
     "Altro": 1
    },
-   "missing_families": [
-    "Commerciale"
-   ],
+   "missing_families": [],
    "top": [
     {
      "title": "[Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999",
@@ -365,6 +363,11 @@
      "title": "[Hip Hop / Trap] Zero Club · CRØMA",
      "score": 45.1,
      "capacity": 500
+    },
+    {
+     "title": "[Commerciale / Revival] Daste · Video Killed The Radio Star",
+     "score": 33.7,
+     "capacity": 400
     },
     {
      "title": "[Tech House] Zero Club (club room) · Bar Florio",

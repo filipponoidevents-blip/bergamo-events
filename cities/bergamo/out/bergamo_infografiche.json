@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-16T04:03",
+ "generated": "2026-12-16T15:44",
  "this_week": {
   "from": "2026-12-14",
   "to": "2026-12-20",
@@ -49,6 +49,30 @@
      }
     ],
     "2026-12-19": [
+     {
+      "line1": "Zarro Night @ Live Club",
+      "line2": "Commerciale / Revival",
+      "time": "23:30",
+      "score": 50.4,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Thanka",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 40.6,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Magazine @ Hype Club",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 37.3,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
      {
       "line1": "Open Bar Night @ Oronero",
       "line2": "Commerciale",
@@ -353,14 +377,6 @@
      "family": "Commerciale"
     },
     {
-     "line1": "Siamo Piccolo Principe @ Chiesa Parrocchiale Santi Sette Fratelli Martiri",
-     "line2": "live",
-     "time": "20:30",
-     "score": 28.1,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
-    {
      "line1": "I classici del Natale @ Centro congressi Giovanni XXIII",
      "line2": "live",
      "time": "19:30",
@@ -377,10 +393,26 @@
      "family": "Altro"
     },
     {
+     "line1": "Siamo Piccolo Principe @ Chiesa Parrocchiale Santi Sette Fratelli Martiri",
+     "line2": "live",
+     "time": "20:30",
+     "score": 25.6,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Concerto di Natale @ Chiesa Parrocchiale di San Giovanni Battista in Campagnola",
      "line2": "live",
      "time": "20:30",
      "score": 25.6,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Concerto di Natale 2026 @ Chiesa Villaggio degli Sposi",
+     "line2": "live",
+     "time": "21:00",
+     "score": 24.6,
      "fascia": "preserata",
      "family": "Altro"
     },
@@ -485,7 +517,6 @@
    "@nxtbergamo",
    "@please.nights",
    "@consumazione",
-   "@alterego.setai",
    "@discoteca_queen",
    "@kellerfactory_",
    "@beup_bergamo",
@@ -499,7 +530,8 @@
    "@protagonista",
    "@drinkresponsiblyclub",
    "@estrazione",
-   "@holypriest"
+   "@liveclub",
+   "@zarro_night"
   ],
   "hashtags": [
    "#bergamo",
@@ -665,6 +697,16 @@
       "fascia": "serata",
       "family": "Commerciale"
      }
+    ],
+    "2026-12-26": [
+     {
+      "line1": "Video Killed The Radio Star @ Daste",
+      "line2": "Commerciale / Revival",
+      "time": "22:00",
+      "score": 33.7,
+      "fascia": "serata",
+      "family": "Commerciale"
+     }
     ]
    },
    "Hip Hop / Trap": {
@@ -751,6 +793,16 @@
      "family": "Altro"
     }
    ],
+   "2026-12-24": [
+    {
+     "line1": "NXT Station",
+     "line2": "Commerciale / Revival",
+     "time": "21:00",
+     "score": 58.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    }
+   ],
    "2026-12-25": [
     {
      "line1": "Afrodylan @ Druso",
@@ -803,10 +855,28 @@
    ],
    "2026-12-26": [
     {
+     "line1": "NXT Station",
+     "line2": "Rock / Jazz",
+     "time": "21:00",
+     "score": 58.6,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Sue L @ Druso",
      "line2": "Rock / Pop",
      "time": "17:30",
      "score": 49.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    }
+   ],
+   "2026-12-27": [
+    {
+     "line1": "NXT Station",
+     "line2": "Rock / Jazz",
+     "time": "21:00",
+     "score": 58.6,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -817,6 +887,7 @@
    "@zeroclub.bg",
    "@afrodylanofficial",
    "@drusobg",
+   "@nxtbergamo",
    "@hiddenhell.techno",
    "@please.nights",
    "@bloom_mezzago",
@@ -842,8 +913,7 @@
    "@vladimircauchemar",
    "@purple_mash",
    "@kymera_it",
-   "@rb.slash.rt",
-   "@jamlivestudio"
+   "@rb.slash.rt"
   ],
   "hashtags": [
    "#bergamo",
@@ -1219,6 +1289,30 @@
     ],
     "2026-12-19": [
      {
+      "line1": "Zarro Night @ Live Club",
+      "line2": "Commerciale / Revival",
+      "time": "23:30",
+      "score": 50.4,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Thanka",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 40.6,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Magazine @ Hype Club",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 37.3,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
       "line1": "Open Bar Night @ Oronero",
       "line2": "Commerciale",
       "time": "23:30",
@@ -1269,6 +1363,16 @@
       "line2": "Afro / Reggaeton",
       "time": "00:00",
       "score": 47.7,
+      "fascia": "serata",
+      "family": "Commerciale"
+     }
+    ],
+    "2026-12-26": [
+     {
+      "line1": "Video Killed The Radio Star @ Daste",
+      "line2": "Commerciale / Revival",
+      "time": "22:00",
+      "score": 33.7,
       "fascia": "serata",
       "family": "Commerciale"
      }
@@ -2902,14 +3006,6 @@
      "family": "Commerciale"
     },
     {
-     "line1": "Siamo Piccolo Principe @ Chiesa Parrocchiale Santi Sette Fratelli Martiri",
-     "line2": "live",
-     "time": "20:30",
-     "score": 28.1,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
-    {
      "line1": "I classici del Natale @ Centro congressi Giovanni XXIII",
      "line2": "live",
      "time": "19:30",
@@ -2926,10 +3022,26 @@
      "family": "Altro"
     },
     {
+     "line1": "Siamo Piccolo Principe @ Chiesa Parrocchiale Santi Sette Fratelli Martiri",
+     "line2": "live",
+     "time": "20:30",
+     "score": 25.6,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Concerto di Natale @ Chiesa Parrocchiale di San Giovanni Battista in Campagnola",
      "line2": "live",
      "time": "20:30",
      "score": 25.6,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Concerto di Natale 2026 @ Chiesa Villaggio degli Sposi",
+     "line2": "live",
+     "time": "21:00",
+     "score": 24.6,
      "fascia": "preserata",
      "family": "Altro"
     },
@@ -3086,6 +3198,16 @@
      "family": "Altro"
     }
    ],
+   "2026-12-24": [
+    {
+     "line1": "NXT Station",
+     "line2": "Commerciale / Revival",
+     "time": "21:00",
+     "score": 58.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    }
+   ],
    "2026-12-25": [
     {
      "line1": "Afrodylan @ Druso",
@@ -3138,10 +3260,28 @@
    ],
    "2026-12-26": [
     {
+     "line1": "NXT Station",
+     "line2": "Rock / Jazz",
+     "time": "21:00",
+     "score": 58.6,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Sue L @ Druso",
      "line2": "Rock / Pop",
      "time": "17:30",
      "score": 49.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    }
+   ],
+   "2026-12-27": [
+    {
+     "line1": "NXT Station",
+     "line2": "Rock / Jazz",
+     "time": "21:00",
+     "score": 58.6,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -3201,13 +3341,13 @@
   "caption_handles": [
    "@zeroclub.bg",
    "@drusobg",
-   "@prenotazione",
    "@consumazione",
+   "@prenotazione",
    "@vibetheclub",
    "@discoteca_queen",
+   "@nxtbergamo",
    "@ninfeasocialclub",
    "@decibel_club",
-   "@nxtbergamo",
    "@bolgia.official",
    "@kellerfactory_",
    "@inkclub_bergamo",
@@ -3216,8 +3356,10 @@
    "@sommet_night",
    "@bloom_mezzago",
    "@afrodylanofficial",
+   "@thanka.official",
    "@nikita__land",
    "@sabbiemobili_official",
+   "@daste_bergamo",
    "@performance",
    "@galactica.festival",
    "@choruslife.bergamo",
@@ -3226,9 +3368,7 @@
    "@desir.night",
    "@arya.lounge",
    "@dnaproject__",
-   "@thanka.official",
-   "@importanti",
-   "@marlonmostaceromendoza"
+   "@importanti"
   ],
   "hashtags": [
    "#bergamo",
@@ -3440,7 +3580,7 @@
    "@pochissimo",
    "@disponibilita",
    "@quei_bravi_ragazzi_bg",
-   "@goodbye.tribute"
+   "@oroneroloveandmusic"
   ],
   "hashtags": [
    "#bergamo",
