@@ -9,14 +9,16 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-16T15:44",
+ "generated": "2026-12-16T23:21",
  "this_week": {
   "from": "2026-12-14",
   "to": "2026-12-20",
   "dates_with_serate": [
    "2026-12-16",
+   "2026-12-17",
    "2026-12-18",
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-20"
   ],
   "serate_by_family": {
    "Commerciale": {
@@ -85,9 +87,41 @@
       "line1": "The Circle @ Zero Club",
       "line2": "Commerciale, club room",
       "time": "00:00",
-      "score": 27.6,
+      "score": 27.4,
       "fascia": "serata",
       "family": "Commerciale"
+     }
+    ]
+   },
+   "Altro": {
+    "2026-12-16": [
+     {
+      "line1": "Bloom",
+      "line2": "Rock / Jazz",
+      "time": "17:30",
+      "score": 40.0,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
+    "2026-12-17": [
+     {
+      "line1": "Bloom",
+      "line2": "Rock / Jazz",
+      "time": "17:30",
+      "score": 40.0,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
+    "2026-12-20": [
+     {
+      "line1": "Bloom",
+      "line2": "Rock / Jazz",
+      "time": "17:30",
+      "score": 40.0,
+      "fascia": "serata",
+      "family": "Altro"
      }
     ]
    },
@@ -172,6 +206,14 @@
    "Hip Hop / Trap": {
     "2026-12-19": [
      {
+      "line1": "VINTAGE VIOLENCE @ Bloom",
+      "line2": "Hip Hop",
+      "time": "17:30",
+      "score": 52.0,
+      "fascia": "serata",
+      "family": "Hip Hop / Trap"
+     },
+     {
       "line1": "Premiere @ Zero Club",
       "line2": "Hip Hop / Trap",
       "time": "00:00",
@@ -221,6 +263,14 @@
      "family": "Altro"
     },
     {
+     "line1": "Into The Woods",
+     "line2": "live",
+     "time": "00:00",
+     "score": 51.3,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Billy Cobham The Italian Trio @ Druso",
      "line2": "Jazz",
      "time": "21:30",
@@ -253,6 +303,14 @@
      "score": 49.4,
      "fascia": "preserata",
      "family": "House / Elettronica"
+    },
+    {
+     "line1": "Balkan Party J Club @ JClub",
+     "line2": "Commerciale",
+     "time": "22:00",
+     "score": 47.1,
+     "fascia": "preserata",
+     "family": "Commerciale"
     },
     {
      "line1": "Bro taste the summer",
@@ -409,14 +467,6 @@
      "family": "Altro"
     },
     {
-     "line1": "Concerto di Natale 2026 @ Chiesa Villaggio degli Sposi",
-     "line2": "live",
-     "time": "21:00",
-     "score": 24.6,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
-    {
      "line1": "Natale in coro @ Basilica di San Martino Vescovo",
      "line2": "live",
      "time": "17:15",
@@ -502,7 +552,9 @@
   },
   "big_events": [],
   "caption_handles": [
+   "@proiezioni",
    "@zeroclub.bg",
+   "@bloom_mezzago",
    "@drusobg",
    "@oasi.night",
    "@arya.lounge",
@@ -519,6 +571,7 @@
    "@consumazione",
    "@discoteca_queen",
    "@kellerfactory_",
+   "@intothewoodsbg",
    "@beup_bergamo",
    "@nikita__land",
    "@sabbiemobili_official",
@@ -526,12 +579,9 @@
    "@leonardo.musik",
    "@unplug__bg",
    "@noidfamilia",
+   "@jclubbergamo",
    "@bro__eat_drinks",
-   "@protagonista",
-   "@drinkresponsiblyclub",
-   "@estrazione",
-   "@liveclub",
-   "@zarro_night"
+   "@protagonista"
   ],
   "hashtags": [
    "#bergamo",
@@ -563,6 +613,14 @@
      }
     ],
     "2026-12-23": [
+     {
+      "line1": "Alive @ Vibe Club",
+      "line2": "School Party, Neima Ezza",
+      "time": "00:00",
+      "score": 70.7,
+      "fascia": "serata",
+      "family": "Altro"
+     },
      {
       "line1": "Be Up",
       "line2": "Rock",
@@ -736,7 +794,7 @@
    "2026-12-22": [
     {
      "line1": "Worst Collective @ Ink Club",
-     "line2": "dj set",
+     "line2": "dj set, Nyva Vanessa Zarbano",
      "time": "21:30",
      "score": 55.0,
      "fascia": "preserata",
@@ -769,7 +827,7 @@
      "family": "Altro"
     },
     {
-     "line1": "Brianza Backroads @ Bloom",
+     "line1": "Bloom",
      "line2": "Rock / Jazz",
      "time": "00:00",
      "score": 35.7,
@@ -845,6 +903,14 @@
      "family": "Commerciale"
     },
     {
+     "line1": "Dance @ Bloom",
+     "line2": "Commerciale",
+     "time": "00:00",
+     "score": 35.7,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "Al Tabarin",
      "line2": "dj set",
      "time": "00:00",
@@ -888,15 +954,15 @@
    "@afrodylanofficial",
    "@drusobg",
    "@nxtbergamo",
-   "@hiddenhell.techno",
-   "@please.nights",
    "@bloom_mezzago",
-   "@bolgia.official",
-   "@discoteca_queen",
-   "@alonic_shakti",
+   "@hiddenhell.techno",
    "@vibetheclub",
    "@aliveofficialparty",
    "@neima_ezza",
+   "@please.nights",
+   "@bolgia.official",
+   "@discoteca_queen",
+   "@alonic_shakti",
    "@the.aloha.aloha",
    "@inkclub_bergamo",
    "@worst.zine",
@@ -906,14 +972,14 @@
    "@teatro_bric_a_brac",
    "@beup_bergamo",
    "@kellerfactory_",
-   "@difficolta",
    "@charlie.blackbird",
    "@revel_treviglio",
    "@la_sosta_cafe",
    "@vladimircauchemar",
    "@purple_mash",
    "@kymera_it",
-   "@rb.slash.rt"
+   "@rb.slash.rt",
+   "@jamlivestudio"
   ],
   "hashtags": [
    "#bergamo",
@@ -938,8 +1004,10 @@
    "2026-12-12",
    "2026-12-13",
    "2026-12-16",
+   "2026-12-17",
    "2026-12-18",
    "2026-12-19",
+   "2026-12-20",
    "2026-12-22",
    "2026-12-23",
    "2026-12-24",
@@ -1324,7 +1392,7 @@
       "line1": "The Circle @ Zero Club",
       "line2": "Commerciale, club room",
       "time": "00:00",
-      "score": 27.6,
+      "score": 27.4,
       "fascia": "serata",
       "family": "Commerciale"
      }
@@ -1383,6 +1451,14 @@
       "line2": "Commerciale 360",
       "time": "00:00",
       "score": 45.9,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "JClub",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 39.2,
       "fascia": "serata",
       "family": "Commerciale"
      }
@@ -1889,6 +1965,36 @@
       "family": "Altro"
      }
     ],
+    "2026-12-16": [
+     {
+      "line1": "Bloom",
+      "line2": "Rock / Jazz",
+      "time": "17:30",
+      "score": 40.0,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
+    "2026-12-17": [
+     {
+      "line1": "Bloom",
+      "line2": "Rock / Jazz",
+      "time": "17:30",
+      "score": 40.0,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
+    "2026-12-20": [
+     {
+      "line1": "Bloom",
+      "line2": "Rock / Jazz",
+      "time": "17:30",
+      "score": 40.0,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
     "2026-12-22": [
      {
       "line1": "Alive @ Vibe Club",
@@ -1900,6 +2006,14 @@
      }
     ],
     "2026-12-23": [
+     {
+      "line1": "Alive @ Vibe Club",
+      "line2": "School Party, Neima Ezza",
+      "time": "00:00",
+      "score": 70.7,
+      "fascia": "serata",
+      "family": "Altro"
+     },
      {
       "line1": "Be Up",
       "line2": "Rock",
@@ -1962,6 +2076,14 @@
      }
     ],
     "2026-12-19": [
+     {
+      "line1": "VINTAGE VIOLENCE @ Bloom",
+      "line2": "Hip Hop",
+      "time": "17:30",
+      "score": 52.0,
+      "fascia": "serata",
+      "family": "Hip Hop / Trap"
+     },
      {
       "line1": "Premiere @ Zero Club",
       "line2": "Hip Hop / Trap",
@@ -2850,6 +2972,14 @@
      "family": "Altro"
     },
     {
+     "line1": "Into The Woods",
+     "line2": "live",
+     "time": "00:00",
+     "score": 51.3,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Billy Cobham The Italian Trio @ Druso",
      "line2": "Jazz",
      "time": "21:30",
@@ -2882,6 +3012,14 @@
      "score": 49.4,
      "fascia": "preserata",
      "family": "House / Elettronica"
+    },
+    {
+     "line1": "Balkan Party J Club @ JClub",
+     "line2": "Commerciale",
+     "time": "22:00",
+     "score": 47.1,
+     "fascia": "preserata",
+     "family": "Commerciale"
     },
     {
      "line1": "Bro taste the summer",
@@ -3038,14 +3176,6 @@
      "family": "Altro"
     },
     {
-     "line1": "Concerto di Natale 2026 @ Chiesa Villaggio degli Sposi",
-     "line2": "live",
-     "time": "21:00",
-     "score": 24.6,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
-    {
      "line1": "Natale in coro @ Basilica di San Martino Vescovo",
      "line2": "live",
      "time": "17:15",
@@ -3141,7 +3271,7 @@
    "2026-12-22": [
     {
      "line1": "Worst Collective @ Ink Club",
-     "line2": "dj set",
+     "line2": "dj set, Nyva Vanessa Zarbano",
      "time": "21:30",
      "score": 55.0,
      "fascia": "preserata",
@@ -3174,7 +3304,7 @@
      "family": "Altro"
     },
     {
-     "line1": "Brianza Backroads @ Bloom",
+     "line1": "Bloom",
      "line2": "Rock / Jazz",
      "time": "00:00",
      "score": 35.7,
@@ -3246,6 +3376,14 @@
      "line2": "Pop / Rock",
      "time": "21:00",
      "score": 58.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
+     "line1": "Dance @ Bloom",
+     "line2": "Commerciale",
+     "time": "00:00",
+     "score": 35.7,
      "fascia": "preserata",
      "family": "Commerciale"
     },
@@ -3348,13 +3486,13 @@
    "@nxtbergamo",
    "@ninfeasocialclub",
    "@decibel_club",
+   "@bloom_mezzago",
    "@bolgia.official",
    "@kellerfactory_",
    "@inkclub_bergamo",
    "@please.nights",
    "@capogirojoyclub",
    "@sommet_night",
-   "@bloom_mezzago",
    "@afrodylanofficial",
    "@thanka.official",
    "@nikita__land",
@@ -3362,13 +3500,13 @@
    "@daste_bergamo",
    "@performance",
    "@galactica.festival",
+   "@proiezioni",
    "@choruslife.bergamo",
    "@cafeteriatreviolo",
    "@revel_treviglio",
    "@desir.night",
    "@arya.lounge",
-   "@dnaproject__",
-   "@importanti"
+   "@dnaproject__"
   ],
   "hashtags": [
    "#bergamo",
@@ -3508,6 +3646,16 @@
      "family": "Altro"
     }
    ],
+   "2027-01-10": [
+    {
+     "line1": "Bloom",
+     "line2": "Rock / Pop",
+     "time": "00:00",
+     "score": 35.7,
+     "fascia": "preserata",
+     "family": "Altro"
+    }
+   ],
    "2027-01-15": [
     {
      "line1": "Quei Bravi Ragazzi",
@@ -3578,9 +3726,9 @@
    "@circolinomalpensata_bergamo",
    "@serp.wav",
    "@pochissimo",
-   "@disponibilita",
-   "@quei_bravi_ragazzi_bg",
-   "@oroneroloveandmusic"
+   "@sinapsi_aps",
+   "@contributo",
+   "@sophie_and_the_gents_band"
   ],
   "hashtags": [
    "#bergamo",

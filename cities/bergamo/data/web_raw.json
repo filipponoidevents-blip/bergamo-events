@@ -268,7 +268,7 @@
    "end": null,
    "late_end": false,
    "venue": "Cineteatro Cagnola",
-   "venue_known": false,
+   "venue_known": true,
    "address": "Urgnano",
    "room": null,
    "party": "Concerto di Natale",
@@ -736,7 +736,7 @@
    "end": null,
    "late_end": false,
    "venue": "Teatro del Seminario",
-   "venue_known": false,
+   "venue_known": true,
    "address": "Via Arena, 11, Bergamo",
    "room": null,
    "party": "Concerto di Natale",
@@ -1142,6 +1142,13 @@
      "followers": null
     },
     {
+     "name": "iniziative",
+     "instagram": "iniziative",
+     "level": null,
+     "cue": false,
+     "followers": null
+    },
+    {
      "name": "Degustazione Di Due",
      "instagram": "degustazione",
      "level": null,
@@ -1156,6 +1163,7 @@
    "tickets": null,
    "handles": [
     "spettacoli",
+    "iniziative",
     "degustazione"
    ],
    "confidence": 0.75,
