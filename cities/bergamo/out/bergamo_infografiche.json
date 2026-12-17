@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-16T23:21",
+ "generated": "2026-12-17T06:38",
  "this_week": {
   "from": "2026-12-14",
   "to": "2026-12-20",
@@ -48,6 +48,14 @@
       "score": 43.0,
       "fascia": "serata",
       "family": "Commerciale"
+     },
+     {
+      "line1": "DiscoDance @ Queen Club",
+      "line2": "Dance",
+      "time": "22:30",
+      "score": 36.2,
+      "fascia": "serata",
+      "family": "Commerciale"
      }
     ],
     "2026-12-19": [
@@ -72,6 +80,22 @@
       "line2": "Commerciale",
       "time": "00:00",
       "score": 37.3,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Capogiro",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 37.3,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Il Festival Della Dance ! @ Queen Club",
+      "line2": "Commerciale",
+      "time": "22:30",
+      "score": 35.9,
       "fascia": "serata",
       "family": "Commerciale"
      },
@@ -110,6 +134,16 @@
       "line2": "Rock / Jazz",
       "time": "17:30",
       "score": 40.0,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
+    "2026-12-18": [
+     {
+      "line1": "Tocame @ Capogiro",
+      "line2": "Latin",
+      "time": "00:00",
+      "score": 37.3,
       "fascia": "serata",
       "family": "Altro"
      }
@@ -329,10 +363,26 @@
      "family": "Altro"
     },
     {
+     "line1": "MINT",
+     "line2": "Commerciale / House",
+     "time": "21:00",
+     "score": 34.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "Natale 1914 @ Chiesa di San Michele al Pozzo Bianco",
      "line2": "live",
      "time": "21:00",
      "score": 26.6,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Barbie Magia Delle Feste @ Il Pirata Pub",
+     "line2": "karaoke",
+     "time": "20:00",
+     "score": 25.8,
      "fascia": "preserata",
      "family": "Altro"
     },
@@ -435,6 +485,14 @@
      "family": "Commerciale"
     },
     {
+     "line1": "MINT",
+     "line2": "Commerciale / House",
+     "time": "21:00",
+     "score": 34.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "I classici del Natale @ Centro congressi Giovanni XXIII",
      "line2": "live",
      "time": "19:30",
@@ -517,6 +575,14 @@
      "family": "House / Elettronica"
     },
     {
+     "line1": "Christmas Latin Party @ Queen Club",
+     "line2": "Latino / Commerciale",
+     "time": "19:00",
+     "score": 46.8,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "TOSCANINI EVENTI @ DNA PROJECT",
      "line2": "dj set, STACCHEZZ",
      "time": "18:00",
@@ -555,21 +621,23 @@
    "@proiezioni",
    "@zeroclub.bg",
    "@bloom_mezzago",
+   "@discoteca_queen",
    "@drusobg",
    "@oasi.night",
+   "@prenotazione",
    "@arya.lounge",
+   "@consumazione",
    "@choruslife.bergamo",
    "@performance",
-   "@prenotazione",
+   "@capogirojoyclub",
    "@vibetheclub",
    "@ninfeasocialclub",
    "@csapacipaciana",
+   "@mint_lounge",
    "@bolgia.official",
    "@galactica.festival",
    "@nxtbergamo",
    "@please.nights",
-   "@consumazione",
-   "@discoteca_queen",
    "@kellerfactory_",
    "@intothewoodsbg",
    "@beup_bergamo",
@@ -579,9 +647,7 @@
    "@leonardo.musik",
    "@unplug__bg",
    "@noidfamilia",
-   "@jclubbergamo",
-   "@bro__eat_drinks",
-   "@protagonista"
+   "@jclubbergamo"
   ],
   "hashtags": [
    "#bergamo",
@@ -740,18 +806,18 @@
     ],
     "2026-12-25": [
      {
-      "line1": "Andrea Zanetti - Jack Sparrow @ Jam Live Studio",
-      "line2": "Commerciale",
+      "line1": "Afrodylan @ Queen Club",
+      "line2": "Afro / Reggaeton",
       "time": "00:00",
-      "score": 47.8,
+      "score": 47.9,
       "fascia": "serata",
       "family": "Commerciale"
      },
      {
-      "line1": "Afrodylan @ Queen Club",
-      "line2": "Afro / Reggaeton",
+      "line1": "Andrea Zanetti - Jack Sparrow @ Jam Live Studio",
+      "line2": "Commerciale",
       "time": "00:00",
-      "score": 47.7,
+      "score": 47.8,
       "fascia": "serata",
       "family": "Commerciale"
      }
@@ -859,6 +925,14 @@
      "score": 58.6,
      "fascia": "preserata",
      "family": "Commerciale"
+    },
+    {
+     "line1": "MINT",
+     "line2": "Commerciale / House",
+     "time": "21:00",
+     "score": 34.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
     }
    ],
    "2026-12-25": [
@@ -911,6 +985,14 @@
      "family": "Commerciale"
     },
     {
+     "line1": "MINT",
+     "line2": "Commerciale / House",
+     "time": "21:00",
+     "score": 34.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "Al Tabarin",
      "line2": "dj set",
      "time": "00:00",
@@ -935,6 +1017,30 @@
      "score": 49.8,
      "fascia": "preserata",
      "family": "Altro"
+    },
+    {
+     "line1": "Queen Club",
+     "line2": "Revival",
+     "time": "20:00",
+     "score": 46.8,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
+     "line1": "MINT",
+     "line2": "Commerciale / House",
+     "time": "21:00",
+     "score": 34.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
+     "line1": "Concerto di Santo Stefano @ Palalemine",
+     "line2": "live",
+     "time": "20:30",
+     "score": 18.6,
+     "fascia": "preserata",
+     "family": "Altro"
     }
    ],
    "2026-12-27": [
@@ -955,13 +1061,16 @@
    "@drusobg",
    "@nxtbergamo",
    "@bloom_mezzago",
+   "@mint_lounge",
+   "@federicosalimeii",
+   "@joebalo_",
    "@hiddenhell.techno",
+   "@discoteca_queen",
    "@vibetheclub",
    "@aliveofficialparty",
    "@neima_ezza",
    "@please.nights",
    "@bolgia.official",
-   "@discoteca_queen",
    "@alonic_shakti",
    "@the.aloha.aloha",
    "@inkclub_bergamo",
@@ -976,10 +1085,7 @@
    "@revel_treviglio",
    "@la_sosta_cafe",
    "@vladimircauchemar",
-   "@purple_mash",
-   "@kymera_it",
-   "@rb.slash.rt",
-   "@jamlivestudio"
+   "@purple_mash"
   ],
   "hashtags": [
    "#bergamo",
@@ -1353,6 +1459,14 @@
       "score": 43.0,
       "fascia": "serata",
       "family": "Commerciale"
+     },
+     {
+      "line1": "DiscoDance @ Queen Club",
+      "line2": "Dance",
+      "time": "22:30",
+      "score": 36.2,
+      "fascia": "serata",
+      "family": "Commerciale"
      }
     ],
     "2026-12-19": [
@@ -1377,6 +1491,22 @@
       "line2": "Commerciale",
       "time": "00:00",
       "score": 37.3,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Capogiro",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 37.3,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Il Festival Della Dance ! @ Queen Club",
+      "line2": "Commerciale",
+      "time": "22:30",
+      "score": 35.9,
       "fascia": "serata",
       "family": "Commerciale"
      },
@@ -1419,18 +1549,18 @@
     ],
     "2026-12-25": [
      {
-      "line1": "Andrea Zanetti - Jack Sparrow @ Jam Live Studio",
-      "line2": "Commerciale",
+      "line1": "Afrodylan @ Queen Club",
+      "line2": "Afro / Reggaeton",
       "time": "00:00",
-      "score": 47.8,
+      "score": 47.9,
       "fascia": "serata",
       "family": "Commerciale"
      },
      {
-      "line1": "Afrodylan @ Queen Club",
-      "line2": "Afro / Reggaeton",
+      "line1": "Andrea Zanetti - Jack Sparrow @ Jam Live Studio",
+      "line2": "Commerciale",
       "time": "00:00",
-      "score": 47.7,
+      "score": 47.8,
       "fascia": "serata",
       "family": "Commerciale"
      }
@@ -1981,6 +2111,16 @@
       "line2": "Rock / Jazz",
       "time": "17:30",
       "score": 40.0,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
+    "2026-12-18": [
+     {
+      "line1": "Tocame @ Capogiro",
+      "line2": "Latin",
+      "time": "00:00",
+      "score": 37.3,
       "fascia": "serata",
       "family": "Altro"
      }
@@ -3038,10 +3178,26 @@
      "family": "Altro"
     },
     {
+     "line1": "MINT",
+     "line2": "Commerciale / House",
+     "time": "21:00",
+     "score": 34.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "Natale 1914 @ Chiesa di San Michele al Pozzo Bianco",
      "line2": "live",
      "time": "21:00",
      "score": 26.6,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Barbie Magia Delle Feste @ Il Pirata Pub",
+     "line2": "karaoke",
+     "time": "20:00",
+     "score": 25.8,
      "fascia": "preserata",
      "family": "Altro"
     },
@@ -3144,6 +3300,14 @@
      "family": "Commerciale"
     },
     {
+     "line1": "MINT",
+     "line2": "Commerciale / House",
+     "time": "21:00",
+     "score": 34.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "I classici del Natale @ Centro congressi Giovanni XXIII",
      "line2": "live",
      "time": "19:30",
@@ -3224,6 +3388,14 @@
      "score": 55.8,
      "fascia": "preserata",
      "family": "House / Elettronica"
+    },
+    {
+     "line1": "Christmas Latin Party @ Queen Club",
+     "line2": "Latino / Commerciale",
+     "time": "19:00",
+     "score": 46.8,
+     "fascia": "preserata",
+     "family": "Commerciale"
     },
     {
      "line1": "TOSCANINI EVENTI @ DNA PROJECT",
@@ -3336,6 +3508,14 @@
      "score": 58.6,
      "fascia": "preserata",
      "family": "Commerciale"
+    },
+    {
+     "line1": "MINT",
+     "line2": "Commerciale / House",
+     "time": "21:00",
+     "score": 34.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
     }
    ],
    "2026-12-25": [
@@ -3388,6 +3568,14 @@
      "family": "Commerciale"
     },
     {
+     "line1": "MINT",
+     "line2": "Commerciale / House",
+     "time": "21:00",
+     "score": 34.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "Al Tabarin",
      "line2": "dj set",
      "time": "00:00",
@@ -3410,6 +3598,30 @@
      "line2": "Rock / Pop",
      "time": "17:30",
      "score": 49.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Queen Club",
+     "line2": "Revival",
+     "time": "20:00",
+     "score": 46.8,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
+     "line1": "MINT",
+     "line2": "Commerciale / House",
+     "time": "21:00",
+     "score": 34.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
+     "line1": "Concerto di Santo Stefano @ Palalemine",
+     "line2": "live",
+     "time": "20:30",
+     "score": 18.6,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -3478,20 +3690,21 @@
   "big_events": [],
   "caption_handles": [
    "@zeroclub.bg",
-   "@drusobg",
+   "@discoteca_queen",
    "@consumazione",
    "@prenotazione",
+   "@drusobg",
    "@vibetheclub",
-   "@discoteca_queen",
    "@nxtbergamo",
    "@ninfeasocialclub",
    "@decibel_club",
    "@bloom_mezzago",
+   "@capogirojoyclub",
    "@bolgia.official",
    "@kellerfactory_",
+   "@mint_lounge",
    "@inkclub_bergamo",
    "@please.nights",
-   "@capogirojoyclub",
    "@sommet_night",
    "@afrodylanofficial",
    "@thanka.official",
@@ -3505,8 +3718,7 @@
    "@cafeteriatreviolo",
    "@revel_treviglio",
    "@desir.night",
-   "@arya.lounge",
-   "@dnaproject__"
+   "@arya.lounge"
   ],
   "hashtags": [
    "#bergamo",

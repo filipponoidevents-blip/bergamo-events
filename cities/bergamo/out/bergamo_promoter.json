@@ -1,44 +1,7 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-16T23:21",
+ "generated": "2026-12-17T06:38",
  "nights": [
-  {
-   "date": "2026-12-16",
-   "weekday": "mercoledì",
-   "note": null,
-   "weekend_like": false,
-   "events": 3,
-   "load": 122.0,
-   "level": "media",
-   "capacity_taken": 1800,
-   "by_family": {
-    "House / Elettronica": 0,
-    "Hip Hop / Trap": 0,
-    "Commerciale": 2,
-    "Altro": 1
-   },
-   "missing_families": [
-    "House / Elettronica",
-    "Hip Hop / Trap"
-   ],
-   "top": [
-    {
-     "title": "[Commerciale 360] Zero Club · Please",
-     "score": 46.3,
-     "capacity": 500
-    },
-    {
-     "title": "[Rock / Jazz] Bloom",
-     "score": 40.0,
-     "capacity": 900
-    },
-    {
-     "title": "[Latino / Commerciale] Queen Club",
-     "score": 35.7,
-     "capacity": 400
-    }
-   ]
-  },
   {
    "date": "2026-12-17",
    "weekday": "giovedì",
@@ -72,15 +35,15 @@
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 6,
-   "load": 192.3,
+   "events": 8,
+   "load": 265.8,
    "level": "media",
-   "capacity_taken": 3350,
+   "capacity_taken": 4350,
    "by_family": {
     "House / Elettronica": 5,
     "Hip Hop / Trap": 0,
-    "Commerciale": 1,
-    "Altro": 0
+    "Commerciale": 2,
+    "Altro": 1
    },
    "missing_families": [
     "Hip Hop / Trap"
@@ -97,19 +60,19 @@
      "capacity": 500
     },
     {
+     "title": "[Latin] Capogiro · Tocame",
+     "score": 37.3,
+     "capacity": 600
+    },
+    {
+     "title": "[Dance] Queen Club · DiscoDance",
+     "score": 36.2,
+     "capacity": 400
+    },
+    {
      "title": "[Tech House] Vibe Club · OASI",
      "score": 35.5,
      "capacity": 500
-    },
-    {
-     "title": "[Hard Techno] Sabbie Mobili (sala 2) · Hardcore Night",
-     "score": 27.0,
-     "capacity": 500
-    },
-    {
-     "title": "[Tech House] Ninfea Social Club · Club Culture w/ BTMNT",
-     "score": 26.1,
-     "capacity": 550
     }
    ]
   },
@@ -118,14 +81,14 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 11,
-   "load": 486.2,
+   "events": 13,
+   "load": 559.4,
    "level": "piena",
-   "capacity_taken": 12400,
+   "capacity_taken": 13400,
    "by_family": {
     "House / Elettronica": 4,
     "Hip Hop / Trap": 2,
-    "Commerciale": 5,
+    "Commerciale": 7,
     "Altro": 0
    },
    "missing_families": [],
@@ -314,7 +277,7 @@
    "note": "prefestivo (Santo Stefano)",
    "weekend_like": true,
    "events": 5,
-   "load": 287.9,
+   "load": 288.1,
    "level": "media",
    "capacity_taken": 4600,
    "by_family": {
@@ -338,14 +301,14 @@
      "capacity": 500
     },
     {
+     "title": "[Afro / Reggaeton] Queen Club · Afrodylan",
+     "score": 47.9,
+     "capacity": 400
+    },
+    {
      "title": "[Commerciale] Jam Live Studio · Andrea Zanetti - Jack Sparrow",
      "score": 47.8,
      "capacity": 600
-    },
-    {
-     "title": "[Afro / Reggaeton] Queen Club · Afrodylan",
-     "score": 47.7,
-     "capacity": 400
     },
     {
      "title": "[Hard Techno] Zero Club (club room) · Hidden Hell",
@@ -2202,6 +2165,28 @@
   {
    "date": "2027-03-15",
    "weekday": "lunedì",
+   "note": null,
+   "weekend_like": false,
+   "events": 0,
+   "load": 0,
+   "level": "non ancora annunciata",
+   "capacity_taken": 0,
+   "by_family": {
+    "House / Elettronica": 0,
+    "Hip Hop / Trap": 0,
+    "Commerciale": 0,
+    "Altro": 0
+   },
+   "missing_families": [
+    "House / Elettronica",
+    "Hip Hop / Trap",
+    "Commerciale"
+   ],
+   "top": []
+  },
+  {
+   "date": "2027-03-16",
+   "weekday": "martedì",
    "note": null,
    "weekend_like": false,
    "events": 0,
