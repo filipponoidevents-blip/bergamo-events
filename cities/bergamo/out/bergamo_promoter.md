@@ -1,13 +1,13 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 17/12/2026 13:49. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 17/12/2026 19:24. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 02/01 sono ancora quasi vuote.
 
 ## Le prossime sere da weekend più libere
 
 - **venerdì 18/12**: 10 serate, carico 332.5, manca Hip Hop / Trap
-- **sabato 19/12**: 15 serate, carico 626.1
+- **sabato 19/12**: 16 serate, carico 657.7
 - **venerdì 25/12** · prefestivo (Santo Stefano): 5 serate, carico 297.1, manca Hip Hop / Trap
 - **sabato 26/12** · festivo (Santo Stefano): 7 serate, carico 311.7
 - **giovedì 31/12** · Capodanno (veglione): 8 serate, carico 245.7
@@ -20,7 +20,7 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 02/01 sono a
 |---|---|---|---|---|---|---|
 | 17/12 gio | tranquilla | 1 | 40.0 | 900 | Altro 1 | [Rock / Jazz] Bloom |
 | 18/12 ven | media | 10 | 332.5 | 5350 | House 5, Commerciale 4, Altro 1 | [Commerciale] Nikita; [House] Zero Club · Levelsitaly; [Latin] Capogiro · Tocame |
-| 19/12 sab | piena | 15 | 626.1 | 14400 | House 4, Hip Hop 2, Commerciale 9 | [Techno, Hard Techno] Bolgia · Galactica Festival; [Hip Hop] Bloom · VINTAGE VIOLENCE; [Commerciale / Revival] Live Club · Zarro Night |
+| 19/12 sab | piena | 16 | 657.7 | 14800 | House 5, Hip Hop 2, Commerciale 9 | [Techno, Hard Techno] Bolgia · Galactica Festival; [Hip Hop] Bloom · VINTAGE VIOLENCE; [Commerciale / Revival] Live Club · Zarro Night |
 | 20/12 dom | tranquilla | 1 | 40.0 | 900 | Altro 1 | [Rock / Jazz] Bloom |
 | 22/12 mar | media | 3 | 143.1 | 1500 | House 1, Commerciale 1, Altro 1 | [School Party] Vibe Club · Alive w/ Neima Ezza; [House] Zero Club · The.Aloha.Aloha; [Commerciale] Baia del Re · Non E Ancora Finito |
 | 23/12 mer | piena | 4 | 167.9 | 1600 | Commerciale 2, Altro 2 | [School Party] Vibe Club · Alive w/ Neima Ezza; [Commerciale 360] Zero Club · Please; [Commerciale] Baia del Re · Non E Ancora Finito |
