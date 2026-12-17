@@ -1,6 +1,6 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-17T06:38",
+ "generated": "2026-12-17T13:49",
  "nights": [
   {
    "date": "2026-12-17",
@@ -35,14 +35,14 @@
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 8,
-   "load": 265.8,
+   "events": 10,
+   "load": 332.5,
    "level": "media",
-   "capacity_taken": 4350,
+   "capacity_taken": 5350,
    "by_family": {
     "House / Elettronica": 5,
     "Hip Hop / Trap": 0,
-    "Commerciale": 2,
+    "Commerciale": 4,
     "Altro": 1
    },
    "missing_families": [
@@ -81,14 +81,14 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 13,
-   "load": 559.4,
+   "events": 15,
+   "load": 626.1,
    "level": "piena",
-   "capacity_taken": 13400,
+   "capacity_taken": 14400,
    "by_family": {
     "House / Elettronica": 4,
     "Hip Hop / Trap": 2,
-    "Commerciale": 7,
+    "Commerciale": 9,
     "Altro": 0
    },
    "missing_families": [],
@@ -175,19 +175,18 @@
    "weekday": "martedì",
    "note": null,
    "weekend_like": false,
-   "events": 2,
-   "load": 110.6,
+   "events": 3,
+   "load": 143.1,
    "level": "media",
-   "capacity_taken": 1000,
+   "capacity_taken": 1500,
    "by_family": {
     "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
-    "Commerciale": 0,
+    "Commerciale": 1,
     "Altro": 1
    },
    "missing_families": [
-    "Hip Hop / Trap",
-    "Commerciale"
+    "Hip Hop / Trap"
    ],
    "top": [
     {
@@ -199,6 +198,11 @@
      "title": "[House] Zero Club · The.Aloha.Aloha",
      "score": 39.9,
      "capacity": 500
+    },
+    {
+     "title": "[Commerciale] Baia del Re · Non E Ancora Finito",
+     "score": 32.5,
+     "capacity": 500
     }
    ]
   },
@@ -207,14 +211,14 @@
    "weekday": "mercoledì",
    "note": null,
    "weekend_like": false,
-   "events": 3,
-   "load": 135.4,
-   "level": "media",
-   "capacity_taken": 1100,
+   "events": 4,
+   "load": 167.9,
+   "level": "piena",
+   "capacity_taken": 1600,
    "by_family": {
     "House / Elettronica": 0,
     "Hip Hop / Trap": 0,
-    "Commerciale": 1,
+    "Commerciale": 2,
     "Altro": 2
    },
    "missing_families": [
@@ -233,6 +237,11 @@
      "capacity": 500
     },
     {
+     "title": "[Commerciale] Baia del Re · Non E Ancora Finito",
+     "score": 32.5,
+     "capacity": 500
+    },
+    {
      "title": "[Rock] Be Up",
      "score": 18.8,
      "capacity": 100
@@ -244,14 +253,14 @@
    "weekday": "giovedì",
    "note": "Vigilia di Natale",
    "weekend_like": false,
-   "events": 2,
-   "load": 56.1,
-   "level": "tranquilla",
-   "capacity_taken": 550,
+   "events": 3,
+   "load": 96.7,
+   "level": "media",
+   "capacity_taken": 1050,
    "by_family": {
     "House / Elettronica": 0,
     "Hip Hop / Trap": 0,
-    "Commerciale": 1,
+    "Commerciale": 2,
     "Altro": 1
    },
    "missing_families": [
@@ -262,6 +271,11 @@
     {
      "title": "[Commerciale 360] Zero Club · Please",
      "score": 45.9,
+     "capacity": 500
+    },
+    {
+     "title": "[Afro] Sabbie Mobili (sala 2) · Andrea Zanetti - Jack Sparrow",
+     "score": 40.6,
      "capacity": 500
     },
     {
@@ -277,7 +291,7 @@
    "note": "prefestivo (Santo Stefano)",
    "weekend_like": true,
    "events": 5,
-   "load": 288.1,
+   "load": 297.1,
    "level": "media",
    "capacity_taken": 4600,
    "by_family": {
@@ -302,7 +316,7 @@
     },
     {
      "title": "[Afro / Reggaeton] Queen Club · Afrodylan",
-     "score": 47.9,
+     "score": 56.9,
      "capacity": 400
     },
     {
@@ -322,14 +336,14 @@
    "weekday": "sabato",
    "note": "festivo (Santo Stefano)",
    "weekend_like": true,
-   "events": 5,
-   "load": 245.0,
+   "events": 7,
+   "load": 311.7,
    "level": "media",
-   "capacity_taken": 4900,
+   "capacity_taken": 5900,
    "by_family": {
     "House / Elettronica": 2,
     "Hip Hop / Trap": 1,
-    "Commerciale": 1,
+    "Commerciale": 3,
     "Altro": 1
    },
    "missing_families": [],
@@ -350,14 +364,14 @@
      "capacity": 500
     },
     {
+     "title": "[Commerciale] Sabbie Mobili",
+     "score": 34.2,
+     "capacity": 500
+    },
+    {
      "title": "[Commerciale / Revival] Daste · Video Killed The Radio Star",
      "score": 33.7,
      "capacity": 400
-    },
-    {
-     "title": "[Tech House] Zero Club (club room) · Bar Florio",
-     "score": 30.4,
-     "capacity": 100
     }
    ]
   },
@@ -415,22 +429,27 @@
    "weekday": "martedì",
    "note": null,
    "weekend_like": false,
-   "events": 0,
-   "load": 0,
+   "events": 1,
+   "load": 32.5,
    "level": "tranquilla",
-   "capacity_taken": 0,
+   "capacity_taken": 500,
    "by_family": {
     "House / Elettronica": 0,
     "Hip Hop / Trap": 0,
-    "Commerciale": 0,
+    "Commerciale": 1,
     "Altro": 0
    },
    "missing_families": [
     "House / Elettronica",
-    "Hip Hop / Trap",
-    "Commerciale"
+    "Hip Hop / Trap"
    ],
-   "top": []
+   "top": [
+    {
+     "title": "[Commerciale] Baia del Re · Non E Ancora Finito",
+     "score": 32.5,
+     "capacity": 500
+    }
+   ]
   },
   {
    "date": "2026-12-30",
@@ -540,25 +559,39 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 2,
-   "load": 118.7,
+   "events": 5,
+   "load": 253.0,
    "level": "media",
-   "capacity_taken": 3300,
+   "capacity_taken": 4300,
    "by_family": {
     "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
-    "Commerciale": 0,
+    "Commerciale": 3,
     "Altro": 1
    },
    "missing_families": [
-    "Hip Hop / Trap",
-    "Commerciale"
+    "Hip Hop / Trap"
    ],
    "top": [
     {
      "title": "[Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999",
      "score": 86.0,
      "capacity": 3000
+    },
+    {
+     "title": "[Afro / Reggaeton] Queen Club · Afrodylan",
+     "score": 56.9,
+     "capacity": 400
+    },
+    {
+     "title": "[Afro / Reggaeton] Druso (sala 1) · Afrodylan",
+     "score": 38.7,
+     "capacity": 300
+    },
+    {
+     "title": "[Afro / Reggaeton] Druso (sala 2) · Afrodylan",
+     "score": 38.7,
+     "capacity": 300
     },
     {
      "title": "[Rock] Druso",

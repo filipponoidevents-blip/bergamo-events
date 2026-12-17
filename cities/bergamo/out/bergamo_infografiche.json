@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-17T06:38",
+ "generated": "2026-12-17T13:49",
  "this_week": {
   "from": "2026-12-14",
   "to": "2026-12-20",
@@ -56,6 +56,22 @@
       "score": 36.2,
       "fascia": "serata",
       "family": "Commerciale"
+     },
+     {
+      "line1": "Afro Vibes @ Sabbie Mobili",
+      "line2": "Afro",
+      "time": "23:30",
+      "score": 34.2,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Non E Ancora Finito @ Baia del Re",
+      "line2": "Commerciale",
+      "time": "22:30",
+      "score": 32.5,
+      "fascia": "serata",
+      "family": "Commerciale"
      }
     ],
     "2026-12-19": [
@@ -100,10 +116,26 @@
       "family": "Commerciale"
      },
      {
+      "line1": "Afro Reunion @ Sabbie Mobili",
+      "line2": "Afro",
+      "time": "23:30",
+      "score": 34.2,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
       "line1": "Open Bar Night @ Oronero",
       "line2": "Commerciale",
       "time": "23:30",
       "score": 33.5,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Non E Ancora Finito @ Baia del Re",
+      "line2": "Commerciale",
+      "time": "22:30",
+      "score": 32.5,
       "fascia": "serata",
       "family": "Commerciale"
      },
@@ -313,6 +345,14 @@
      "family": "Altro"
     },
     {
+     "line1": "It S Christmas Time @ Casa Costez",
+     "line2": "Commerciale",
+     "time": "21:00",
+     "score": 46.3,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "Olly Live Tribute @ Be Up",
      "line2": "live",
      "time": "00:00",
@@ -343,6 +383,14 @@
      "line2": "Commerciale",
      "time": "22:00",
      "score": 47.1,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
+     "line1": "It S Christmas Time @ Casa Costez",
+     "line2": "Commerciale",
+     "time": "21:00",
+     "score": 46.3,
      "fascia": "preserata",
      "family": "Commerciale"
     },
@@ -459,6 +507,14 @@
      "score": 48.8,
      "fascia": "preserata",
      "family": "Altro"
+    },
+    {
+     "line1": "It S Christmas Time @ Casa Costez",
+     "line2": "Commerciale",
+     "time": "21:00",
+     "score": 46.3,
+     "fascia": "preserata",
+     "family": "Commerciale"
     },
     {
      "line1": "Arturo Colombo @ Pacì Paciana",
@@ -624,13 +680,16 @@
    "@discoteca_queen",
    "@drusobg",
    "@oasi.night",
+   "@casacostez",
    "@prenotazione",
+   "@sabbiemobili_official",
    "@arya.lounge",
    "@consumazione",
    "@choruslife.bergamo",
    "@performance",
    "@capogirojoyclub",
    "@vibetheclub",
+   "@baiadelrebrignano",
    "@ninfeasocialclub",
    "@csapacipaciana",
    "@mint_lounge",
@@ -642,12 +701,9 @@
    "@intothewoodsbg",
    "@beup_bergamo",
    "@nikita__land",
-   "@sabbiemobili_official",
    "@elettronica",
    "@leonardo.musik",
-   "@unplug__bg",
-   "@noidfamilia",
-   "@jclubbergamo"
+   "@unplug__bg"
   ],
   "hashtags": [
    "#bergamo",
@@ -784,12 +840,30 @@
     ]
    },
    "Commerciale": {
+    "2026-12-22": [
+     {
+      "line1": "Non E Ancora Finito @ Baia del Re",
+      "line2": "Commerciale",
+      "time": "22:30",
+      "score": 32.5,
+      "fascia": "serata",
+      "family": "Commerciale"
+     }
+    ],
     "2026-12-23": [
      {
       "line1": "Please @ Zero Club",
       "line2": "Commerciale 360",
       "time": "00:00",
       "score": 45.9,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Non E Ancora Finito @ Baia del Re",
+      "line2": "Commerciale",
+      "time": "22:30",
+      "score": 32.5,
       "fascia": "serata",
       "family": "Commerciale"
      }
@@ -802,6 +876,14 @@
       "score": 45.9,
       "fascia": "serata",
       "family": "Commerciale"
+     },
+     {
+      "line1": "Andrea Zanetti - Jack Sparrow @ Sabbie Mobili",
+      "line2": "Afro, sala 2",
+      "time": "23:30",
+      "score": 40.6,
+      "fascia": "serata",
+      "family": "Commerciale"
      }
     ],
     "2026-12-25": [
@@ -809,7 +891,7 @@
       "line1": "Afrodylan @ Queen Club",
       "line2": "Afro / Reggaeton",
       "time": "00:00",
-      "score": 47.9,
+      "score": 56.9,
       "fascia": "serata",
       "family": "Commerciale"
      },
@@ -824,10 +906,26 @@
     ],
     "2026-12-26": [
      {
+      "line1": "Sabbie Mobili",
+      "line2": "Commerciale",
+      "time": "23:30",
+      "score": 34.2,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
       "line1": "Video Killed The Radio Star @ Daste",
       "line2": "Commerciale / Revival",
       "time": "22:00",
       "score": 33.7,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Non E Ancora Finito @ Baia del Re",
+      "line2": "Commerciale",
+      "time": "22:30",
+      "score": 32.5,
       "fascia": "serata",
       "family": "Commerciale"
      }
@@ -884,6 +982,14 @@
     }
    ],
    "2026-12-23": [
+    {
+     "line1": "Daste Bistro @ Daste",
+     "line2": "dj set",
+     "time": "19:00",
+     "score": 69.5,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
     {
      "line1": "Keller Factory",
      "line2": "quiz",
@@ -1060,17 +1166,21 @@
    "@afrodylanofficial",
    "@drusobg",
    "@nxtbergamo",
+   "@baiadelrebrignano",
    "@bloom_mezzago",
    "@mint_lounge",
    "@federicosalimeii",
-   "@joebalo_",
    "@hiddenhell.techno",
    "@discoteca_queen",
    "@vibetheclub",
    "@aliveofficialparty",
    "@neima_ezza",
    "@please.nights",
+   "@daste_bergamo",
+   "@sabbiemobili_official",
+   "@andre_sparrow",
    "@bolgia.official",
+   "@jolly_club_mantova_",
    "@alonic_shakti",
    "@the.aloha.aloha",
    "@inkclub_bergamo",
@@ -1080,12 +1190,8 @@
    "@circolinomalpensata_bergamo",
    "@teatro_bric_a_brac",
    "@beup_bergamo",
-   "@kellerfactory_",
-   "@charlie.blackbird",
-   "@revel_treviglio",
-   "@la_sosta_cafe",
-   "@vladimircauchemar",
-   "@purple_mash"
+   "@daste_bistro",
+   "@kellerfactory_"
   ],
   "hashtags": [
    "#bergamo",
@@ -1120,6 +1226,7 @@
    "2026-12-25",
    "2026-12-26",
    "2026-12-27",
+   "2026-12-29",
    "2026-12-30",
    "2026-12-31"
   ],
@@ -1467,6 +1574,22 @@
       "score": 36.2,
       "fascia": "serata",
       "family": "Commerciale"
+     },
+     {
+      "line1": "Afro Vibes @ Sabbie Mobili",
+      "line2": "Afro",
+      "time": "23:30",
+      "score": 34.2,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Non E Ancora Finito @ Baia del Re",
+      "line2": "Commerciale",
+      "time": "22:30",
+      "score": 32.5,
+      "fascia": "serata",
+      "family": "Commerciale"
      }
     ],
     "2026-12-19": [
@@ -1511,10 +1634,26 @@
       "family": "Commerciale"
      },
      {
+      "line1": "Afro Reunion @ Sabbie Mobili",
+      "line2": "Afro",
+      "time": "23:30",
+      "score": 34.2,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
       "line1": "Open Bar Night @ Oronero",
       "line2": "Commerciale",
       "time": "23:30",
       "score": 33.5,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Non E Ancora Finito @ Baia del Re",
+      "line2": "Commerciale",
+      "time": "22:30",
+      "score": 32.5,
       "fascia": "serata",
       "family": "Commerciale"
      },
@@ -1527,12 +1666,30 @@
       "family": "Commerciale"
      }
     ],
+    "2026-12-22": [
+     {
+      "line1": "Non E Ancora Finito @ Baia del Re",
+      "line2": "Commerciale",
+      "time": "22:30",
+      "score": 32.5,
+      "fascia": "serata",
+      "family": "Commerciale"
+     }
+    ],
     "2026-12-23": [
      {
       "line1": "Please @ Zero Club",
       "line2": "Commerciale 360",
       "time": "00:00",
       "score": 45.9,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Non E Ancora Finito @ Baia del Re",
+      "line2": "Commerciale",
+      "time": "22:30",
+      "score": 32.5,
       "fascia": "serata",
       "family": "Commerciale"
      }
@@ -1545,6 +1702,14 @@
       "score": 45.9,
       "fascia": "serata",
       "family": "Commerciale"
+     },
+     {
+      "line1": "Andrea Zanetti - Jack Sparrow @ Sabbie Mobili",
+      "line2": "Afro, sala 2",
+      "time": "23:30",
+      "score": 40.6,
+      "fascia": "serata",
+      "family": "Commerciale"
      }
     ],
     "2026-12-25": [
@@ -1552,7 +1717,7 @@
       "line1": "Afrodylan @ Queen Club",
       "line2": "Afro / Reggaeton",
       "time": "00:00",
-      "score": 47.9,
+      "score": 56.9,
       "fascia": "serata",
       "family": "Commerciale"
      },
@@ -1567,10 +1732,36 @@
     ],
     "2026-12-26": [
      {
+      "line1": "Sabbie Mobili",
+      "line2": "Commerciale",
+      "time": "23:30",
+      "score": 34.2,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
       "line1": "Video Killed The Radio Star @ Daste",
       "line2": "Commerciale / Revival",
       "time": "22:00",
       "score": 33.7,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Non E Ancora Finito @ Baia del Re",
+      "line2": "Commerciale",
+      "time": "22:30",
+      "score": 32.5,
+      "fascia": "serata",
+      "family": "Commerciale"
+     }
+    ],
+    "2026-12-29": [
+     {
+      "line1": "Non E Ancora Finito @ Baia del Re",
+      "line2": "Commerciale",
+      "time": "22:30",
+      "score": 32.5,
       "fascia": "serata",
       "family": "Commerciale"
      }
@@ -3128,6 +3319,14 @@
      "family": "Altro"
     },
     {
+     "line1": "It S Christmas Time @ Casa Costez",
+     "line2": "Commerciale",
+     "time": "21:00",
+     "score": 46.3,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "Olly Live Tribute @ Be Up",
      "line2": "live",
      "time": "00:00",
@@ -3158,6 +3357,14 @@
      "line2": "Commerciale",
      "time": "22:00",
      "score": 47.1,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
+     "line1": "It S Christmas Time @ Casa Costez",
+     "line2": "Commerciale",
+     "time": "21:00",
+     "score": 46.3,
      "fascia": "preserata",
      "family": "Commerciale"
     },
@@ -3274,6 +3481,14 @@
      "score": 48.8,
      "fascia": "preserata",
      "family": "Altro"
+    },
+    {
+     "line1": "It S Christmas Time @ Casa Costez",
+     "line2": "Commerciale",
+     "time": "21:00",
+     "score": 46.3,
+     "fascia": "preserata",
+     "family": "Commerciale"
     },
     {
      "line1": "Arturo Colombo @ Pacì Paciana",
@@ -3467,6 +3682,14 @@
     }
    ],
    "2026-12-23": [
+    {
+     "line1": "Daste Bistro @ Daste",
+     "line2": "dj set",
+     "time": "19:00",
+     "score": 69.5,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
     {
      "line1": "Keller Factory",
      "line2": "quiz",
@@ -3700,25 +3923,25 @@
    "@decibel_club",
    "@bloom_mezzago",
    "@capogirojoyclub",
+   "@baiadelrebrignano",
    "@bolgia.official",
+   "@sabbiemobili_official",
    "@kellerfactory_",
    "@mint_lounge",
    "@inkclub_bergamo",
    "@please.nights",
    "@sommet_night",
+   "@daste_bergamo",
    "@afrodylanofficial",
    "@thanka.official",
    "@nikita__land",
-   "@sabbiemobili_official",
-   "@daste_bergamo",
    "@performance",
    "@galactica.festival",
    "@proiezioni",
    "@choruslife.bergamo",
    "@cafeteriatreviolo",
    "@revel_treviglio",
-   "@desir.night",
-   "@arya.lounge"
+   "@desir.night"
   ],
   "hashtags": [
    "#bergamo",
@@ -3767,6 +3990,34 @@
       "score": 48.6,
       "fascia": "serata",
       "family": "House / Elettronica"
+     }
+    ]
+   },
+   "Commerciale": {
+    "2027-01-02": [
+     {
+      "line1": "Afrodylan @ Queen Club",
+      "line2": "Afro / Reggaeton",
+      "time": "00:00",
+      "score": 56.9,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Afrodylan @ Druso",
+      "line2": "Afro / Reggaeton, sala 1",
+      "time": "00:00",
+      "score": 38.7,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Afrodylan @ Druso",
+      "line2": "Afro / Reggaeton, sala 2",
+      "time": "00:00",
+      "score": 38.7,
+      "fascia": "serata",
+      "family": "Commerciale"
      }
     ]
    },
@@ -3913,6 +4164,7 @@
   "caption_handles": [
    "@drusobg",
    "@bloom_mezzago",
+   "@afrodylanofficial",
    "@bolgia.official",
    "@galactica.festival",
    "@alignment__official",
@@ -3924,6 +4176,9 @@
    "@olivef__",
    "@orobiaclimbing",
    "@utopia.direction",
+   "@discoteca_queen",
+   "@jolly_club_mantova_",
+   "@discoteca_florida",
    "@touch.of.devil",
    "@500hp_metalband",
    "@pat_passiteatrali",
@@ -3936,11 +4191,7 @@
    "@kubrick23",
    "@analogica_milano",
    "@circolinomalpensata_bergamo",
-   "@serp.wav",
-   "@pochissimo",
-   "@sinapsi_aps",
-   "@contributo",
-   "@sophie_and_the_gents_band"
+   "@serp.wav"
   ],
   "hashtags": [
    "#bergamo",
