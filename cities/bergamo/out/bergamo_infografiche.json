@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-17T19:24",
+ "generated": "2026-12-17T23:58",
  "this_week": {
   "from": "2026-12-14",
   "to": "2026-12-20",
@@ -288,6 +288,14 @@
       "family": "Hip Hop / Trap"
      },
      {
+      "line1": "Savage @ Nikita",
+      "line2": "Trap",
+      "time": "00:00",
+      "score": 51.6,
+      "fascia": "serata",
+      "family": "Hip Hop / Trap"
+     },
+     {
       "line1": "Premiere @ Zero Club",
       "line2": "Hip Hop / Trap",
       "time": "00:00",
@@ -382,7 +390,7 @@
      "line1": "NØID @ Unplug Bar",
      "line2": "House",
      "time": "21:00",
-     "score": 49.4,
+     "score": 49.7,
      "fascia": "preserata",
      "family": "House / Elettronica"
     },
@@ -423,6 +431,14 @@
      "line2": "Commerciale / House",
      "time": "21:00",
      "score": 34.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
+     "line1": "Club Latin Night @ Decibel Club",
+     "line2": "Latino",
+     "time": "22:00",
+     "score": 30.9,
      "fascia": "preserata",
      "family": "Commerciale"
     },
@@ -557,6 +573,22 @@
      "family": "Commerciale"
     },
     {
+     "line1": "Decibel Club",
+     "line2": "Latino / Commerciale, sala 1",
+     "time": "22:00",
+     "score": 30.9,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
+     "line1": "Decibel Club",
+     "line2": "Latino / Commerciale, sala 2",
+     "time": "22:00",
+     "score": 30.9,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "I classici del Natale @ Centro congressi Giovanni XXIII",
      "line2": "live",
      "time": "19:30",
@@ -655,9 +687,33 @@
      "family": "Altro"
     },
     {
+     "line1": "L'Apéritif by Earth @ Cafeteria",
+     "line2": "House Commerciale",
+     "time": "00:00",
+     "score": 41.9,
+     "fascia": "preserata",
+     "family": "House / Elettronica"
+    },
+    {
      "line1": "Decibel Club",
      "line2": "Latino",
      "time": "14:30",
+     "score": 30.9,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
+     "line1": "Decibel Club",
+     "line2": "Latino, sala 1",
+     "time": "21:30",
+     "score": 30.9,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
+     "line1": "Decibel Club",
+     "line2": "Latino, sala 2",
+     "time": "21:30",
      "score": 30.9,
      "fascia": "preserata",
      "family": "Commerciale"
@@ -690,6 +746,7 @@
   },
   "big_events": [],
   "caption_handles": [
+   "@decibel_club",
    "@proiezioni",
    "@zeroclub.bg",
    "@bloom_mezzago",
@@ -702,6 +759,7 @@
    "@arya.lounge",
    "@consumazione",
    "@choruslife.bergamo",
+   "@nikita__land",
    "@performance",
    "@capogirojoyclub",
    "@vibetheclub",
@@ -716,10 +774,8 @@
    "@kellerfactory_",
    "@intothewoodsbg",
    "@beup_bergamo",
-   "@nikita__land",
-   "@alonic_shakti",
-   "@tunnelsottoilmondo",
-   "@macchinette"
+   "@innocentsoul_",
+   "@alonic_shakti"
   ],
   "hashtags": [
    "#bergamo",
@@ -2440,6 +2496,14 @@
       "family": "Hip Hop / Trap"
      },
      {
+      "line1": "Savage @ Nikita",
+      "line2": "Trap",
+      "time": "00:00",
+      "score": 51.6,
+      "fascia": "serata",
+      "family": "Hip Hop / Trap"
+     },
+     {
       "line1": "Premiere @ Zero Club",
       "line2": "Hip Hop / Trap",
       "time": "00:00",
@@ -3372,7 +3436,7 @@
      "line1": "NØID @ Unplug Bar",
      "line2": "House",
      "time": "21:00",
-     "score": 49.4,
+     "score": 49.7,
      "fascia": "preserata",
      "family": "House / Elettronica"
     },
@@ -3413,6 +3477,14 @@
      "line2": "Commerciale / House",
      "time": "21:00",
      "score": 34.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
+     "line1": "Club Latin Night @ Decibel Club",
+     "line2": "Latino",
+     "time": "22:00",
+     "score": 30.9,
      "fascia": "preserata",
      "family": "Commerciale"
     },
@@ -3547,6 +3619,22 @@
      "family": "Commerciale"
     },
     {
+     "line1": "Decibel Club",
+     "line2": "Latino / Commerciale, sala 1",
+     "time": "22:00",
+     "score": 30.9,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
+     "line1": "Decibel Club",
+     "line2": "Latino / Commerciale, sala 2",
+     "time": "22:00",
+     "score": 30.9,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "I classici del Natale @ Centro congressi Giovanni XXIII",
      "line2": "live",
      "time": "19:30",
@@ -3645,9 +3733,33 @@
      "family": "Altro"
     },
     {
+     "line1": "L'Apéritif by Earth @ Cafeteria",
+     "line2": "House Commerciale",
+     "time": "00:00",
+     "score": 41.9,
+     "fascia": "preserata",
+     "family": "House / Elettronica"
+    },
+    {
      "line1": "Decibel Club",
      "line2": "Latino",
      "time": "14:30",
+     "score": 30.9,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
+     "line1": "Decibel Club",
+     "line2": "Latino, sala 1",
+     "time": "21:30",
+     "score": 30.9,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
+     "line1": "Decibel Club",
+     "line2": "Latino, sala 2",
+     "time": "21:30",
      "score": 30.9,
      "fascia": "preserata",
      "family": "Commerciale"
@@ -3946,13 +4058,13 @@
   "caption_handles": [
    "@zeroclub.bg",
    "@discoteca_queen",
+   "@decibel_club",
    "@consumazione",
    "@prenotazione",
    "@drusobg",
    "@vibetheclub",
    "@nxtbergamo",
    "@ninfeasocialclub",
-   "@decibel_club",
    "@bloom_mezzago",
    "@capogirojoyclub",
    "@baiadelrebrignano",
@@ -3963,16 +4075,16 @@
    "@inkclub_bergamo",
    "@please.nights",
    "@sommet_night",
+   "@nikita__land",
    "@daste_bergamo",
    "@afrodylanofficial",
+   "@cafeteriatreviolo",
    "@thanka.official",
-   "@nikita__land",
    "@officinapanarari",
    "@performance",
    "@galactica.festival",
    "@proiezioni",
    "@choruslife.bergamo",
-   "@cafeteriatreviolo",
    "@revel_treviglio"
   ],
   "hashtags": [
@@ -4171,6 +4283,16 @@
      "family": "Altro"
     }
    ],
+   "2027-01-23": [
+    {
+     "line1": "Circolino della Malpensata",
+     "line2": "Rock",
+     "time": "21:30",
+     "score": 36.2,
+     "fascia": "preserata",
+     "family": "Altro"
+    }
+   ],
    "2027-01-24": [
     {
      "line1": "tricarico @ Druso",
@@ -4208,9 +4330,9 @@
    "@olivef__",
    "@orobiaclimbing",
    "@utopia.direction",
+   "@circolinomalpensata_bergamo",
    "@discoteca_queen",
    "@jolly_club_mantova_",
-   "@touch.of.devil",
    "@500hp_metalband",
    "@pat_passiteatrali",
    "@protagonista",
@@ -4221,9 +4343,9 @@
    "@lorenzobani_",
    "@kubrick23",
    "@analogica_milano",
-   "@circolinomalpensata_bergamo",
    "@serp.wav",
-   "@pochissimo"
+   "@pochissimo",
+   "@sinapsi_aps"
   ],
   "hashtags": [
    "#bergamo",

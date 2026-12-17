@@ -1,6 +1,6 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-17T19:24",
+ "generated": "2026-12-17T23:58",
  "nights": [
   {
    "date": "2026-12-17",
@@ -81,13 +81,13 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 16,
-   "load": 657.7,
+   "events": 17,
+   "load": 709.3,
    "level": "piena",
-   "capacity_taken": 14800,
+   "capacity_taken": 15800,
    "by_family": {
     "House / Elettronica": 5,
-    "Hip Hop / Trap": 2,
+    "Hip Hop / Trap": 3,
     "Commerciale": 9,
     "Altro": 0
    },
@@ -104,6 +104,11 @@
      "capacity": 900
     },
     {
+     "title": "[Trap] Nikita · Savage",
+     "score": 51.6,
+     "capacity": 1000
+    },
+    {
      "title": "[Commerciale / Revival] Live Club · Zarro Night",
      "score": 50.4,
      "capacity": 2500
@@ -112,11 +117,6 @@
      "title": "[Techno, Hard Techno] Fiera di Bergamo · Galactica Festival w/ HOLY PRIEST",
      "score": 50.0,
      "capacity": null
-    },
-    {
-     "title": "[Techno] Bolgia (lab room)",
-     "score": 48.0,
-     "capacity": 3000
     }
    ]
   },
