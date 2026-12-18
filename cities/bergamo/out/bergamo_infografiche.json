@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-18T05:58",
+ "generated": "2026-12-18T13:26",
  "this_week": {
   "from": "2026-12-14",
   "to": "2026-12-20",
@@ -176,6 +176,16 @@
       "line2": "Latin",
       "time": "00:00",
       "score": 37.3,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
+    "2026-12-19": [
+     {
+      "line1": "S03 E04 @ Druso",
+      "line2": "Indie",
+      "time": "23:00",
+      "score": 32.7,
       "fascia": "serata",
       "family": "Altro"
      }
@@ -379,9 +389,9 @@
    ],
    "2026-12-18": [
     {
-     "line1": "Druso",
+     "line1": "Bardomagno @ Druso",
      "line2": "Rock",
-     "time": "00:00",
+     "time": "21:00",
      "score": 49.8,
      "fascia": "preserata",
      "family": "Altro"
@@ -558,11 +568,11 @@
     },
     {
      "line1": "Bric-a-Brac @ Auditorium San Sisto",
-     "line2": "Revival / Rock",
-     "time": "20:00",
+     "line2": "Rock",
+     "time": "20:30",
      "score": 35.4,
      "fascia": "preserata",
-     "family": "Commerciale"
+     "family": "Altro"
     },
     {
      "line1": "MINT",
@@ -605,6 +615,14 @@
      "family": "Altro"
     },
     {
+     "line1": "Serata delle campanine @ Chiesa Parrocchiale di San Giovanni Battista in Campagnola",
+     "line2": "live",
+     "time": "20:30",
+     "score": 25.6,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Siamo Piccolo Principe @ Chiesa Parrocchiale Santi Sette Fratelli Martiri",
      "line2": "live",
      "time": "20:30",
@@ -613,10 +631,10 @@
      "family": "Altro"
     },
     {
-     "line1": "Concerto di Natale @ Chiesa Parrocchiale di San Giovanni Battista in Campagnola",
+     "line1": "Concerto del Wind Queentet @ Chiesa antica di San Pietro Apostolo",
      "line2": "live",
-     "time": "20:30",
-     "score": 25.6,
+     "time": "21:00",
+     "score": 22.8,
      "fascia": "preserata",
      "family": "Altro"
     },
@@ -719,14 +737,6 @@
      "family": "Commerciale"
     },
     {
-     "line1": "Concerto Gospel @ Piazza Umberto I",
-     "line2": "live",
-     "time": "15:30",
-     "score": 19.1,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
-    {
      "line1": "Officina Panarari",
      "line2": "Jazz",
      "time": "12:00",
@@ -741,17 +751,25 @@
      "score": 6.8,
      "fascia": "preserata",
      "family": "Altro"
+    },
+    {
+     "line1": "Concerto Gospel @ Chiesa di San Martino Vescovo - Sarnico",
+     "line2": "live",
+     "time": "15:30",
+     "score": 5.5,
+     "fascia": "preserata",
+     "family": "Altro"
     }
    ]
   },
   "big_events": [],
   "caption_handles": [
    "@decibel_club",
-   "@proiezioni",
+   "@drusobg",
    "@zeroclub.bg",
    "@bloom_mezzago",
+   "@proiezioni",
    "@discoteca_queen",
-   "@drusobg",
    "@oasi.night",
    "@casacostez",
    "@prenotazione",
@@ -760,7 +778,6 @@
    "@consumazione",
    "@choruslife.bergamo",
    "@nikita__land",
-   "@performance",
    "@capogirojoyclub",
    "@vibetheclub",
    "@baiadelrebrignano",
@@ -774,6 +791,7 @@
    "@kellerfactory_",
    "@intothewoodsbg",
    "@beup_bergamo",
+   "@performance",
    "@innocentsoul_",
    "@alonic_shakti"
   ],
@@ -847,6 +865,14 @@
    },
    "House / Elettronica": {
     "2026-12-22": [
+     {
+      "line1": "Galactica Festival @ Bolgia",
+      "line2": "Techno, Hard Techno",
+      "time": "00:00",
+      "score": 66.0,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
      {
       "line1": "The.Aloha.Aloha @ Zero Club",
       "line2": "House",
@@ -1056,11 +1082,11 @@
    "2026-12-23": [
     {
      "line1": "Daste Bistro @ Daste",
-     "line2": "dj set",
+     "line2": "Pop",
      "time": "19:00",
      "score": 69.5,
      "fascia": "preserata",
-     "family": "Altro"
+     "family": "Commerciale"
     },
     {
      "line1": "Keller Factory",
@@ -1189,8 +1215,8 @@
      "family": "Altro"
     },
     {
-     "line1": "Sue L @ Druso",
-     "line2": "Rock / Pop",
+     "line1": "Natale In Balera @ Druso",
+     "line2": "Rock / Pop, Sue L",
      "time": "17:30",
      "score": 49.8,
      "fascia": "preserata",
@@ -1254,6 +1280,7 @@
    "@afrodylanofficial",
    "@drusobg",
    "@nxtbergamo",
+   "@bolgia.official",
    "@baiadelrebrignano",
    "@daste_bergamo",
    "@bloom_mezzago",
@@ -1264,10 +1291,10 @@
    "@vibetheclub",
    "@aliveofficialparty",
    "@neima_ezza",
+   "@galactica.festival",
    "@please.nights",
    "@sabbiemobili_official",
    "@andre_sparrow",
-   "@bolgia.official",
    "@jolly_club_mantova_",
    "@alonic_shakti",
    "@the.aloha.aloha",
@@ -1278,8 +1305,7 @@
    "@circolinomalpensata_bergamo",
    "@teatro_bric_a_brac",
    "@beup_bergamo",
-   "@daste_bistro",
-   "@kellerfactory_"
+   "@daste_bistro"
   ],
   "hashtags": [
    "#bergamo",
@@ -2176,6 +2202,14 @@
     ],
     "2026-12-22": [
      {
+      "line1": "Galactica Festival @ Bolgia",
+      "line2": "Techno, Hard Techno",
+      "time": "00:00",
+      "score": 66.0,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
       "line1": "The.Aloha.Aloha @ Zero Club",
       "line2": "House",
       "time": "00:00",
@@ -2408,6 +2442,16 @@
       "line2": "Latin",
       "time": "00:00",
       "score": 37.3,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
+    "2026-12-19": [
+     {
+      "line1": "S03 E04 @ Druso",
+      "line2": "Indie",
+      "time": "23:00",
+      "score": 32.7,
       "fascia": "serata",
       "family": "Altro"
      }
@@ -3441,9 +3485,9 @@
    ],
    "2026-12-18": [
     {
-     "line1": "Druso",
+     "line1": "Bardomagno @ Druso",
      "line2": "Rock",
-     "time": "00:00",
+     "time": "21:00",
      "score": 49.8,
      "fascia": "preserata",
      "family": "Altro"
@@ -3620,11 +3664,11 @@
     },
     {
      "line1": "Bric-a-Brac @ Auditorium San Sisto",
-     "line2": "Revival / Rock",
-     "time": "20:00",
+     "line2": "Rock",
+     "time": "20:30",
      "score": 35.4,
      "fascia": "preserata",
-     "family": "Commerciale"
+     "family": "Altro"
     },
     {
      "line1": "MINT",
@@ -3667,6 +3711,14 @@
      "family": "Altro"
     },
     {
+     "line1": "Serata delle campanine @ Chiesa Parrocchiale di San Giovanni Battista in Campagnola",
+     "line2": "live",
+     "time": "20:30",
+     "score": 25.6,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Siamo Piccolo Principe @ Chiesa Parrocchiale Santi Sette Fratelli Martiri",
      "line2": "live",
      "time": "20:30",
@@ -3675,10 +3727,10 @@
      "family": "Altro"
     },
     {
-     "line1": "Concerto di Natale @ Chiesa Parrocchiale di San Giovanni Battista in Campagnola",
+     "line1": "Concerto del Wind Queentet @ Chiesa antica di San Pietro Apostolo",
      "line2": "live",
-     "time": "20:30",
-     "score": 25.6,
+     "time": "21:00",
+     "score": 22.8,
      "fascia": "preserata",
      "family": "Altro"
     },
@@ -3781,14 +3833,6 @@
      "family": "Commerciale"
     },
     {
-     "line1": "Concerto Gospel @ Piazza Umberto I",
-     "line2": "live",
-     "time": "15:30",
-     "score": 19.1,
-     "fascia": "preserata",
-     "family": "Altro"
-    },
-    {
      "line1": "Officina Panarari",
      "line2": "Jazz",
      "time": "12:00",
@@ -3801,6 +3845,14 @@
      "line2": "live",
      "time": "20:45",
      "score": 6.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Concerto Gospel @ Chiesa di San Martino Vescovo - Sarnico",
+     "line2": "live",
+     "time": "15:30",
+     "score": 5.5,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -3844,11 +3896,11 @@
    "2026-12-23": [
     {
      "line1": "Daste Bistro @ Daste",
-     "line2": "dj set",
+     "line2": "Pop",
      "time": "19:00",
      "score": 69.5,
      "fascia": "preserata",
-     "family": "Altro"
+     "family": "Commerciale"
     },
     {
      "line1": "Keller Factory",
@@ -3977,8 +4029,8 @@
      "family": "Altro"
     },
     {
-     "line1": "Sue L @ Druso",
-     "line2": "Rock / Pop",
+     "line1": "Natale In Balera @ Druso",
+     "line2": "Rock / Pop, Sue L",
      "time": "17:30",
      "score": 49.8,
      "fascia": "preserata",
@@ -4090,17 +4142,17 @@
   "caption_handles": [
    "@zeroclub.bg",
    "@discoteca_queen",
+   "@drusobg",
    "@decibel_club",
    "@consumazione",
    "@prenotazione",
-   "@drusobg",
    "@vibetheclub",
    "@nxtbergamo",
    "@ninfeasocialclub",
    "@bloom_mezzago",
+   "@bolgia.official",
    "@capogirojoyclub",
    "@baiadelrebrignano",
-   "@bolgia.official",
    "@sabbiemobili_official",
    "@kellerfactory_",
    "@mint_lounge",
@@ -4110,14 +4162,14 @@
    "@sommet_night",
    "@nikita__land",
    "@afrodylanofficial",
+   "@galactica.festival",
    "@cafeteriatreviolo",
    "@thanka.official",
    "@officinapanarari",
-   "@performance",
-   "@galactica.festival",
-   "@proiezioni",
    "@choruslife.bergamo",
-   "@revel_treviglio"
+   "@revel_treviglio",
+   "@desir.night",
+   "@arya.lounge"
   ],
   "hashtags": [
    "#bergamo",
@@ -4132,6 +4184,7 @@
   "dates_with_serate": [
    "2027-01-01",
    "2027-01-02",
+   "2027-01-05",
    "2027-01-09",
    "2027-01-15",
    "2027-01-23"
@@ -4154,6 +4207,16 @@
       "line2": "Techno, Hard Techno, 999999999",
       "time": "22:00",
       "score": 86.0,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     }
+    ],
+    "2027-01-09": [
+     {
+      "line1": "Bolgia",
+      "line2": "Techno",
+      "time": "23:00",
+      "score": 60.0,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -4192,6 +4255,16 @@
       "line2": "Afro / Reggaeton, sala 2",
       "time": "00:00",
       "score": 38.7,
+      "fascia": "serata",
+      "family": "Commerciale"
+     }
+    ],
+    "2027-01-05": [
+     {
+      "line1": "Si Torna Negli Anni '90! @ Druso",
+      "line2": "Revival / Commerciale",
+      "time": "00:00",
+      "score": 32.7,
       "fascia": "serata",
       "family": "Commerciale"
      }
@@ -4297,6 +4370,14 @@
    ],
    "2027-01-15": [
     {
+     "line1": "Druso",
+     "line2": "Rock",
+     "time": "22:00",
+     "score": 49.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Quei Bravi Ragazzi",
      "line2": "live",
      "time": "22:00",
@@ -4350,8 +4431,8 @@
   "caption_handles": [
    "@drusobg",
    "@bloom_mezzago",
-   "@afrodylanofficial",
    "@bolgia.official",
+   "@afrodylanofficial",
    "@galactica.festival",
    "@alignment__official",
    "@onlynumbers_uju",
@@ -4365,6 +4446,7 @@
    "@circolinomalpensata_bergamo",
    "@discoteca_queen",
    "@jolly_club_mantova_",
+   "@animazione",
    "@pat_passiteatrali",
    "@protagonista",
    "@about.rude",
@@ -4376,8 +4458,7 @@
    "@analogica_milano",
    "@serp.wav",
    "@pochissimo",
-   "@sinapsi_aps",
-   "@contributo"
+   "@sinapsi_aps"
   ],
   "hashtags": [
    "#bergamo",

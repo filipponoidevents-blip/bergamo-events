@@ -1,6 +1,6 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-18T05:58",
+ "generated": "2026-12-18T13:26",
  "nights": [
   {
    "date": "2026-12-18",
@@ -53,15 +53,15 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 17,
-   "load": 709.3,
+   "events": 18,
+   "load": 742.0,
    "level": "piena",
-   "capacity_taken": 15800,
+   "capacity_taken": 16100,
    "by_family": {
     "House / Elettronica": 5,
     "Hip Hop / Trap": 3,
     "Commerciale": 9,
-    "Altro": 0
+    "Altro": 1
    },
    "missing_families": [],
    "top": [
@@ -147,12 +147,12 @@
    "weekday": "martedì",
    "note": null,
    "weekend_like": false,
-   "events": 3,
-   "load": 143.1,
-   "level": "media",
-   "capacity_taken": 1500,
+   "events": 4,
+   "load": 209.1,
+   "level": "piena",
+   "capacity_taken": 4500,
    "by_family": {
-    "House / Elettronica": 1,
+    "House / Elettronica": 2,
     "Hip Hop / Trap": 0,
     "Commerciale": 1,
     "Altro": 1
@@ -165,6 +165,11 @@
      "title": "[School Party] Vibe Club · Alive w/ Neima Ezza",
      "score": 70.7,
      "capacity": 500
+    },
+    {
+     "title": "[Techno, Hard Techno] Bolgia · Galactica Festival",
+     "score": 66.0,
+     "capacity": 3000
     },
     {
      "title": "[House] Zero Club · The.Aloha.Aloha",
@@ -579,7 +584,7 @@
    "weekend_like": false,
    "events": 0,
    "load": 0,
-   "level": "non ancora annunciata",
+   "level": "tranquilla",
    "capacity_taken": 0,
    "by_family": {
     "House / Elettronica": 0,
@@ -601,7 +606,7 @@
    "weekend_like": false,
    "events": 0,
    "load": 0,
-   "level": "non ancora annunciata",
+   "level": "tranquilla",
    "capacity_taken": 0,
    "by_family": {
     "House / Elettronica": 0,
@@ -621,22 +626,27 @@
    "weekday": "martedì",
    "note": "prefestivo (Epifania)",
    "weekend_like": true,
-   "events": 0,
-   "load": 0,
-   "level": "non ancora annunciata",
-   "capacity_taken": 0,
+   "events": 1,
+   "load": 32.7,
+   "level": "libera",
+   "capacity_taken": 300,
    "by_family": {
     "House / Elettronica": 0,
     "Hip Hop / Trap": 0,
-    "Commerciale": 0,
+    "Commerciale": 1,
     "Altro": 0
    },
    "missing_families": [
     "House / Elettronica",
-    "Hip Hop / Trap",
-    "Commerciale"
+    "Hip Hop / Trap"
    ],
-   "top": []
+   "top": [
+    {
+     "title": "[Revival / Commerciale] Druso · Si Torna Negli Anni '90!",
+     "score": 32.7,
+     "capacity": 300
+    }
+   ]
   },
   {
    "date": "2027-01-06",
@@ -645,7 +655,7 @@
    "weekend_like": false,
    "events": 0,
    "load": 0,
-   "level": "non ancora annunciata",
+   "level": "tranquilla",
    "capacity_taken": 0,
    "by_family": {
     "House / Elettronica": 0,
@@ -667,7 +677,7 @@
    "weekend_like": false,
    "events": 0,
    "load": 0,
-   "level": "non ancora annunciata",
+   "level": "tranquilla",
    "capacity_taken": 0,
    "by_family": {
     "House / Elettronica": 0,
@@ -689,7 +699,7 @@
    "weekend_like": true,
    "events": 0,
    "load": 0,
-   "level": "non ancora annunciata",
+   "level": "libera",
    "capacity_taken": 0,
    "by_family": {
     "House / Elettronica": 0,
@@ -709,22 +719,26 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 1,
-   "load": 40.8,
-   "level": "non ancora annunciata",
-   "capacity_taken": 900,
+   "events": 2,
+   "load": 100.8,
+   "level": "media",
+   "capacity_taken": 3900,
    "by_family": {
-    "House / Elettronica": 0,
+    "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
     "Altro": 1
    },
    "missing_families": [
-    "House / Elettronica",
     "Hip Hop / Trap",
     "Commerciale"
    ],
    "top": [
+    {
+     "title": "[Techno] Bolgia",
+     "score": 60.0,
+     "capacity": 3000
+    },
     {
      "title": "[Rock / Hard Techno] Bloom · RUDE",
      "score": 40.8,
@@ -739,7 +753,7 @@
    "weekend_like": false,
    "events": 0,
    "load": 0,
-   "level": "non ancora annunciata",
+   "level": "tranquilla",
    "capacity_taken": 0,
    "by_family": {
     "House / Elettronica": 0,
@@ -761,7 +775,7 @@
    "weekend_like": false,
    "events": 0,
    "load": 0,
-   "level": "non ancora annunciata",
+   "level": "tranquilla",
    "capacity_taken": 0,
    "by_family": {
     "House / Elettronica": 0,
@@ -783,7 +797,7 @@
    "weekend_like": false,
    "events": 0,
    "load": 0,
-   "level": "non ancora annunciata",
+   "level": "tranquilla",
    "capacity_taken": 0,
    "by_family": {
     "House / Elettronica": 0,
@@ -805,7 +819,7 @@
    "weekend_like": false,
    "events": 0,
    "load": 0,
-   "level": "non ancora annunciata",
+   "level": "tranquilla",
    "capacity_taken": 0,
    "by_family": {
     "House / Elettronica": 0,
@@ -827,7 +841,7 @@
    "weekend_like": false,
    "events": 0,
    "load": 0,
-   "level": "non ancora annunciata",
+   "level": "tranquilla",
    "capacity_taken": 0,
    "by_family": {
     "House / Elettronica": 0,
@@ -849,7 +863,7 @@
    "weekend_like": true,
    "events": 1,
    "load": 40.0,
-   "level": "non ancora annunciata",
+   "level": "libera",
    "capacity_taken": 900,
    "by_family": {
     "House / Elettronica": 0,
