@@ -35001,6 +35001,73 @@
   "venue_type": "club",
   "weekday": "venerdì"
  },
+ "2026-12-18-bar_san_marco": {
+  "address": null,
+  "brand": "Music On",
+  "capacity": null,
+  "capacity_source": null,
+  "city": "Sarnico",
+  "confidence": 0.9,
+  "date": "2026-12-18",
+  "day_note": null,
+  "end": null,
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "tipo di evento: evento",
+  "first_seen": "2026-12-18",
+  "genre": null,
+  "genre_source": null,
+  "guests": [
+   {
+    "followers": 2399,
+    "instagram": "alemaestri.music",
+    "level": null,
+    "name": "ALEMAESTRI"
+   }
+  ],
+  "handles": [
+   "alemaestri.music"
+  ],
+  "headliner": "ALEMAESTRI",
+  "id": "2026-12-18-bar_san_marco",
+  "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/952425459_18434523400149849_1935590528761758342_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=iJlrgtPOdAQQ7kNvwE6Vkf8&_nc_oc=AdrA1CDqIhXraofBpDFmZqfi4njcFVe4TyKTIn7HxXlkBOYS1Vh3-yPQS01rywy5mXk&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=mB_A7FO-okRBcF3B6nFp2Q&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXRN037XGhXHzg52hgH5LoelnK56DtzdC9D92wg8eK6Gg&oe=6B2A857F",
+  "in_posts": true,
+  "km": 22.4,
+  "lead_days": 3,
+  "nightlife": false,
+  "party": null,
+  "posted": "2026-12-15T09:11+00:00",
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "room": null,
+  "scope": "zona",
+  "score": 10.6,
+  "score_parts": {
+   "capacity": 0.0,
+   "distance": 1.0,
+   "promoter": 0.0,
+   "venue_followers": 2.7
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": null,
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "evento",
+  "urls": [
+   "https://www.instagram.com/p/Dg9rSPVDaSL/"
+  ],
+  "venue": "Bar San Marco",
+  "venue_followers": 2121,
+  "venue_instagram": "bar_sanmarco",
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "venerdì"
+ },
  "2026-12-18-bro_taste_the_summer": {
   "address": "Via dell’industria 6",
   "brand": null,
@@ -36309,7 +36376,7 @@
   ],
   "headliner": "Leonardo Quarto",
   "id": "2026-12-18-oasi",
-  "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/944948119_18115609490207598_6483966874759345360_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=cX9EqAj8qQsQ7kNvwEE_V5x&_nc_oc=AdpIcgLFpC_f6rHsQCcon0NiiYlGBHpWOy4wqi5vBefqCM59CTiAVWA-vkOjLTFFk0A&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=QwCkyhombbBNbSOLuu1iLg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWy0wzwwPhExuVAT0qwBq05x2FbVatCEsr6IfYpkXB1uA&oe=6B2426B5",
+  "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/944948119_18115609490207598_6483966874759345360_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=CSCRetabquUQ7kNvwFeTj1P&_nc_oc=Ado_RtLZfHNTyAc-p9vBrAo38Zt7jsLxusvX7VLztHn7J6lPM0pkvrPNgBtQSsHGZWg&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=TGSVsRkiYKeC3OnmCmmIIA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWCSflgPXiRC0jNHT2IfkeV-DcUJUuCIn2R0oCampyaXg&oe=6B2A85F5",
   "in_posts": true,
   "km": 9.1,
   "lead_days": 9,
@@ -36317,7 +36384,7 @@
   "party": "OASI",
   "posted": "2026-12-09T18:08+00:00",
   "price": null,
-  "promoter_followers": 530,
+  "promoter_followers": 529,
   "promoter_instagram": "oasi.night",
   "promoter_name": "OASI",
   "rank_in_night": 11,
@@ -36342,7 +36409,7 @@
    "https://www.instagram.com/p/DgvL_A1FhYy/"
   ],
   "venue": "OASI",
-  "venue_followers": 530,
+  "venue_followers": 529,
   "venue_instagram": "oasi.night",
   "venue_known": true,
   "venue_type": "club",
@@ -37020,7 +37087,7 @@
   "party": "OASI",
   "posted": "2026-12-13T16:50+00:00",
   "price": null,
-  "promoter_followers": 530,
+  "promoter_followers": 529,
   "promoter_instagram": "oasi.night",
   "promoter_name": "OASI",
   "rank_in_night": 5,
@@ -37341,7 +37408,7 @@
   ],
   "headliner": "16 MANU",
   "id": "2026-12-19-bar_san_marco",
-  "image": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/954374578_18433678162149849_1266513653767293170_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=G6aW5HLPVMoQ7kNvwGqZjHg&_nc_oc=AdqpcQHY4meC2wEuvoP9OOOX8NMxEoqxANqpmpq6MpJE6dqg4WWFTPzdtag4XK0AWu0&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Yg2mMkkfluGAZjfRXbET5A&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWNPX2PavcupCN2Uk-le10kah6f_wG6LZrkbi6Xl1s9vg&oe=6B24F614",
+  "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/954374578_18433678162149849_1266513653767293170_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=QbF6AYdLUNMQ7kNvwEjSgsi&_nc_oc=AdodzWELw-mFoLEc5OXMZWhq-qerQzRpLO5Jm-mwiegs31mvaqCnmVjSFe2pYszt-Yg&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=mB_A7FO-okRBcF3B6nFp2Q&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQUXjYxyi2LbNapW0SmuUcKoVRBoD4Y3hV7TXxyViVVSCg&oe=6B2AAC94",
   "in_posts": true,
   "km": 22.4,
   "lead_days": 10,
@@ -37372,7 +37439,7 @@
    "https://www.instagram.com/p/DgvakBxtzEP/"
   ],
   "venue": "Bar San Marco",
-  "venue_followers": 2122,
+  "venue_followers": 2121,
   "venue_instagram": "bar_sanmarco",
   "venue_known": true,
   "venue_type": "bar",
@@ -39033,7 +39100,7 @@
    "same_family": 8,
    "strongest_rival": "Galactica Festival @ Bolgia"
   },
-  "confidence": 0.95,
+  "confidence": 0.85,
   "date": "2026-12-19",
   "day_note": null,
   "end": null,
@@ -39044,14 +39111,7 @@
   "first_seen": "2026-12-09",
   "genre": "Commerciale / Revival",
   "genre_source": "post",
-  "guests": [
-   {
-    "followers": null,
-    "instagram": "zarro_night",
-    "level": null,
-    "name": "zarro_night"
-   }
-  ],
+  "guests": [],
   "handles": [
    "zarro_night"
   ],
@@ -40119,7 +40179,7 @@
   "party": "OASI",
   "posted": "2026-12-13T16:50+00:00",
   "price": null,
-  "promoter_followers": 530,
+  "promoter_followers": 529,
   "promoter_instagram": "oasi.night",
   "promoter_name": "OASI",
   "rank_in_night": 13,
@@ -40316,7 +40376,7 @@
   ],
   "headliner": null,
   "id": "2026-12-20-bar_san_marco",
-  "image": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/946721634_18433821877149849_8935540729909183578_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=W-XUfmfrB6AQ7kNvwERlAF9&_nc_oc=AdprtqkQz2LTvzbL71Ok1MouOSRk1tv_KDlc7tpo_4sqaj-U-8_NAYDw2hkxSmq9dDg&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Yg2mMkkfluGAZjfRXbET5A&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUT9KcGal_8-wiUlVtF_cIXknGjjO3c4xgOAN9GbJ6VYw&oe=6B24E450",
+  "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/946721634_18433821877149849_8935540729909183578_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GU_epeLd9SUQ7kNvwEfPzWd&_nc_oc=Adr874ur1NPeZlKR9wuMyw1ZuP-kqAjWDqxPG2bV6NdcBgMaenQN78Y04uBLZObECU4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=mB_A7FO-okRBcF3B6nFp2Q&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQW5I6Lk8l1EvplDiiICIQeCfpT-QccREGQx8DvnuBTN5g&oe=6B2A9AD0",
   "in_posts": true,
   "km": 22.4,
   "lead_days": 10,
@@ -40347,7 +40407,7 @@
    "https://www.instagram.com/p/DgxtZyMNn2f/"
   ],
   "venue": "Bar San Marco",
-  "venue_followers": 2122,
+  "venue_followers": 2121,
   "venue_instagram": "bar_sanmarco",
   "venue_known": true,
   "venue_type": "bar",
@@ -43831,7 +43891,7 @@
   ],
   "headliner": null,
   "id": "2026-12-25-al_tabarin",
-  "image": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/944708415_18145720501650501_6400234212242531272_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=qB-5f06vtpkQ7kNvwF_3Fw0&_nc_oc=AdonKuhchi_4u-tVTxZgloGnAxT-Bm4jXzv8oSZcz2lD_pYVbzZIlCaCMb2eDsDvrdw&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=FU99XAl_tR0RiJZdhDsD6g&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWRrzkBvnBNsuWJHLMZWy8SvV0j-oJcZAXaShldyywc2Q&oe=6B24E9C4",
+  "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/944708415_18145720501650501_6400234212242531272_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=X596l2kyER0Q7kNvwEHY_0X&_nc_oc=AdopouSfTRot45ikDM88GglnZqFfxkB4Uax-TE7IhLweuuL79ipNAqVwt2jjB1OwO0A&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=G1vwd5wpQI5hfn8bqmS3IA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQV1uzKKcO0vpRotFuNwNR_SL-CsBNU0mxwR6lgozA_5Pg&oe=6B2AA044",
   "in_posts": true,
   "km": 20.5,
   "lead_days": 20,
@@ -43865,7 +43925,7 @@
    "https://www.instagram.com/p/DgsC6dKCKpI/"
   ],
   "venue": "Al Tabarin",
-  "venue_followers": 838,
+  "venue_followers": 854,
   "venue_instagram": "al_tabarin",
   "venue_known": true,
   "venue_type": "bar",
@@ -44594,7 +44654,7 @@
   ],
   "headliner": null,
   "id": "2026-12-25-jam_live_studio",
-  "image": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/946667997_18689140681032730_9137608073003657828_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=fBur9_qwm90Q7kNvwHLSnoC&_nc_oc=Ado91OHE9iKzUWN_dMjyqNfT4gXEcyb8whPnNj_t5S0o4SuTByMAFOcYlhL4z3VmYrM&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=QVms1I_xPMERF8K_XUoxXA&_nc_tpa=Q5bMBQJcb1lqxQKUw9nntnXS6jYlZ8FLqYlSye5Zp_MtzadJtTbDbYg9UsnuXqU5Erju3Z-vLWTju4_NpA&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQW9tQhnwCAuWoMHp8AK1XmetTCLOJYh9MmrBZZ5mr4JuQ&oe=6B24F2A4",
+  "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/946667997_18689140681032730_9137608073003657828_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=StQV_M9PVK0Q7kNvwFKJ3AJ&_nc_oc=AdoaPvl9Rp4WHH-ptYBKHgRD7jOpsjmU-9NcnaqRZpHuF3kQO3QVP9NXMjafuBf1dTE&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=BODd5sNJ6MAyccmPly-0Ww&_nc_tpa=Q5bMBQKA_CAe5NROAyGKAOUb0FeO7v1bxmf-f1jtYT069kUMSuTXrnPwGh7pXKdUf5jdc90tAJTj-HMdPA&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQU8Km7cmkgDYma_T9M5fRqBABWGqJaal_2zfxuMh_ZOuQ&oe=6B2AA924",
   "in_posts": true,
   "km": 8.0,
   "lead_days": 16,
@@ -44627,7 +44687,7 @@
    "https://www.instagram.com/reel/DgvEMokhszr/"
   ],
   "venue": "Jam Live Studio",
-  "venue_followers": 6081,
+  "venue_followers": 6089,
   "venue_instagram": "jamlivestudio",
   "venue_known": true,
   "venue_type": "club",
@@ -46550,6 +46610,71 @@
   "venue_type": "arena",
   "weekday": "domenica"
  },
+ "2026-12-27-cinema_teatro_loverini-pre": {
+  "address": "Via San Giovanni Bosco, 10, 24024 Gandino BG",
+  "brand": null,
+  "capacity": 100,
+  "capacity_source": "stima",
+  "city": null,
+  "competition": {
+   "capacity_same_night": 1400,
+   "events_same_night": 2,
+   "same_family": 1,
+   "strongest_rival": "NXT Station @ NXT Station"
+  },
+  "confidence": 0.8,
+  "date": "2026-12-27",
+  "day_note": null,
+  "end": null,
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 21:00",
+  "first_seen": "2026-12-18",
+  "genre": null,
+  "genre_source": null,
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2026-12-27-cinema_teatro_loverini-pre",
+  "image": null,
+  "in_posts": true,
+  "km": 21.1,
+  "lead_days": null,
+  "nightlife": true,
+  "party": "Concerto di Natale di Gandino",
+  "posted": null,
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "rank_in_night": 3,
+  "room": null,
+  "scope": "zona",
+  "score": 6.5,
+  "score_parts": {
+   "capacity": 1.7,
+   "distance": 1.6,
+   "promoter": 0.0,
+   "venue_followers": 0.0
+  },
+  "sources": [
+   "agenda"
+  ],
+  "start": "21:00",
+  "status": "pubblicato",
+  "tickets": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/gandino/concerto-di-natale-di-gandino_308743/",
+  "type": "live",
+  "urls": [
+   "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/gandino/concerto-di-natale-di-gandino_308743/"
+  ],
+  "venue": "Cinema Teatro Loverini",
+  "venue_followers": null,
+  "venue_instagram": null,
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "domenica"
+ },
  "2026-12-27-cineteatro_gavazzeni": {
   "address": "Via Carlo Cattaneo, 1, 24068 Seriate BG",
   "brand": null,
@@ -46608,6 +46733,71 @@
   "venue_type": "bar",
   "weekday": "domenica"
  },
+ "2026-12-27-daste-pre": {
+  "address": "Via Daste e Spalenga 13-15, 24125 Bergamo",
+  "brand": null,
+  "capacity": 400,
+  "capacity_source": "conoscenze",
+  "city": "Bergamo",
+  "competition": {
+   "capacity_same_night": 1100,
+   "events_same_night": 2,
+   "same_family": 0,
+   "strongest_rival": "NXT Station @ NXT Station"
+  },
+  "confidence": 0.8,
+  "date": "2026-12-27",
+  "day_note": null,
+  "end": null,
+  "entry": null,
+  "family": "Commerciale",
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 21:00",
+  "first_seen": "2026-12-18",
+  "genre": "Pop",
+  "genre_source": "post",
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2026-12-27-daste-pre",
+  "image": null,
+  "in_posts": true,
+  "km": 1.1,
+  "lead_days": null,
+  "nightlife": true,
+  "party": "Tributo a Michael Jackson",
+  "posted": null,
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "rank_in_night": 2,
+  "room": null,
+  "scope": "zona",
+  "score": 53.0,
+  "score_parts": {
+   "capacity": 5.1,
+   "distance": 9.6,
+   "promoter": 0.0,
+   "venue_followers": 7.1
+  },
+  "sources": [
+   "agenda"
+  ],
+  "start": "21:00",
+  "status": "pubblicato",
+  "tickets": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/jackson_308746/",
+  "type": "live",
+  "urls": [
+   "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/jackson_308746/"
+  ],
+  "venue": "Daste",
+  "venue_followers": 21790,
+  "venue_instagram": "daste_bergamo",
+  "venue_known": true,
+  "venue_type": "live_club",
+  "weekday": "domenica"
+ },
  "2026-12-27-nxt_station-pre": {
   "address": "Piazzale degli Alpini, 24121 Bergamo BG",
   "brand": null,
@@ -46615,10 +46805,10 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 0,
-   "events_same_night": 0,
-   "same_family": 0,
-   "strongest_rival": null
+   "capacity_same_night": 500,
+   "events_same_night": 2,
+   "same_family": 1,
+   "strongest_rival": "Tributo a Michael Jackson @ Daste"
   },
   "confidence": 0.75,
   "date": "2026-12-27",
@@ -46671,6 +46861,64 @@
   "venue_instagram": "nxtbergamo",
   "venue_known": true,
   "venue_type": "open_air",
+  "weekday": "domenica"
+ },
+ "2026-12-27-teatro_sociale_citta_alta-pre": {
+  "address": "Via Bartolomeo Colleoni, 4,, Bergamo",
+  "brand": null,
+  "capacity": 100,
+  "capacity_source": "stima",
+  "city": "Bergamo",
+  "confidence": 0.8,
+  "date": "2026-12-27",
+  "day_note": null,
+  "end": null,
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 15:30",
+  "first_seen": "2026-12-18",
+  "genre": null,
+  "genre_source": null,
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2026-12-27-teatro_sociale_citta_alta-pre",
+  "image": null,
+  "in_posts": true,
+  "km": 1.3,
+  "lead_days": null,
+  "nightlife": false,
+  "party": "Concerto di Natale",
+  "posted": null,
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "room": null,
+  "scope": "zona",
+  "score": 26.3,
+  "score_parts": {
+   "capacity": 1.7,
+   "distance": 9.5,
+   "promoter": 0.0,
+   "venue_followers": 0.0
+  },
+  "sources": [
+   "agenda"
+  ],
+  "start": "15:30",
+  "status": "pubblicato",
+  "tickets": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/concerto-di-natale_308123/",
+  "type": "culture",
+  "urls": [
+   "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/concerto-di-natale_308123/"
+  ],
+  "venue": "Teatro Sociale, Citta Alta",
+  "venue_followers": null,
+  "venue_instagram": null,
+  "venue_known": true,
+  "venue_type": "bar",
   "weekday": "domenica"
  },
  "2026-12-27-zero_club": {
@@ -47212,7 +47460,7 @@
   "handles": [],
   "headliner": null,
   "id": "2026-12-31-al_tabarin",
-  "image": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t2/f2/m86/AQPT9kPjNHIK5fHS2pd2SnrlsPBWT0e6IV3jVjqgVsufrnHL_gT0ROAxwojNYFJFVdJuCLbk1ef3LEyZRo0rjpvLW0V5enzUP9m-X2g.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=T8V6zT3DOvoQ7kNvwH_EPw-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjQ0NzkwODU2OTA3NzQxOCwiYXNzZXRfYWdlX2RheXMiOjYsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=5070ec32c5004d6d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80N0UwMkIxRDg0RDg0NDRBQjZGNTBCQkEyRTFBQjkyNV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0IxOTRGOUFFMjJGMjRGQjk5QkEzQjM2QUM3NUNDODMzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbU2p6LhJfZCBUCKAJDMywXQEAAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=FU99XAl_tR0RiJZdhDsD6g&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9PILOhed7HW_20E6mI8fxTSnMO3oOdzdnHiKNIjjpQFxn63lb-HvXZJrYO3MykVXsNcLLfZ_hMf1DWN1Bth7aNMso6jEPCQBihfX33BOeVBZugnLYxs6huWzCMLP9vF90gG&oh=00_AQUgYqBwL2fX0J0jV1HRnkBaVIXjJS2HOFhYhdnLKCAXjw&oe=6B20E701",
+  "image": "https://scontent-iad6-1.cdninstagram.com/o1/v/t2/f2/m86/AQPT9kPjNHIK5fHS2pd2SnrlsPBWT0e6IV3jVjqgVsufrnHL_gT0ROAxwojNYFJFVdJuCLbk1ef3LEyZRo0rjpvLW0V5enzUP9m-X2g.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_ohc=_frJg8T0vv8Q7kNvwE-gTL0&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjQ0NzkwODU2OTA3NzQxOCwiYXNzZXRfYWdlX2RheXMiOjEwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5070ec32c5004d6d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80N0UwMkIxRDg0RDg0NDRBQjZGNTBCQkEyRTFBQjkyNV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0IxOTRGOUFFMjJGMjRGQjk5QkEzQjM2QUM3NUNDODMzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbU2p6LhJfZCBUCKAJDMywXQEAAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=G1vwd5wpQI5hfn8bqmS3IA&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U8ry7QbqnsnO4t2aOqgHQCQgH6CA1LuItis0kA2IXeD9Bo_Cnp3bWOKe7xMfgps3XBWUohbyRoiFsBlKdfQ2vtmRR3clCq8DzYcdC98pfOQnGgRHnsMANm5F1Ae5x6hbzeZp&oh=00_AQUQXIdnMPr2zIpl8ZByyauxxNDkoR6h21HLkXN3IHnwQg&oe=6B269D81",
   "in_posts": true,
   "km": 20.5,
   "lead_days": 24,
@@ -47244,7 +47492,7 @@
    "https://www.instagram.com/reel/DgqcUOExW66/"
   ],
   "venue": "Al Tabarin",
-  "venue_followers": 838,
+  "venue_followers": 854,
   "venue_instagram": "al_tabarin",
   "venue_known": true,
   "venue_type": "bar",
@@ -47903,7 +48151,7 @@
   ],
   "headliner": null,
   "id": "2026-12-31-edone",
-  "image": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t2/f2/m86/AQMBprQDYH3k4czaOcESyyfI7smSyeHeIO69wVRwL1cm3R_4EWZUhYISq2SxD-XD58P8QBzzHSS2cq0BosGLaXpgQ0QO7y1kckQd-kE.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=y0hR9mIecIQQ7kNvwFa9hls&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjQwOTY3NjQxMzEyMTIwNiwiYXNzZXRfYWdlX2RheXMiOjUsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=9fd304fd88c5b365&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GRDZENkNBRThDNTg0OTgxQjdEN0ZFQjI2N0MyMERFMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzI1Rjc3QjJDRjIzNTRFMUE5QUVBNzMwMjAzN0I2OTUwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbsyoWq0OXHCBUCKAJDMywXQEM7peNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=zAhejfsyUK7a51gC4y30LQ&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwDMqhOd_GTcrKFsgjHAxtg3G11UEiO-XUFmjF3pXKebsHFnFuF69XvTDxjgY8zIitev_zqsa6-Uh4_BjKZe09Eb4ubp10K3LPKC2xbrE5Ynd9PhjRI8Mc0gxPi4wBmgBaTn&oh=00_AQUxvePqIfW9VFM5Ke1aaDRnS4atgRfhaJOo87OEnzN3Sg&oe=6B2111A2",
+  "image": "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m86/AQMBprQDYH3k4czaOcESyyfI7smSyeHeIO69wVRwL1cm3R_4EWZUhYISq2SxD-XD58P8QBzzHSS2cq0BosGLaXpgQ0QO7y1kckQd-kE.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=_oX-KJHgCt0Q7kNvwFKOAbw&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjQwOTY3NjQxMzEyMTIwNiwiYXNzZXRfYWdlX2RheXMiOjksInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=9fd304fd88c5b365&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GRDZENkNBRThDNTg0OTgxQjdEN0ZFQjI2N0MyMERFMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzI1Rjc3QjJDRjIzNTRFMUE5QUVBNzMwMjAzN0I2OTUwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbsyoWq0OXHCBUCKAJDMywXQEM7peNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=LW8TonbPXCIZ6MvOKLH63A&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U6KlZza8pL1xcpCp4NOHmQiVHQZeyp-XXZeU9FEc6uBFnkdckekGjBuru7qzbJZg0_UVx1Kl3r0yPl_A9o_TTjf4u7-19ZhcAnIRvZtrHM9d7L09CKVZM2B9P8Vx3fAjMCqV&oh=00_AQXNy_QOywR3BVW28qZK-II8_cha6pmcDVpat644Vu2dbA&oe=6B268FE2",
   "in_posts": true,
   "km": 1.8,
   "lead_days": 23,
@@ -47936,7 +48184,7 @@
    "https://www.instagram.com/reel/DgsYpI7t6Mt/"
   ],
   "venue": "Edoné",
-  "venue_followers": 29919,
+  "venue_followers": 29902,
   "venue_instagram": "edonebergamo",
   "venue_known": true,
   "venue_type": "live_club",
@@ -49420,7 +49668,7 @@
    "same_family": 0,
    "strongest_rival": null
   },
-  "confidence": 0.9,
+  "confidence": 0.8,
   "date": "2027-01-03",
   "day_note": null,
   "end": null,
@@ -49431,14 +49679,7 @@
   "first_seen": "2026-12-04",
   "genre": "Revival / Rock",
   "genre_source": "post",
-  "guests": [
-   {
-    "followers": null,
-    "instagram": "500hp_metalband",
-    "level": null,
-    "name": "500hp_metalband"
-   }
-  ],
+  "guests": [],
   "handles": [
    "500hp_metalband",
    "touch.of.devil"
@@ -53141,5 +53382,81 @@
   "venue_known": true,
   "venue_type": "bar",
   "weekday": "giovedì"
+ },
+ "2027-12-12-ink_club": {
+  "address": "Via Giosuè Carducci 4/b, 24127",
+  "brand": null,
+  "capacity": 200,
+  "capacity_source": "stima",
+  "city": null,
+  "competition": {
+   "capacity_same_night": 0,
+   "events_same_night": 0,
+   "same_family": 0,
+   "strongest_rival": null
+  },
+  "confidence": 0.9,
+  "date": "2027-12-12",
+  "day_note": null,
+  "end": null,
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "bar o locale diurno",
+  "first_seen": "2026-12-18",
+  "genre": "Altro",
+  "genre_source": "promoter (conoscenze)",
+  "guests": [
+   {
+    "followers": 717,
+    "instagram": "naturastorta",
+    "level": null,
+    "name": "NATURA STORTA"
+   }
+  ],
+  "handles": [
+   "badge.27",
+   "inkclub_bergamo",
+   "naturastorta"
+  ],
+  "headliner": "NATURA STORTA",
+  "id": "2027-12-12-ink_club",
+  "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958132725_17998496514079152_2499671065472829883_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=xS2mIXLGhWwQ7kNvwEUcoQJ&_nc_oc=AdrRORfl5yaLlZismwruntr-L9UhYA5SwN13oaQ2y7zKwl9QrnbQxdXW_JtCO3zMiX4&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=dLsYIDKQmGm9guMhIz5x4Q&_nc_ct=FQQlFBUILDwVChUCAAAA&oh=00_AQWEYrZ5FaUO3uFL_zWYkwTn-vTisQ4mUuVhTdwha0xlew&oe=6B2AB268",
+  "in_posts": true,
+  "km": 1.7,
+  "lead_days": 362,
+  "nightlife": true,
+  "party": "Bucolic Party",
+  "posted": "2026-12-15T12:00+00:00",
+  "price": null,
+  "promoter_followers": 341,
+  "promoter_instagram": "bucolic.party",
+  "promoter_name": "Bucolic Party",
+  "rank_in_night": 1,
+  "room": null,
+  "scope": "zona",
+  "score": 47.6,
+  "score_parts": {
+   "capacity": 3.4,
+   "distance": 9.3,
+   "promoter": 0.0,
+   "venue_followers": 6.4
+  },
+  "sources": [
+   "instagram-promoter"
+  ],
+  "start": null,
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "dj set",
+  "urls": [
+   "https://www.instagram.com/p/Dg9-oz_l9KD/"
+  ],
+  "venue": "Ink Club",
+  "venue_followers": 14796,
+  "venue_instagram": "inkclub_bergamo",
+  "venue_known": true,
+  "venue_type": "live_club",
+  "weekday": "domenica"
  }
 }

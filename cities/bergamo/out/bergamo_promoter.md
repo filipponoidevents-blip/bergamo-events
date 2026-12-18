@@ -1,6 +1,6 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 17/12/2026 23:58. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 18/12/2026 05:58. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 02/01 sono ancora quasi vuote.
 
@@ -18,7 +18,6 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 02/01 sono a
 
 | Data | Sera | Serate | Carico | Capienza impegnata | Generi | Le più forti |
 |---|---|---|---|---|---|---|
-| 17/12 gio | tranquilla | 1 | 40.0 | 900 | Altro 1 | [Rock / Jazz] Bloom |
 | 18/12 ven | media | 10 | 332.5 | 5350 | House 5, Commerciale 4, Altro 1 | [Commerciale] Nikita; [House] Zero Club · Levelsitaly; [Latin] Capogiro · Tocame |
 | 19/12 sab | piena | 17 | 709.3 | 15800 | House 5, Hip Hop 3, Commerciale 9 | [Techno, Hard Techno] Bolgia · Galactica Festival; [Hip Hop] Bloom · VINTAGE VIOLENCE; [Trap] Nikita · Savage |
 | 20/12 dom | tranquilla | 1 | 40.0 | 900 | Altro 1 | [Rock / Jazz] Bloom |
