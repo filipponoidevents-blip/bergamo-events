@@ -1,6 +1,6 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 19/12/2026 12:52. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 19/12/2026 18:52. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 15/01 sono ancora quasi vuote.
 
@@ -19,7 +19,7 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 15/01 sono a
 
 | Data | Sera | Serate | Carico | Capienza impegnata | Generi | Le più forti |
 |---|---|---|---|---|---|---|
-| 19/12 sab | piena | 18 | 754.1 | 16100 | House 5, Hip Hop 3, Commerciale 9, Altro 1 | [Techno, Hard Techno] Bolgia · Galactica Festival; [Hip Hop] Bloom · VINTAGE VIOLENCE; [Trap] Nikita · Savage |
+| 19/12 sab | piena | 18 | 754.3 | 16100 | House 5, Hip Hop 3, Commerciale 9, Altro 1 | [Techno, Hard Techno] Bolgia · Galactica Festival; [Hip Hop] Bloom · VINTAGE VIOLENCE; [Trap] Nikita · Savage |
 | 20/12 dom | tranquilla | 1 | 40.0 | 900 | Altro 1 | [Rock / Jazz] Bloom |
 | 21/12 lun | tranquilla | 1 | 59.2 | 500 | House 1 | [Tech House / Minimal] Vibe Club · Offline w/ WHEATS |
 | 22/12 mar | piena | 4 | 209.1 | 4500 | House 2, Commerciale 1, Altro 1 | [School Party] Vibe Club · Alive w/ Neima Ezza; [Techno, Hard Techno] Bolgia · Galactica Festival; [House] Zero Club · The.Aloha.Aloha |
