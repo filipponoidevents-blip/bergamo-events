@@ -64,7 +64,7 @@ Cafe triangolo;bar;Via Giacomo Manzu', 7, 24122 Bergamo BG;;1.4;;;100;stima;;1.7
 Chiesa di Santa Teresa di Lisieux;bar;Via Crescenzi, 65, Bergamo;Bergamo;1.4;;;100;stima;;1.7;eventi
 MAITE;live_club;Vicolo Sant'Agata, 6, 24129 Bergamo BG;;1.4;;;400;stima;;3.5;google
 Sala Piatti;bar;Via S. Salvatore, 11, Bergamo;Bergamo;1.4;;;100;stima;;1.7;eventi, google
-Door 74;bar;;Bergamo;1.5;door_74;18959;150;stima;;4.1;instagram
+Door 74;bar;;Bergamo;1.5;door_74;18977;150;stima;;4.1;instagram
 Glamour Cafe;bar;Via Don Luigi Palazzolo, 74, 24122 Bergamo BG;;1.5;;;100;stima;;1.7;google
 Circolino della Malpensata;bar;Via Luigi Luzzatti, 6b, 24126 Bergamo BG;;1.5;circolinomalpensata_bergamo;3013;100;stima;3;1.7;google, eventi
 Mamo's;bar;V. Evaristo Baschenis, 13, 24122 Bergamo BG;;1.5;mamos.bg;;100;stima;;1.7;google
@@ -107,7 +107,7 @@ INARI CANTU;bar;;Bergamo;3.2;;;100;stima;;1.7;eventi
 Auditorium Lucio Parenzan - Ospedale Papa Giovanni XXIII;live_club;MJPQ+3H, 24127 Bergamo BG;;3.3;;;400;stima;;3.5;eventi
 Pasticceria Norma;bar;Via Italia, 81, 24068 Seriate BG;;3.4;;;100;stima;;1.7;google
 BAKARY LOUNGE BAR;club;Via Leonardo Da Vinci, 1, 24020 Torre Boldone BG;;3.5;bakaryloungebar;154;300;stima;;3.7;google
-Cineteatro Sorriso;bar;Piazza Papa Giovanni XXIII, 1, 24020 Gorle BG;;3.5;;;100;stima;;1.7;eventi
+Cineteatro Sorriso;bar;Piazza Papa Giovanni XXIII, 1, 24020 Gorle BG;;3.5;cineteatro.sorriso;711;50;stima;;1.4;eventi
 Polaresco;live_club;Via del Polaresco, 15, 24129 Bergamo BG;;3.5;spazio_polaresco;;{'summer': 1000, 'winter': 200};stima;5;3.5;google
 Bro taste the summer;bar;Via dell’industria 6;Bergamo;3.6;bro__eat_drinks;14594;150;stima;;3.9;instagram
 Caffe Bazzini dal 1987 -Caffetteria Enoteca Cucina Gelateria;bar;Via Guglielmo Mattioli, 14/C, 24129 Bergamo BG;;3.6;;;100;stima;;1.7;google
@@ -132,7 +132,7 @@ Karma Lounge;bar;Viale Europa, 2/M, 24048 Treviolo BG;;4.3;karma_lounge_official
 LATIN FLAG;bar;Via Corso Roma 1 ,Seriate;Seriate;4.3;latin_flag;1238;50;stima;;1.7;instagram
 LOFT Bergamo;club;Via Stezzano, 18, 24052 Azzano San Paolo BG;;4.3;loft.bergamo;11152;200;stima;6;6.1;google
 Chiesa Parrocchiale Santi Sette Fratelli Martiri;bar;P.zza Giovanni XXIII, 24020 Ranica BG;;4.4;oratorioranica;1211;50;stima;;1.7;eventi
-Cineteatro Gavazzeni;bar;Via Carlo Cattaneo, 1, 24068 Seriate BG;;4.4;cineteatrogavazzeni;4687;100;stima;;3.0;eventi
+Cineteatro Gavazzeni;bar;Via Carlo Cattaneo, 1, 24068 Seriate BG;;4.4;cineteatrogavazzeni;4702;100;stima;;3.0;eventi
 Dolce Pausa;bar;Via Donadoni, 1, 24066 Pedrengo BG;;4.4;;;100;stima;;1.7;google
 Spazio Marconi;bar;Via Guglielmo Marconi, 40, 24068 Seriate BG;;4.4;;;100;stima;;1.7;google
 Gli Zanni;live_club;Passaggio Sciopero di Ranica, 5, 24020 Ranica BG;;4.5;;;400;stima;;3.5;google
@@ -220,7 +220,8 @@ Oronero;club;Via Case Sparse Europa 15, 24027, Nembro;Nembro;10.1;oroneroloveand
 Dama Pasticceria Forneria Caffetteria;bar;Via S. Martino, 3, 24020 Pradalunga BG;;10.2;;;100;stima;;1.7;google
 Towers' Cafe;bar;Via Marco Biagi, 93, 24030 Terno D'isola BG;;10.2;;;100;stima;;1.7;google
 Two Festival;open_air;Parco di Prada, Mapello;Mapello;10.2;twofestival;2937;;;6;;conoscenze
-Victoria Lounge Bar;bar;Via Vittorio Veneto, 82H, 24040 Bonate Sotto BG;Bergamo;10.4;victorialoungebar_bonate;1288;50;stima;3;1.7;google, eventi
+Miriam;bar;;Ambivere;10.4;miri.__.fiuto;1594;50;stima;;1.9;instagram
+Victoria Lounge Bar;bar;Via Vittorio Veneto, 82H, 24040 Bonate Sotto BG;Bergamo;10.4;victorialoungebar_bonate;1286;50;stima;3;1.7;google, eventi
 Birra 'n Banda;live_club;Via Buzzone, 24060 San Paolo d'Argon BG;;10.6;;;400;stima;;3.5;google
 Estafestarock;live_club;24060 Montello BG;;10.6;estafestarock;1380;250;stima;;3.7;google
 Libera La Festa;live_club;Via Circonvallaz. Nord, 24040 Osio Sopra BG;;10.6;;;400;stima;;3.5;google
@@ -329,7 +330,7 @@ TAE Teatro;live_club;Via M.Polo, 34, 24047 Treviglio BG;;20.1;tae.teatro;1259;25
 The Baaz Bar - Lounge Bar Cividate Al Piano;bar;Via Roma, 44, 24050 Cividate al Piano BG;;20.1;;;100;stima;;1.7;google
 TPA Bar, Grill & Music;bar;Via Aldo Moro, 3, 24050 Bariano BG;;20.1;;;100;stima;;1.7;google
 Area Fara Rock;live_club;Via Angelo Reseghetti, 116/324, 24045 Fara Gera d'Adda BG;;20.2;fararockfest;;400;stima;;3.5;google
-Arya Lounge;bar;Via Balilla, 66, 24058 Romano di Lombardia BG;;20.2;arya.lounge;2489;50;stima;3;2.1;google
+Arya Lounge;bar;Via Balilla, 66, 24058 Romano di Lombardia BG;;20.2;arya.lounge;2485;50;stima;3;2.1;google
 Mai Uguali Lounge Bar;bar;Piazza Sant'Ambrogio, 3, 20877 Roncello MB;;20.2;;;100;stima;;1.7;google
 Auditorium SAME;bar;Viale Francesco Cassani, 15, Treviglio;Treviglio;20.3;;;100;stima;;1.7;eventi
 Drink Responsibly Club: The Pub;bar;Via Nazionale, 38, 24060 Spinone al Lago BG;;20.3;drinkresponsiblyclub;2218;50;stima;;2.0;google
@@ -386,6 +387,7 @@ Il Covo;bar;SP ex SS 525 del Brembo, 2, 20065 Inzago MI;;24.1;;;100;stima;;1.7;g
 Teatro Mucchetti;club;Via Indipendenza, 25030 Adro BS;;24.2;;;500;stima;;4.1;google
 Bar della Musica;bar;Via Lazzaretto, 25, 25030 Adro BS;;24.3;;;100;stima;;1.7;google
 Cafe Roma;bar;Via Padana Superiore 11, 10, 24050 Mozzanica BG;;24.3;;;100;stima;;1.7;google
+L’angolo con Vista;bar;;Fara Olivana con Sola;24.3;angolo_con_vista;9186;100;stima;;3.4;instagram
 Circolo Ricreativo Arci;live_club;Via Dopolavoro, 1, 23852 Garlate LC;;24.4;;;400;stima;;3.5;google
 Centro storico;bar;Gandino;Bergamo;24.6;;;100;stima;;1.7;eventi
 Zero4 - Restaurant & Lounge Bar;bar;Via Beata Vergine, 4, 24040 Misano di Gera d'Adda BG;;24.7;lidozero4_restaurant.loungebar;2603;50;stima;;2.1;google
@@ -394,7 +396,7 @@ Disco Kiss;club;Via G.Marconi, 10, 24051 Antegnate BG;;25.0;;;500;stima;;4.1;goo
 Fashion Antegnate;club;Via G.Marconi, 8, 24051 Antegnate BG;;25.0;;;500;stima;;4.1;google
 Hype Back Garden;club;Via Brescia, 24051 Antegnate BG;;25.0;;;500;stima;;4.1;google
 Chiesa Parrocchiale di Rova (Endine Gaiano);bar;Rova di Endine Gaiano, Endine Gaiano;Endine Gaiano;27.2;;;100;stima;;1.7;eventi
-Giannasi 1967;bar;Piazza Buozzi;Bergamo;27.7;giannasi1967;30182;200;stima;;4.5;instagram
+Giannasi 1967;bar;Piazza Buozzi;Bergamo;27.7;giannasi1967;30239;200;stima;;4.5;instagram
 PIAZZA GHIAIA PARMA;bar;PIAZZA GHIAIA;Bergamo;27.7;;;100;stima;;1.7;eventi
 Pieve S.Maria Assunta;bar;Via Fradesco, 4, Solto Collina;Solto Collina;28.8;;;100;stima;;1.7;eventi
 Chiesa della Beata Vergine del Paradiso;bar;Piazza del Paradiso, ., 24023 Clusone BG;;29.7;;;100;stima;;1.7;eventi
@@ -403,12 +405,13 @@ Sala Legrenzi;bar;Piazza Marinoni, 1, 24023 Clusone BG;;29.9;;;100;stima;;1.7;ev
 Chiesa di San Giovanni Evangelista - Ogna;bar;Piazza Chiesa, 40, 24020 Villa d'Ogna BG;;30.7;;;100;stima;;1.7;eventi
 Olus Isola;bar;;Bergamo;31.6;olus.isola;213;50;stima;;1.2;instagram
 Chiesetta delle Clarisse;bar;via Martinoli, Lovere;Lovere;33.2;;;100;stima;;1.7;eventi
+BAITA BELFUD - Foppolo (BG);bar;;Foppolo;40.0;;;100;stima;;1.7;eventi
 Parco pubblico - Martiri della Liberta Iracheni Vittime del Terrorismo;bar;Via Valtorta, 20127 Milano MI;;41.0;comune_milano;163194;200;stima;;5.2;eventi
 Piazzale Lagosta 7, Milano;bar;piazzale Lagosta;Milano;44.3;;;100;stima;;1.7;eventi
 Fabrique;live_club;;Milano;44.3;;;3000;;10;;conoscenze
 RNLT Milano Corso Garibaldi - Renord;bar;Corso Garibaldi, 73, 20121 Milano MI;;45.7;renault_italia;121486;200;stima;;5.2;eventi
 Via Procaccini 4, Milano;bar;Via Procaccini 4;Milano;45.8;;;100;stima;;1.7;eventi
-Giannasi dal 1967;bar;Piazza Bruno Buozzi, 2, 20135 Milano MI;;45.9;giannasi1967;30182;200;stima;;4.5;eventi
+Giannasi dal 1967;bar;Piazza Bruno Buozzi, 2, 20135 Milano MI;;45.9;giannasi1967;30239;200;stima;;4.5;eventi
 Casa per la Pace Milano;live_club;;Milano;46.3;casa_per_la_pace_milano;2267;250;stima;;4.0;instagram
 Justme Milano;bar;;Milano;46.6;justme.milano;112964;200;stima;;5.2;instagram
 Magazzini Generali;club;;Milano;46.8;;;;;10;;conoscenze

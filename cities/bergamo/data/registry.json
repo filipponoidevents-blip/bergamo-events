@@ -373,7 +373,7 @@
    "followers": 389,
    "kind": "promoter",
    "last_read": "2026-12-17T23:50+00:00",
-   "mentions": 2,
+   "mentions": 1,
    "name": "nicola",
    "readable": true,
    "reads": 13,
@@ -472,11 +472,11 @@
   },
   "and.vcr": {
    "bio": "sometimes i feel like i wanna go bang \n@utopia.direction music dealer",
-   "cands": 1,
+   "cands": 2,
    "checked": "2026-12-05",
    "followers": 2483,
    "kind": "unknown",
-   "mentions": 2,
+   "mentions": 3,
    "name": "Andrea Vaccaro",
    "readable": true,
    "website": null
@@ -562,10 +562,14 @@
    "bio": "Il ristorante rooftop di Bergamo \nSushi e cucina tradizionale per ogni tuo momento speciale\n📍 @choruslife.bergamo",
    "cands": 2,
    "checked": "2026-12-18",
-   "followers": 9187,
+   "events_found": 3,
+   "followers": 9186,
    "kind": "venue",
+   "last_read": "2026-12-18T23:51+00:00",
    "name": "L’angolo con Vista",
    "readable": true,
+   "reads": 1,
+   "venue_done": true,
    "website": "https://angoloconvista.choruslife.com/it/"
   },
   "angolodellefestecaravaggio": {
@@ -736,15 +740,15 @@
   "arya.lounge": {
    "bio": "FEEL FREE TONIGHT \nVen /  Sab 21:00 - 03:00 \nVia Balilla 66 , Romano Di Lombardia📍\nInfo e prenotazioni : 3513507240\nFoto serate👇🏻📸",
    "cands": 4,
-   "checked": "2026-12-15",
-   "events_found": 41,
-   "followers": 2489,
+   "checked": "2026-12-18",
+   "events_found": 45,
+   "followers": 2485,
    "kind": "venue",
-   "last_read": "2026-12-15T07:55+00:00",
+   "last_read": "2026-12-18T23:51+00:00",
    "mentions": 1,
    "name": "ARYA",
    "readable": true,
-   "reads": 14,
+   "reads": 15,
    "website": "https://t.me/AryaLounge"
   },
   "ashley_songwriter99": {
@@ -1185,9 +1189,10 @@
    "checked": "2026-12-18",
    "followers": 1177,
    "kind": "venue",
-   "mentions": 2,
+   "mentions": 1,
    "name": "BIEBER FEVER",
    "readable": true,
+   "venue_done": true,
    "website": "https://www.ticketsms.it/event/Bieber-Fever-Arlecchino-Disco-Molinella-Arlecchino-Disco-19-12-2026"
   },
   "birrificio_elav": {
@@ -1593,6 +1598,9 @@
    "mentions": 2,
    "readable": false
   },
+  "caledo__": {
+   "mentions": 1
+  },
   "calenton.official": {
    "cands": 1
   },
@@ -1629,7 +1637,7 @@
    "followers": 17959,
    "kind": "venue",
    "last_read": "2026-12-17T06:31+00:00",
-   "mentions": 4,
+   "mentions": 3,
    "name": "CaPoGiRo Joy Club",
    "readable": true,
    "reads": 10,
@@ -1712,7 +1720,7 @@
    "followers": 6867,
    "kind": "venue",
    "last_read": "2026-12-17T13:42+00:00",
-   "mentions": 2,
+   "mentions": 1,
    "name": "CASA COSTEZ",
    "readable": true,
    "reads": 10,
@@ -1856,15 +1864,15 @@
   },
   "cheri.it": {
    "bio": "",
-   "checked": "2026-12-15",
+   "checked": "2026-12-18",
    "events_found": 6,
-   "followers": 4666,
+   "followers": 4663,
    "kind": "promoter",
-   "last_read": "2026-12-15T07:55+00:00",
+   "last_read": "2026-12-18T23:51+00:00",
    "mentions": 1,
    "name": "Cheri",
    "readable": true,
-   "reads": 9,
+   "reads": 10,
    "watch": true,
    "website": null
   },
@@ -1935,16 +1943,28 @@
   "cinescatti": {
    "cands": 1
   },
+  "cineteatro.sorriso": {
+   "bio": "🎬🎭 Cinema Teatro\n⛪ Attività gestita da volontari\n📍 Gorle (Bg), Piazza Papa Giovanni XXIII, 1\n🎟️ Biglietti disponibili anche online ⬇️⬇️⬇️",
+   "checked": "2026-12-18",
+   "events_found": 6,
+   "followers": 711,
+   "kind": "venue",
+   "last_read": "2026-12-18T23:51+00:00",
+   "name": "CineTeatro Sorriso",
+   "readable": true,
+   "reads": 1,
+   "website": "https://cinemagorle.it"
+  },
   "cineteatrogavazzeni": {
    "bio": "",
-   "checked": "2026-12-15",
+   "checked": "2026-12-18",
    "events_found": 6,
-   "followers": 4687,
+   "followers": 4702,
    "kind": "venue",
-   "last_read": "2026-12-15T07:55+00:00",
+   "last_read": "2026-12-18T23:51+00:00",
    "name": "CineTeatro Gavazzeni - Seriate",
    "readable": true,
-   "reads": 2,
+   "reads": 3,
    "website": "http://www.cineteatrogavazzeni.it/"
   },
   "cinquanta_spiritoitaliano": {
@@ -2028,7 +2048,7 @@
   "competenze": {
    "cands": 1,
    "checked": "2026-12-06",
-   "mentions": 2,
+   "mentions": 1,
    "readable": false
   },
   "comune_di_castel_rozzone": {
@@ -2075,7 +2095,7 @@
    "checked": "2026-11-20",
    "followers": 556,
    "kind": "unknown",
-   "mentions": 4,
+   "mentions": 3,
    "name": "VIII. Deslumbre",
    "readable": true,
    "website": "http://wwwnotimpersonating.com"
@@ -2431,8 +2451,15 @@
    "cands": 1
   },
   "deepho21": {
+   "bio": "♪˚@teamcro.eu 𖠋 @complicityarea",
    "cands": 1,
-   "mentions": 1
+   "checked": "2026-12-18",
+   "followers": 2947,
+   "kind": "unknown",
+   "mentions": 1,
+   "name": "DEEPHO",
+   "readable": true,
+   "website": "https://bfan.link/op-tocca-a-te"
   },
   "degustazione": {
    "bio": "🍴| Dicas sobre restaurantes e gastronomia\n⠀⠀⠀⠀⠀⠀⠀⠀⠀\n🙋🏻‍♀️🙋🏼‍♂️| @larygoes @fellipe.quintanilha",
@@ -2655,7 +2682,7 @@
    "followers": 17179,
    "kind": "venue",
    "last_read": "2026-12-16T03:55+00:00",
-   "mentions": 2,
+   "mentions": 1,
    "name": "Divina Music fashion bar",
    "readable": true,
    "reads": 29,
@@ -2687,7 +2714,7 @@
   },
   "dj_arinatop": {
    "bio": "",
-   "cands": 4,
+   "cands": 5,
    "checked": "2026-11-20",
    "followers": 1353,
    "kind": "artist",
@@ -2756,6 +2783,7 @@
    "mentions": 1,
    "name": "DMP Movies",
    "readable": true,
+   "venue_done": true,
    "website": "http://www.dmpmovies.it"
   },
   "dnaproject__": {
@@ -2785,15 +2813,15 @@
   "doctor.beat.band": {
    "bio": "@teoteocoliofficialfanpage's official band since 2002\n🎶#livemusic \n🎵#musicband \n👥#convention\n🎤#partyband\nChiamaci per il tuo evento 🎶🎸🎵",
    "cands": 1,
-   "checked": "2026-12-15",
-   "events_found": 15,
-   "followers": 2348,
+   "checked": "2026-12-18",
+   "events_found": 17,
+   "followers": 2351,
    "kind": "promoter",
-   "last_read": "2026-12-15T07:55+00:00",
+   "last_read": "2026-12-18T23:51+00:00",
    "mentions": 1,
    "name": "Doctor Beat",
    "readable": true,
-   "reads": 9,
+   "reads": 10,
    "watch": true,
    "website": "http://www.doctorbeat.it/"
   },
@@ -2831,15 +2859,15 @@
   "door_74": {
    "bio": "Hidden cocktailbar in Amsterdam. \nPerfectly balanced creations from a passionate team.",
    "cands": 2,
-   "checked": "2026-12-15",
+   "checked": "2026-12-18",
    "events_found": 1,
-   "followers": 18959,
+   "followers": 18977,
    "kind": "venue",
-   "last_read": "2026-12-15T07:55+00:00",
+   "last_read": "2026-12-18T23:51+00:00",
    "mentions": 1,
    "name": "Door 74",
    "readable": true,
-   "reads": 13,
+   "reads": 14,
    "venue_done": true,
    "website": "https://finddoor74.com/"
   },
@@ -2917,14 +2945,14 @@
   "ducklive2010": {
    "bio": "Dal 2010 oltre 1000 eventi di musica dal vivo a Bergamo 🔥",
    "cands": 2,
-   "checked": "2026-12-15",
-   "followers": 1232,
+   "checked": "2026-12-18",
+   "followers": 1236,
    "kind": "promoter",
-   "last_read": "2026-12-15T07:55+00:00",
+   "last_read": "2026-12-18T23:51+00:00",
    "mentions": 1,
    "name": "Duck Live",
    "readable": true,
-   "reads": 3,
+   "reads": 4,
    "watch": true,
    "website": null
   },
@@ -3460,8 +3488,15 @@
    "readable": false
   },
   "fuck_la_creme": {
+   "bio": "electronic music from Italy\n.\n“OVERLOCKER / MISSPOKEN EP”\nOut Now + Free Sample Pack ↓\n.\ninquires&booking: lg@beatmachinerecords.com",
    "cands": 1,
-   "mentions": 1
+   "checked": "2026-12-18",
+   "followers": 2262,
+   "kind": "artist",
+   "mentions": 1,
+   "name": "FUCK!LACREME",
+   "readable": true,
+   "website": "https://youtu.be/gE0rAn8QBvM?is=OQ8cTt8O2VTGIat1"
   },
   "furkan_mcc": {
    "bio": "@housedistrict._",
@@ -3593,14 +3628,14 @@
   "giannasi1967": {
    "bio": "Il pollo allo spiedo per eccellenza a Milano. Dal 1967\n📍Piazza Buozzi\n📍Mercato Isola\n📍Mercato Rombon",
    "cands": 3,
-   "checked": "2026-12-15",
+   "checked": "2026-12-18",
    "events_found": 5,
-   "followers": 30182,
+   "followers": 30239,
    "kind": "venue",
-   "last_read": "2026-12-15T07:55+00:00",
+   "last_read": "2026-12-18T23:51+00:00",
    "name": "Giannasi 1967",
    "readable": true,
-   "reads": 1,
+   "reads": 2,
    "venue_done": true,
    "website": "https://glovoapp.com/it/it/milano/giannasi-dal-1967-mil/"
   },
@@ -3806,7 +3841,7 @@
   },
   "heider.music": {
    "bio": "🤷🏻‍♂️ I make techy beats\n😈 @noidfamilia / @spazioterramusic\n🎵I Like This - Out Now on @moody_disco",
-   "cands": 14,
+   "cands": 15,
    "checked": "2026-11-23",
    "followers": 4856,
    "kind": "venue",
@@ -4002,15 +4037,15 @@
   "icksdresstoimpress": {
    "bio": "Where music & style belong to everyone.\nBattle & dance @letitpump\nIndipendent market @trendy.exp",
    "cands": 3,
-   "checked": "2026-12-15",
+   "checked": "2026-12-18",
    "events_found": 6,
-   "followers": 6651,
+   "followers": 6643,
    "kind": "promoter",
-   "last_read": "2026-12-15T07:55+00:00",
+   "last_read": "2026-12-18T23:51+00:00",
    "mentions": 1,
    "name": "ICKS",
    "readable": true,
-   "reads": 9,
+   "reads": 10,
    "website": "https://icks.it/events"
   },
   "icon.events.official": {
@@ -4083,7 +4118,7 @@
   },
   "il_boffe": {
    "bio": "🔊❤️‍🔥\n@iconevents.official",
-   "cands": 6,
+   "cands": 7,
    "checked": "2026-11-23",
    "followers": 1541,
    "kind": "unknown",
@@ -4156,7 +4191,9 @@
   },
   "improvisation": {
    "cands": 1,
-   "mentions": 1
+   "checked": "2026-12-18",
+   "mentions": 1,
+   "readable": false
   },
   "impulse.mvt": {
    "cands": 2
@@ -4349,8 +4386,15 @@
    "mentions": 1
   },
   "jackout_music": {
+   "bio": "JACK OUT\nCOUNTRY BOY 🤠\nCOUNTRY ITALIANO 🇮🇹\nAscolta ora “ATTITUDINE COUNTRY ”👇🏻",
    "cands": 2,
-   "mentions": 1
+   "checked": "2026-12-18",
+   "followers": 13919,
+   "kind": "unknown",
+   "mentions": 1,
+   "name": "JACK OUT",
+   "readable": true,
+   "website": "https://linktr.ee/jackout"
   },
   "jamlivestudio": {
    "bio": "JAM Live Studio \nDiscoteca free entry | Nembro (BG)\n📲 377 0899252 / 340 8419829",
@@ -4451,14 +4495,15 @@
    "website": "https://linktr.ee/joykitikonti"
   },
   "juiceclubit": {
-   "bio": "⭐️ THIS IS JUICE.\n☎️ 348/5524298\n❄️ MER 30.12 APRÈ-SKI🎿 @baita_belfud \nPrenota qui ⬇️",
-   "checked": "2026-12-15",
-   "followers": 8541,
+   "bio": "⭐️ THIS IS JUICE.\n☎️ 348/5524298\n❄️ MER 30.12 APRÈS-SKI🎿 @baita_belfud \nPrenota qui ⬇️",
+   "checked": "2026-12-18",
+   "events_found": 1,
+   "followers": 8538,
    "kind": "promoter",
-   "last_read": "2026-12-15T07:55+00:00",
+   "last_read": "2026-12-18T23:51+00:00",
    "name": "JUICE (BG)",
    "readable": true,
-   "reads": 9,
+   "reads": 10,
    "website": "https://www.juiceclub.it/buy"
   },
   "jurij.razza": {
@@ -4626,9 +4671,9 @@
    "website": "https://linktr.ee/kst.kpopshowtime/"
   },
   "kubrick23": {
-   "cands": 1,
+   "cands": 2,
    "checked": "2026-12-06",
-   "mentions": 2,
+   "mentions": 3,
    "readable": false
   },
   "kymera_it": {
@@ -5133,7 +5178,7 @@
    "checked": "2026-12-06",
    "followers": 2079,
    "kind": "artist",
-   "mentions": 2,
+   "mentions": 3,
    "name": "renzyno TM",
    "readable": true,
    "website": "https://linktr.ee/lorenzobani"
@@ -5281,13 +5326,13 @@
   "magica_movida": {
    "bio": "Alla ricerca della fonte del ritmo  🪩🪘🎷🪇\nRecord Label, party, merch, archive of @stump_valley",
    "cands": 2,
-   "checked": "2026-12-15",
-   "followers": 469,
+   "checked": "2026-12-18",
+   "followers": 470,
    "kind": "promoter",
-   "last_read": "2026-12-15T07:55+00:00",
+   "last_read": "2026-12-18T23:51+00:00",
    "name": "Magica Movida",
    "readable": true,
-   "reads": 5,
+   "reads": 6,
    "watch": true,
    "website": null
   },
@@ -5716,11 +5761,14 @@
    "bio": "📍@inkclub_bergamo\n🎙️ @cinemaallaperto\n 🎨@art_.miri \nCanto, disegno, piango.",
    "cands": 1,
    "checked": "2026-12-18",
-   "followers": 1593,
+   "followers": 1594,
    "kind": "venue",
+   "last_read": "2026-12-18T23:51+00:00",
    "mentions": 1,
    "name": "Miriam",
    "readable": true,
+   "reads": 1,
+   "venue_done": true,
    "website": null
   },
   "mirko.mirkoro": {
@@ -5742,7 +5790,7 @@
    "checked": "2026-11-19",
    "followers": 127309,
    "kind": "unknown",
-   "mentions": 2,
+   "mentions": 1,
    "name": "Miss DIVINA Fulvio Facchinetti",
    "readable": true,
    "website": "https://open.spotify.com/artist/4TLeeE4HJds7U1jNd78Rle?si=eSIZ_E6vQxa5jWGBW0gmYQ"
@@ -6064,12 +6112,12 @@
   "nightlifebergamo": {
    "bio": "Il punto di riferimento degli eventi a Bergamo e provincia🪩⭐️🆒🥂\n🤝 @nightlifebrescia \nLocali e brand: scrivete PARTNER in DM📥",
    "checked": "2026-12-18",
-   "followers": 11688,
+   "followers": 11696,
    "kind": "scout",
-   "last_read": "2026-12-18T19:13+00:00",
+   "last_read": "2026-12-18T23:51+00:00",
    "name": "Night Life Bergamo",
    "readable": true,
-   "reads": 94,
+   "reads": 95,
    "watch": true,
    "website": "https://linktr.ee/nightlifebergamo"
   },
@@ -6161,15 +6209,15 @@
   "noidfamilia": {
    "bio": "Pushing Boundaries Since 2015\n18.12 Merch Drop @unplug__bg \n31.12 NYE @zeroclub.bg",
    "cands": 1,
-   "checked": "2026-12-15",
+   "checked": "2026-12-18",
    "events_found": 15,
-   "followers": 8013,
+   "followers": 8015,
    "kind": "promoter",
-   "last_read": "2026-12-15T07:55+00:00",
-   "mentions": 2,
+   "last_read": "2026-12-18T23:51+00:00",
+   "mentions": 1,
    "name": "NØID",
    "readable": true,
-   "reads": 9,
+   "reads": 10,
    "watch": true,
    "website": "http://noidfamilia.com"
   },
@@ -6246,7 +6294,7 @@
    "followers": 529,
    "kind": "venue",
    "last_read": "2026-12-18T05:51+00:00",
-   "mentions": 3,
+   "mentions": 1,
    "name": "OASI",
    "readable": true,
    "reads": 13,
@@ -6679,7 +6727,7 @@
    "checked": "2026-11-28",
    "followers": 458,
    "kind": "unknown",
-   "mentions": 3,
+   "mentions": 2,
    "name": "Erikah Anne Potter",
    "readable": true,
    "website": null
@@ -6913,7 +6961,7 @@
   "prenotazione": {
    "cands": 8,
    "checked": "2026-11-19",
-   "mentions": 8,
+   "mentions": 7,
    "readable": false
   },
   "principe_maurice": {
@@ -6949,7 +6997,7 @@
   "protagonista": {
    "cands": 1,
    "checked": "2026-11-24",
-   "mentions": 4,
+   "mentions": 3,
    "readable": false
   },
   "psychedelia": {
@@ -7208,8 +7256,15 @@
    "cands": 1
   },
   "rivalas.band": {
+   "bio": "🪐”Enrosadira” live ora. Indie folk duo from Bergamo Italy\n🎸@opossumblu e 🎤@sarasignori_",
    "cands": 2,
-   "mentions": 1
+   "checked": "2026-12-18",
+   "followers": 221,
+   "kind": "unknown",
+   "mentions": 1,
+   "name": "Rivalas",
+   "readable": true,
+   "website": "https://lnk.bio/rivalas"
   },
   "rnlt.milano": {
    "bio": "Benvenuto sulla pagina ufficiale del primo showroom rnlt in Italia.\n▪️ design e lifestyle\n▪️ novità di prodotto\n▪️ merchandising esclusivo",
@@ -7746,7 +7801,7 @@
   "spettacoli": {
    "cands": 1,
    "checked": "2026-11-20",
-   "mentions": 3,
+   "mentions": 2,
    "readable": false
   },
   "spicy.italy": {
@@ -8210,17 +8265,17 @@
   },
   "theboxbergamo": {
    "bio": "⬛️The first melodic techno party in Bergamo \n• 31 dicembre dinner & after dinner @sanpietroinboccaleone",
-   "checked": "2026-12-15",
+   "checked": "2026-12-18",
    "events_found": 9,
-   "followers": 8371,
+   "followers": 8398,
    "kind": "promoter",
-   "last_read": "2026-12-15T07:55+00:00",
+   "last_read": "2026-12-18T23:51+00:00",
    "mentions": 2,
    "name": "TheBox",
    "readable": true,
-   "reads": 9,
+   "reads": 10,
    "watch": true,
-   "website": "https://t.me/THEBOX_BGY"
+   "website": "https://www.passyx.com/event/the-box-new-years-eve-bergamo-ex-chiesa-di-san-pietro-a-boccaleone-12-31-2026"
   },
   "thefirstcaffe": {
    "bio": "",
@@ -8261,7 +8316,7 @@
   },
   "titans.djp": {
    "bio": "🇮🇹 ITALIAN TECH HOUSE DUO\n📍MANTOVA / ITALY \n📩BOOKINGS → bookings@titansdj.com\n     @noidfamilia",
-   "cands": 3,
+   "cands": 4,
    "checked": "2026-11-23",
    "followers": 558,
    "kind": "venue",
@@ -8515,15 +8570,15 @@
   "unplug.project": {
    "bio": "not for ordinary people.\n18/12 @beup_bergamo",
    "cands": 1,
-   "checked": "2026-12-15",
+   "checked": "2026-12-18",
    "events_found": 3,
-   "followers": 546,
+   "followers": 545,
    "kind": "promoter",
-   "last_read": "2026-12-15T07:55+00:00",
+   "last_read": "2026-12-18T23:51+00:00",
    "name": "UNPLUG",
    "party_name": "Unplug.Project",
    "readable": true,
-   "reads": 1,
+   "reads": 2,
    "watch": true,
    "website": "https://beacons.ai/unplug.project"
   },
@@ -8566,15 +8621,15 @@
   "utopia.direction": {
    "bio": "not a destination, but a direction",
    "cands": 4,
-   "checked": "2026-12-15",
-   "events_found": 5,
-   "followers": 8477,
+   "checked": "2026-12-18",
+   "events_found": 7,
+   "followers": 8478,
    "kind": "promoter",
-   "last_read": "2026-12-15T07:55+00:00",
+   "last_read": "2026-12-18T23:51+00:00",
    "mentions": 4,
    "name": "utopia",
    "readable": true,
-   "reads": 9,
+   "reads": 10,
    "watch": true,
    "website": "https://link.dice.fm/Q34ba2406036"
   },
@@ -8677,14 +8732,14 @@
   },
   "victorialoungebar_bonate": {
    "bio": "☕️ Colazioni & Caffetteria\n🥗 Business Lunch\n🍹 Aperitivi esclusivi\n🍸Cocktail \n🎉 Eventi privati\n👇🏼 Vieni a trovarci!",
-   "checked": "2026-12-15",
+   "checked": "2026-12-18",
    "events_found": 1,
-   "followers": 1288,
+   "followers": 1286,
    "kind": "venue",
-   "last_read": "2026-12-15T07:55+00:00",
+   "last_read": "2026-12-18T23:51+00:00",
    "name": "Victoria Lounge Bar Bonate Sotto",
    "readable": true,
-   "reads": 13,
+   "reads": 14,
    "venue_done": true,
    "website": null
   },
@@ -8773,15 +8828,15 @@
   },
   "viper": {
    "bio": "Here to help you organise the best events and arrange your bar, restaurant and club bookings 🔥 DM us for more info",
-   "checked": "2026-12-15",
+   "checked": "2026-12-18",
    "followers": 5907,
    "kind": "promoter",
-   "last_read": "2026-12-15T07:55+00:00",
+   "last_read": "2026-12-18T23:51+00:00",
    "mentions": 1,
    "name": "Viper",
    "party_name": "Viper",
    "readable": true,
-   "reads": 2,
+   "reads": 3,
    "watch": true,
    "website": "http://vipernights.com/"
   },
@@ -8927,7 +8982,7 @@
    "followers": 5605965,
    "kind": "venue",
    "last_read": "2026-12-18T13:16+00:00",
-   "mentions": 5,
+   "mentions": 3,
    "name": "WhatsApp",
    "readable": true,
    "reads": 11,
@@ -9137,8 +9192,15 @@
   },
   "Associazione Filarmonica Dalmine, Bergamo": null,
   "Auditorium, all'interno di Funesto_festival, in collaborazio, Bergamo |nome": null,
+  "BAITA BELFUD - Foppolo (BG), Bergamo |nome": {
+   "city": "Foppolo",
+   "lat": 46.05523,
+   "lon": 9.74576,
+   "province": null
+  },
   "BALIBA, Bergamo |nome": null,
   "BASE Milano, Bergamo |nome": null,
+  "BIEBER FEVER, Bergamo |nome": null,
   "Baracu, Bergamo |nome": null,
   "Bloom from Seoul, Bergamo |nome": null,
   "Bunny Club, Bergamo |nome": null,
@@ -9181,6 +9243,7 @@
   "Club Ricreativo Di Pignolo, Bergamo |nome": null,
   "Crocevia Cocktail Bar, Bergamo |nome": null,
   "D E L I M A, Bergamo |nome": null,
+  "DMP Movies, Bergamo |nome": null,
   "DNA PROJECT, Bergamo |nome": {
    "city": "Bergamo",
    "lat": 45.69781,
@@ -9252,6 +9315,12 @@
    "province": null
   },
   "Lɜ femministɜ nella foresta, Bergamo |nome": null,
+  "L’angolo con Vista, Bergamo |nome": {
+   "city": "Fara Olivana con Sola",
+   "lat": 45.48236,
+   "lon": 9.72758,
+   "province": null
+  },
   "MICHAEL KLASH, Bergamo |nome": null,
   "MURETTO DI BERGAMO, Bergamo |nome": null,
   "Mad Dog & The Morning People, Bergamo |nome": null,
@@ -9262,6 +9331,12 @@
    "province": null
   },
   "Microfono Aperto in Bergamo, Bergamo |nome": null,
+  "Miriam, Bergamo |nome": {
+   "city": "Ambivere",
+   "lat": 45.71922,
+   "lon": 9.54705,
+   "province": null
+  },
   "NMB Yacht Club, Bergamo |nome": {
    "city": "Sierra",
    "lat": 33.17764,
@@ -9776,6 +9851,7 @@
   },
   "b music dance studio via palma il vecchio 49 a bergamo": null,
   "b music via palma il vecchio 49 bergamo": null,
+  "baita belfud foppolo bg": null,
   "basilica di san martino": {
    "address": "P.zza Caduti Partigiani, 8, 24022 Alzano Lombardo BG",
    "aliases": [
@@ -11075,8 +11151,15 @@
   },
   "d2 night": {
    "count": 1,
+   "done": true,
    "name": "D2 Night",
-   "tried": []
+   "tried": [
+    "d2night",
+    "d2nightparty",
+    "d2nightbergamo",
+    "d2nightbg",
+    "d2night_official"
+   ]
   },
   "dance with the devil": {
    "count": 1,
@@ -11351,8 +11434,15 @@
   },
   "f cking fluo xmas edition": {
    "count": 1,
+   "done": true,
    "name": "F*cking Fluo Xmas Edition",
-   "tried": []
+   "tried": [
+    "fckingfluoxmasedition",
+    "fckingfluoxmaseditionparty",
+    "fckingfluoxmaseditionbergamo",
+    "fckingfluoxmaseditionbg",
+    "fckingfluoxmasedition_official"
+   ]
   },
   "face2face": {
    "count": 2,
@@ -11381,7 +11471,10 @@
   "festival della dance": {
    "count": 1,
    "name": "Festival della Dance",
-   "tried": []
+   "tried": [
+    "festivaldelladance",
+    "festivaldelladanceparty"
+   ]
   },
   "flag": {
    "count": 3,
@@ -13259,6 +13352,7 @@
    "lat": 45.71047,
    "lon": 9.64341,
    "name": "ALLA BASE",
+   "removed": false,
    "sources": [
     "instagram"
    ],
@@ -13552,7 +13646,7 @@
    "capacity": 50,
    "capacity_source": "stima",
    "first_seen": "2026-11-20",
-   "followers": 2489,
+   "followers": 2485,
    "instagram": "arya.lounge",
    "km": 20.2,
    "lat": 45.52313,
@@ -13823,6 +13917,22 @@
    "name": "B.Music Via Palma Il Vecchio 49, Bergamo",
    "removed": false,
    "search_checked": "2026-12-08",
+   "sources": [
+    "eventi"
+   ],
+   "type": "bar"
+  },
+  "baita belfud foppolo bg": {
+   "auto_vote": 1.7,
+   "capacity": 100,
+   "capacity_source": "stima",
+   "city": "Foppolo",
+   "first_seen": "2026-12-19",
+   "followers": null,
+   "km": 40.0,
+   "lat": 46.05523,
+   "lon": 9.74576,
+   "name": "BAITA BELFUD - Foppolo (BG)",
    "sources": [
     "eventi"
    ],
@@ -16068,7 +16178,7 @@
    "capacity": 100,
    "capacity_source": "stima",
    "first_seen": "2026-12-08",
-   "followers": 4687,
+   "followers": 4702,
    "instagram": "cineteatrogavazzeni",
    "km": 4.4,
    "lat": 45.68067,
@@ -16085,21 +16195,24 @@
   },
   "cineteatro sorriso": {
    "address": "Piazza Papa Giovanni XXIII, 1, 24020 Gorle BG",
-   "auto_vote": 1.7,
-   "capacity": 100,
+   "auto_vote": 1.4,
+   "capacity": 50,
    "capacity_source": "stima",
    "first_seen": "2026-12-18",
-   "followers": null,
+   "followers": 711,
+   "instagram": "cineteatro.sorriso",
    "km": 3.5,
    "lat": 45.70435,
    "lon": 9.72095,
    "name": "Cineteatro Sorriso",
+   "removed": false,
    "reviews": 175,
    "sources": [
     "eventi"
    ],
    "type": "bar",
-   "website": "https://gorle.18tickets.it/"
+   "website": "https://gorle.18tickets.it/",
+   "website_checked": true
   },
   "circolo arci": {
    "address": "Via Banzolini Storti, 2, 24060 Chiuduno BG",
@@ -16964,7 +17077,7 @@
    "capacity_source": "stima",
    "city": "Bergamo",
    "first_seen": "2026-11-20",
-   "followers": 18959,
+   "followers": 18977,
    "instagram": "door_74",
    "km": 1.5,
    "lat": 45.68879,
@@ -17538,7 +17651,7 @@
    "capacity_source": "stima",
    "city": "Bergamo",
    "first_seen": "2026-12-15",
-   "followers": 30182,
+   "followers": 30239,
    "instagram": "giannasi1967",
    "km": 27.7,
    "lat": 45.94779,
@@ -17560,7 +17673,7 @@
    "capacity": 200,
    "capacity_source": "stima",
    "first_seen": "2026-12-15",
-   "followers": 30182,
+   "followers": 30239,
    "instagram": "giannasi1967",
    "km": 45.9,
    "lat": 45.44964,
@@ -18195,6 +18308,24 @@
    "type": "club",
    "website": "http://www.kristallnightclub.it/",
    "website_checked": true
+  },
+  "l angolo con vista": {
+   "auto_vote": 3.4,
+   "capacity": 100,
+   "capacity_source": "stima",
+   "city": "Fara Olivana con Sola",
+   "first_seen": "2026-12-18",
+   "followers": 9186,
+   "instagram": "angolo_con_vista",
+   "km": 24.3,
+   "lat": 45.48236,
+   "lon": 9.72758,
+   "name": "L’angolo con Vista",
+   "sources": [
+    "instagram"
+   ],
+   "type": "bar",
+   "website": "https://angoloconvista.choruslife.com/it/"
   },
   "l angolo delle feste": {
    "auto_vote": 4.0,
@@ -19131,6 +19262,23 @@
    "type": "club",
    "website": "http://www.mintloungebar.it/",
    "website_checked": true
+  },
+  "miriam": {
+   "auto_vote": 1.9,
+   "capacity": 50,
+   "capacity_source": "stima",
+   "city": "Ambivere",
+   "first_seen": "2026-12-18",
+   "followers": 1594,
+   "instagram": "miri.__.fiuto",
+   "km": 10.4,
+   "lat": 45.71922,
+   "lon": 9.54705,
+   "name": "Miriam",
+   "sources": [
+    "instagram"
+   ],
+   "type": "bar"
   },
   "mocambo art music bar": {
    "address": "Via Marchesi, 16, 20065 Inzago MI",
@@ -22309,7 +22457,7 @@
    "capacity_source": "stima",
    "city": "Bergamo",
    "first_seen": "2026-11-20",
-   "followers": 1288,
+   "followers": 1286,
    "instagram": "victorialoungebar_bonate",
    "km": 10.4,
    "lat": 45.66108,
