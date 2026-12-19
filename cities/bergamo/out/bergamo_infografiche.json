@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-19T18:52",
+ "generated": "2026-12-19T23:34",
  "this_week": {
   "from": "2026-12-14",
   "to": "2026-12-20",
@@ -985,6 +985,14 @@
       "family": "Commerciale"
      },
      {
+      "line1": "Queen Club",
+      "line2": "Latino / Commerciale",
+      "time": "00:00",
+      "score": 35.9,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
       "line1": "Non E Ancora Finito @ Baia del Re",
       "line2": "Commerciale",
       "time": "22:30",
@@ -1106,7 +1114,7 @@
      "family": "Commerciale"
     },
     {
-     "line1": "MURETTO DI BERGAMO",
+     "line1": "JEI A CHICO @ MURETTO DI BERGAMO",
      "line2": "Hip Hop",
      "time": "00:00",
      "score": 48.3,
@@ -1322,6 +1330,7 @@
    "@zeroclub.bg",
    "@afrodylanofficial",
    "@drusobg",
+   "@discoteca_queen",
    "@nxtbergamo",
    "@vibetheclub",
    "@bolgia.official",
@@ -1331,7 +1340,6 @@
    "@mint_lounge",
    "@federicosalimeii",
    "@hiddenhell.techno",
-   "@discoteca_queen",
    "@aliveofficialparty",
    "@neima_ezza",
    "@galactica.festival",
@@ -1840,6 +1848,14 @@
       "line2": "Commerciale 360",
       "time": "00:00",
       "score": 45.9,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Queen Club",
+      "line2": "Latino / Commerciale",
+      "time": "00:00",
+      "score": 35.9,
       "fascia": "serata",
       "family": "Commerciale"
      },
@@ -3971,7 +3987,7 @@
      "family": "Commerciale"
     },
     {
-     "line1": "MURETTO DI BERGAMO",
+     "line1": "JEI A CHICO @ MURETTO DI BERGAMO",
      "line2": "Hip Hop",
      "time": "00:00",
      "score": 48.3,
@@ -4235,8 +4251,8 @@
   "big_events": [],
   "caption_handles": [
    "@zeroclub.bg",
-   "@consumazione",
    "@discoteca_queen",
+   "@consumazione",
    "@prenotazione",
    "@drusobg",
    "@decibel_club",
