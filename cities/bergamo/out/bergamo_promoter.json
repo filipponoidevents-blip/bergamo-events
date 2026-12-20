@@ -1,51 +1,7 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-19T23:34",
+ "generated": "2026-12-20T05:46",
  "nights": [
-  {
-   "date": "2026-12-19",
-   "weekday": "sabato",
-   "note": null,
-   "weekend_like": true,
-   "events": 18,
-   "load": 754.3,
-   "level": "piena",
-   "capacity_taken": 16100,
-   "by_family": {
-    "House / Elettronica": 5,
-    "Hip Hop / Trap": 3,
-    "Commerciale": 9,
-    "Altro": 1
-   },
-   "missing_families": [],
-   "top": [
-    {
-     "title": "[Techno, Hard Techno] Bolgia · Galactica Festival",
-     "score": 66.0,
-     "capacity": 3000
-    },
-    {
-     "title": "[Hip Hop] Bloom · VINTAGE VIOLENCE",
-     "score": 52.0,
-     "capacity": 900
-    },
-    {
-     "title": "[Trap] Nikita · Savage",
-     "score": 51.6,
-     "capacity": 1000
-    },
-    {
-     "title": "[Commerciale / Revival] Live Club · Zarro Night",
-     "score": 50.4,
-     "capacity": 2500
-    },
-    {
-     "title": "[Techno, Hard Techno] Fiera di Bergamo · Galactica Festival w/ HOLY PRIEST",
-     "score": 50.0,
-     "capacity": null
-    }
-   ]
-  },
   {
    "date": "2026-12-20",
    "weekday": "domenica",
@@ -147,18 +103,17 @@
    "weekday": "mercoledì",
    "note": null,
    "weekend_like": false,
-   "events": 5,
-   "load": 203.8,
+   "events": 6,
+   "load": 236.7,
    "level": "piena",
-   "capacity_taken": 2000,
+   "capacity_taken": 2300,
    "by_family": {
-    "House / Elettronica": 0,
+    "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
     "Commerciale": 3,
     "Altro": 2
    },
    "missing_families": [
-    "House / Elettronica",
     "Hip Hop / Trap"
    ],
    "top": [
@@ -178,14 +133,14 @@
      "capacity": 400
     },
     {
+     "title": "[Tech House] Tiky Klub · Brendon Montanari",
+     "score": 32.9,
+     "capacity": 300
+    },
+    {
      "title": "[Commerciale] Baia del Re · Non E Ancora Finito",
      "score": 32.5,
      "capacity": 500
-    },
-    {
-     "title": "[Rock] Be Up",
-     "score": 18.8,
-     "capacity": 100
     }
    ]
   },
@@ -305,7 +260,7 @@
      "capacity": 500
     },
     {
-     "title": "[Commerciale] Sabbie Mobili",
+     "title": "[Afro] Sabbie Mobili · Afroxmas Connection",
      "score": 34.2,
      "capacity": 500
     },
@@ -429,14 +384,14 @@
    "weekday": "giovedì",
    "note": "Capodanno (veglione)",
    "weekend_like": true,
-   "events": 9,
-   "load": 272.7,
+   "events": 10,
+   "load": 304.8,
    "level": "piena",
-   "capacity_taken": 2000,
+   "capacity_taken": 2300,
    "by_family": {
     "House / Elettronica": 4,
     "Hip Hop / Trap": 1,
-    "Commerciale": 2,
+    "Commerciale": 3,
     "Altro": 2
    },
    "missing_families": [],
@@ -457,13 +412,13 @@
      "capacity": 100
     },
     {
-     "title": "[Hip Hop / Trap] Zero Club (club room) · CRØMA",
-     "score": 30.9,
-     "capacity": 100
+     "title": "[Commerciale] Casa Costez · One Night. A New Beginning",
+     "score": 32.1,
+     "capacity": 300
     },
     {
-     "title": "[Melodic Techno] Tassino Café · The Box",
-     "score": 28.1,
+     "title": "[Hip Hop / Trap] Zero Club (club room) · CRØMA",
+     "score": 30.9,
      "capacity": 100
     }
    ]
@@ -2216,6 +2171,28 @@
    "weekday": "giovedì",
    "note": null,
    "weekend_like": false,
+   "events": 0,
+   "load": 0,
+   "level": "non ancora annunciata",
+   "capacity_taken": 0,
+   "by_family": {
+    "House / Elettronica": 0,
+    "Hip Hop / Trap": 0,
+    "Commerciale": 0,
+    "Altro": 0
+   },
+   "missing_families": [
+    "House / Elettronica",
+    "Hip Hop / Trap",
+    "Commerciale"
+   ],
+   "top": []
+  },
+  {
+   "date": "2027-03-19",
+   "weekday": "venerdì",
+   "note": null,
+   "weekend_like": true,
    "events": 0,
    "load": 0,
    "level": "non ancora annunciata",
