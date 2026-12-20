@@ -40786,6 +40786,81 @@
   "venue_type": "club",
   "weekday": "domenica"
  },
+ "2026-12-20-bobadilla-pre": {
+  "address": "Via Pascolo, 34, 24044 Dalmine BG",
+  "brand": null,
+  "capacity": 500,
+  "capacity_source": "stima",
+  "city": null,
+  "competition": {
+   "capacity_same_night": 4400,
+   "events_same_night": 14,
+   "same_family": 5,
+   "strongest_rival": "Voodoo Mars @ NXT Station"
+  },
+  "confidence": 0.7,
+  "date": "2026-12-20",
+  "day_note": null,
+  "end": null,
+  "entry": null,
+  "family": "Commerciale",
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 19:00",
+  "first_seen": "2026-12-20",
+  "genre": "Commerciale",
+  "genre_source": "promoter (conoscenze)",
+  "guests": [
+   {
+    "followers": null,
+    "instagram": "ingredienti",
+    "level": null,
+    "name": "ingredienti"
+   }
+  ],
+  "handles": [
+   "ingredienti"
+  ],
+  "headliner": null,
+  "id": "2026-12-20-bobadilla-pre",
+  "image": "https://scontent-iad3-1.cdninstagram.com/v/t39.30808-6/932920637_122210992316838514_7604598950724944254_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=y2-Xc2uWEIIQ7kNvwFOSPXZ&_nc_oc=AdqfKQeiduJmuFAEIJI9kXg5gcvn2UDXY9dmzBCAeYqiUddE4c1laAAkZ-3vmBzBg7Y&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=GztXr9NxPnS1G-7W2yavYQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWpVCE0IVGxU88YoKMAWOrZoR3qKkoJLbe879TUT9jplQ&oe=6B2DEC8C",
+  "in_posts": true,
+  "km": 9.1,
+  "lead_days": 2,
+  "nightlife": true,
+  "party": "Aperitivo Martini",
+  "posted": "2026-12-18T16:00+00:00",
+  "price": null,
+  "promoter_followers": 2382,
+  "promoter_instagram": "aperitivomartini",
+  "promoter_name": "Aperitivo Martini",
+  "rank_in_night": 4,
+  "room": null,
+  "scope": "zona",
+  "score": 56.5,
+  "score_parts": {
+   "capacity": 5.6,
+   "distance": 6.4,
+   "promoter": 2.9,
+   "venue_followers": 7.8
+  },
+  "sources": [
+   "instagram-promoter"
+  ],
+  "start": "19:00",
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "dj set",
+  "urls": [
+   "https://www.instagram.com/p/DhLSELpgfGB/",
+   "https://www.instagram.com/reel/DhGIhTzHHvc/"
+  ],
+  "venue": "Bobadilla",
+  "venue_followers": 31830,
+  "venue_instagram": "bobadillafeelingclub",
+  "venue_known": true,
+  "venue_type": "club",
+  "weekday": "domenica"
+ },
  "2026-12-20-cafeteria": {
   "address": "Viale Europa, 32, 24048 Treviolo BG",
   "brand": null,
@@ -40793,8 +40868,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 4300,
-   "events_same_night": 13,
+   "capacity_same_night": 4800,
+   "events_same_night": 14,
    "same_family": 2,
    "strongest_rival": "Voodoo Mars @ NXT Station"
   },
@@ -40833,7 +40908,7 @@
   "promoter_followers": 1147,
   "promoter_instagram": "earth_ofc",
   "promoter_name": "L'Apéritif by Earth",
-  "rank_in_night": 8,
+  "rank_in_night": 9,
   "room": null,
   "scope": "zona",
   "score": 41.9,
@@ -40854,7 +40929,7 @@
    "https://www.instagram.com/p/Dg-lZAxCHwm/"
   ],
   "venue": "Cafeteria",
-  "venue_followers": 5473,
+  "venue_followers": 5481,
   "venue_instagram": "cafeteriatreviolo",
   "venue_known": true,
   "venue_type": "bar",
@@ -40867,8 +40942,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 4300,
-   "events_same_night": 13,
+   "capacity_same_night": 4800,
+   "events_same_night": 14,
    "same_family": 5,
    "strongest_rival": "Voodoo Mars @ NXT Station"
   },
@@ -40898,7 +40973,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 14,
+  "rank_in_night": 15,
   "room": null,
   "scope": "zona",
   "score": 5.5,
@@ -40990,8 +41065,8 @@
   "capacity_source": "stima",
   "city": "Bergamo",
   "competition": {
-   "capacity_same_night": 4200,
-   "events_same_night": 13,
+   "capacity_same_night": 4700,
+   "events_same_night": 14,
    "same_family": 5,
    "strongest_rival": "Voodoo Mars @ NXT Station"
   },
@@ -41189,9 +41264,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 4200,
-   "events_same_night": 13,
-   "same_family": 4,
+   "capacity_same_night": 4700,
+   "events_same_night": 14,
+   "same_family": 5,
    "strongest_rival": "Voodoo Mars @ NXT Station"
   },
   "confidence": 0.95,
@@ -41227,7 +41302,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 11,
+  "rank_in_night": 12,
   "room": null,
   "scope": "zona",
   "score": 30.9,
@@ -41262,9 +41337,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 4200,
-   "events_same_night": 13,
-   "same_family": 4,
+   "capacity_same_night": 4700,
+   "events_same_night": 14,
+   "same_family": 5,
    "strongest_rival": "Voodoo Mars @ NXT Station"
   },
   "confidence": 0.95,
@@ -41300,7 +41375,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 9,
+  "rank_in_night": 10,
   "room": "sala 1",
   "scope": "zona",
   "score": 30.9,
@@ -41334,9 +41409,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 4200,
-   "events_same_night": 13,
-   "same_family": 4,
+   "capacity_same_night": 4700,
+   "events_same_night": 14,
+   "same_family": 5,
    "strongest_rival": "Voodoo Mars @ NXT Station"
   },
   "confidence": 0.95,
@@ -41372,7 +41447,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 10,
+  "rank_in_night": 11,
   "room": "sala 2",
   "scope": "zona",
   "score": 30.9,
@@ -41406,8 +41481,8 @@
   "capacity_source": "stima",
   "city": "Bergamo",
   "competition": {
-   "capacity_same_night": 4350,
-   "events_same_night": 13,
+   "capacity_same_night": 4850,
+   "events_same_night": 14,
    "same_family": 5,
    "strongest_rival": "Voodoo Mars @ NXT Station"
   },
@@ -41479,7 +41554,7 @@
   "promoter_followers": 4383,
   "promoter_instagram": "toscanini.eventi",
   "promoter_name": "TOSCANINI EVENTI",
-  "rank_in_night": 7,
+  "rank_in_night": 8,
   "room": null,
   "scope": "zona",
   "score": 44.4,
@@ -41516,8 +41591,8 @@
   "capacity_source": "stima",
   "city": "Ranica",
   "competition": {
-   "capacity_same_night": 4100,
-   "events_same_night": 13,
+   "capacity_same_night": 4600,
+   "events_same_night": 14,
    "same_family": 2,
    "strongest_rival": "Voodoo Mars @ NXT Station"
   },
@@ -41558,7 +41633,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": "Code",
-  "rank_in_night": 4,
+  "rank_in_night": 5,
   "room": null,
   "scope": "zona",
   "score": 55.8,
@@ -41592,8 +41667,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 4300,
-   "events_same_night": 13,
+   "capacity_same_night": 4800,
+   "events_same_night": 14,
    "same_family": 5,
    "strongest_rival": "Voodoo Mars @ NXT Station"
   },
@@ -41623,7 +41698,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 13,
+  "rank_in_night": 14,
   "room": null,
   "scope": "zona",
   "score": 6.8,
@@ -41658,8 +41733,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 3850,
-   "events_same_night": 13,
+   "capacity_same_night": 4350,
+   "events_same_night": 14,
    "same_family": 2,
    "strongest_rival": "Voodoo Mars @ NXT Station"
   },
@@ -41695,12 +41770,6 @@
    },
    {
     "followers": null,
-    "instagram": "blu.wander",
-    "level": null,
-    "name": "blu.wander"
-   },
-   {
-    "followers": null,
     "instagram": "elettronica",
     "level": null,
     "name": "elettronica"
@@ -41726,7 +41795,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 6,
+  "rank_in_night": 7,
   "room": null,
   "scope": "zona",
   "score": 44.9,
@@ -41761,8 +41830,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 3400,
-   "events_same_night": 13,
+   "capacity_same_night": 3900,
+   "events_same_night": 14,
    "same_family": 5,
    "strongest_rival": "Voodoo Mars @ NXT Station"
   },
@@ -41826,8 +41895,8 @@
   "capacity_source": null,
   "city": "Treviglio",
   "competition": {
-   "capacity_same_night": 4400,
-   "events_same_night": 13,
+   "capacity_same_night": 4900,
+   "events_same_night": 14,
    "same_family": 5,
    "strongest_rival": "Voodoo Mars @ NXT Station"
   },
@@ -41846,7 +41915,7 @@
   "handles": [],
   "headliner": null,
   "id": "2026-12-20-officina_panarari-pre",
-  "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958103703_17974395105210603_2707743032975048908_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=8Zklh8xrb-cQ7kNvwF9QWld&_nc_oc=AdrmxM4WkOUUHnj8GD3efOqAurRVKZUB65hmQmOlngJYW4897A2kZWp8eK4yqk2nsCA&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=T7jOy8UcWGsxzP2TxM_V2g&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVXobByI5jm7n7gHHZhYLWSjuNtqI8bs8yee4gELmN1ww&oe=6B29F806",
+  "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958103703_17974395105210603_2707743032975048908_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=KH3U3VCY6AoQ7kNvwG5UJxi&_nc_oc=AdqNiPxZa0ZZZrqhg1zj8Cj_kuRAPJOUg6toqxZR8f9DpZkPT3heC-MGEw70HfkArZs&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=q9a_hinC6l390KydxPdWCQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWSGEz4MFH74_AoEyfEAIeAt5Btuejf5pBvuEJRSdq0IQ&oe=6B2DEC86",
   "in_posts": true,
   "km": 20.8,
   "lead_days": 6,
@@ -41857,7 +41926,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 12,
+  "rank_in_night": 13,
   "room": null,
   "scope": "zona",
   "score": 17.8,
@@ -41878,7 +41947,7 @@
    "https://www.instagram.com/p/Dg7gYb_IyRP/"
   ],
   "venue": "Officina Panarari",
-  "venue_followers": 5517,
+  "venue_followers": 5525,
   "venue_instagram": "officinapanarari",
   "venue_known": true,
   "venue_type": "bar",
@@ -41891,9 +41960,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 4000,
-   "events_same_night": 13,
-   "same_family": 4,
+   "capacity_same_night": 4500,
+   "events_same_night": 14,
+   "same_family": 5,
    "strongest_rival": "Voodoo Mars @ NXT Station"
   },
   "confidence": 0.95,
@@ -41929,7 +41998,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 5,
+  "rank_in_night": 6,
   "room": null,
   "scope": "zona",
   "score": 46.8,
@@ -42014,6 +42083,73 @@
   "venue_type": "live_club",
   "weekday": "domenica"
  },
+ "2026-12-21-cafeteria-pre": {
+  "address": "Viale Europa, 32, 24048 Treviolo BG",
+  "brand": null,
+  "capacity": 100,
+  "capacity_source": "stima",
+  "city": null,
+  "competition": {
+   "capacity_same_night": 2600,
+   "events_same_night": 2,
+   "same_family": 0,
+   "strongest_rival": "Live Club @ Live Club"
+  },
+  "confidence": 0.8,
+  "date": "2026-12-21",
+  "day_note": null,
+  "end": null,
+  "entry": null,
+  "family": "House / Elettronica",
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 18:30",
+  "first_seen": "2026-12-20",
+  "genre": "House Commerciale",
+  "genre_source": "promoter (conoscenze)",
+  "guests": [],
+  "handles": [
+   "earth_ofc"
+  ],
+  "headliner": null,
+  "id": "2026-12-21-cafeteria-pre",
+  "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958298292_18654915073009907_2456487734814993824_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sFZiHFM1yJsQ7kNvwERUOOb&_nc_oc=Adr09I97KWCfXtXxo_ZrGPUPTjk0zVKuGNlVL6BA7OFyZfDK8F5rAQH1aWeid47nP_A&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sdVZssPq14pC5qCWv9VRpw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXLWhGoURcJFvXedEbYzcdH9jCvSeyVlkN9PeReYLCAVw&oe=6B2E0EDE",
+  "in_posts": true,
+  "km": 4.0,
+  "lead_days": 1,
+  "nightlife": true,
+  "party": "L'Apéritif by Earth",
+  "posted": "2026-12-20T15:31+00:00",
+  "price": null,
+  "promoter_followers": 1147,
+  "promoter_instagram": "earth_ofc",
+  "promoter_name": "L'Apéritif by Earth",
+  "rank_in_night": 2,
+  "room": null,
+  "scope": "zona",
+  "score": 41.9,
+  "score_parts": {
+   "capacity": 1.7,
+   "distance": 8.4,
+   "promoter": 1.6,
+   "venue_followers": 4.5
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": "18:30",
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "dj set",
+  "urls": [
+   "https://www.instagram.com/p/DhLOz6Wm7SY/"
+  ],
+  "venue": "Cafeteria",
+  "venue_followers": 5481,
+  "venue_instagram": "cafeteriatreviolo",
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "lunedì"
+ },
  "2026-12-21-chiesa_parrocchiale_di_san_lorenzo_martire-pre": {
   "address": "Via Papa Leone XIII, 15, 24124 Bergamo BG",
   "brand": null,
@@ -42021,8 +42157,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 2500,
-   "events_same_night": 1,
+   "capacity_same_night": 2600,
+   "events_same_night": 2,
    "same_family": 1,
    "strongest_rival": "Live Club @ Live Club"
   },
@@ -42052,7 +42188,7 @@
   "promoter_followers": 389,
   "promoter_instagram": "alonic_shakti",
   "promoter_name": "nicola",
-  "rank_in_night": 2,
+  "rank_in_night": 3,
   "room": null,
   "scope": "zona",
   "score": 25.6,
@@ -42276,10 +42412,10 @@
   "capacity_source": "stima",
   "city": "Trezzo sull'Adda",
   "competition": {
-   "capacity_same_night": 100,
-   "events_same_night": 1,
+   "capacity_same_night": 200,
+   "events_same_night": 2,
    "same_family": 1,
-   "strongest_rival": "Elevazione musicale natalizia @ Chiesa Parrocchiale di San Lorenzo Martire"
+   "strongest_rival": "L'Apéritif by Earth @ Cafeteria"
   },
   "confidence": 0.75,
   "date": "2026-12-21",
@@ -47337,7 +47473,7 @@
   "handles": [],
   "headliner": null,
   "id": "2026-12-26-officina_panarari",
-  "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/935790524_17972124555210603_7923595991723289831_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Wdi958JqlZ4Q7kNvwEgD4eF&_nc_oc=AdpzIOfVs_N3cwFL9_48sVQZ2DUbtTWVmP5swvq8NklZ3kODURE5V6v4aNT1sExhZ_Y&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=T7jOy8UcWGsxzP2TxM_V2g&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQUcZBW5aoMP2-EZ3UljejzPcZ1pXamUdf5cds3roawO_Q&oe=6B29F440",
+  "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/935790524_17972124555210603_7923595991723289831_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Cm-kQsbMseAQ7kNvwF-x0vj&_nc_oc=Adr-A7Y18UD9_FZyrEi0aV8uFKcHzHhLdvJrDm3DFGtlQUmdu-y5Oh4FBquIZAzaVac&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=q9a_hinC6l390KydxPdWCQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQUDDT_wUylH_o9LchtO2xBENp3aZAAANaslbG8d3-XR2Q&oe=6B2DE8C0",
   "in_posts": true,
   "km": 20.8,
   "lead_days": 27,
@@ -47368,7 +47504,7 @@
    "https://www.instagram.com/p/DgUmbo-oT9K/"
   ],
   "venue": "Officina Panarari",
-  "venue_followers": 5517,
+  "venue_followers": 5525,
   "venue_instagram": "officinapanarari",
   "venue_known": true,
   "venue_type": "bar",
@@ -48123,10 +48259,10 @@
   "genre_source": "post",
   "guests": [
    {
-    "followers": null,
+    "followers": 1460,
     "instagram": "danielegalimberti.art",
     "level": null,
-    "name": "danielegalimberti.art"
+    "name": "Daniele Galimberti"
    },
    {
     "followers": null,
@@ -48157,18 +48293,6 @@
     "instagram": "pie_tattoo",
     "level": null,
     "name": "pie_tattoo"
-   },
-   {
-    "followers": null,
-    "instagram": "labaratta_tattoo",
-    "level": null,
-    "name": "labaratta_tattoo"
-   },
-   {
-    "followers": null,
-    "instagram": "crisi.tattoos",
-    "level": null,
-    "name": "crisi.tattoos"
    }
   ],
   "handles": [
@@ -48181,7 +48305,7 @@
    "paolina.cc",
    "pie_tattoo"
   ],
-  "headliner": null,
+  "headliner": "Daniele Galimberti",
   "id": "2026-12-27-ninfea_social_club-pre",
   "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/966320257_18088268321531213_4997451261488169643_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=3urGtxIA1LkQ7kNvwFTDD9W&_nc_oc=AdrLAda0Zg36M3_W4tFW64UplG34M2JnoFrJxfKAKTB364-_wyKAxNiCDvp0Ty8Gnz8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=wuNurZHd57hAKwjaglr0Xw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWiEJhWJHTbIXBCkq-FeT97A9UjyEekjbrlsHXmga5EMw&oe=6B2D9835",
   "in_posts": true,
@@ -50152,7 +50276,7 @@
    "https://www.instagram.com/p/DgDTzDIiP4E/"
   ],
   "venue": "Officina Panarari",
-  "venue_followers": 5517,
+  "venue_followers": 5525,
   "venue_instagram": "officinapanarari",
   "venue_known": true,
   "venue_type": "bar",
