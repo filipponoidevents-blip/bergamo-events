@@ -1,6 +1,6 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-20T18:56",
+ "generated": "2026-12-20T23:56",
  "nights": [
   {
    "date": "2026-12-20",
@@ -149,15 +149,15 @@
    "weekday": "giovedì",
    "note": "Vigilia di Natale",
    "weekend_like": false,
-   "events": 3,
-   "load": 97.1,
+   "events": 4,
+   "load": 119.0,
    "level": "media",
-   "capacity_taken": 1050,
+   "capacity_taken": 1150,
    "by_family": {
     "House / Elettronica": 0,
     "Hip Hop / Trap": 0,
     "Commerciale": 2,
-    "Altro": 1
+    "Altro": 2
    },
    "missing_families": [
     "House / Elettronica",
@@ -173,6 +173,11 @@
      "title": "[Afro] Sabbie Mobili (sala 2) · Andrea Zanetti - Jack Sparrow",
      "score": 40.6,
      "capacity": 500
+    },
+    {
+     "title": "Peperi - Ristorante, Pizzeria, Cocktail Bar",
+     "score": 21.9,
+     "capacity": 100
     },
     {
      "title": "La Sosta Cafe · La Super Vigilia",
