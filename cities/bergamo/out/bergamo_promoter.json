@@ -1,35 +1,7 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-20T23:56",
+ "generated": "2026-12-21T06:20",
  "nights": [
-  {
-   "date": "2026-12-20",
-   "weekday": "domenica",
-   "note": null,
-   "weekend_like": false,
-   "events": 1,
-   "load": 40.0,
-   "level": "tranquilla",
-   "capacity_taken": 900,
-   "by_family": {
-    "House / Elettronica": 0,
-    "Hip Hop / Trap": 0,
-    "Commerciale": 0,
-    "Altro": 1
-   },
-   "missing_families": [
-    "House / Elettronica",
-    "Hip Hop / Trap",
-    "Commerciale"
-   ],
-   "top": [
-    {
-     "title": "[Rock / Jazz] Bloom",
-     "score": 40.0,
-     "capacity": 900
-    }
-   ]
-  },
   {
    "date": "2026-12-21",
    "weekday": "lunedì",
@@ -2196,6 +2168,28 @@
   {
    "date": "2027-03-19",
    "weekday": "venerdì",
+   "note": null,
+   "weekend_like": true,
+   "events": 0,
+   "load": 0,
+   "level": "non ancora annunciata",
+   "capacity_taken": 0,
+   "by_family": {
+    "House / Elettronica": 0,
+    "Hip Hop / Trap": 0,
+    "Commerciale": 0,
+    "Altro": 0
+   },
+   "missing_families": [
+    "House / Elettronica",
+    "Hip Hop / Trap",
+    "Commerciale"
+   ],
+   "top": []
+  },
+  {
+   "date": "2027-03-20",
+   "weekday": "sabato",
    "note": null,
    "weekend_like": true,
    "events": 0,
