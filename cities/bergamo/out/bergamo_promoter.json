@@ -1,6 +1,6 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-22T16:15",
+ "generated": "2026-12-22T21:48",
  "nights": [
   {
    "date": "2026-12-22",
@@ -136,15 +136,15 @@
    "weekday": "venerdì",
    "note": "prefestivo (Santo Stefano)",
    "weekend_like": true,
-   "events": 5,
-   "load": 297.1,
+   "events": 6,
+   "load": 357.7,
    "level": "media",
-   "capacity_taken": 4600,
+   "capacity_taken": 5550,
    "by_family": {
     "House / Elettronica": 3,
     "Hip Hop / Trap": 0,
     "Commerciale": 2,
-    "Altro": 0
+    "Altro": 1
    },
    "missing_families": [
     "Hip Hop / Trap"
@@ -161,6 +161,11 @@
      "capacity": 500
     },
     {
+     "title": "Divina Music Bar · Miss DIVINA Fulvio Facchinetti",
+     "score": 60.6,
+     "capacity": 950
+    },
+    {
      "title": "[Afro / Reggaeton] Queen Club · Afrodylan",
      "score": 56.9,
      "capacity": 400
@@ -169,11 +174,6 @@
      "title": "[Commerciale] Jam Live Studio · Andrea Zanetti - Jack Sparrow",
      "score": 47.8,
      "capacity": 600
-    },
-    {
-     "title": "[Hard Techno] Zero Club (club room) · Hidden Hell",
-     "score": 37.5,
-     "capacity": 100
     }
    ]
   },
@@ -182,15 +182,15 @@
    "weekday": "sabato",
    "note": "festivo (Santo Stefano)",
    "weekend_like": true,
-   "events": 9,
-   "load": 397.7,
-   "level": "media",
-   "capacity_taken": 7000,
+   "events": 12,
+   "load": 536.2,
+   "level": "piena",
+   "capacity_taken": 9450,
    "by_family": {
     "House / Elettronica": 3,
     "Hip Hop / Trap": 1,
-    "Commerciale": 4,
-    "Altro": 1
+    "Commerciale": 6,
+    "Altro": 2
    },
    "missing_families": [],
    "top": [
@@ -198,6 +198,11 @@
      "title": "[Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999",
      "score": 86.0,
      "capacity": 3000
+    },
+    {
+     "title": "Divina Music Bar · Miss DIVINA Fulvio Facchinetti",
+     "score": 60.6,
+     "capacity": 950
     },
     {
      "title": "[Rock / Jazz] Bloom · Charlie Cinelli",
@@ -212,11 +217,6 @@
     {
      "title": "[Hip Hop / Trap] Zero Club · CRØMA",
      "score": 45.1,
-     "capacity": 500
-    },
-    {
-     "title": "[Tech House] Vibe Club · Kora Night w/ LOGIC",
-     "score": 40.0,
      "capacity": 500
     }
    ]

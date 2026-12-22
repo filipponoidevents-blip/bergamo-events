@@ -1,12 +1,12 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 22/12/2026 16:15. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 22/12/2026 21:48. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 15/01 sono ancora quasi vuote.
 
 ## Le prossime sere da weekend più libere
 
-- **venerdì 25/12** · prefestivo (Santo Stefano): 5 serate, carico 297.1, manca Hip Hop / Trap
+- **venerdì 25/12** · prefestivo (Santo Stefano): 6 serate, carico 357.7, manca Hip Hop / Trap
 - **giovedì 31/12** · Capodanno (veglione): 10 serate, carico 304.8
 - **venerdì 01/01** · festivo (Capodanno): 1 serate, carico 86.0, manca Hip Hop / Trap, Commerciale
 - **sabato 02/01**: 5 serate, carico 253.0, manca Hip Hop / Trap
@@ -22,8 +22,8 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 15/01 sono a
 | 22/12 mar | piena | 4 | 209.1 | 4500 | House 2, Commerciale 1, Altro 1 | [School Party] Vibe Club · Alive w/ Neima Ezza; [Techno, Hard Techno] Bolgia · Galactica Festival; [House] Zero Club · The.Aloha.Aloha |
 | 23/12 mer | piena | 6 | 222.8 | 2300 | House 2, Commerciale 3, Altro 1 | [Tech House / Elettronica] Vibe Club · Kora Night w/ Marco Faraone; [Commerciale 360] Zero Club · Please; [Latino / Commerciale] Queen Club |
 | 24/12 gio (Vigilia di Natale) | media | 4 | 119.0 | 1150 | Commerciale 2, Altro 2 | [Commerciale 360] Zero Club · Please; [Afro] Sabbie Mobili (sala 2) · Andrea Zanetti - Jack Sparrow; Peperi - Ristorante, Pizzeria, Cocktail Bar |
-| 25/12 ven (prefestivo (Santo Stefano)) | media | 5 | 297.1 | 4600 | House 3, Commerciale 2 | [Hard Techno] Bolgia · Hidden Hell w/ VLADIMIR CAUCHEMAR; [Hard Techno] Zero Club · Hidden Hell w/ Purple Mash; [Afro / Reggaeton] Queen Club · Afrodylan |
-| 26/12 sab (festivo (Santo Stefano)) | media | 9 | 397.7 | 7000 | House 3, Hip Hop 1, Commerciale 4, Altro 1 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999; [Rock / Jazz] Bloom · Charlie Cinelli; [Commerciale] Capogiro · Cheri |
+| 25/12 ven (prefestivo (Santo Stefano)) | media | 6 | 357.7 | 5550 | House 3, Commerciale 2, Altro 1 | [Hard Techno] Bolgia · Hidden Hell w/ VLADIMIR CAUCHEMAR; [Hard Techno] Zero Club · Hidden Hell w/ Purple Mash; Divina Music Bar · Miss DIVINA Fulvio Facchinetti |
+| 26/12 sab (festivo (Santo Stefano)) | piena | 12 | 536.2 | 9450 | House 3, Hip Hop 1, Commerciale 6, Altro 2 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999; Divina Music Bar · Miss DIVINA Fulvio Facchinetti; [Rock / Jazz] Bloom · Charlie Cinelli |
 | 27/12 dom | tranquilla | 1 | 39.9 | 500 | House 1 | [House] Zero Club · Tba |
 | 29/12 mar | tranquilla | 1 | 32.5 | 500 | Commerciale 1 | [Commerciale] Baia del Re · Non E Ancora Finito |
 | 30/12 mer | media | 2 | 85.1 | 1350 | Commerciale 2 | [Commerciale 360] Zero Club · Please; [Commerciale] JClub |
