@@ -1,6 +1,6 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 21/12/2026 23:20. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 22/12/2026 07:06. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 15/01 sono ancora quasi vuote.
 
@@ -19,7 +19,6 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 15/01 sono a
 
 | Data | Sera | Serate | Carico | Capienza impegnata | Generi | Le più forti |
 |---|---|---|---|---|---|---|
-| 21/12 lun | tranquilla | 1 | 59.2 | 500 | House 1 | [Tech House / Minimal] Vibe Club · Offline w/ WHEATS |
 | 22/12 mar | piena | 4 | 209.1 | 4500 | House 2, Commerciale 1, Altro 1 | [School Party] Vibe Club · Alive w/ Neima Ezza; [Techno, Hard Techno] Bolgia · Galactica Festival; [House] Zero Club · The.Aloha.Aloha |
 | 23/12 mer | piena | 6 | 238.3 | 2300 | House 1, Commerciale 3, Altro 2 | [School Party] Vibe Club · Alive w/ Neima Ezza; [Commerciale 360] Zero Club · Please; [Latino / Commerciale] Queen Club |
 | 24/12 gio (Vigilia di Natale) | media | 4 | 119.0 | 1150 | Commerciale 2, Altro 2 | [Commerciale 360] Zero Club · Please; [Afro] Sabbie Mobili (sala 2) · Andrea Zanetti - Jack Sparrow; Peperi - Ristorante, Pizzeria, Cocktail Bar |

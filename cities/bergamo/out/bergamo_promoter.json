@@ -1,34 +1,7 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-21T23:20",
+ "generated": "2026-12-22T07:06",
  "nights": [
-  {
-   "date": "2026-12-21",
-   "weekday": "lunedì",
-   "note": null,
-   "weekend_like": false,
-   "events": 1,
-   "load": 59.2,
-   "level": "tranquilla",
-   "capacity_taken": 500,
-   "by_family": {
-    "House / Elettronica": 1,
-    "Hip Hop / Trap": 0,
-    "Commerciale": 0,
-    "Altro": 0
-   },
-   "missing_families": [
-    "Hip Hop / Trap",
-    "Commerciale"
-   ],
-   "top": [
-    {
-     "title": "[Tech House / Minimal] Vibe Club · Offline w/ WHEATS",
-     "score": 59.2,
-     "capacity": 500
-    }
-   ]
-  },
   {
    "date": "2026-12-22",
    "weekday": "martedì",
@@ -2192,6 +2165,28 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
+   "events": 0,
+   "load": 0,
+   "level": "non ancora annunciata",
+   "capacity_taken": 0,
+   "by_family": {
+    "House / Elettronica": 0,
+    "Hip Hop / Trap": 0,
+    "Commerciale": 0,
+    "Altro": 0
+   },
+   "missing_families": [
+    "House / Elettronica",
+    "Hip Hop / Trap",
+    "Commerciale"
+   ],
+   "top": []
+  },
+  {
+   "date": "2027-03-21",
+   "weekday": "domenica",
+   "note": null,
+   "weekend_like": false,
    "events": 0,
    "load": 0,
    "level": "non ancora annunciata",

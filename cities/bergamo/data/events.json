@@ -43276,8 +43276,8 @@
   "fascia": "preserata",
   "fascia_why": "tipo di evento: evento",
   "first_seen": "2026-12-18",
-  "genre": null,
-  "genre_source": null,
+  "genre": "Rock",
+  "genre_source": "locale (abitudine)",
   "guests": [],
   "handles": [],
   "headliner": null,
@@ -43340,8 +43340,8 @@
   "fascia": "preserata",
   "fascia_why": "inizia alle 21:30",
   "first_seen": "2026-12-18",
-  "genre": null,
-  "genre_source": null,
+  "genre": "Rock",
+  "genre_source": "locale (abitudine)",
   "guests": [
    {
     "followers": 25152,
@@ -44614,12 +44614,6 @@
    },
    {
     "followers": null,
-    "instagram": "kora__night",
-    "level": null,
-    "name": "kora__night"
-   },
-   {
-    "followers": null,
     "instagram": "prenotazione",
     "level": null,
     "name": "prenotazione"
@@ -44743,6 +44737,65 @@
   "venue_known": true,
   "venue_type": "club",
   "weekday": "mercoledì"
+ },
+ "2026-12-24-arya_lounge": {
+  "address": "Via Balilla, 66, 24058 Romano di Lombardia BG",
+  "brand": null,
+  "capacity": 50,
+  "capacity_source": "stima",
+  "city": null,
+  "confidence": 0.8,
+  "date": "2026-12-24",
+  "day_note": "Vigilia di Natale",
+  "end": null,
+  "entry": "a pagamento",
+  "family": "Commerciale",
+  "fascia": "serata",
+  "fascia_why": "finisce a tarda notte",
+  "first_seen": "2026-12-22",
+  "genre": "Reggaeton",
+  "genre_source": "post",
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2026-12-24-arya_lounge",
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958217815_17921451597513946_7091580947252276208_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=DyrgOQI-zLEQ7kNvwH0NdGH&_nc_oc=AdoJW4SbEZN0zuoOY0wmyhNJVCRSQ4OxfjelzruadsYZgCIsMUCta9lA-9C_nPks7fM&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=UruiVIrMzPoIiga2cAjPtA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVeD_GamUSZA3vKmjv4t2zO3Ar6AgkpN2nFlo9L8qWgyQ&oe=6B2FEDD7",
+  "in_posts": true,
+  "km": 20.2,
+  "lead_days": 4,
+  "nightlife": false,
+  "party": null,
+  "posted": "2026-12-20T18:27+00:00",
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "room": null,
+  "scope": "zona",
+  "score": 13.5,
+  "score_parts": {
+   "capacity": 0.0,
+   "guest": 0.0,
+   "promoter": 0.0,
+   "venue": 3,
+   "venue_followers": 3.0
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": null,
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "evento",
+  "urls": [
+   "https://www.instagram.com/p/DhLiz9TKJBK/"
+  ],
+  "venue": "Arya Lounge",
+  "venue_followers": 2480,
+  "venue_instagram": "arya.lounge",
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "giovedì"
  },
  "2026-12-24-barry_s-pre": {
   "address": "Via per Grumello, 57, 24127 Bergamo BG",
@@ -44976,6 +45029,71 @@
   "venue_type": "bar",
   "weekday": "giovedì"
  },
+ "2026-12-24-la_plaza-pre": {
+  "address": "Piazza Emanuele Filiberto, 4, 24126 Bergamo BG",
+  "brand": null,
+  "capacity": 50,
+  "capacity_source": "stima",
+  "city": null,
+  "competition": {
+   "capacity_same_night": 1300,
+   "events_same_night": 3,
+   "same_family": 1,
+   "strongest_rival": "NXT Station @ NXT Station"
+  },
+  "confidence": 0.75,
+  "date": "2026-12-24",
+  "day_note": "Vigilia di Natale",
+  "end": "15:00",
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 07:00",
+  "first_seen": "2026-12-22",
+  "genre": null,
+  "genre_source": null,
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2026-12-24-la_plaza-pre",
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958517574_18412280737207532_1086524923827643522_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ei7Vz96Pj2cQ7kNvwEs0lqw&_nc_oc=Adp8XfP42H2LwJQRCHJT4eeELBIDV72prFxU3_JcwE9B6pK0UIu4INKn-q0lFItpYCc&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=PcQ1HCovhbPtc4Wkd-iO6Q&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQW7B_n1WC1TgdOydmNQ51R3HM95HgTjFYWArN2f-6QCZA&oe=6B300504",
+  "in_posts": true,
+  "km": 3.1,
+  "lead_days": 2,
+  "nightlife": true,
+  "party": null,
+  "posted": "2026-12-22T06:18+00:00",
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "rank_in_night": 3,
+  "room": null,
+  "scope": "zona",
+  "score": 34.3,
+  "score_parts": {
+   "capacity": 0.0,
+   "distance": 8.8,
+   "promoter": 0.0,
+   "venue_followers": 4.1
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": "07:00",
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "aperitivo",
+  "urls": [
+   "https://www.instagram.com/p/DhPZEdcoj3W/"
+  ],
+  "venue": "La Plaza",
+  "venue_followers": 4276,
+  "venue_instagram": "laplazabg",
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "giovedì"
+ },
  "2026-12-24-la_sosta_cafe": {
   "address": "Via Molinello, 2/E, 24021 Vall'alta BG",
   "brand": null,
@@ -45003,7 +45121,7 @@
   "handles": [],
   "headliner": null,
   "id": "2026-12-24-la_sosta_cafe",
-  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/944810382_18503966218111914_2202836747710371000_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HQN0Z3R402YQ7kNvwFPXxoi&_nc_oc=AdobXYDZBf951x0qCxMLw7iGa2y7c86Zlx8-VzI_PXSG5cwHY_q29oR8KD2b_vzt8xQ&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ejZY-pl8EQ7BIVcG6P94Cw&_nc_tpa=Q5bMBQIctDOmn2DHZtwW4EFaA2u-RcpARHEmbMFVYE04ok6JroTWmFqFPCdIiOPVPYMs7IE4XF793wD1-w&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWvLEtWQuqaPzHDJuXHhid_gaUbiyBkOdfWGZvWy5zYbA&oe=6B2B4C8C",
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/944810382_18503966218111914_2202836747710371000_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=wdPdu-Kz52EQ7kNvwEmhA4b&_nc_oc=AdrH7lKpbz3IGE4A7eyc-nF4RepOkmrCb2Uh-bDu7nP211ufli3qs0YonWSBSpjI_Ek&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=hSq2qlXvx5l474qktzJxUA&_nc_tpa=Q5bMBQII1RnVGjMuPpX8aeL7GHDzyD6KVqjGbYkL9q7wCG5O5gXMKDifxiC-lhPmZN3P75vLSCvEUPsnww&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQUVjBtrC7h1b_DM0Eaw9E0vI5zoqq9QN8hIqanJGNOIHg&oe=6B2FE9CC",
   "in_posts": true,
   "km": 12.9,
   "lead_days": 16,
@@ -45036,7 +45154,7 @@
    "https://www.instagram.com/reel/DgsoswMxwGZ/"
   ],
   "venue": "La Sosta Cafe",
-  "venue_followers": 2233,
+  "venue_followers": 2253,
   "venue_instagram": "la_sosta_cafe",
   "venue_known": true,
   "venue_type": "bar",
@@ -45049,8 +45167,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 1100,
-   "events_same_night": 2,
+   "capacity_same_night": 1150,
+   "events_same_night": 3,
    "same_family": 1,
    "strongest_rival": "NXT Station @ NXT Station"
   },
@@ -45126,8 +45244,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 300,
-   "events_same_night": 2,
+   "capacity_same_night": 350,
+   "events_same_night": 3,
    "same_family": 1,
    "strongest_rival": "MINT @ MINT"
   },
@@ -45484,9 +45602,9 @@
   "capacity_source": null,
   "city": "Romano di Lombardia",
   "competition": {
-   "capacity_same_night": 4600,
-   "events_same_night": 9,
-   "same_family": 1,
+   "capacity_same_night": 4700,
+   "events_same_night": 11,
+   "same_family": 2,
    "strongest_rival": "Afrodylan @ Druso"
   },
   "confidence": 0.9,
@@ -45517,7 +45635,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 10,
+  "rank_in_night": 12,
   "room": null,
   "scope": "zona",
   "score": 7.5,
@@ -45542,6 +45660,80 @@
   "venue": "Al Tabarin",
   "venue_followers": 861,
   "venue_instagram": "al_tabarin",
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "venerdì"
+ },
+ "2026-12-25-arya_lounge": {
+  "address": "Via Balilla, 66, 24058 Romano di Lombardia BG",
+  "brand": null,
+  "capacity": 50,
+  "capacity_source": "stima",
+  "city": null,
+  "competition": {
+   "capacity_same_night": 4650,
+   "events_same_night": 11,
+   "same_family": 8,
+   "strongest_rival": "Afrodylan @ Druso"
+  },
+  "confidence": 0.9,
+  "date": "2026-12-25",
+  "day_note": "prefestivo (Santo Stefano)",
+  "end": null,
+  "entry": "a pagamento",
+  "family": "Commerciale",
+  "fascia": "preserata",
+  "fascia_why": "locale di solito preserata",
+  "first_seen": "2026-12-22",
+  "genre": "Commerciale",
+  "genre_source": "promoter (conoscenze)",
+  "guests": [
+   {
+    "followers": null,
+    "instagram": "miumiuu_official_",
+    "level": null,
+    "name": "miumiuu_official_"
+   }
+  ],
+  "handles": [
+   "miumiuu_official_"
+  ],
+  "headliner": null,
+  "id": "2026-12-25-arya_lounge",
+  "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958859046_17921623380513946_3841407808452558307_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ShDl5x9zZUYQ7kNvwFWduDG&_nc_oc=AdrqiirnBS7usZ23Q_fcqbeUFWifoHKhdHZ0tKyqp3pJxCrmbSK-qBiCiYlyn_Eu7wg&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=UruiVIrMzPoIiga2cAjPtA&_nc_tpa=Q5bMBQLepAvwfpAd98OJIIO3qPwW49GIVjmlg14V5cX2FPxGAUPRYaA8UhHQzrUj6QJcHpb-7Uwf62mueA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWNGvCYrwiaB5GxS7GXP_Kx_iNYYoU6M_g5h3BKW_u4wg&oe=6B2FDF24",
+  "in_posts": true,
+  "km": 20.2,
+  "lead_days": 4,
+  "nightlife": true,
+  "party": "MiuMiuu",
+  "posted": "2026-12-21T17:13+00:00",
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": "miu.miuu_official_",
+  "promoter_name": "MiuMiuu",
+  "rank_in_night": 11,
+  "room": null,
+  "scope": "zona",
+  "score": 13.8,
+  "score_parts": {
+   "capacity": 0.0,
+   "distance": 1.9,
+   "promoter": 0.0,
+   "venue_followers": 3.0
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": null,
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "dj set",
+  "urls": [
+   "https://www.instagram.com/reel/DhN_K2vHCAp/"
+  ],
+  "venue": "Arya Lounge",
+  "venue_followers": 2480,
+  "venue_instagram": "arya.lounge",
   "venue_known": true,
   "venue_type": "bar",
   "weekday": "venerdì"
@@ -45611,9 +45803,9 @@
   "capacity_source": "stima",
   "city": "Mezzago",
   "competition": {
-   "capacity_same_night": 3700,
-   "events_same_night": 9,
-   "same_family": 7,
+   "capacity_same_night": 3800,
+   "events_same_night": 11,
+   "same_family": 8,
    "strongest_rival": "Afrodylan @ Druso"
   },
   "confidence": 0.9,
@@ -45832,9 +46024,9 @@
   "capacity_source": "stima",
   "city": "Ranica",
   "competition": {
-   "capacity_same_night": 4300,
-   "events_same_night": 9,
-   "same_family": 7,
+   "capacity_same_night": 4400,
+   "events_same_night": 11,
+   "same_family": 8,
    "strongest_rival": "Afrodylan @ Druso"
   },
   "confidence": 0.75,
@@ -45914,9 +46106,9 @@
   "capacity_source": "stima",
   "city": "Ranica",
   "competition": {
-   "capacity_same_night": 4300,
-   "events_same_night": 9,
-   "same_family": 7,
+   "capacity_same_night": 4400,
+   "events_same_night": 11,
+   "same_family": 8,
    "strongest_rival": "Afrodylan @ Druso"
   },
   "confidence": 0.85,
@@ -45989,9 +46181,9 @@
   "capacity_source": "stima",
   "city": "Ranica",
   "competition": {
-   "capacity_same_night": 4300,
-   "events_same_night": 9,
-   "same_family": 7,
+   "capacity_same_night": 4400,
+   "events_same_night": 11,
+   "same_family": 8,
    "strongest_rival": "Afrodylan @ Druso"
   },
   "confidence": 0.85,
@@ -46057,9 +46249,9 @@
   "capacity_source": "stima",
   "city": "Ranica",
   "competition": {
-   "capacity_same_night": 4300,
-   "events_same_night": 9,
-   "same_family": 7,
+   "capacity_same_night": 4400,
+   "events_same_night": 11,
+   "same_family": 8,
    "strongest_rival": "Afrodylan @ Druso"
   },
   "confidence": 0.85,
@@ -46360,6 +46552,71 @@
   "venue_type": "bar",
   "weekday": "venerdì"
  },
+ "2026-12-25-la_plaza-pre": {
+  "address": "Piazza Emanuele Filiberto, 4, 24126 Bergamo BG",
+  "brand": null,
+  "capacity": 50,
+  "capacity_source": "stima",
+  "city": null,
+  "competition": {
+   "capacity_same_night": 4650,
+   "events_same_night": 11,
+   "same_family": 2,
+   "strongest_rival": "Afrodylan @ Druso"
+  },
+  "confidence": 0.75,
+  "date": "2026-12-25",
+  "day_note": "prefestivo (Santo Stefano)",
+  "end": "15:00",
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 07:00",
+  "first_seen": "2026-12-22",
+  "genre": null,
+  "genre_source": null,
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2026-12-25-la_plaza-pre",
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958517574_18412280737207532_1086524923827643522_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ei7Vz96Pj2cQ7kNvwEs0lqw&_nc_oc=Adp8XfP42H2LwJQRCHJT4eeELBIDV72prFxU3_JcwE9B6pK0UIu4INKn-q0lFItpYCc&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=PcQ1HCovhbPtc4Wkd-iO6Q&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQW7B_n1WC1TgdOydmNQ51R3HM95HgTjFYWArN2f-6QCZA&oe=6B300504",
+  "in_posts": true,
+  "km": 3.1,
+  "lead_days": 3,
+  "nightlife": true,
+  "party": null,
+  "posted": "2026-12-22T06:18+00:00",
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "rank_in_night": 10,
+  "room": null,
+  "scope": "zona",
+  "score": 34.3,
+  "score_parts": {
+   "capacity": 0.0,
+   "distance": 8.8,
+   "promoter": 0.0,
+   "venue_followers": 4.1
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": "07:00",
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "aperitivo",
+  "urls": [
+   "https://www.instagram.com/p/DhPZEdcoj3W/"
+  ],
+  "venue": "La Plaza",
+  "venue_followers": 4276,
+  "venue_instagram": "laplazabg",
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "venerdì"
+ },
  "2026-12-25-mint-pre": {
   "address": "Via Trieste, 38, 24060 Chiuduno BG",
   "brand": null,
@@ -46367,9 +46624,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 4400,
-   "events_same_night": 9,
-   "same_family": 7,
+   "capacity_same_night": 4500,
+   "events_same_night": 11,
+   "same_family": 8,
    "strongest_rival": "Afrodylan @ Druso"
   },
   "confidence": 0.85,
@@ -46442,9 +46699,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 3600,
-   "events_same_night": 9,
-   "same_family": 7,
+   "capacity_same_night": 3700,
+   "events_same_night": 11,
+   "same_family": 8,
    "strongest_rival": "Afrodylan @ Druso"
   },
   "confidence": 0.8,
@@ -47320,7 +47577,7 @@
   "capacity_source": "stima",
   "city": "Ranica",
   "competition": {
-   "capacity_same_night": 1700,
+   "capacity_same_night": 1650,
    "events_same_night": 4,
    "same_family": 2,
    "strongest_rival": "NXT Station @ NXT Station"
@@ -47461,6 +47718,71 @@
   "venue_type": "bar",
   "weekday": "sabato"
  },
+ "2026-12-26-la_plaza-pre": {
+  "address": "Piazza Emanuele Filiberto, 4, 24126 Bergamo BG",
+  "brand": null,
+  "capacity": 50,
+  "capacity_source": "stima",
+  "city": null,
+  "competition": {
+   "capacity_same_night": 1900,
+   "events_same_night": 4,
+   "same_family": 2,
+   "strongest_rival": "NXT Station @ NXT Station"
+  },
+  "confidence": 0.75,
+  "date": "2026-12-26",
+  "day_note": "festivo (Santo Stefano)",
+  "end": "15:00",
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 07:00",
+  "first_seen": "2026-12-22",
+  "genre": null,
+  "genre_source": null,
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2026-12-26-la_plaza-pre",
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958517574_18412280737207532_1086524923827643522_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ei7Vz96Pj2cQ7kNvwEs0lqw&_nc_oc=Adp8XfP42H2LwJQRCHJT4eeELBIDV72prFxU3_JcwE9B6pK0UIu4INKn-q0lFItpYCc&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=PcQ1HCovhbPtc4Wkd-iO6Q&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQW7B_n1WC1TgdOydmNQ51R3HM95HgTjFYWArN2f-6QCZA&oe=6B300504",
+  "in_posts": true,
+  "km": 3.1,
+  "lead_days": 4,
+  "nightlife": true,
+  "party": null,
+  "posted": "2026-12-22T06:18+00:00",
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "rank_in_night": 5,
+  "room": null,
+  "scope": "zona",
+  "score": 34.3,
+  "score_parts": {
+   "capacity": 0.0,
+   "distance": 8.8,
+   "promoter": 0.0,
+   "venue_followers": 4.1
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": "07:00",
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "aperitivo",
+  "urls": [
+   "https://www.instagram.com/p/DhPZEdcoj3W/"
+  ],
+  "venue": "La Plaza",
+  "venue_followers": 4276,
+  "venue_instagram": "laplazabg",
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "sabato"
+ },
  "2026-12-26-mint-pre": {
   "address": "Via Trieste, 38, 24060 Chiuduno BG",
   "brand": null,
@@ -47468,7 +47790,7 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 1800,
+   "capacity_same_night": 1750,
    "events_same_night": 4,
    "same_family": 1,
    "strongest_rival": "NXT Station @ NXT Station"
@@ -47624,7 +47946,7 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 1000,
+   "capacity_same_night": 950,
    "events_same_night": 4,
    "same_family": 2,
    "strongest_rival": "Natale In Balera @ Druso"
@@ -47800,71 +48122,6 @@
   "venue_type": "bar",
   "weekday": "sabato"
  },
- "2026-12-26-palalemine-pre": {
-  "address": "Via E. Montale, 24, 24030 Almenno San Bartolomeo BG",
-  "brand": null,
-  "capacity": 100,
-  "capacity_source": "stima",
-  "city": null,
-  "competition": {
-   "capacity_same_night": 1900,
-   "events_same_night": 4,
-   "same_family": 2,
-   "strongest_rival": "NXT Station @ NXT Station"
-  },
-  "confidence": 0.8,
-  "date": "2026-12-26",
-  "day_note": "festivo (Santo Stefano)",
-  "end": null,
-  "entry": null,
-  "family": "Altro",
-  "fascia": "preserata",
-  "fascia_why": "inizia alle 20:30",
-  "first_seen": "2026-12-20",
-  "genre": null,
-  "genre_source": null,
-  "guests": [],
-  "handles": [],
-  "headliner": null,
-  "id": "2026-12-26-palalemine-pre",
-  "image": null,
-  "in_posts": true,
-  "km": 9.0,
-  "lead_days": null,
-  "nightlife": true,
-  "party": "Concerto di Santo Stefano",
-  "posted": null,
-  "price": null,
-  "promoter_followers": null,
-  "promoter_instagram": null,
-  "promoter_name": null,
-  "rank_in_night": 5,
-  "room": null,
-  "scope": "zona",
-  "score": 18.6,
-  "score_parts": {
-   "capacity": 1.7,
-   "distance": 6.4,
-   "promoter": 0.0,
-   "venue_followers": 0.0
-  },
-  "sources": [
-   "agenda"
-  ],
-  "start": "20:30",
-  "status": "pubblicato",
-  "tickets": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/almenno-san-bartolomeo/concerto-di-santo-stefano_307811/",
-  "type": "live",
-  "urls": [
-   "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/almenno-san-bartolomeo/concerto-di-santo-stefano_307811/"
-  ],
-  "venue": "Palalemine",
-  "venue_followers": null,
-  "venue_instagram": null,
-  "venue_known": true,
-  "venue_type": "bar",
-  "weekday": "sabato"
- },
  "2026-12-26-queen_club-pre": {
   "address": "Via Levata, 18, 24068 Cassinone BG",
   "brand": null,
@@ -47872,7 +48129,7 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 1600,
+   "capacity_same_night": 1550,
    "events_same_night": 4,
    "same_family": 1,
    "strongest_rival": "NXT Station @ NXT Station"
@@ -48040,12 +48297,6 @@
     "instagram": "logic_otl",
     "level": null,
     "name": "LOGIC"
-   },
-   {
-    "followers": null,
-    "instagram": "kora__night",
-    "level": null,
-    "name": "kora__night"
    }
   ],
   "handles": [
@@ -48575,12 +48826,6 @@
     "instagram": "sisma.band",
     "level": null,
     "name": "sisma.band"
-   },
-   {
-    "followers": null,
-    "instagram": "insert.pieces",
-    "level": null,
-    "name": "insert.pieces"
    },
    {
     "followers": null,
@@ -49148,7 +49393,7 @@
    "capacity_same_night": 200,
    "events_same_night": 1,
    "same_family": 1,
-   "strongest_rival": "Ink Club @ Ink Club"
+   "strongest_rival": "marzia @ Ink Club"
   },
   "confidence": 0.8,
   "date": "2026-12-29",
@@ -49282,20 +49527,20 @@
   "fascia": "preserata",
   "fascia_why": "inizia alle 21:00",
   "first_seen": "2026-12-21",
-  "genre": null,
-  "genre_source": null,
+  "genre": "Rock",
+  "genre_source": "locale (abitudine)",
   "guests": [
    {
-    "followers": null,
+    "followers": 1293,
     "instagram": "zuccomiaomiao",
     "level": null,
-    "name": "zuccomiaomiao"
+    "name": "marzia"
    }
   ],
   "handles": [
    "zuccomiaomiao"
   ],
-  "headliner": null,
+  "headliner": "marzia",
   "id": "2026-12-29-ink_club-pre",
   "image": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/976675968_1793878536073467_6347042352856439771_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=U-4nHgx7xSYQ7kNvwFIl5xY&_nc_oc=Adoetf4vj8Ed95rh9iWMTOKaBCa0heIxPFpszebTxodCWA4xTN3kHe2lVUzlQnZmhNI&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=qfs3r5IWXxfFZtAdsF1xbA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWX4h9bbQQkJs6lEm5UGrqTfRdyFbeTOsIvHT0PrCbfIQ&oe=6B2F79F9",
   "in_posts": true,
@@ -49599,9 +49844,9 @@
   "capacity_source": null,
   "city": "Romano di Lombardia",
   "competition": {
-   "capacity_same_night": 4350,
-   "events_same_night": 5,
-   "same_family": 1,
+   "capacity_same_night": 5400,
+   "events_same_night": 7,
+   "same_family": 2,
    "strongest_rival": "Galactica Festival @ Bolgia"
   },
   "confidence": 0.75,
@@ -49630,7 +49875,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 6,
+  "rank_in_night": 8,
   "room": null,
   "scope": "zona",
   "score": 7.5,
@@ -49780,10 +50025,10 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 1350,
-   "events_same_night": 5,
+   "capacity_same_night": 2400,
+   "events_same_night": 7,
    "same_family": 2,
-   "strongest_rival": "Into The Woods @ Into The Woods"
+   "strongest_rival": "Voglio tornare negli anni '90: Capodanno 2027 @ NXT Station"
   },
   "confidence": 0.99,
   "date": "2026-12-31",
@@ -49923,9 +50168,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 3750,
-   "events_same_night": 5,
-   "same_family": 0,
+   "capacity_same_night": 4800,
+   "events_same_night": 7,
+   "same_family": 1,
    "strongest_rival": "Galactica Festival @ Bolgia"
   },
   "confidence": 0.85,
@@ -49956,7 +50201,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 3,
+  "rank_in_night": 4,
   "room": null,
   "scope": "zona",
   "score": 49.8,
@@ -50257,17 +50502,19 @@
    "venue_followers": 7.1
   },
   "sources": [
+   "agenda",
    "instagram-locale",
    "instagram-promoter"
   ],
   "start": "23:00",
   "status": "pubblicato",
-  "tickets": null,
+  "tickets": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/new-years_308800/",
   "type": "dj set",
   "urls": [
    "https://www.instagram.com/p/Df7kbHwMksh/",
    "https://www.instagram.com/reel/Dgad5_avrmd/",
-   "https://www.instagram.com/p/Dg-g82FCHbq/"
+   "https://www.instagram.com/p/Dg-g82FCHbq/",
+   "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/new-years_308800/"
   ],
   "venue": "Daste",
   "venue_followers": 21856,
@@ -50454,9 +50701,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 4150,
-   "events_same_night": 5,
-   "same_family": 1,
+   "capacity_same_night": 5200,
+   "events_same_night": 7,
+   "same_family": 2,
    "strongest_rival": "Galactica Festival @ Bolgia"
   },
   "confidence": 0.8,
@@ -50485,7 +50732,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 2,
+  "rank_in_night": 3,
   "room": null,
   "scope": "zona",
   "score": 51.3,
@@ -50653,6 +50900,71 @@
   "venue_type": "bar",
   "weekday": "giovedì"
  },
+ "2026-12-31-la_plaza-pre": {
+  "address": "Piazza Emanuele Filiberto, 4, 24126 Bergamo BG",
+  "brand": null,
+  "capacity": 50,
+  "capacity_source": "stima",
+  "city": null,
+  "competition": {
+   "capacity_same_night": 5350,
+   "events_same_night": 7,
+   "same_family": 2,
+   "strongest_rival": "Galactica Festival @ Bolgia"
+  },
+  "confidence": 0.75,
+  "date": "2026-12-31",
+  "day_note": "Capodanno (veglione)",
+  "end": "15:00",
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 07:00",
+  "first_seen": "2026-12-22",
+  "genre": null,
+  "genre_source": null,
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2026-12-31-la_plaza-pre",
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958517574_18412280737207532_1086524923827643522_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ei7Vz96Pj2cQ7kNvwEs0lqw&_nc_oc=Adp8XfP42H2LwJQRCHJT4eeELBIDV72prFxU3_JcwE9B6pK0UIu4INKn-q0lFItpYCc&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=PcQ1HCovhbPtc4Wkd-iO6Q&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQW7B_n1WC1TgdOydmNQ51R3HM95HgTjFYWArN2f-6QCZA&oe=6B300504",
+  "in_posts": true,
+  "km": 3.1,
+  "lead_days": 9,
+  "nightlife": true,
+  "party": null,
+  "posted": "2026-12-22T06:18+00:00",
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "rank_in_night": 6,
+  "room": null,
+  "scope": "zona",
+  "score": 34.3,
+  "score_parts": {
+   "capacity": 0.0,
+   "distance": 8.8,
+   "promoter": 0.0,
+   "venue_followers": 4.1
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": "07:00",
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "aperitivo",
+  "urls": [
+   "https://www.instagram.com/p/DhPZEdcoj3W/"
+  ],
+  "venue": "La Plaza",
+  "venue_followers": 4276,
+  "venue_instagram": "laplazabg",
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "giovedì"
+ },
  "2026-12-31-ninfea_social_club-pre": {
   "address": "Via Guglielmo Marconi, 65, 24010 Sorisole BG",
   "brand": null,
@@ -50660,8 +50972,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 3800,
-   "events_same_night": 5,
+   "capacity_same_night": 4850,
+   "events_same_night": 7,
    "same_family": 2,
    "strongest_rival": "Galactica Festival @ Bolgia"
   },
@@ -50729,7 +51041,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 4,
+  "rank_in_night": 5,
   "room": null,
   "scope": "zona",
   "score": 44.9,
@@ -50756,6 +51068,71 @@
   "venue_type": "bar",
   "weekday": "giovedì"
  },
+ "2026-12-31-nxt_station-pre": {
+  "address": "Piazzale degli Alpini, 24121 Bergamo BG",
+  "brand": "Voglio Tornare Negli Anni 90",
+  "capacity": 1000,
+  "capacity_source": "stima",
+  "city": null,
+  "competition": {
+   "capacity_same_night": 4400,
+   "events_same_night": 7,
+   "same_family": 1,
+   "strongest_rival": "Galactica Festival @ Bolgia"
+  },
+  "confidence": 0.8,
+  "date": "2026-12-31",
+  "day_note": "Capodanno (veglione)",
+  "end": null,
+  "entry": null,
+  "family": "Commerciale",
+  "fascia": "preserata",
+  "fascia_why": "locale sempre preserata",
+  "first_seen": "2026-12-22",
+  "genre": "Revival / Commerciale",
+  "genre_source": "post",
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2026-12-31-nxt_station-pre",
+  "image": null,
+  "in_posts": true,
+  "km": 0.8,
+  "lead_days": null,
+  "nightlife": true,
+  "party": "Voglio tornare negli anni '90: Capodanno 2027",
+  "posted": null,
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "rank_in_night": 2,
+  "room": null,
+  "scope": "zona",
+  "score": 58.6,
+  "score_parts": {
+   "capacity": 7.3,
+   "distance": 9.7,
+   "promoter": 0.0,
+   "venue_followers": 7.8
+  },
+  "sources": [
+   "agenda"
+  ],
+  "start": "21:00",
+  "status": "pubblicato",
+  "tickets": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/capodanno_308768/",
+  "type": "live",
+  "urls": [
+   "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/capodanno_308768/"
+  ],
+  "venue": "NXT Station",
+  "venue_followers": 30672,
+  "venue_instagram": "nxtbergamo",
+  "venue_known": true,
+  "venue_type": "open_air",
+  "weekday": "giovedì"
+ },
  "2026-12-31-officina_panarari": {
   "address": "Via Caravaggio 31, Treviglio",
   "brand": null,
@@ -50763,8 +51140,8 @@
   "capacity_source": null,
   "city": "Treviglio",
   "competition": {
-   "capacity_same_night": 4350,
-   "events_same_night": 5,
+   "capacity_same_night": 5400,
+   "events_same_night": 7,
    "same_family": 2,
    "strongest_rival": "Galactica Festival @ Bolgia"
   },
@@ -50803,7 +51180,7 @@
   "promoter_followers": 5154,
   "promoter_instagram": "naif.party",
   "promoter_name": "Naif",
-  "rank_in_night": 5,
+  "rank_in_night": 7,
   "room": null,
   "scope": "zona",
   "score": 30.9,
@@ -50962,6 +51339,64 @@
   "venue": "Tassino Café",
   "venue_followers": 4127,
   "venue_instagram": "tassinocafe",
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "giovedì"
+ },
+ "2026-12-31-teatro_donizetti": {
+  "address": "Piazza Cavour 15, Bergamo",
+  "brand": null,
+  "capacity": 100,
+  "capacity_source": "stima",
+  "city": "Bergamo",
+  "confidence": 0.8,
+  "date": "2026-12-31",
+  "day_note": "Capodanno (veglione)",
+  "end": null,
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "tipo di evento: evento",
+  "first_seen": "2026-12-22",
+  "genre": null,
+  "genre_source": null,
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2026-12-31-teatro_donizetti",
+  "image": null,
+  "in_posts": true,
+  "km": 0.6,
+  "lead_days": null,
+  "nightlife": false,
+  "party": "Magical mystery story",
+  "posted": null,
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "room": null,
+  "scope": "zona",
+  "score": 27.1,
+  "score_parts": {
+   "capacity": 1.7,
+   "distance": 9.8,
+   "promoter": 0.0,
+   "venue_followers": 0.0
+  },
+  "sources": [
+   "agenda"
+  ],
+  "start": "22:00",
+  "status": "pubblicato",
+  "tickets": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/magical_308395/",
+  "type": "evento",
+  "urls": [
+   "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/magical_308395/"
+  ],
+  "venue": "Teatro Donizetti",
+  "venue_followers": null,
+  "venue_instagram": null,
   "venue_known": true,
   "venue_type": "bar",
   "weekday": "giovedì"
@@ -51442,6 +51877,71 @@
   "venue_type": "bar",
   "weekday": "venerdì"
  },
+ "2027-01-01-la_plaza-pre": {
+  "address": "Piazza Emanuele Filiberto, 4, 24126 Bergamo BG",
+  "brand": null,
+  "capacity": 50,
+  "capacity_source": "stima",
+  "city": null,
+  "competition": {
+   "capacity_same_night": 50,
+   "events_same_night": 1,
+   "same_family": 1,
+   "strongest_rival": "Pasticceria Bar La Sirena @ Pasticceria Bar La Sirena"
+  },
+  "confidence": 0.75,
+  "date": "2027-01-01",
+  "day_note": "festivo (Capodanno)",
+  "end": "15:00",
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 07:00",
+  "first_seen": "2026-12-22",
+  "genre": null,
+  "genre_source": null,
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2027-01-01-la_plaza-pre",
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958517574_18412280737207532_1086524923827643522_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ei7Vz96Pj2cQ7kNvwEs0lqw&_nc_oc=Adp8XfP42H2LwJQRCHJT4eeELBIDV72prFxU3_JcwE9B6pK0UIu4INKn-q0lFItpYCc&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=PcQ1HCovhbPtc4Wkd-iO6Q&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQW7B_n1WC1TgdOydmNQ51R3HM95HgTjFYWArN2f-6QCZA&oe=6B300504",
+  "in_posts": true,
+  "km": 3.1,
+  "lead_days": 10,
+  "nightlife": true,
+  "party": null,
+  "posted": "2026-12-22T06:18+00:00",
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "rank_in_night": 1,
+  "room": null,
+  "scope": "zona",
+  "score": 34.3,
+  "score_parts": {
+   "capacity": 0.0,
+   "distance": 8.8,
+   "promoter": 0.0,
+   "venue_followers": 4.1
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": "07:00",
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "aperitivo",
+  "urls": [
+   "https://www.instagram.com/p/DhPZEdcoj3W/"
+  ],
+  "venue": "La Plaza",
+  "venue_followers": 4276,
+  "venue_instagram": "laplazabg",
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "venerdì"
+ },
  "2027-01-01-orobia_climbing-pre": {
   "address": "Via Trento, 26, 24035 Curno BG",
   "brand": null,
@@ -51576,10 +52076,10 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 0,
-   "events_same_night": 0,
-   "same_family": 0,
-   "strongest_rival": null
+   "capacity_same_night": 50,
+   "events_same_night": 1,
+   "same_family": 1,
+   "strongest_rival": "La Plaza @ La Plaza"
   },
   "confidence": 0.8,
   "date": "2027-01-01",
@@ -51607,7 +52107,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 1,
+  "rank_in_night": 2,
   "room": null,
   "scope": "zona",
   "score": 15.8,
@@ -56705,16 +57205,16 @@
   "genre_source": "promoter (conoscenze)",
   "guests": [
    {
+    "followers": 1293,
+    "instagram": "zuccomiaomiao",
+    "level": null,
+    "name": "marzia"
+   },
+   {
     "followers": 717,
     "instagram": "naturastorta",
     "level": null,
     "name": "NATURA STORTA"
-   },
-   {
-    "followers": null,
-    "instagram": "zuccomiaomiao",
-    "level": null,
-    "name": "zuccomiaomiao"
    }
   ],
   "handles": [
@@ -56723,7 +57223,7 @@
    "naturastorta",
    "zuccomiaomiao"
   ],
-  "headliner": "NATURA STORTA",
+  "headliner": "marzia",
   "id": "2027-12-12-ink_club",
   "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958132725_17998496514079152_2499671065472829883_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=kKItThgkS40Q7kNvwFfsM9U&_nc_oc=AdqAonp5KrcPfIR8nYqI7KdkV3Rkmj6VOCFB8KoLYBooZL4XIOImlk6Cvn2YdEhk06M&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=JzrLuHdzE5lYCRrWKF55Vw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUNsx93SzVDcjbNTbj0Qxcdh0z0MWj1hdy90Xa7nBQ8rg&oe=6B2F1768",
   "in_posts": true,
