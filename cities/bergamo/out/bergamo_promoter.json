@@ -1,48 +1,7 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-22T21:48",
+ "generated": "2026-12-23T02:59",
  "nights": [
-  {
-   "date": "2026-12-22",
-   "weekday": "martedì",
-   "note": null,
-   "weekend_like": false,
-   "events": 4,
-   "load": 209.1,
-   "level": "piena",
-   "capacity_taken": 4500,
-   "by_family": {
-    "House / Elettronica": 2,
-    "Hip Hop / Trap": 0,
-    "Commerciale": 1,
-    "Altro": 1
-   },
-   "missing_families": [
-    "Hip Hop / Trap"
-   ],
-   "top": [
-    {
-     "title": "[School Party] Vibe Club · Alive w/ Neima Ezza",
-     "score": 70.7,
-     "capacity": 500
-    },
-    {
-     "title": "[Techno, Hard Techno] Bolgia · Galactica Festival",
-     "score": 66.0,
-     "capacity": 3000
-    },
-    {
-     "title": "[House] Zero Club · The.Aloha.Aloha",
-     "score": 39.9,
-     "capacity": 500
-    },
-    {
-     "title": "[Commerciale] Baia del Re · Non E Ancora Finito",
-     "score": 32.5,
-     "capacity": 500
-    }
-   ]
-  },
   {
    "date": "2026-12-23",
    "weekday": "mercoledì",
@@ -182,15 +141,15 @@
    "weekday": "sabato",
    "note": "festivo (Santo Stefano)",
    "weekend_like": true,
-   "events": 12,
-   "load": 536.2,
+   "events": 11,
+   "load": 486.9,
    "level": "piena",
-   "capacity_taken": 9450,
+   "capacity_taken": 8550,
    "by_family": {
     "House / Elettronica": 3,
     "Hip Hop / Trap": 1,
     "Commerciale": 6,
-    "Altro": 2
+    "Altro": 1
    },
    "missing_families": [],
    "top": [
@@ -205,11 +164,6 @@
      "capacity": 950
     },
     {
-     "title": "[Rock / Jazz] Bloom · Charlie Cinelli",
-     "score": 49.8,
-     "capacity": 900
-    },
-    {
      "title": "[Commerciale] Capogiro · Cheri",
      "score": 45.8,
      "capacity": 600
@@ -218,6 +172,11 @@
      "title": "[Hip Hop / Trap] Zero Club · CRØMA",
      "score": 45.1,
      "capacity": 500
+    },
+    {
+     "title": "[Commerciale] Thanka",
+     "score": 40.6,
+     "capacity": 1000
     }
    ]
   },
@@ -589,7 +548,7 @@
    "note": null,
    "weekend_like": true,
    "events": 2,
-   "load": 100.8,
+   "load": 101.0,
    "level": "media",
    "capacity_taken": 3900,
    "by_family": {
@@ -610,7 +569,7 @@
     },
     {
      "title": "[Rock / Hard Techno] Bloom · RUDE",
-     "score": 40.8,
+     "score": 41.0,
      "capacity": 900
     }
    ]
@@ -731,7 +690,7 @@
    "note": null,
    "weekend_like": true,
    "events": 1,
-   "load": 40.0,
+   "load": 40.2,
    "level": "libera",
    "capacity_taken": 900,
    "by_family": {
@@ -748,7 +707,7 @@
    "top": [
     {
      "title": "[Rock / Jazz] Bloom",
-     "score": 40.0,
+     "score": 40.2,
      "capacity": 900
     }
    ]
@@ -758,22 +717,28 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 0,
-   "load": 0,
+   "events": 1,
+   "load": 40.2,
    "level": "non ancora annunciata",
-   "capacity_taken": 0,
+   "capacity_taken": 900,
    "by_family": {
     "House / Elettronica": 0,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
-    "Altro": 0
+    "Altro": 1
    },
    "missing_families": [
     "House / Elettronica",
     "Hip Hop / Trap",
     "Commerciale"
    ],
-   "top": []
+   "top": [
+    {
+     "title": "[Rock / Jazz] Bloom · Tutto De Andre’",
+     "score": 40.2,
+     "capacity": 900
+    }
+   ]
   },
   {
    "date": "2027-01-17",
@@ -939,22 +904,28 @@
    "weekday": "domenica",
    "note": null,
    "weekend_like": false,
-   "events": 0,
-   "load": 0,
+   "events": 1,
+   "load": 40.2,
    "level": "non ancora annunciata",
-   "capacity_taken": 0,
+   "capacity_taken": 900,
    "by_family": {
     "House / Elettronica": 0,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
-    "Altro": 0
+    "Altro": 1
    },
    "missing_families": [
     "House / Elettronica",
     "Hip Hop / Trap",
     "Commerciale"
    ],
-   "top": []
+   "top": [
+    {
+     "title": "[Rock / Jazz] Bloom · Anime Del Fiume",
+     "score": 40.2,
+     "capacity": 900
+    }
+   ]
   },
   {
    "date": "2027-01-25",
@@ -2007,7 +1978,7 @@
    "note": null,
    "weekend_like": true,
    "events": 1,
-   "load": 40.0,
+   "load": 40.2,
    "level": "non ancora annunciata",
    "capacity_taken": 900,
    "by_family": {
@@ -2023,7 +1994,7 @@
    "top": [
     {
      "title": "[Hard Techno / Elettronica] Bloom",
-     "score": 40.0,
+     "score": 40.2,
      "capacity": 900
     }
    ]
@@ -2185,6 +2156,28 @@
   {
    "date": "2027-03-21",
    "weekday": "domenica",
+   "note": null,
+   "weekend_like": false,
+   "events": 0,
+   "load": 0,
+   "level": "non ancora annunciata",
+   "capacity_taken": 0,
+   "by_family": {
+    "House / Elettronica": 0,
+    "Hip Hop / Trap": 0,
+    "Commerciale": 0,
+    "Altro": 0
+   },
+   "missing_families": [
+    "House / Elettronica",
+    "Hip Hop / Trap",
+    "Commerciale"
+   ],
+   "top": []
+  },
+  {
+   "date": "2027-03-22",
+   "weekday": "lunedì",
    "note": null,
    "weekend_like": false,
    "events": 0,

@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-22T21:48",
+ "generated": "2026-12-23T02:59",
  "this_week": {
   "from": "2026-12-21",
   "to": "2026-12-27",
@@ -117,7 +117,7 @@
       "line1": "Bar Florio @ Zero Club",
       "line2": "Tech House, club room",
       "time": "00:00",
-      "score": 30.6,
+      "score": 31.1,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -188,14 +188,6 @@
       "line2": "",
       "time": "00:00",
       "score": 60.6,
-      "fascia": "serata",
-      "family": "Altro"
-     },
-     {
-      "line1": "Charlie Cinelli @ Bloom",
-      "line2": "Rock / Jazz",
-      "time": "00:00",
-      "score": 49.8,
       "fascia": "serata",
       "family": "Altro"
      }
@@ -428,7 +420,7 @@
      "line1": "Bloom",
      "line2": "Rock / Jazz",
      "time": "00:00",
-     "score": 35.7,
+     "score": 36.0,
      "fascia": "preserata",
      "family": "Altro"
     },
@@ -463,6 +455,14 @@
      "line2": "Commerciale / Revival",
      "time": "21:00",
      "score": 58.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
+     "line1": "Daste",
+     "line2": "Pop",
+     "time": "21:30",
+     "score": 53.0,
      "fascia": "preserata",
      "family": "Commerciale"
     },
@@ -528,7 +528,7 @@
      "line1": "Dance @ Bloom",
      "line2": "Commerciale",
      "time": "00:00",
-     "score": 35.7,
+     "score": 36.0,
      "fascia": "preserata",
      "family": "Commerciale"
     },
@@ -665,6 +665,14 @@
      "family": "House / Elettronica"
     },
     {
+     "line1": "nicola @ Easy Drink and Food",
+     "line2": "aperitivo, Nicola Cerea Photo",
+     "time": "00:00",
+     "score": 25.6,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Concerto di Natale di Gandino @ Cinema Teatro Loverini",
      "line2": "live",
      "time": "21:00",
@@ -681,16 +689,17 @@
    "@drusobg",
    "@vibetheclub",
    "@discoteca_queen",
+   "@daste_bergamo",
    "@nxtbergamo",
    "@bolgia.official",
    "@baiadelrebrignano",
    "@inkclub_bergamo",
-   "@daste_bergamo",
-   "@bloom_mezzago",
+   "@consumazione",
    "@mint_lounge",
    "@federicosalimeii",
    "@laplazabg",
    "@hiddenhell.techno",
+   "@alonic_shakti",
    "@neima_ezza",
    "@galactica.festival",
    "@talk.maf",
@@ -698,10 +707,9 @@
    "@kora__night",
    "@logic_otl",
    "@please.nights",
-   "@consumazione",
+   "@bloom_mezzago",
    "@sabbiemobili_official",
    "@andre_sparrow",
-   "@importanti",
    "@divinabergamo",
    "@missdivina1",
    "@jolly_club_mantova_",
@@ -1006,6 +1014,14 @@
      "line2": "aperitivo",
      "time": "07:00",
      "score": 34.3,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Concerto di Capodanno @ Sala Piatti",
+     "line2": "live",
+     "time": "17:00",
+     "score": 26.1,
      "fascia": "preserata",
      "family": "Altro"
     },
@@ -2089,7 +2105,7 @@
       "line1": "Bar Florio @ Zero Club",
       "line2": "Tech House, club room",
       "time": "00:00",
-      "score": 30.6,
+      "score": 31.1,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -2352,14 +2368,6 @@
       "line2": "",
       "time": "00:00",
       "score": 60.6,
-      "fascia": "serata",
-      "family": "Altro"
-     },
-     {
-      "line1": "Charlie Cinelli @ Bloom",
-      "line2": "Rock / Jazz",
-      "time": "00:00",
-      "score": 49.8,
       "fascia": "serata",
       "family": "Altro"
      }
@@ -3836,7 +3844,7 @@
      "line1": "Bloom",
      "line2": "Rock / Jazz",
      "time": "00:00",
-     "score": 35.7,
+     "score": 36.0,
      "fascia": "preserata",
      "family": "Altro"
     },
@@ -3871,6 +3879,14 @@
      "line2": "Commerciale / Revival",
      "time": "21:00",
      "score": 58.6,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
+     "line1": "Daste",
+     "line2": "Pop",
+     "time": "21:30",
+     "score": 53.0,
      "fascia": "preserata",
      "family": "Commerciale"
     },
@@ -3936,7 +3952,7 @@
      "line1": "Dance @ Bloom",
      "line2": "Commerciale",
      "time": "00:00",
-     "score": 35.7,
+     "score": 36.0,
      "fascia": "preserata",
      "family": "Commerciale"
     },
@@ -4073,6 +4089,14 @@
      "family": "House / Elettronica"
     },
     {
+     "line1": "nicola @ Easy Drink and Food",
+     "line2": "aperitivo, Nicola Cerea Photo",
+     "time": "00:00",
+     "score": 25.6,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Concerto di Natale di Gandino @ Cinema Teatro Loverini",
      "line2": "live",
      "time": "21:00",
@@ -4187,16 +4211,16 @@
    "@decibel_club",
    "@ninfeasocialclub",
    "@nxtbergamo",
-   "@bloom_mezzago",
    "@inkclub_bergamo",
    "@capogirojoyclub",
    "@bolgia.official",
+   "@bloom_mezzago",
    "@baiadelrebrignano",
    "@sabbiemobili_official",
    "@kellerfactory_",
    "@mint_lounge",
-   "@please.nights",
    "@daste_bergamo",
+   "@please.nights",
    "@cafeteriatreviolo",
    "@sommet_night",
    "@arya.lounge",
@@ -4206,8 +4230,8 @@
    "@missdivina1",
    "@afrodylanofficial",
    "@galactica.festival",
-   "@importanti",
-   "@officinapanarari"
+   "@officinapanarari",
+   "@earth_ofc"
   ],
   "hashtags": [
    "#bergamo",
@@ -4225,7 +4249,9 @@
    "2027-01-05",
    "2027-01-09",
    "2027-01-15",
-   "2027-01-23"
+   "2027-01-16",
+   "2027-01-23",
+   "2027-01-24"
   ],
   "serate_by_family": {
    "House / Elettronica": {
@@ -4324,7 +4350,7 @@
       "line1": "RUDE @ Bloom",
       "line2": "Rock / Hard Techno",
       "time": "00:00",
-      "score": 40.8,
+      "score": 41.0,
       "fascia": "serata",
       "family": "Altro"
      }
@@ -4334,7 +4360,27 @@
       "line1": "Bloom",
       "line2": "Rock / Jazz",
       "time": "00:00",
-      "score": 40.0,
+      "score": 40.2,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
+    "2027-01-16": [
+     {
+      "line1": "Tutto De Andre’ @ Bloom",
+      "line2": "Rock / Jazz",
+      "time": "00:00",
+      "score": 40.2,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
+    "2027-01-24": [
+     {
+      "line1": "Anime Del Fiume @ Bloom",
+      "line2": "Rock / Jazz",
+      "time": "00:00",
+      "score": 40.2,
       "fascia": "serata",
       "family": "Altro"
      }
@@ -4348,6 +4394,14 @@
      "line2": "aperitivo",
      "time": "07:00",
      "score": 34.3,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
+     "line1": "Concerto di Capodanno @ Sala Piatti",
+     "line2": "live",
+     "time": "17:00",
+     "score": 26.1,
      "fascia": "preserata",
      "family": "Altro"
     },
@@ -4383,7 +4437,7 @@
      "line1": "PaT - Passi Teatrali @ Bloom",
      "line2": "Rock / Jazz",
      "time": "00:00",
-     "score": 35.7,
+     "score": 36.0,
      "fascia": "preserata",
      "family": "Altro"
     }
@@ -4419,7 +4473,7 @@
      "line1": "Bloom",
      "line2": "Rock / Pop",
      "time": "00:00",
-     "score": 35.7,
+     "score": 36.0,
      "fascia": "preserata",
      "family": "Altro"
     }
