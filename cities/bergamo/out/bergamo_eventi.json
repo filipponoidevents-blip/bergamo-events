@@ -842,6 +842,12 @@
   "headliner": null,
   "guests": [
    {
+    "name": "GabassSubculture",
+    "instagram": "gabass.subculture",
+    "followers": 482,
+    "level": null
+   },
+   {
     "name": "voidacoustics",
     "instagram": "voidacoustics",
     "followers": null,
@@ -1101,6 +1107,64 @@
   "status": "pubblicato"
  },
  {
+  "id": "2026-12-24-zero4_restaurant_lounge_bar",
+  "date": "2026-12-24",
+  "weekday": "giovedì",
+  "start": null,
+  "end": null,
+  "fascia": "preserata",
+  "fascia_why": "tipo di evento: evento",
+  "scope": "zona",
+  "type": "evento",
+  "nightlife": false,
+  "party": null,
+  "promoter_name": null,
+  "promoter_instagram": null,
+  "promoter_followers": null,
+  "headliner": null,
+  "guests": [],
+  "genre": null,
+  "genre_source": null,
+  "family": "Altro",
+  "venue": "Zero4 - Restaurant & Lounge Bar",
+  "venue_known": true,
+  "address": "Via Beata Vergine, 4, 24040 Misano di Gera d'Adda BG",
+  "city": null,
+  "km": 24.7,
+  "venue_instagram": "lidozero4_restaurant.loungebar",
+  "venue_type": "bar",
+  "venue_followers": 2603,
+  "capacity": 50,
+  "capacity_source": "stima",
+  "room": null,
+  "entry": null,
+  "price": null,
+  "tickets": null,
+  "image": "https://scontent-ord5-2.cdninstagram.com/v/t39.30808-6/982585790_1174193502023521_8918116303643002558_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=WcoO35ui-18Q7kNvwHb1tr6&_nc_oc=AdrVqkv0qzle7SrISST02_2612txITFnVhchAm9TbG2b35oE8fBMbSaDvmzQ6sL8_EU&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=GuSNRszWxWAH-6qTxMYGeA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQXZDoeobAMcdQU7UqjSSpN31QZIUDZvEdIFT-nhFfalxg&oe=6B33222B",
+  "score": 9.6,
+  "score_parts": {
+   "promoter": 0.0,
+   "distance": 0.1,
+   "capacity": 0.0,
+   "venue_followers": 3.1
+  },
+  "confidence": 0.7,
+  "sources": [
+   "instagram-locale"
+  ],
+  "urls": [
+   "https://www.instagram.com/p/DhVVuFYhIP_/"
+  ],
+  "handles": [],
+  "posted": "2026-12-24T13:44+00:00",
+  "lead_days": 0,
+  "day_note": "Vigilia di Natale",
+  "in_posts": true,
+  "brand": null,
+  "first_seen": "2026-12-24",
+  "status": "pubblicato"
+ },
+ {
   "id": "2026-12-24-centro_storico-pre",
   "date": "2026-12-24",
   "weekday": "giovedì",
@@ -1172,7 +1236,7 @@
   "party": "Hidden Hell",
   "promoter_name": "Hidden Hell",
   "promoter_instagram": "hiddenhell.techno",
-  "promoter_followers": 11353,
+  "promoter_followers": 11376,
   "headliner": "VLADIMIR CAUCHEMAR",
   "guests": [
    {
@@ -1250,17 +1314,17 @@
   "id": "2026-12-25-zero_club-main_room",
   "date": "2026-12-25",
   "weekday": "venerdì",
-  "start": null,
+  "start": "23:30",
   "end": null,
   "fascia": "serata",
-  "fascia_why": "ingresso a pagamento o in lista",
+  "fascia_why": "inizia alle 23:30",
   "scope": "zona",
   "type": "dj set",
   "nightlife": true,
   "party": "Hidden Hell",
   "promoter_name": "Hidden Hell",
   "promoter_instagram": "hiddenhell.techno",
-  "promoter_followers": 11353,
+  "promoter_followers": 11376,
   "headliner": "Purple Mash",
   "guests": [
    {
@@ -1315,6 +1379,7 @@
   ],
   "urls": [
    "https://www.instagram.com/p/DgiQ0P5ofcU/",
+   "https://www.instagram.com/reel/DhSie-EJp6n/",
    "https://www.instagram.com/reel/DgxpD2ep_Jc/"
   ],
   "handles": [
@@ -1323,6 +1388,7 @@
    "kymera_it",
    "purple_mash",
    "rb.slash.rt",
+   "strictly_hardcore",
    "t.m.i.hc",
    "zeroclub.bg"
   ],
@@ -1431,7 +1497,7 @@
   "party": "Afrodylan",
   "promoter_name": "Afrodylan",
   "promoter_instagram": "afrodylanofficial",
-  "promoter_followers": 12316,
+  "promoter_followers": 12332,
   "headliner": null,
   "guests": [
    {
@@ -1594,19 +1660,25 @@
   "id": "2026-12-25-zero_club-club_room",
   "date": "2026-12-25",
   "weekday": "venerdì",
-  "start": null,
+  "start": "23:30",
   "end": null,
   "fascia": "serata",
-  "fascia_why": "ingresso a pagamento o in lista",
+  "fascia_why": "inizia alle 23:30",
   "scope": "zona",
   "type": "dj set",
   "nightlife": true,
   "party": "Hidden Hell",
   "promoter_name": "Hidden Hell",
   "promoter_instagram": "hiddenhell.techno",
-  "promoter_followers": 11353,
+  "promoter_followers": 11376,
   "headliner": null,
   "guests": [
+   {
+    "name": "strictly_hardcore",
+    "instagram": "strictly_hardcore",
+    "followers": null,
+    "level": null
+   },
    {
     "name": "The Madness Invasion",
     "instagram": "t.m.i.hc",
@@ -1631,7 +1703,7 @@
   "entry": "a pagamento",
   "price": 15,
   "tickets": null,
-  "image": "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m86/AQO60jdp-fsYS2NtgGVN8JMLicw713uQlzwKUDBn-Ck2_Cv84bkGcFBh8QWm2ibzwFRDsqmhmc18RcKPMZinn6CXoBhc6Ix9yjFrwlk.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=uvsOEsyNk7EQ7kNvwF1ww31&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ5ODQ0NDQ1OTA0MjU2NywiYXNzZXRfYWdlX2RheXMiOjEwLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=3ff09eb4261e69f7&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EN0IxNUYzNDZFNjY0MDA5QkIyODIwQTgwMzA1N0RGRV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzg3NkJEMkQ4MDVEMTQwMjJBOTY2REEzQjVGMDc0MDE1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaOnJOb-bSpBRUCKAJDMywXQDkAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=FOOOAKGTj0lH4vjH7JWofg&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U-AsFuPjikckR6dzP-bFqSdYOZQ-bca9AdSOxrwEcgwVDgq7T2dX9BvAaSKrLQh5ZRpqLOhnMkW1d8Xxg-83__fqgl1a8s97tp86aMEZAlu3zdMEF3vxN1PplnHynPsjl6Nl&oh=00_AQXA-li_ZvPV92wgIX_3RvTA9zQRdIOgjwTig8Lj2evF3Q&oe=6B29B398",
+  "image": "https://scontent-ord5-2.cdninstagram.com/o1/v/t2/f2/m86/AQNC4CSgi9kAaaNshgAwUBMizEDul8jtdzNsFlXpSA3B_GpIRm3WEh8GCsmjlGHmLdn1cvks1cq8TZmsgQy4SEUR2Ucv3hq6dluQKVU.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ohc=8vQJNZ4-pY0Q7kNvwHO0fyL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDQ3MzU2OTAyMjk0MTcxNSwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozOSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=89719758a1dcc971&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9BQ0U3RjU5RkE1MzU0MjBDQjBBNjY5NTIwNDREMDE0N192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzIyRjgyREM0NjM4NzRDNzE4MTQ4QTdDQzk3NjBGMDk5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACam6OzH_qvyDxUCKAJDMywXQEPCDEm6XjUYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=EInYBii6SVS4JE38VyCnUg&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U95desWZPT5YR7PGoh6HYLGdV3gRH9p2FPNC2EZuw5veOtZFdOPdCPzXUim_0s1uuQJ-cvC7GM3lZiGVnD0aOO_RjjnpdWL4gJSQCYJqfOh2ve3_Z53L9V0zSXaCKCMrhMBK&oh=00_AQWTLNkZczgVOGG5fg_HprFSFEfOPO-Jb0bwEICUvMNl2w&oe=6B2F38B5",
   "score": 37.5,
   "score_parts": {
    "venue": 4.2,
@@ -1645,6 +1717,7 @@
    "instagram-promoter"
   ],
   "urls": [
+   "https://www.instagram.com/reel/DhSie-EJp6n/",
    "https://www.instagram.com/reel/DgxpD2ep_Jc/"
   ],
   "handles": [
@@ -1652,6 +1725,7 @@
    "kymera_it",
    "purple_mash",
    "rb.slash.rt",
+   "strictly_hardcore",
    "t.m.i.hc",
    "zeroclub.bg"
   ],
@@ -1752,7 +1826,7 @@
   "party": "Afrodylan",
   "promoter_name": "Afrodylan",
   "promoter_instagram": "afrodylanofficial",
-  "promoter_followers": 12316,
+  "promoter_followers": 12332,
   "headliner": null,
   "guests": [],
   "genre": "Afro / Reggaeton",
@@ -1772,7 +1846,7 @@
   "entry": null,
   "price": null,
   "tickets": null,
-  "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/935882905_18395557567230114_7225210813416805637_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=HIy_zxRWofwQ7kNvwFRprfb&_nc_oc=AdqacVLPZbfJcZQaIwlE5ixK72KY8-E7dYmCcG3ewmuqxnTLltEsho0jg3PrpzLnY5I&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=WRoGF0SPcXDsyWgf8t_xZw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVDwbEZwSdrFtBtW4o8gREjlEhKNnPqMy2oV7dba1eS4g&oe=6B2DB221",
+  "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/935882905_18395557567230114_7225210813416805637_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=eaO9WSGR9psQ7kNvwFQJwRq&_nc_oc=AdoQg9NfkE-9ygJFKQ5_f-FaIg85TGDZGAheZ_4VLeF3MMpuFlGssRNzIhABY0Zn0fU&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=wLRKvtjcAn5rOZKJ8GwwGw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVfzFYVQgBtUDqztYrWRBZnbtI0KqBmdZxEWfmg7_SVfg&oe=6B333061",
   "score": 67.8,
   "score_parts": {
    "promoter": 6.0,
@@ -1820,7 +1894,7 @@
   "party": "Afrodylan",
   "promoter_name": "Afrodylan",
   "promoter_instagram": "afrodylanofficial",
-  "promoter_followers": 12316,
+  "promoter_followers": 12332,
   "headliner": null,
   "guests": [],
   "genre": "Afro / Reggaeton",
@@ -1840,7 +1914,7 @@
   "entry": null,
   "price": null,
   "tickets": null,
-  "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/935882905_18395557567230114_7225210813416805637_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=HIy_zxRWofwQ7kNvwFRprfb&_nc_oc=AdqacVLPZbfJcZQaIwlE5ixK72KY8-E7dYmCcG3ewmuqxnTLltEsho0jg3PrpzLnY5I&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=WRoGF0SPcXDsyWgf8t_xZw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVDwbEZwSdrFtBtW4o8gREjlEhKNnPqMy2oV7dba1eS4g&oe=6B2DB221",
+  "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/935882905_18395557567230114_7225210813416805637_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=eaO9WSGR9psQ7kNvwFQJwRq&_nc_oc=AdoQg9NfkE-9ygJFKQ5_f-FaIg85TGDZGAheZ_4VLeF3MMpuFlGssRNzIhABY0Zn0fU&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=wLRKvtjcAn5rOZKJ8GwwGw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVfzFYVQgBtUDqztYrWRBZnbtI0KqBmdZxEWfmg7_SVfg&oe=6B333061",
   "score": 67.8,
   "score_parts": {
    "promoter": 6.0,
@@ -1888,7 +1962,7 @@
   "party": "Afrodylan",
   "promoter_name": "Afrodylan",
   "promoter_instagram": "afrodylanofficial",
-  "promoter_followers": 12316,
+  "promoter_followers": 12332,
   "headliner": null,
   "guests": [
    {
@@ -1915,7 +1989,7 @@
   "entry": null,
   "price": null,
   "tickets": null,
-  "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/935882905_18395557567230114_7225210813416805637_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=HIy_zxRWofwQ7kNvwFRprfb&_nc_oc=AdqacVLPZbfJcZQaIwlE5ixK72KY8-E7dYmCcG3ewmuqxnTLltEsho0jg3PrpzLnY5I&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=WRoGF0SPcXDsyWgf8t_xZw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVDwbEZwSdrFtBtW4o8gREjlEhKNnPqMy2oV7dba1eS4g&oe=6B2DB221",
+  "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/935882905_18395557567230114_7225210813416805637_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=eaO9WSGR9psQ7kNvwFQJwRq&_nc_oc=AdoQg9NfkE-9ygJFKQ5_f-FaIg85TGDZGAheZ_4VLeF3MMpuFlGssRNzIhABY0Zn0fU&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=wLRKvtjcAn5rOZKJ8GwwGw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVfzFYVQgBtUDqztYrWRBZnbtI0KqBmdZxEWfmg7_SVfg&oe=6B333061",
   "score": 67.8,
   "score_parts": {
    "promoter": 6.0,
@@ -1963,7 +2037,7 @@
   "party": "Afrodylan",
   "promoter_name": "Afrodylan",
   "promoter_instagram": "afrodylanofficial",
-  "promoter_followers": 12316,
+  "promoter_followers": 12332,
   "headliner": null,
   "guests": [
    {
@@ -1996,7 +2070,7 @@
   "entry": null,
   "price": null,
   "tickets": null,
-  "image": "https://scontent-iad3-2.cdninstagram.com/o1/v/t2/f2/m86/AQNEeLPv3piDQSihbD6Luw4emnDSBh1GXrh4PBhlQhlRF7VDdsQGs43cb-l5xxATcKWZ2PzclELM0Tvb87t47Og3Qf1ARGmcnsvbQ7g.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_ohc=qPPfJtn4mVQQ7kNvwFQrcsw&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjE1MTg0MTY4ODc2NjAzMywiYXNzZXRfYWdlX2RheXMiOjI3LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7489db4f8e443362&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85RkE3MUNERDg5QTE0NjMyQTBEM0RBNzYxNkNGM0NDOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0ZDNTA5RjkwMTMyQTQyOEE5NDI1NzhFOEM4NjNCNTJCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaimcb31cXSBxUCKAJDMywXQEA3bItDlYEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=WRoGF0SPcXDsyWgf8t_xZw&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U4QkLY2mytrMCdyhSnTsj56PM8M4hqF1sqt7vtxK_QLpH71tqbTy2rXKfI0Ao5x1HqSKTp_l_6DOi-6NQHEkNUit0xSJpEZouC8rFYnMxN-7sgb71_U6raxTErc0RzaUpvbM&oh=00_AQWjGVYG8l5TLxSz_TQ7fSgth64MeIzydTx81ig9KlLNwQ&oe=6B29AA7D",
+  "image": "https://scontent-ord5-2.cdninstagram.com/o1/v/t2/f2/m86/AQNEeLPv3piDQSihbD6Luw4emnDSBh1GXrh4PBhlQhlRF7VDdsQGs43cb-l5xxATcKWZ2PzclELM0Tvb87t47Og3Qf1ARGmcnsvbQ7g.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ohc=WhMNB61-5JQQ7kNvwHC1TOD&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjE1MTg0MTY4ODc2NjAzMywiYXNzZXRfYWdlX2RheXMiOjMxLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7489db4f8e443362&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85RkE3MUNERDg5QTE0NjMyQTBEM0RBNzYxNkNGM0NDOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0ZDNTA5RjkwMTMyQTQyOEE5NDI1NzhFOEM4NjNCNTJCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaimcb31cXSBxUCKAJDMywXQEA3bItDlYEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=wLRKvtjcAn5rOZKJ8GwwGw&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U69Y3yeqEY63Le0tX5BCbv2eGygMX31qfs_lFNzSkvIVLAURbMvTRe_xxSHUILAMYirhG0UtIsJXpF4ufAFpOI3lVn8Rf9Xi4TuyMBs6zFwHrHRr7Vq-hM0XhiG_83zo3gLN&oh=00_AQXW6maAah1S8MFTMrOCUSzAf3-jtGolVs0HROlm0xPB4Q&oe=6B2F28BD",
   "score": 67.8,
   "score_parts": {
    "promoter": 6.0,
@@ -4274,12 +4348,18 @@
   "scope": "zona",
   "type": "culture",
   "nightlife": false,
-  "party": null,
+  "party": "Belzebass",
   "promoter_name": null,
   "promoter_instagram": null,
   "promoter_followers": null,
-  "headliner": "Belzebass",
+  "headliner": "SANTANA Japanese tattoo",
   "guests": [
+   {
+    "name": "SANTANA Japanese tattoo",
+    "instagram": "santana_japanese_tattoo",
+    "followers": 3946,
+    "level": null
+   },
    {
     "name": "Belzebass",
     "instagram": "belzebass_official",
@@ -4296,12 +4376,6 @@
     "name": "l i g a b o s K",
     "instagram": "blunted_spaghetti",
     "followers": 294,
-    "level": null
-   },
-   {
-    "name": "santana_japanese_tattoo",
-    "instagram": "santana_japanese_tattoo",
-    "followers": null,
     "level": null
    },
    {
@@ -4958,14 +5032,14 @@
   "km": 20.8,
   "venue_instagram": "officinapanarari",
   "venue_type": "bar",
-  "venue_followers": 5525,
+  "venue_followers": 5539,
   "capacity": null,
   "capacity_source": null,
   "room": null,
   "entry": "a pagamento",
   "price": 60,
   "tickets": null,
-  "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/935790524_17972124555210603_7923595991723289831_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Cm-kQsbMseAQ7kNvwF-x0vj&_nc_oc=Adr-A7Y18UD9_FZyrEi0aV8uFKcHzHhLdvJrDm3DFGtlQUmdu-y5Oh4FBquIZAzaVac&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=q9a_hinC6l390KydxPdWCQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQUDDT_wUylH_o9LchtO2xBENp3aZAAANaslbG8d3-XR2Q&oe=6B2DE8C0",
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/935790524_17972124555210603_7923595991723289831_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2Dt8ArkG4wQQ7kNvwEbZj-P&_nc_oc=AdrQ0O-_JO9KRhMSWHIcOFl2zdpmPX9GQxYxHrXRlDXWpaKPZ8RCI_v9MeTNArhV14c&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=5np44DSS0H5lfQI5c-wY5g&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQV3Z_HEeeNZsTWKUBKWolcpNlAsv6F6kW-eJz-h0B8-vA&oe=6B332EC0",
   "score": 17.8,
   "score_parts": {
    "promoter": 0.0,
@@ -5557,9 +5631,9 @@
     "level": null
    },
    {
-    "name": "almenno.hardcore",
+    "name": "Almenno Hardcore",
     "instagram": "almenno.hardcore",
-    "followers": null,
+    "followers": 162,
     "level": null
    },
    {
@@ -6918,9 +6992,9 @@
   "brand": null,
   "rank_in_night": 1,
   "competition": {
-   "events_same_night": 10,
-   "same_family": 3,
-   "capacity_same_night": 2200,
+   "events_same_night": 11,
+   "same_family": 4,
+   "capacity_same_night": 2300,
    "strongest_rival": "utōpia @ Daste"
   },
   "first_seen": "2026-12-07",
@@ -7029,9 +7103,9 @@
   "brand": null,
   "rank_in_night": 2,
   "competition": {
-   "events_same_night": 10,
-   "same_family": 3,
-   "capacity_same_night": 2300,
+   "events_same_night": 11,
+   "same_family": 4,
+   "capacity_same_night": 2400,
    "strongest_rival": "NØID @ Zero Club"
   },
   "first_seen": "2026-11-24",
@@ -7051,7 +7125,7 @@
   "party": "Afrodylan",
   "promoter_name": "Afrodylan",
   "promoter_instagram": "afrodylanofficial",
-  "promoter_followers": 12316,
+  "promoter_followers": 12332,
   "headliner": null,
   "guests": [
    {
@@ -7108,9 +7182,9 @@
   "brand": null,
   "rank_in_night": 3,
   "competition": {
-   "events_same_night": 10,
+   "events_same_night": 11,
    "same_family": 3,
-   "capacity_same_night": 2300,
+   "capacity_same_night": 2400,
    "strongest_rival": "NØID @ Zero Club"
   },
   "first_seen": "2026-12-23",
@@ -7178,9 +7252,9 @@
   "brand": null,
   "rank_in_night": 4,
   "competition": {
-   "events_same_night": 10,
-   "same_family": 3,
-   "capacity_same_night": 2600,
+   "events_same_night": 11,
+   "same_family": 4,
+   "capacity_same_night": 2700,
    "strongest_rival": "NØID @ Zero Club"
   },
   "first_seen": "2026-12-13",
@@ -7247,9 +7321,9 @@
   "brand": null,
   "rank_in_night": 5,
   "competition": {
-   "events_same_night": 10,
+   "events_same_night": 11,
    "same_family": 3,
-   "capacity_same_night": 2400,
+   "capacity_same_night": 2500,
    "strongest_rival": "NØID @ Zero Club"
   },
   "first_seen": "2026-12-20",
@@ -7315,9 +7389,9 @@
   "brand": null,
   "rank_in_night": 6,
   "competition": {
-   "events_same_night": 10,
+   "events_same_night": 11,
    "same_family": 0,
-   "capacity_same_night": 2600,
+   "capacity_same_night": 2700,
    "strongest_rival": "NØID @ Zero Club"
   },
   "first_seen": "2026-12-07",
@@ -7390,9 +7464,9 @@
   "brand": null,
   "rank_in_night": 7,
   "competition": {
-   "events_same_night": 10,
-   "same_family": 3,
-   "capacity_same_night": 2600,
+   "events_same_night": 11,
+   "same_family": 4,
+   "capacity_same_night": 2700,
    "strongest_rival": "NØID @ Zero Club"
   },
   "first_seen": "2026-12-04",
@@ -7465,9 +7539,9 @@
   "brand": null,
   "rank_in_night": 8,
   "competition": {
-   "events_same_night": 10,
+   "events_same_night": 11,
    "same_family": 3,
-   "capacity_same_night": 2300,
+   "capacity_same_night": 2400,
    "strongest_rival": "NØID @ Zero Club"
   },
   "first_seen": "2026-11-28",
@@ -7531,9 +7605,9 @@
   "brand": null,
   "rank_in_night": 9,
   "competition": {
-   "events_same_night": 10,
+   "events_same_night": 11,
    "same_family": 1,
-   "capacity_same_night": 2600,
+   "capacity_same_night": 2700,
    "strongest_rival": "NØID @ Zero Club"
   },
   "first_seen": "2026-12-19",
@@ -7632,12 +7706,87 @@
   "brand": "Decibel",
   "rank_in_night": 10,
   "competition": {
-   "events_same_night": 10,
+   "events_same_night": 11,
    "same_family": 3,
-   "capacity_same_night": 2500,
+   "capacity_same_night": 2600,
    "strongest_rival": "NØID @ Zero Club"
   },
   "first_seen": "2026-12-02",
+  "status": "pubblicato"
+ },
+ {
+  "id": "2026-12-31-cafeteria",
+  "date": "2026-12-31",
+  "weekday": "giovedì",
+  "start": "23:15",
+  "end": null,
+  "fascia": "serata",
+  "fascia_why": "inizia alle 23:15",
+  "scope": "zona",
+  "type": "dj set",
+  "nightlife": true,
+  "party": null,
+  "promoter_name": null,
+  "promoter_instagram": null,
+  "promoter_followers": null,
+  "headliner": null,
+  "guests": [
+   {
+    "name": "disponibilita",
+    "instagram": "disponibilita",
+    "followers": null,
+    "level": null
+   }
+  ],
+  "genre": "House / Commerciale",
+  "genre_source": "post",
+  "family": "House / Elettronica",
+  "venue": "Cafeteria",
+  "venue_known": true,
+  "address": "Viale Europa, 32, 24048 Treviolo BG",
+  "city": null,
+  "km": 4.0,
+  "venue_instagram": "cafeteriatreviolo",
+  "venue_type": "bar",
+  "venue_followers": 5490,
+  "capacity": 100,
+  "capacity_source": "stima",
+  "room": null,
+  "entry": "a pagamento",
+  "price": 15,
+  "tickets": null,
+  "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/958859087_1935155897929207_6563134535089602099_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=AJo7IQGFUGEQ7kNvwG--UiR&_nc_oc=AdoccgrjKiORWyDvoQto1ANeNQ7Ce0vEXS8cETJrYqOQNDiGz3_gZmsP-2PBr66hC5o&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7nxXU76fy8nqpOegE527Nw&_nc_tpa=Q5bMBQIm1ZkQXdEkhderUayFmRIh_n4nuqbiEVYjGmO93wSlDbTZtUXWA7Ha3I19u2l1TU_zXNPg-3-yNA&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQVzqskxefnbo6aa1mAai-HLpbaZtcTA3t3xhQWCj0CJHA&oe=6B3310E8",
+  "score": 18.3,
+  "score_parts": {
+   "venue": 3,
+   "capacity": 1.7,
+   "venue_followers": 4.5,
+   "promoter": 0.0,
+   "guest": 0.0
+  },
+  "confidence": 0.95,
+  "sources": [
+   "instagram-locale"
+  ],
+  "urls": [
+   "https://www.instagram.com/reel/DhLzZTEuE4r/"
+  ],
+  "handles": [
+   "disponibilita"
+  ],
+  "posted": "2026-12-21T10:50+00:00",
+  "lead_days": 10,
+  "day_note": "Capodanno (veglione)",
+  "in_posts": true,
+  "brand": null,
+  "rank_in_night": 11,
+  "competition": {
+   "events_same_night": 11,
+   "same_family": 4,
+   "capacity_same_night": 2700,
+   "strongest_rival": "NØID @ Zero Club"
+  },
+  "first_seen": "2026-12-24",
   "status": "pubblicato"
  },
  {
@@ -7713,11 +7862,11 @@
   "day_note": "Capodanno (veglione)",
   "in_posts": true,
   "brand": null,
-  "rank_in_night": 11,
+  "rank_in_night": 12,
   "competition": {
-   "events_same_night": 10,
+   "events_same_night": 11,
    "same_family": 1,
-   "capacity_same_night": 2600,
+   "capacity_same_night": 2700,
    "strongest_rival": "NØID @ Zero Club"
   },
   "first_seen": "2026-11-23",
@@ -8538,7 +8687,7 @@
   "party": "Naif",
   "promoter_name": "Naif",
   "promoter_instagram": "naif.party",
-  "promoter_followers": 5154,
+  "promoter_followers": 5150,
   "headliner": null,
   "guests": [
    {
@@ -8558,14 +8707,14 @@
   "km": 20.8,
   "venue_instagram": "officinapanarari",
   "venue_type": "bar",
-  "venue_followers": 5525,
+  "venue_followers": 5539,
   "capacity": null,
   "capacity_source": null,
   "room": null,
   "entry": "a pagamento",
   "price": 130,
   "tickets": null,
-  "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/918302476_18024854873935539_3567636708694242256_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=o3kUTG8NbusQ7kNvwFtljU1&_nc_oc=Adq2YUPAUH35yFOjTQIvZ2r42lJO-0oYivG2QCQxwUuK9P7l5H_pyLJ8B4OsOpHzcI0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=INfXDppEuc8-eW6uhhOcLg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUaqCUoCo6GZxxnMBwrUoOCRfvL2cDwdDPWCMB4Qo83mQ&oe=6B2DB3E6",
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/918302476_18024854873935539_3567636708694242256_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fuBUFGoYEb8Q7kNvwE4jUkB&_nc_oc=AdoJ2dIkqN-DCicKWIZeDcuYVeb9usxgGdxUlt7PeRyaLr3_KvEyglCGn0ipXI1mBkM&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=R0YsWdXr8oQcG7SWV4yCRA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVpclj2aVZjCQTgy5auLRn6LygrSa1Hdmdg91Szt4qQnw&oe=6B333226",
   "score": 30.9,
   "score_parts": {
    "promoter": 4.4,
@@ -8650,6 +8799,65 @@
   "handles": [],
   "posted": null,
   "lead_days": null,
+  "day_note": "Capodanno (veglione)",
+  "in_posts": true,
+  "brand": null,
+  "first_seen": "2026-12-24",
+  "status": "pubblicato"
+ },
+ {
+  "id": "2026-12-31-zero4_restaurant_lounge_bar",
+  "date": "2026-12-31",
+  "weekday": "giovedì",
+  "start": null,
+  "end": null,
+  "fascia": "preserata",
+  "fascia_why": "tipo di evento: evento",
+  "scope": "zona",
+  "type": "evento",
+  "nightlife": false,
+  "party": null,
+  "promoter_name": null,
+  "promoter_instagram": null,
+  "promoter_followers": null,
+  "headliner": null,
+  "guests": [],
+  "genre": null,
+  "genre_source": null,
+  "family": "Altro",
+  "venue": "Zero4 - Restaurant & Lounge Bar",
+  "venue_known": true,
+  "address": "Via Beata Vergine, 4, 24040 Misano di Gera d'Adda BG",
+  "city": null,
+  "km": 24.7,
+  "venue_instagram": "lidozero4_restaurant.loungebar",
+  "venue_type": "bar",
+  "venue_followers": 2603,
+  "capacity": 50,
+  "capacity_source": "stima",
+  "room": null,
+  "entry": "a pagamento",
+  "price": 90,
+  "tickets": null,
+  "image": "https://scontent-ord5-2.cdninstagram.com/v/t39.30808-6/921838345_1145470031562535_2228298251643052922_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sHLaEG_rSJIQ7kNvwG5bCa3&_nc_oc=Ado1p8pDCIwkc7HVmYIZUVJemIuFTkgRof4-EZIWQDn0fJv9G0uW7ZNC0rT4xHtXyDc&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=GuSNRszWxWAH-6qTxMYGeA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWici__LBK8gRqb9iNJZppehS1yzpsxbm47q5eUlXAYuw&oe=6B333E11",
+  "score": 9.6,
+  "score_parts": {
+   "promoter": 0.0,
+   "distance": 0.1,
+   "capacity": 0.0,
+   "venue_followers": 3.1
+  },
+  "confidence": 0.9,
+  "sources": [
+   "instagram-locale"
+  ],
+  "urls": [
+   "https://www.instagram.com/p/DgP0NY7o2da/",
+   "https://www.instagram.com/reel/DgzjIBwHOm9/"
+  ],
+  "handles": [],
+  "posted": "2026-11-27T13:44+00:00",
+  "lead_days": 34,
   "day_note": "Capodanno (veglione)",
   "in_posts": true,
   "brand": null,
@@ -9637,7 +9845,7 @@
   "party": "Afrodylan",
   "promoter_name": "Afrodylan",
   "promoter_instagram": "afrodylanofficial",
-  "promoter_followers": 12316,
+  "promoter_followers": 12332,
   "headliner": null,
   "guests": [
    {
@@ -9664,7 +9872,7 @@
   "entry": null,
   "price": null,
   "tickets": null,
-  "image": "https://scontent-iad6-1.cdninstagram.com/o1/v/t2/f2/m86/AQN0Xa1mCl0zV8ogY1rApsJKz3rVWtG8W8qNZLeyARRHWZuKsowJkjCisIImo2mqUCPc8s-sSNbFWACSKasNU6fsauKLHjPe7vw994M.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_ohc=W1kup4xf_wEQ7kNvwEttABt&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg3MzMzNDMyNDAxMDc1MiwiYXNzZXRfYWdlX2RheXMiOjUsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0MywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=ee2c27af3a082b16&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC81RUM2NEVDRTZBM0Q0MUQ4OEYxOUVGNTY4OTZFNDExQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzkzMzBBNzVDQjJBNjQzMEU5MEJDQUEzMzkxNkI3NzA0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaA_OyutPLTBhUCKAJDMywXQEWmZmZmZmYYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=WRoGF0SPcXDsyWgf8t_xZw&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U_PBABnqkOA7OSJ06uPQts8Tv2VwXhnnJZJwNw-NR63s124oMSwV6kN8WrglhKgIIXWvEUKvHU-axCRitffpN-T61lM21ptE8bdhFpDwHh8y4h7gfW6fquCHLg35RlfQRujj&oh=00_AQUNnVm6KAj_Idc731CMvtJM0Uc6Pgwk2PcJuqGM2ucK7g&oe=6B29BE33",
+  "image": "https://scontent-ord5-1.cdninstagram.com/o1/v/t2/f2/m86/AQN0Xa1mCl0zV8ogY1rApsJKz3rVWtG8W8qNZLeyARRHWZuKsowJkjCisIImo2mqUCPc8s-sSNbFWACSKasNU6fsauKLHjPe7vw994M.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_ohc=FmimTKbQ6cQQ7kNvwFVtnj4&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg3MzMzNDMyNDAxMDc1MiwiYXNzZXRfYWdlX2RheXMiOjksInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0MywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=ee2c27af3a082b16&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC81RUM2NEVDRTZBM0Q0MUQ4OEYxOUVGNTY4OTZFNDExQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzkzMzBBNzVDQjJBNjQzMEU5MEJDQUEzMzkxNkI3NzA0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaA_OyutPLTBhUCKAJDMywXQEWmZmZmZmYYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=wLRKvtjcAn5rOZKJ8GwwGw&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U8t6MqNSHLcmBv1lTaKb9_QfUd6KKPrdcINSuFahuEXn2vHu-9T21AlDicHVxgYnkOoznhtcXAr91IJqKZTN5fNwpzrp9oufMJh4BNXwGhWj152nQ0bv94Hq8RuI-h8SSOdd&oh=00_AQUOJcz8_Jq7lcHIh3NyhoGgEgzRC-mF41NjJWqaRtW73w&oe=6B2F3C73",
   "score": 56.9,
   "score_parts": {
    "venue": 6,
@@ -9714,7 +9922,7 @@
   "party": "Afrodylan",
   "promoter_name": "Afrodylan",
   "promoter_instagram": "afrodylanofficial",
-  "promoter_followers": 12316,
+  "promoter_followers": 12332,
   "headliner": null,
   "guests": [],
   "genre": "Afro / Reggaeton",
@@ -9734,7 +9942,7 @@
   "entry": "a pagamento",
   "price": 13,
   "tickets": null,
-  "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958104281_18397794982230114_8801431908032042519_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=nSUyMuN0rD4Q7kNvwEa9dtu&_nc_oc=AdrHzd7cO1g9Kh_x6Qc6uucKKnfgQ6lLMEiLv2vL_u-ixm7fOVJLj34hoR4Fu-ltFqs&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=WRoGF0SPcXDsyWgf8t_xZw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQUvyLowU3WIbekO7XtEhUW8dQQ7jQXvvsrW1bMfFLmGCw&oe=6B2DA14E",
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958104281_18397794982230114_8801431908032042519_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6V7wUkbHC18Q7kNvwGTjGHp&_nc_oc=AdoyXhaOC3jjUvOPXhemj69qviGR_--oUefJ1_qBfEgdyKJ9AxTv1fxreroALftL2KQ&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=wLRKvtjcAn5rOZKJ8GwwGw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVqTVFRpCxHCMlG5cqAZ5fnp2GOTyxL8s3QssErRcGbGQ&oe=6B331F8E",
   "score": 38.7,
   "score_parts": {
    "venue": 3.0,
@@ -9748,7 +9956,8 @@
    "instagram-promoter"
   ],
   "urls": [
-   "https://www.instagram.com/p/DhBYl4boVmf/"
+   "https://www.instagram.com/p/DhBYl4boVmf/",
+   "https://www.instagram.com/reel/DhLsItWod3r/"
   ],
   "handles": [],
   "posted": "2026-12-16T19:45+00:00",
@@ -9780,7 +9989,7 @@
   "party": "Afrodylan",
   "promoter_name": "Afrodylan",
   "promoter_instagram": "afrodylanofficial",
-  "promoter_followers": 12316,
+  "promoter_followers": 12332,
   "headliner": null,
   "guests": [],
   "genre": "Afro / Reggaeton",
@@ -9800,7 +10009,7 @@
   "entry": "a pagamento",
   "price": 13,
   "tickets": null,
-  "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958104281_18397794982230114_8801431908032042519_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=nSUyMuN0rD4Q7kNvwEa9dtu&_nc_oc=AdrHzd7cO1g9Kh_x6Qc6uucKKnfgQ6lLMEiLv2vL_u-ixm7fOVJLj34hoR4Fu-ltFqs&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=WRoGF0SPcXDsyWgf8t_xZw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQUvyLowU3WIbekO7XtEhUW8dQQ7jQXvvsrW1bMfFLmGCw&oe=6B2DA14E",
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958104281_18397794982230114_8801431908032042519_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6V7wUkbHC18Q7kNvwGTjGHp&_nc_oc=AdoyXhaOC3jjUvOPXhemj69qviGR_--oUefJ1_qBfEgdyKJ9AxTv1fxreroALftL2KQ&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=wLRKvtjcAn5rOZKJ8GwwGw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVqTVFRpCxHCMlG5cqAZ5fnp2GOTyxL8s3QssErRcGbGQ&oe=6B331F8E",
   "score": 38.7,
   "score_parts": {
    "venue": 3.0,
@@ -9814,7 +10023,8 @@
    "instagram-promoter"
   ],
   "urls": [
-   "https://www.instagram.com/p/DhBYl4boVmf/"
+   "https://www.instagram.com/p/DhBYl4boVmf/",
+   "https://www.instagram.com/reel/DhLsItWod3r/"
   ],
   "handles": [],
   "posted": "2026-12-16T19:45+00:00",
@@ -12252,6 +12462,122 @@
   "status": "pubblicato"
  },
  {
+  "id": "2027-01-24-cafeteria",
+  "date": "2027-01-24",
+  "weekday": "domenica",
+  "start": null,
+  "end": null,
+  "fascia": "preserata",
+  "fascia_why": "tipo di evento: evento",
+  "scope": "zona",
+  "type": "evento",
+  "nightlife": false,
+  "party": "Dicembre: Chiuso",
+  "promoter_name": null,
+  "promoter_instagram": null,
+  "promoter_followers": null,
+  "headliner": null,
+  "guests": [],
+  "genre": null,
+  "genre_source": null,
+  "family": "Altro",
+  "venue": "Cafeteria",
+  "venue_known": true,
+  "address": "Viale Europa, 32, 24048 Treviolo BG",
+  "city": null,
+  "km": 4.0,
+  "venue_instagram": "cafeteriatreviolo",
+  "venue_type": "bar",
+  "venue_followers": 5490,
+  "capacity": 100,
+  "capacity_source": "stima",
+  "room": null,
+  "entry": null,
+  "price": null,
+  "tickets": null,
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958778008_18655650832009907_385200898029413211_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=3ot6dHcY2AwQ7kNvwFbzJoN&_nc_oc=AdqmaQ7o4w4wC3mRjWxw1924iiQleC3vsrS206KnSHP4iic3Asy1tIzJHwvhaBDbyZE&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7nxXU76fy8nqpOegE527Nw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVtC0cEHVzBR2za71ABGfdyeuC5UAMhh2M2wS0Cjzu9nw&oe=6B332C53",
+  "score": 37.0,
+  "score_parts": {
+   "promoter": 0.0,
+   "distance": 8.4,
+   "capacity": 1.7,
+   "venue_followers": 4.5
+  },
+  "confidence": 0.7,
+  "sources": [
+   "instagram-locale"
+  ],
+  "urls": [
+   "https://www.instagram.com/p/DhREcCQjwOa/"
+  ],
+  "handles": [],
+  "posted": "2026-12-24",
+  "lead_days": 31,
+  "day_note": null,
+  "in_posts": true,
+  "brand": null,
+  "first_seen": "2026-12-24",
+  "status": "pubblicato"
+ },
+ {
+  "id": "2027-01-25-cafeteria",
+  "date": "2027-01-25",
+  "weekday": "lunedì",
+  "start": null,
+  "end": null,
+  "fascia": "preserata",
+  "fascia_why": "tipo di evento: evento",
+  "scope": "zona",
+  "type": "evento",
+  "nightlife": false,
+  "party": "Dicembre: Chiuso",
+  "promoter_name": null,
+  "promoter_instagram": null,
+  "promoter_followers": null,
+  "headliner": null,
+  "guests": [],
+  "genre": null,
+  "genre_source": null,
+  "family": "Altro",
+  "venue": "Cafeteria",
+  "venue_known": true,
+  "address": "Viale Europa, 32, 24048 Treviolo BG",
+  "city": null,
+  "km": 4.0,
+  "venue_instagram": "cafeteriatreviolo",
+  "venue_type": "bar",
+  "venue_followers": 5490,
+  "capacity": 100,
+  "capacity_source": "stima",
+  "room": null,
+  "entry": null,
+  "price": null,
+  "tickets": null,
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958778008_18655650832009907_385200898029413211_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=3ot6dHcY2AwQ7kNvwFbzJoN&_nc_oc=AdqmaQ7o4w4wC3mRjWxw1924iiQleC3vsrS206KnSHP4iic3Asy1tIzJHwvhaBDbyZE&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7nxXU76fy8nqpOegE527Nw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVtC0cEHVzBR2za71ABGfdyeuC5UAMhh2M2wS0Cjzu9nw&oe=6B332C53",
+  "score": 37.0,
+  "score_parts": {
+   "promoter": 0.0,
+   "distance": 8.4,
+   "capacity": 1.7,
+   "venue_followers": 4.5
+  },
+  "confidence": 0.7,
+  "sources": [
+   "instagram-locale"
+  ],
+  "urls": [
+   "https://www.instagram.com/p/DhREcCQjwOa/"
+  ],
+  "handles": [],
+  "posted": "2026-12-24",
+  "lead_days": 32,
+  "day_note": null,
+  "in_posts": true,
+  "brand": null,
+  "first_seen": "2026-12-24",
+  "status": "pubblicato"
+ },
+ {
   "id": "2027-01-25-cineteatro_gavazzeni",
   "date": "2027-01-25",
   "weekday": "lunedì",
@@ -12307,6 +12633,64 @@
   "in_posts": true,
   "brand": null,
   "first_seen": "2026-12-22",
+  "status": "pubblicato"
+ },
+ {
+  "id": "2027-01-26-cafeteria",
+  "date": "2027-01-26",
+  "weekday": "martedì",
+  "start": null,
+  "end": null,
+  "fascia": "preserata",
+  "fascia_why": "tipo di evento: evento",
+  "scope": "zona",
+  "type": "evento",
+  "nightlife": false,
+  "party": "E Dom 27 Dicembre: Aperto",
+  "promoter_name": null,
+  "promoter_instagram": null,
+  "promoter_followers": null,
+  "headliner": null,
+  "guests": [],
+  "genre": null,
+  "genre_source": null,
+  "family": "Altro",
+  "venue": "Cafeteria",
+  "venue_known": true,
+  "address": "Viale Europa, 32, 24048 Treviolo BG",
+  "city": null,
+  "km": 4.0,
+  "venue_instagram": "cafeteriatreviolo",
+  "venue_type": "bar",
+  "venue_followers": 5490,
+  "capacity": 100,
+  "capacity_source": "stima",
+  "room": null,
+  "entry": null,
+  "price": null,
+  "tickets": null,
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958778008_18655650832009907_385200898029413211_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=3ot6dHcY2AwQ7kNvwFbzJoN&_nc_oc=AdqmaQ7o4w4wC3mRjWxw1924iiQleC3vsrS206KnSHP4iic3Asy1tIzJHwvhaBDbyZE&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7nxXU76fy8nqpOegE527Nw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVtC0cEHVzBR2za71ABGfdyeuC5UAMhh2M2wS0Cjzu9nw&oe=6B332C53",
+  "score": 37.0,
+  "score_parts": {
+   "promoter": 0.0,
+   "distance": 8.4,
+   "capacity": 1.7,
+   "venue_followers": 4.5
+  },
+  "confidence": 0.7,
+  "sources": [
+   "instagram-locale"
+  ],
+  "urls": [
+   "https://www.instagram.com/p/DhREcCQjwOa/"
+  ],
+  "handles": [],
+  "posted": "2026-12-24",
+  "lead_days": 33,
+  "day_note": null,
+  "in_posts": true,
+  "brand": null,
+  "first_seen": "2026-12-24",
   "status": "pubblicato"
  },
  {
@@ -12484,6 +12868,122 @@
   "in_posts": true,
   "brand": null,
   "first_seen": "2026-12-06",
+  "status": "pubblicato"
+ },
+ {
+  "id": "2027-01-28-cafeteria-main_room",
+  "date": "2027-01-28",
+  "weekday": "giovedì",
+  "start": null,
+  "end": null,
+  "fascia": "preserata",
+  "fascia_why": "tipo di evento: evento",
+  "scope": "zona",
+  "type": "evento",
+  "nightlife": false,
+  "party": "Dicembre: Aperto (Pranzo",
+  "promoter_name": null,
+  "promoter_instagram": null,
+  "promoter_followers": null,
+  "headliner": null,
+  "guests": [],
+  "genre": null,
+  "genre_source": null,
+  "family": "Altro",
+  "venue": "Cafeteria",
+  "venue_known": true,
+  "address": "Viale Europa, 32, 24048 Treviolo BG",
+  "city": null,
+  "km": 4.0,
+  "venue_instagram": "cafeteriatreviolo",
+  "venue_type": "bar",
+  "venue_followers": 5490,
+  "capacity": 100,
+  "capacity_source": "stima",
+  "room": "main room",
+  "entry": null,
+  "price": null,
+  "tickets": null,
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958778008_18655650832009907_385200898029413211_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=3ot6dHcY2AwQ7kNvwFbzJoN&_nc_oc=AdqmaQ7o4w4wC3mRjWxw1924iiQleC3vsrS206KnSHP4iic3Asy1tIzJHwvhaBDbyZE&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7nxXU76fy8nqpOegE527Nw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVtC0cEHVzBR2za71ABGfdyeuC5UAMhh2M2wS0Cjzu9nw&oe=6B332C53",
+  "score": 37.0,
+  "score_parts": {
+   "promoter": 0.0,
+   "distance": 8.4,
+   "capacity": 1.7,
+   "venue_followers": 4.5
+  },
+  "confidence": 0.7,
+  "sources": [
+   "instagram-locale"
+  ],
+  "urls": [
+   "https://www.instagram.com/p/DhREcCQjwOa/"
+  ],
+  "handles": [],
+  "posted": "2026-12-24",
+  "lead_days": 35,
+  "day_note": null,
+  "in_posts": true,
+  "brand": null,
+  "first_seen": "2026-12-24",
+  "status": "pubblicato"
+ },
+ {
+  "id": "2027-01-28-cafeteria-club_room",
+  "date": "2027-01-28",
+  "weekday": "giovedì",
+  "start": null,
+  "end": null,
+  "fascia": "preserata",
+  "fascia_why": "tipo di evento: evento",
+  "scope": "zona",
+  "type": "evento",
+  "nightlife": false,
+  "party": "Flag Extra)",
+  "promoter_name": null,
+  "promoter_instagram": null,
+  "promoter_followers": null,
+  "headliner": null,
+  "guests": [],
+  "genre": null,
+  "genre_source": null,
+  "family": "Altro",
+  "venue": "Cafeteria",
+  "venue_known": true,
+  "address": "Viale Europa, 32, 24048 Treviolo BG",
+  "city": null,
+  "km": 4.0,
+  "venue_instagram": "cafeteriatreviolo",
+  "venue_type": "bar",
+  "venue_followers": 5490,
+  "capacity": 100,
+  "capacity_source": "stima",
+  "room": "club room",
+  "entry": null,
+  "price": null,
+  "tickets": null,
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958778008_18655650832009907_385200898029413211_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=3ot6dHcY2AwQ7kNvwFbzJoN&_nc_oc=AdqmaQ7o4w4wC3mRjWxw1924iiQleC3vsrS206KnSHP4iic3Asy1tIzJHwvhaBDbyZE&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7nxXU76fy8nqpOegE527Nw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVtC0cEHVzBR2za71ABGfdyeuC5UAMhh2M2wS0Cjzu9nw&oe=6B332C53",
+  "score": 37.0,
+  "score_parts": {
+   "promoter": 0.0,
+   "distance": 8.4,
+   "capacity": 1.7,
+   "venue_followers": 4.5
+  },
+  "confidence": 0.7,
+  "sources": [
+   "instagram-locale"
+  ],
+  "urls": [
+   "https://www.instagram.com/p/DhREcCQjwOa/"
+  ],
+  "handles": [],
+  "posted": "2026-12-24",
+  "lead_days": 35,
+  "day_note": null,
+  "in_posts": true,
+  "brand": null,
+  "first_seen": "2026-12-24",
   "status": "pubblicato"
  },
  {
@@ -12798,6 +13298,122 @@
    "strongest_rival": "Druso @ Druso"
   },
   "first_seen": "2026-12-20",
+  "status": "pubblicato"
+ },
+ {
+  "id": "2027-01-31-cafeteria-main_room",
+  "date": "2027-01-31",
+  "weekday": "domenica",
+  "start": null,
+  "end": null,
+  "fascia": "preserata",
+  "fascia_why": "tipo di evento: evento",
+  "scope": "zona",
+  "type": "evento",
+  "nightlife": false,
+  "party": "Dicembre: Capodanno Glitter",
+  "promoter_name": null,
+  "promoter_instagram": null,
+  "promoter_followers": null,
+  "headliner": null,
+  "guests": [],
+  "genre": null,
+  "genre_source": null,
+  "family": "Altro",
+  "venue": "Cafeteria",
+  "venue_known": true,
+  "address": "Viale Europa, 32, 24048 Treviolo BG",
+  "city": null,
+  "km": 4.0,
+  "venue_instagram": "cafeteriatreviolo",
+  "venue_type": "bar",
+  "venue_followers": 5490,
+  "capacity": 100,
+  "capacity_source": "stima",
+  "room": "main room",
+  "entry": null,
+  "price": null,
+  "tickets": null,
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958778008_18655650832009907_385200898029413211_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=3ot6dHcY2AwQ7kNvwFbzJoN&_nc_oc=AdqmaQ7o4w4wC3mRjWxw1924iiQleC3vsrS206KnSHP4iic3Asy1tIzJHwvhaBDbyZE&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7nxXU76fy8nqpOegE527Nw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVtC0cEHVzBR2za71ABGfdyeuC5UAMhh2M2wS0Cjzu9nw&oe=6B332C53",
+  "score": 37.0,
+  "score_parts": {
+   "promoter": 0.0,
+   "distance": 8.4,
+   "capacity": 1.7,
+   "venue_followers": 4.5
+  },
+  "confidence": 0.7,
+  "sources": [
+   "instagram-locale"
+  ],
+  "urls": [
+   "https://www.instagram.com/p/DhREcCQjwOa/"
+  ],
+  "handles": [],
+  "posted": "2026-12-24",
+  "lead_days": 38,
+  "day_note": null,
+  "in_posts": true,
+  "brand": null,
+  "first_seen": "2026-12-24",
+  "status": "pubblicato"
+ },
+ {
+  "id": "2027-01-31-cafeteria-club_room",
+  "date": "2027-01-31",
+  "weekday": "domenica",
+  "start": null,
+  "end": null,
+  "fascia": "preserata",
+  "fascia_why": "tipo di evento: evento",
+  "scope": "zona",
+  "type": "evento",
+  "nightlife": false,
+  "party": "Champagne",
+  "promoter_name": null,
+  "promoter_instagram": null,
+  "promoter_followers": null,
+  "headliner": null,
+  "guests": [],
+  "genre": null,
+  "genre_source": null,
+  "family": "Altro",
+  "venue": "Cafeteria",
+  "venue_known": true,
+  "address": "Viale Europa, 32, 24048 Treviolo BG",
+  "city": null,
+  "km": 4.0,
+  "venue_instagram": "cafeteriatreviolo",
+  "venue_type": "bar",
+  "venue_followers": 5490,
+  "capacity": 100,
+  "capacity_source": "stima",
+  "room": "club room",
+  "entry": null,
+  "price": null,
+  "tickets": null,
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958778008_18655650832009907_385200898029413211_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=3ot6dHcY2AwQ7kNvwFbzJoN&_nc_oc=AdqmaQ7o4w4wC3mRjWxw1924iiQleC3vsrS206KnSHP4iic3Asy1tIzJHwvhaBDbyZE&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7nxXU76fy8nqpOegE527Nw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVtC0cEHVzBR2za71ABGfdyeuC5UAMhh2M2wS0Cjzu9nw&oe=6B332C53",
+  "score": 37.0,
+  "score_parts": {
+   "promoter": 0.0,
+   "distance": 8.4,
+   "capacity": 1.7,
+   "venue_followers": 4.5
+  },
+  "confidence": 0.7,
+  "sources": [
+   "instagram-locale"
+  ],
+  "urls": [
+   "https://www.instagram.com/p/DhREcCQjwOa/"
+  ],
+  "handles": [],
+  "posted": "2026-12-24",
+  "lead_days": 38,
+  "day_note": null,
+  "in_posts": true,
+  "brand": null,
+  "first_seen": "2026-12-24",
   "status": "pubblicato"
  },
  {

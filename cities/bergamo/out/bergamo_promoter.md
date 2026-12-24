@@ -1,13 +1,13 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 24/12/2026 09:24. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 24/12/2026 17:32. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 15/01 sono ancora quasi vuote.
 
 ## Le prossime sere da weekend più libere
 
 - **venerdì 25/12** · prefestivo (Santo Stefano): 7 serate, carico 395.0, manca Hip Hop / Trap
-- **giovedì 31/12** · Capodanno (veglione): 11 serate, carico 352.7
+- **giovedì 31/12** · Capodanno (veglione): 12 serate, carico 371.0
 - **venerdì 01/01** · festivo (Capodanno): 1 serate, carico 86.0, manca Hip Hop / Trap, Commerciale
 - **sabato 02/01**: 5 serate, carico 253.0, manca Hip Hop / Trap
 - **martedì 05/01** · prefestivo (Epifania): 1 serate, carico 32.7, manca House / Elettronica, Hip Hop / Trap
@@ -25,7 +25,7 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 15/01 sono a
 | 27/12 dom | tranquilla | 1 | 39.9 | 500 | House 1 | [House] Zero Club · Tba |
 | 29/12 mar | tranquilla | 1 | 32.5 | 500 | Commerciale 1 | [Commerciale] Baia del Re · Non E Ancora Finito |
 | 30/12 mer | media | 2 | 85.1 | 1350 | Commerciale 2 | [Commerciale 360] Zero Club · Please; [Commerciale] JClub |
-| 31/12 gio (Capodanno (veglione)) | piena | 11 | 352.7 | 2700 | House 4, Hip Hop 1, Commerciale 4, Altro 2 | [House] Zero Club · NØID; [Melodic House] Daste · utōpia w/ Andrea Vaccaro; [Afro / Reggaeton] Queen Club · Afrodylan |
+| 31/12 gio (Capodanno (veglione)) | piena | 12 | 371.0 | 2800 | House 5, Hip Hop 1, Commerciale 4, Altro 2 | [House] Zero Club · NØID; [Melodic House] Daste · utōpia w/ Andrea Vaccaro; [Afro / Reggaeton] Queen Club · Afrodylan |
 | 01/01 ven (festivo (Capodanno)) | media | 1 | 86.0 | 3000 | House 1 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999 |
 | 02/01 sab | media | 5 | 253.0 | 4300 | House 1, Commerciale 3, Altro 1 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999; [Afro / Reggaeton] Queen Club · Afrodylan; [Afro / Reggaeton] Druso (sala 1) · Afrodylan |
 | 05/01 mar (prefestivo (Epifania)) | libera | 1 | 32.7 | 300 | Commerciale 1 | [Revival / Commerciale] Druso · Si Torna Negli Anni '90! |
