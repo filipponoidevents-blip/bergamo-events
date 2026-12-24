@@ -1,18 +1,17 @@
 # Stato · Bergamo e dintorni
 
-Ultimo giro: 23/12/2026 19:27
+Ultimo giro: 24/12/2026 00:51
 
-- Eventi in arrivo: **218** (60 serate, 158 preserate, 0 grandi eventi fuori zona)
-- Locali in anagrafica: **491**, profili Instagram conosciuti: **1224**, seguiti: **269**
+- Eventi in arrivo: **210** (54 serate, 156 preserate, 0 grandi eventi fuori zona)
+- Locali in anagrafica: **494**, profili Instagram conosciuti: **1251**, seguiti: **270**
 - Da controllare (affidabilità bassa, non pubblicati): **0**
 
 ## Cosa è successo in questo giro
 
+- 1 locali nuovi scoperti da Instagram.
 - Lette le immagini di 10 post delle pagine scout.
 - xceed: 0 eventi letti.
 - dice: 0 eventi letti.
-- https://www.ecodibergamo.it/eventi/eppen/data/musica/2026/12/29/: HTTPSConnectionPool(host='www.ecodibergamo.it', port=443): Read timed out. (read timeout=30)
-- https://www.ecodibergamo.it/eventi/eppen/data/musica/2026/12/31/: HTTPSConnectionPool(host='www.ecodibergamo.it', port=443): Read timed out. (read timeout=30)
-- jsonld: 16 eventi letti.
+- jsonld: 22 eventi letti.
 - articles: 6 eventi letti.
 

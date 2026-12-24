@@ -1,6 +1,6 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 23/12/2026 19:27. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 24/12/2026 00:51. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 15/01 sono ancora quasi vuote.
 
@@ -19,7 +19,6 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 15/01 sono a
 
 | Data | Sera | Serate | Carico | Capienza impegnata | Generi | Le più forti |
 |---|---|---|---|---|---|---|
-| 23/12 mer | piena | 6 | 222.8 | 2300 | House 2, Commerciale 3, Altro 1 | [Tech House / Elettronica] Vibe Club · Kora Night w/ Marco Faraone; [Commerciale 360] Zero Club · Please; [Latino / Commerciale] Queen Club |
 | 24/12 gio (Vigilia di Natale) | media | 4 | 119.0 | 1150 | Commerciale 2, Altro 2 | [Commerciale 360] Zero Club · Please; [Afro] Sabbie Mobili (sala 2) · Andrea Zanetti - Jack Sparrow; Peperi - Ristorante, Pizzeria, Cocktail Bar |
 | 25/12 ven (prefestivo (Santo Stefano)) | media | 7 | 395.0 | 6150 | House 3, Commerciale 3, Altro 1 | [Hard Techno] Bolgia · Hidden Hell w/ VLADIMIR CAUCHEMAR; [Hard Techno] Zero Club · Hidden Hell w/ Purple Mash; Divina Music Bar · Miss DIVINA Fulvio Facchinetti |
 | 26/12 sab (festivo (Santo Stefano)) | piena | 11 | 491.2 | 8550 | House 3, Hip Hop 1, Commerciale 6, Altro 1 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999; Divina Music Bar · Miss DIVINA Fulvio Facchinetti; [Commerciale] Capogiro · Cheri |
