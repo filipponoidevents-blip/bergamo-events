@@ -1,6 +1,6 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-24T17:32",
+ "generated": "2026-12-24T23:20",
  "nights": [
   {
    "date": "2026-12-24",
@@ -49,14 +49,14 @@
    "weekday": "venerdì",
    "note": "prefestivo (Santo Stefano)",
    "weekend_like": true,
-   "events": 7,
-   "load": 395.0,
-   "level": "media",
-   "capacity_taken": 6150,
+   "events": 8,
+   "load": 444.4,
+   "level": "piena",
+   "capacity_taken": 7150,
    "by_family": {
     "House / Elettronica": 3,
     "Hip Hop / Trap": 0,
-    "Commerciale": 3,
+    "Commerciale": 4,
     "Altro": 1
    },
    "missing_families": [
@@ -95,14 +95,14 @@
    "weekday": "sabato",
    "note": "festivo (Santo Stefano)",
    "weekend_like": true,
-   "events": 11,
-   "load": 491.2,
+   "events": 12,
+   "load": 534.4,
    "level": "piena",
-   "capacity_taken": 8550,
+   "capacity_taken": 9550,
    "by_family": {
     "House / Elettronica": 3,
     "Hip Hop / Trap": 1,
-    "Commerciale": 6,
+    "Commerciale": 7,
     "Altro": 1
    },
    "missing_families": [],
@@ -139,23 +139,32 @@
    "weekday": "domenica",
    "note": null,
    "weekend_like": false,
-   "events": 1,
-   "load": 39.9,
-   "level": "tranquilla",
-   "capacity_taken": 500,
+   "events": 3,
+   "load": 130.8,
+   "level": "media",
+   "capacity_taken": 1700,
    "by_family": {
     "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
-    "Commerciale": 0,
+    "Commerciale": 2,
     "Altro": 0
    },
    "missing_families": [
-    "Hip Hop / Trap",
-    "Commerciale"
+    "Hip Hop / Trap"
    ],
    "top": [
     {
-     "title": "[House] Zero Club · Tba",
+     "title": "[Commerciale] Setai Club · Merci",
+     "score": 46.8,
+     "capacity": 700
+    },
+    {
+     "title": "[Commerciale] Bobadilla · Aperitivo Martini",
+     "score": 44.1,
+     "capacity": 500
+    },
+    {
+     "title": "[House] Zero Club · Viperrrnight",
      "score": 39.9,
      "capacity": 500
     }
@@ -673,7 +682,7 @@
    "weekend_like": true,
    "events": 1,
    "load": 50.0,
-   "level": "non ancora annunciata",
+   "level": "libera",
    "capacity_taken": 900,
    "by_family": {
     "House / Elettronica": 0,
@@ -701,7 +710,7 @@
    "weekend_like": false,
    "events": 0,
    "load": 0,
-   "level": "non ancora annunciata",
+   "level": "tranquilla",
    "capacity_taken": 0,
    "by_family": {
     "House / Elettronica": 0,
@@ -723,7 +732,7 @@
    "weekend_like": false,
    "events": 0,
    "load": 0,
-   "level": "non ancora annunciata",
+   "level": "tranquilla",
    "capacity_taken": 0,
    "by_family": {
     "House / Elettronica": 0,
@@ -745,7 +754,7 @@
    "weekend_like": false,
    "events": 0,
    "load": 0,
-   "level": "non ancora annunciata",
+   "level": "tranquilla",
    "capacity_taken": 0,
    "by_family": {
     "House / Elettronica": 0,
@@ -767,7 +776,7 @@
    "weekend_like": false,
    "events": 0,
    "load": 0,
-   "level": "non ancora annunciata",
+   "level": "tranquilla",
    "capacity_taken": 0,
    "by_family": {
     "House / Elettronica": 0,
@@ -789,7 +798,7 @@
    "weekend_like": false,
    "events": 0,
    "load": 0,
-   "level": "non ancora annunciata",
+   "level": "tranquilla",
    "capacity_taken": 0,
    "by_family": {
     "House / Elettronica": 0,
@@ -811,7 +820,7 @@
    "weekend_like": true,
    "events": 0,
    "load": 0,
-   "level": "non ancora annunciata",
+   "level": "libera",
    "capacity_taken": 0,
    "by_family": {
     "House / Elettronica": 0,
@@ -831,12 +840,12 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 1,
-   "load": 48.6,
-   "level": "non ancora annunciata",
-   "capacity_taken": 400,
+   "events": 2,
+   "load": 80.2,
+   "level": "media",
+   "capacity_taken": 600,
    "by_family": {
-    "House / Elettronica": 1,
+    "House / Elettronica": 2,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
     "Altro": 0
@@ -850,6 +859,11 @@
      "title": "[Techno / Trance] Oronero · Metempsicosi - Pagina ufficiale",
      "score": 48.6,
      "capacity": 400
+    },
+    {
+     "title": "[House] Oriocenter",
+     "score": 31.6,
+     "capacity": 200
     }
    ]
   },
@@ -860,7 +874,7 @@
    "weekend_like": false,
    "events": 1,
    "load": 40.2,
-   "level": "non ancora annunciata",
+   "level": "tranquilla",
    "capacity_taken": 900,
    "by_family": {
     "House / Elettronica": 0,
