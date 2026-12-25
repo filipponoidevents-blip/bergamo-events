@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-25T07:02",
+ "generated": "2026-12-25T16:06",
  "this_week": {
   "from": "2026-12-21",
   "to": "2026-12-27",
@@ -284,10 +284,10 @@
     ],
     "2026-12-26": [
      {
-      "line1": "Enter the Void @ Nikita",
-      "line2": "Commerciale 360",
+      "line1": "MASK OFF @ Nikita",
+      "line2": "Commerciale",
       "time": "00:00",
-      "score": 56.2,
+      "score": 67.2,
       "fascia": "serata",
       "family": "Commerciale"
      },
@@ -1212,14 +1212,6 @@
      "score": 49.8,
      "fascia": "preserata",
      "family": "Commerciale"
-    },
-    {
-     "line1": "Concerto Gospel Amazing Christmas @ Oratorio di Comenduno",
-     "line2": "live",
-     "time": "21:00",
-     "score": 13.6,
-     "fascia": "preserata",
-     "family": "Altro"
     }
    ]
   },
@@ -1820,10 +1812,10 @@
     ],
     "2026-12-26": [
      {
-      "line1": "Enter the Void @ Nikita",
-      "line2": "Commerciale 360",
+      "line1": "MASK OFF @ Nikita",
+      "line2": "Commerciale",
       "time": "00:00",
-      "score": 56.2,
+      "score": 67.2,
       "fascia": "serata",
       "family": "Commerciale"
      },
@@ -4599,7 +4591,8 @@
    "2027-01-15",
    "2027-01-16",
    "2027-01-23",
-   "2027-01-24"
+   "2027-01-24",
+   "2027-01-29"
   ],
   "serate_by_family": {
    "House / Elettronica": {
@@ -4647,6 +4640,16 @@
       "line2": "House",
       "time": "00:00",
       "score": 31.6,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     }
+    ],
+    "2027-01-29": [
+     {
+      "line1": "Druso",
+      "line2": "Disco / Revival",
+      "time": "22:00",
+      "score": 32.7,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -4778,14 +4781,6 @@
      "score": 49.8,
      "fascia": "preserata",
      "family": "Commerciale"
-    },
-    {
-     "line1": "Concerto Gospel Amazing Christmas @ Oratorio di Comenduno",
-     "line2": "live",
-     "time": "21:00",
-     "score": 13.6,
-     "fascia": "preserata",
-     "family": "Altro"
     }
    ],
    "2027-01-08": [
@@ -4833,6 +4828,14 @@
     }
    ],
    "2027-01-10": [
+    {
+     "line1": "Druso",
+     "line2": "Rock",
+     "time": "14:30",
+     "score": 49.8,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
     {
      "line1": "Bloom",
      "line2": "Rock / Pop",
@@ -4955,6 +4958,7 @@
    "@zapravka_music",
    "@aerea000",
    "@olivef__",
+   "@animazione",
    "@orobiaclimbing",
    "@utopia.direction",
    "@contributo",
@@ -4963,7 +4967,6 @@
    "@pasticceria_bar_lasirena",
    "@discoteca_queen",
    "@jolly_club_mantova_",
-   "@animazione",
    "@santeriamilano",
    "@santeriatoscana31",
    "@prenotazione",

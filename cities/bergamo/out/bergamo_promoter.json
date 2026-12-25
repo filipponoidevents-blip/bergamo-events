@@ -1,6 +1,6 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-25T07:02",
+ "generated": "2026-12-25T16:06",
  "nights": [
   {
    "date": "2026-12-25",
@@ -54,7 +54,7 @@
    "note": "festivo (Santo Stefano)",
    "weekend_like": true,
    "events": 12,
-   "load": 547.4,
+   "load": 558.4,
    "level": "piena",
    "capacity_taken": 9550,
    "by_family": {
@@ -71,14 +71,14 @@
      "capacity": 3000
     },
     {
+     "title": "[Commerciale] Nikita · MASK OFF",
+     "score": 67.2,
+     "capacity": 1000
+    },
+    {
      "title": "Divina Music Bar · Miss DIVINA Fulvio Facchinetti",
      "score": 60.6,
      "capacity": 950
-    },
-    {
-     "title": "[Commerciale 360] Nikita · Enter the Void",
-     "score": 56.2,
-     "capacity": 1000
     },
     {
      "title": "[Commerciale] Capogiro · Cheri",
@@ -860,7 +860,7 @@
    "weekend_like": false,
    "events": 0,
    "load": 0,
-   "level": "non ancora annunciata",
+   "level": "tranquilla",
    "capacity_taken": 0,
    "by_family": {
     "House / Elettronica": 0,
@@ -882,7 +882,7 @@
    "weekend_like": false,
    "events": 0,
    "load": 0,
-   "level": "non ancora annunciata",
+   "level": "tranquilla",
    "capacity_taken": 0,
    "by_family": {
     "House / Elettronica": 0,
@@ -904,7 +904,7 @@
    "weekend_like": false,
    "events": 0,
    "load": 0,
-   "level": "non ancora annunciata",
+   "level": "tranquilla",
    "capacity_taken": 0,
    "by_family": {
     "House / Elettronica": 0,
@@ -926,7 +926,7 @@
    "weekend_like": false,
    "events": 0,
    "load": 0,
-   "level": "non ancora annunciata",
+   "level": "tranquilla",
    "capacity_taken": 0,
    "by_family": {
     "House / Elettronica": 0,
@@ -946,22 +946,27 @@
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 0,
-   "load": 0,
-   "level": "non ancora annunciata",
-   "capacity_taken": 0,
+   "events": 1,
+   "load": 32.7,
+   "level": "libera",
+   "capacity_taken": 300,
    "by_family": {
-    "House / Elettronica": 0,
+    "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
     "Altro": 0
    },
    "missing_families": [
-    "House / Elettronica",
     "Hip Hop / Trap",
     "Commerciale"
    ],
-   "top": []
+   "top": [
+    {
+     "title": "[Disco / Revival] Druso",
+     "score": 32.7,
+     "capacity": 300
+    }
+   ]
   },
   {
    "date": "2027-01-30",
@@ -1282,22 +1287,27 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 0,
-   "load": 0,
+   "events": 1,
+   "load": 86.0,
    "level": "non ancora annunciata",
-   "capacity_taken": 0,
+   "capacity_taken": 3000,
    "by_family": {
-    "House / Elettronica": 0,
+    "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
     "Altro": 0
    },
    "missing_families": [
-    "House / Elettronica",
     "Hip Hop / Trap",
     "Commerciale"
    ],
-   "top": []
+   "top": [
+    {
+     "title": "[Techno, Hard Techno] Bolgia · Galactica Festival w/ Fantasm",
+     "score": 86.0,
+     "capacity": 3000
+    }
+   ]
   },
   {
    "date": "2027-02-14",
