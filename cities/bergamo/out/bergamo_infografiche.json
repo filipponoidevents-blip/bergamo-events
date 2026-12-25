@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-25T16:06",
+ "generated": "2026-12-25T21:40",
  "this_week": {
   "from": "2026-12-21",
   "to": "2026-12-27",
@@ -178,6 +178,14 @@
       "line2": "",
       "time": "00:00",
       "score": 60.6,
+      "fascia": "serata",
+      "family": "Altro"
+     },
+     {
+      "line1": "Noche Latina @ Thanka",
+      "line2": "Latin",
+      "time": "00:00",
+      "score": 40.9,
       "fascia": "serata",
       "family": "Altro"
      }
@@ -771,6 +779,14 @@
      "family": "Commerciale"
     },
     {
+     "line1": "LINEA",
+     "line2": "dj set",
+     "time": "14:00",
+     "score": 51.0,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Ink Club",
      "line2": "Rock",
      "time": "21:00",
@@ -828,7 +844,18 @@
     }
    ]
   },
-  "big_events": [],
+  "big_events": [
+   {
+    "date": "2026-12-25",
+    "line1": "Impulse Movement @ bluesquare",
+    "line2": "",
+    "time": "00:00",
+    "score": 33.0,
+    "fascia": "serata",
+    "family": "Altro",
+    "km": 48.7
+   }
+  ],
   "caption_handles": [
    "@zeroclub.bg",
    "@afrodylanofficial",
@@ -2586,6 +2613,14 @@
       "line2": "",
       "time": "00:00",
       "score": 60.6,
+      "fascia": "serata",
+      "family": "Altro"
+     },
+     {
+      "line1": "Noche Latina @ Thanka",
+      "line2": "Latin",
+      "time": "00:00",
+      "score": 40.9,
       "fascia": "serata",
       "family": "Altro"
      }
@@ -4389,6 +4424,14 @@
      "family": "Commerciale"
     },
     {
+     "line1": "LINEA",
+     "line2": "dj set",
+     "time": "14:00",
+     "score": 51.0,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Ink Club",
      "line2": "Rock",
      "time": "21:00",
@@ -4540,7 +4583,18 @@
     }
    ]
   },
-  "big_events": [],
+  "big_events": [
+   {
+    "date": "2026-12-25",
+    "line1": "Impulse Movement @ bluesquare",
+    "line2": "",
+    "time": "00:00",
+    "score": 33.0,
+    "fascia": "serata",
+    "family": "Altro",
+    "km": 48.7
+   }
+  ],
   "caption_handles": [
    "@zeroclub.bg",
    "@decibel_club",
@@ -4563,10 +4617,10 @@
    "@mint_lounge",
    "@daste_bergamo",
    "@cafeteriatreviolo",
+   "@thanka.official",
    "@afrodylanofficial",
    "@sommet_night",
    "@arya.lounge",
-   "@thanka.official",
    "@divinabergamo",
    "@missdivina1",
    "@galactica.festival",
@@ -4710,6 +4764,14 @@
       "line2": "Rock / Hard Techno",
       "time": "00:00",
       "score": 41.0,
+      "fascia": "serata",
+      "family": "Altro"
+     },
+     {
+      "line1": "Ink Club",
+      "line2": "Rock",
+      "time": "21:00",
+      "score": 29.7,
       "fascia": "serata",
       "family": "Altro"
      }
@@ -4947,8 +5009,10 @@
   "caption_handles": [
    "@drusobg",
    "@bloom_mezzago",
+   "@spettacolo",
    "@bolgia.official",
    "@afrodylanofficial",
+   "@contributo",
    "@circolinomalpensata_bergamo",
    "@galactica.festival",
    "@alignment__official",
@@ -4959,9 +5023,9 @@
    "@aerea000",
    "@olivef__",
    "@animazione",
+   "@inkclub_bergamo",
    "@orobiaclimbing",
    "@utopia.direction",
-   "@contributo",
    "@esperienza",
    "@laplazabg",
    "@pasticceria_bar_lasirena",
@@ -4972,9 +5036,7 @@
    "@prenotazione",
    "@pat_passiteatrali",
    "@protagonista",
-   "@about.rude",
-   "@amo_noise",
-   "@alternative"
+   "@about.rude"
   ],
   "hashtags": [
    "#bergamo",

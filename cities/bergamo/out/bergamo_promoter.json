@@ -1,21 +1,21 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-25T16:06",
+ "generated": "2026-12-25T21:40",
  "nights": [
   {
    "date": "2026-12-25",
    "weekday": "venerdì",
    "note": "prefestivo (Santo Stefano)",
    "weekend_like": true,
-   "events": 8,
-   "load": 454.6,
+   "events": 9,
+   "load": 495.5,
    "level": "piena",
-   "capacity_taken": 7150,
+   "capacity_taken": 8150,
    "by_family": {
     "House / Elettronica": 3,
     "Hip Hop / Trap": 0,
     "Commerciale": 4,
-    "Altro": 1
+    "Altro": 2
    },
    "missing_families": [
     "Hip Hop / Trap"
@@ -468,15 +468,15 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 2,
-   "load": 101.0,
+   "events": 3,
+   "load": 130.7,
    "level": "media",
-   "capacity_taken": 3900,
+   "capacity_taken": 4100,
    "by_family": {
     "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
-    "Altro": 1
+    "Altro": 2
    },
    "missing_families": [
     "Hip Hop / Trap",
@@ -492,6 +492,11 @@
      "title": "[Rock / Hard Techno] Bloom · RUDE",
      "score": 41.0,
      "capacity": 900
+    },
+    {
+     "title": "[Rock] Ink Club",
+     "score": 29.7,
+     "capacity": 200
     }
    ]
   },

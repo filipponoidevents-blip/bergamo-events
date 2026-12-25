@@ -1,6 +1,6 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 25/12/2026 16:06. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 25/12/2026 21:40. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 29/01 sono ancora quasi vuote.
 
@@ -19,7 +19,7 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 29/01 sono a
 
 | Data | Sera | Serate | Carico | Capienza impegnata | Generi | Le più forti |
 |---|---|---|---|---|---|---|
-| 25/12 ven (prefestivo (Santo Stefano)) | piena | 8 | 454.6 | 7150 | House 3, Commerciale 4, Altro 1 | [Hard Techno] Bolgia · Hidden Hell w/ VLADIMIR CAUCHEMAR; [Hard Techno] Zero Club · Hidden Hell w/ Purple Mash; Divina Music Bar · Miss DIVINA Fulvio Facchinetti |
+| 25/12 ven (prefestivo (Santo Stefano)) | piena | 9 | 495.5 | 8150 | House 3, Commerciale 4, Altro 2 | [Hard Techno] Bolgia · Hidden Hell w/ VLADIMIR CAUCHEMAR; [Hard Techno] Zero Club · Hidden Hell w/ Purple Mash; Divina Music Bar · Miss DIVINA Fulvio Facchinetti |
 | 26/12 sab (festivo (Santo Stefano)) | piena | 12 | 558.4 | 9550 | House 3, Hip Hop 1, Commerciale 7, Altro 1 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999; [Commerciale] Nikita · MASK OFF; Divina Music Bar · Miss DIVINA Fulvio Facchinetti |
 | 27/12 dom | media | 3 | 130.8 | 1700 | House 1, Commerciale 2 | [Commerciale] Setai Club · Merci; [Commerciale] Bobadilla · Aperitivo Martini; [House] Zero Club · Viperrrnight |
 | 29/12 mar | tranquilla | 1 | 32.5 | 500 | Commerciale 1 | [Commerciale] Baia del Re · Non E Ancora Finito |
@@ -29,7 +29,7 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 29/01 sono a
 | 02/01 sab | media | 5 | 253.0 | 4300 | House 1, Commerciale 3, Altro 1 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999; [Afro / Reggaeton] Queen Club · Afrodylan; [Afro / Reggaeton] Druso (sala 1) · Afrodylan |
 | 05/01 mar (prefestivo (Epifania)) | libera | 1 | 32.7 | 300 | Commerciale 1 | [Revival / Commerciale] Druso · Si Torna Negli Anni '90! |
 | 08/01 ven | libera | 0 | 0 | 0 | - | - |
-| 09/01 sab | media | 2 | 101.0 | 3900 | House 1, Altro 1 | [Techno] Bolgia; [Rock / Hard Techno] Bloom · RUDE |
+| 09/01 sab | media | 3 | 130.7 | 4100 | House 1, Altro 2 | [Techno] Bolgia; [Rock / Hard Techno] Bloom · RUDE; [Rock] Ink Club |
 | 15/01 ven | libera | 1 | 40.2 | 900 | Altro 1 | [Rock / Jazz] Bloom |
 | 16/01 sab | libera | 1 | 50.0 | 900 | Altro 1 | [Rock / Jazz] Bloom · Tutto De Andre’ w/ POLLIO |
 | 22/01 ven | libera | 0 | 0 | 0 | - | - |
