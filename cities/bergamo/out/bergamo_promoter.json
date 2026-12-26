@@ -1,6 +1,6 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-26T16:45",
+ "generated": "2026-12-26T20:30",
  "nights": [
   {
    "date": "2026-12-26",
@@ -137,7 +137,7 @@
    "note": null,
    "weekend_like": false,
    "events": 2,
-   "load": 85.1,
+   "load": 85.5,
    "level": "media",
    "capacity_taken": 1350,
    "by_family": {
@@ -153,7 +153,7 @@
    "top": [
     {
      "title": "[Commerciale 360] Zero Club · Please",
-     "score": 45.9,
+     "score": 46.3,
      "capacity": 500
     },
     {
@@ -169,7 +169,7 @@
    "note": "Capodanno (veglione)",
    "weekend_like": true,
    "events": 13,
-   "load": 385.7,
+   "load": 375.8,
    "level": "piena",
    "capacity_taken": 2850,
    "by_family": {
@@ -757,15 +757,15 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 2,
-   "load": 80.2,
+   "events": 3,
+   "load": 120.4,
    "level": "media",
-   "capacity_taken": 600,
+   "capacity_taken": 1500,
    "by_family": {
     "House / Elettronica": 2,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
-    "Altro": 0
+    "Altro": 1
    },
    "missing_families": [
     "Hip Hop / Trap",
@@ -776,6 +776,11 @@
      "title": "[Techno / Trance] Oronero · Metempsicosi - Pagina ufficiale",
      "score": 48.6,
      "capacity": 400
+    },
+    {
+     "title": "[Rock] Bloom · A Night",
+     "score": 40.2,
+     "capacity": 900
     },
     {
      "title": "[House] Oriocenter",

@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-26T16:45",
+ "generated": "2026-12-26T20:30",
  "this_week": {
   "from": "2026-12-21",
   "to": "2026-12-27",
@@ -689,6 +689,14 @@
      "family": "House / Elettronica"
     },
     {
+     "line1": "Into The Woods",
+     "line2": "dinner show",
+     "time": "00:00",
+     "score": 51.3,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "TALK @ Karma Lounge",
      "line2": "House",
      "time": "22:00",
@@ -713,18 +721,18 @@
      "family": "Commerciale"
     },
     {
-     "line1": "Keller Factory",
-     "line2": "live",
-     "time": "00:00",
-     "score": 42.9,
+     "line1": "Gnu Vision @ Sandrina Bergamo",
+     "line2": "dj set, DOA | Distilleria Italiana",
+     "time": "19:00",
+     "score": 43.6,
      "fascia": "preserata",
      "family": "Altro"
     },
     {
-     "line1": "Gnu Vision @ SALVO",
-     "line2": "dj set",
-     "time": "19:00",
-     "score": 42.1,
+     "line1": "Keller Factory",
+     "line2": "live",
+     "time": "00:00",
+     "score": 42.9,
      "fascia": "preserata",
      "family": "Altro"
     },
@@ -761,8 +769,16 @@
      "family": "Commerciale"
     },
     {
+     "line1": "Be Up",
+     "line2": "quiz",
+     "time": "00:00",
+     "score": 30.1,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Gnu Vision @ Ex Chiesa di San Pietro a Boccaleone",
-     "line2": "dj set, VIII. Deslumbre",
+     "line2": "dj set",
      "time": "19:00",
      "score": 27.2,
      "fascia": "preserata",
@@ -905,12 +921,12 @@
    "@talk.maf",
    "@kora__night",
    "@logic_otl",
+   "@beup_bergamo",
    "@kellerfactory_",
    "@bloom_mezzago",
    "@sabbiemobili_official",
    "@andre_sparrow",
-   "@gres_art_671",
-   "@ninfeasocialclub"
+   "@gres_art_671"
   ],
   "hashtags": [
    "#bergamo",
@@ -944,8 +960,8 @@
      {
       "line1": "Please @ Zero Club",
       "line2": "Commerciale 360",
-      "time": "00:00",
-      "score": 45.9,
+      "time": "23:30",
+      "score": 46.3,
       "fascia": "serata",
       "family": "Commerciale"
      },
@@ -1046,18 +1062,18 @@
       "family": "House / Elettronica"
      },
      {
-      "line1": "The Box @ Tassino Café",
-      "line2": "Melodic Techno",
-      "time": "00:00",
-      "score": 28.1,
-      "fascia": "serata",
-      "family": "House / Elettronica"
-     },
-     {
       "line1": "Cafeteria",
       "line2": "House / Commerciale",
       "time": "23:15",
       "score": 18.3,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
+      "line1": "The Box @ Ex Chiesa di San Pietro a Boccaleone",
+      "line2": "Melodic Techno",
+      "time": "00:00",
+      "score": 18.2,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -1164,6 +1180,14 @@
     }
    ],
    "2026-12-30": [
+    {
+     "line1": "Daste Bistro @ Daste",
+     "line2": "Pop",
+     "time": "21:00",
+     "score": 69.8,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
     {
      "line1": "NXT Station",
      "line2": "Elettronica / Disco",
@@ -1303,6 +1327,8 @@
    "@zapravka_music",
    "@aerea000",
    "@olivef__",
+   "@consumazione",
+   "@daste_bergamo",
    "@utopia.direction",
    "@discoteca_queen",
    "@laplazabg",
@@ -1312,12 +1338,10 @@
    "@zuccomiaomiao",
    "@please.nights",
    "@jclubbergamo",
-   "@noidfamilia",
-   "@daste_bergamo",
-   "@and.vcr",
-   "@lorenzobani_",
-   "@caledo__",
-   "@elettronica"
+   "@daste_bistro",
+   "@matteo_coluccia_universe",
+   "@francesbelmonte_",
+   "@albeelongoni_"
   ],
   "hashtags": [
    "#bergamo",
@@ -1971,8 +1995,8 @@
      {
       "line1": "Please @ Zero Club",
       "line2": "Commerciale 360",
-      "time": "00:00",
-      "score": 45.9,
+      "time": "23:30",
+      "score": 46.3,
       "fascia": "serata",
       "family": "Commerciale"
      },
@@ -2437,18 +2461,18 @@
       "family": "House / Elettronica"
      },
      {
-      "line1": "The Box @ Tassino Café",
-      "line2": "Melodic Techno",
-      "time": "00:00",
-      "score": 28.1,
-      "fascia": "serata",
-      "family": "House / Elettronica"
-     },
-     {
       "line1": "Cafeteria",
       "line2": "House / Commerciale",
       "time": "23:15",
       "score": 18.3,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
+      "line1": "The Box @ Ex Chiesa di San Pietro a Boccaleone",
+      "line2": "Melodic Techno",
+      "time": "00:00",
+      "score": 18.2,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -4378,6 +4402,14 @@
      "family": "House / Elettronica"
     },
     {
+     "line1": "Into The Woods",
+     "line2": "dinner show",
+     "time": "00:00",
+     "score": 51.3,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "TALK @ Karma Lounge",
      "line2": "House",
      "time": "22:00",
@@ -4402,18 +4434,18 @@
      "family": "Commerciale"
     },
     {
-     "line1": "Keller Factory",
-     "line2": "live",
-     "time": "00:00",
-     "score": 42.9,
+     "line1": "Gnu Vision @ Sandrina Bergamo",
+     "line2": "dj set, DOA | Distilleria Italiana",
+     "time": "19:00",
+     "score": 43.6,
      "fascia": "preserata",
      "family": "Altro"
     },
     {
-     "line1": "Gnu Vision @ SALVO",
-     "line2": "dj set",
-     "time": "19:00",
-     "score": 42.1,
+     "line1": "Keller Factory",
+     "line2": "live",
+     "time": "00:00",
+     "score": 42.9,
      "fascia": "preserata",
      "family": "Altro"
     },
@@ -4450,8 +4482,16 @@
      "family": "Commerciale"
     },
     {
+     "line1": "Be Up",
+     "line2": "quiz",
+     "time": "00:00",
+     "score": 30.1,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Gnu Vision @ Ex Chiesa di San Pietro a Boccaleone",
-     "line2": "dj set, VIII. Deslumbre",
+     "line2": "dj set",
      "time": "19:00",
      "score": 27.2,
      "fascia": "preserata",
@@ -4586,6 +4626,14 @@
    ],
    "2026-12-30": [
     {
+     "line1": "Daste Bistro @ Daste",
+     "line2": "Pop",
+     "time": "21:00",
+     "score": 69.8,
+     "fascia": "preserata",
+     "family": "Commerciale"
+    },
+    {
      "line1": "NXT Station",
      "line2": "Elettronica / Disco",
      "time": "16:30",
@@ -4675,8 +4723,8 @@
   ],
   "caption_handles": [
    "@zeroclub.bg",
-   "@decibel_club",
    "@consumazione",
+   "@decibel_club",
    "@discoteca_queen",
    "@prenotazione",
    "@vibetheclub",
@@ -4691,9 +4739,9 @@
    "@kellerfactory_",
    "@baiadelrebrignano",
    "@sabbiemobili_official",
+   "@daste_bergamo",
    "@nikita__land",
    "@mint_lounge",
-   "@daste_bergamo",
    "@cafeteriatreviolo",
    "@arya.lounge",
    "@thanka.official",
@@ -4870,6 +4918,16 @@
       "line2": "Rock / Jazz, POLLIO",
       "time": "00:00",
       "score": 50.0,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
+    "2027-01-23": [
+     {
+      "line1": "A Night @ Bloom",
+      "line2": "Rock",
+      "time": "00:00",
+      "score": 40.2,
       "fascia": "serata",
       "family": "Altro"
      }
@@ -5053,6 +5111,16 @@
      "family": "Altro"
     }
    ],
+   "2027-01-22": [
+    {
+     "line1": "Quei Bravi Ragazzi",
+     "line2": "Rock",
+     "time": "22:00",
+     "score": 27.2,
+     "fascia": "preserata",
+     "family": "Altro"
+    }
+   ],
    "2027-01-23": [
     {
      "line1": "Circolino della Malpensata",
@@ -5136,6 +5204,7 @@
    "@orobiaclimbing",
    "@utopia.direction",
    "@esperienza",
+   "@quei_bravi_ragazzi_bg",
    "@laplazabg",
    "@pasticceria_bar_lasirena",
    "@discoteca_queen",
@@ -5143,8 +5212,7 @@
    "@santeriamilano",
    "@santeriatoscana31",
    "@prenotazione",
-   "@pat_passiteatrali",
-   "@protagonista"
+   "@pat_passiteatrali"
   ],
   "hashtags": [
    "#bergamo",

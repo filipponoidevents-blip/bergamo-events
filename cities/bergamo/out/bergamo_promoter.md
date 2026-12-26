@@ -1,6 +1,6 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 26/12/2026 16:45. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 26/12/2026 20:30. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 29/01 sono ancora quasi vuote.
 
@@ -12,7 +12,7 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 29/01 sono a
 - **venerdì 15/01**: 1 serate, carico 40.2, manca House / Elettronica, Hip Hop / Trap, Commerciale
 - **sabato 16/01**: 1 serate, carico 50.0, manca House / Elettronica, Hip Hop / Trap, Commerciale
 - **venerdì 22/01**: 0 serate, carico 0, manca House / Elettronica, Hip Hop / Trap, Commerciale
-- **sabato 23/01**: 2 serate, carico 80.2, manca Hip Hop / Trap, Commerciale
+- **sabato 23/01**: 3 serate, carico 120.4, manca Hip Hop / Trap, Commerciale
 - **venerdì 29/01**: 1 serate, carico 32.7, manca Hip Hop / Trap, Commerciale
 
 ## Sera per sera
@@ -22,8 +22,8 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 29/01 sono a
 | 26/12 sab (festivo (Santo Stefano)) | piena | 12 | 558.4 | 9550 | House 3, Hip Hop 1, Commerciale 7, Altro 1 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999; [Commerciale] Nikita · MASK OFF; Divina Music Bar · Miss DIVINA Fulvio Facchinetti |
 | 27/12 dom | media | 3 | 130.8 | 1700 | House 1, Commerciale 2 | [Commerciale] Setai Club · Merci; [Commerciale] Bobadilla · Aperitivo Martini; [House] Zero Club · Viperrrnight |
 | 29/12 mar | tranquilla | 1 | 32.5 | 500 | Commerciale 1 | [Commerciale] Baia del Re · Non E Ancora Finito |
-| 30/12 mer | media | 2 | 85.1 | 1350 | Commerciale 2 | [Commerciale 360] Zero Club · Please; [Commerciale] JClub |
-| 31/12 gio (Capodanno (veglione)) | piena | 13 | 385.7 | 2850 | House 5, Hip Hop 1, Commerciale 4, Altro 3 | [House] Zero Club · NØID; [Melodic House] Daste · utōpia w/ Andrea Vaccaro; [Afro / Reggaeton] Queen Club · Afrodylan |
+| 30/12 mer | media | 2 | 85.5 | 1350 | Commerciale 2 | [Commerciale 360] Zero Club · Please; [Commerciale] JClub |
+| 31/12 gio (Capodanno (veglione)) | piena | 13 | 375.8 | 2850 | House 5, Hip Hop 1, Commerciale 4, Altro 3 | [House] Zero Club · NØID; [Melodic House] Daste · utōpia w/ Andrea Vaccaro; [Afro / Reggaeton] Queen Club · Afrodylan |
 | 01/01 ven (festivo (Capodanno)) | media | 1 | 86.0 | 3000 | House 1 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999 |
 | 02/01 sab | media | 5 | 253.0 | 4300 | House 1, Commerciale 3, Altro 1 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999; [Afro / Reggaeton] Queen Club · Afrodylan; [Afro / Reggaeton] Druso (sala 1) · Afrodylan |
 | 05/01 mar (prefestivo (Epifania)) | libera | 1 | 32.7 | 300 | Commerciale 1 | [Revival / Commerciale] Druso · Si Torna Negli Anni '90! |
@@ -32,6 +32,6 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 29/01 sono a
 | 15/01 ven | libera | 1 | 40.2 | 900 | Altro 1 | [Rock / Jazz] Bloom |
 | 16/01 sab | libera | 1 | 50.0 | 900 | Altro 1 | [Rock / Jazz] Bloom · Tutto De Andre’ w/ POLLIO |
 | 22/01 ven | libera | 0 | 0 | 0 | - | - |
-| 23/01 sab | media | 2 | 80.2 | 600 | House 2 | [Techno / Trance] Oronero · Metempsicosi - Pagina ufficiale; [House] Oriocenter |
+| 23/01 sab | media | 3 | 120.4 | 1500 | House 2, Altro 1 | [Techno / Trance] Oronero · Metempsicosi - Pagina ufficiale; [Rock] Bloom · A Night; [House] Oriocenter |
 | 24/01 dom | tranquilla | 1 | 40.2 | 900 | Altro 1 | [Rock / Jazz] Bloom · Anime Del Fiume |
 | 29/01 ven | libera | 1 | 32.7 | 300 | House 1 | [Disco / Revival] Druso |
