@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nightlife//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Grandi eventi · fuori Bergamo e dintorni
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT2H
+BEGIN:VEVENT
+UID:2026-12-25-bluesquare@nightlife-bergamo
+DTSTAMP:20261226T164524Z
+DTSTART;VALUE=DATE:20261225
+SUMMARY:bluesquare · Impulse Movement
+LOCATION:bluesquare\, via Tortona 33\, Milan
+DESCRIPTION:SERATA · voto 33.0/100\ngrande evento\n📍 via Tortona 33\, 
+ Milan (48.7 km)\nLocale: @bluesquare.milano\nPromoter: @impulse.mvt\nhttp
+ s://www.instagram.com/reel/DgUv3i8utiI/\nhttps://www.instagram.com/p/DhSz
+ gPTlRXp/
+CATEGORIES:SERATA,Altro
+URL:https://www.instagram.com/reel/DgUv3i8utiI/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-santeria_toscana_31@nightlife-bergamo
+DTSTAMP:20261226T164524Z
+DTSTART;VALUE=DATE:20270108
+SUMMARY:[Hip Hop] Santeria Toscana 31 · Santeria Toscana 31 w/ Anna
+LOCATION:Santeria Toscana 31\, Viale Toscana\, 31\, 20136 Milano MI
+DESCRIPTION:SERATA · voto 51.5/100\ngrande evento\n📍 Viale Toscana\, 3
+ 1\, 20136 Milano MI (47.3 km)\nLocale: @santeriamilano\nPromoter: @santer
+ iatoscana31\nOspiti: Anna\, prenotazione\nhttps://www.instagram.com/p/DhF
+ 2RCEtALJ/\nhttps://www.instagram.com/p/DhF2joAtMmC/
+CATEGORIES:SERATA,Hip Hop / Trap
+URL:https://www.instagram.com/p/DhF2RCEtALJ/
+END:VEVENT
+END:VCALENDAR
