@@ -1,6 +1,6 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 25/12/2026 21:40. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 26/12/2026 02:43. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 29/01 sono ancora quasi vuote.
 
@@ -19,7 +19,6 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 29/01 sono a
 
 | Data | Sera | Serate | Carico | Capienza impegnata | Generi | Le più forti |
 |---|---|---|---|---|---|---|
-| 25/12 ven (prefestivo (Santo Stefano)) | piena | 9 | 495.5 | 8150 | House 3, Commerciale 4, Altro 2 | [Hard Techno] Bolgia · Hidden Hell w/ VLADIMIR CAUCHEMAR; [Hard Techno] Zero Club · Hidden Hell w/ Purple Mash; Divina Music Bar · Miss DIVINA Fulvio Facchinetti |
 | 26/12 sab (festivo (Santo Stefano)) | piena | 12 | 558.4 | 9550 | House 3, Hip Hop 1, Commerciale 7, Altro 1 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999; [Commerciale] Nikita · MASK OFF; Divina Music Bar · Miss DIVINA Fulvio Facchinetti |
 | 27/12 dom | media | 3 | 130.8 | 1700 | House 1, Commerciale 2 | [Commerciale] Setai Club · Merci; [Commerciale] Bobadilla · Aperitivo Martini; [House] Zero Club · Viperrrnight |
 | 29/12 mar | tranquilla | 1 | 32.5 | 500 | Commerciale 1 | [Commerciale] Baia del Re · Non E Ancora Finito |

@@ -48533,6 +48533,74 @@
   "venue_type": "club",
   "weekday": "venerdì"
  },
+ "2026-12-26-arya_lounge": {
+  "address": "Via Balilla, 66, 24058 Romano di Lombardia BG",
+  "brand": null,
+  "capacity": 50,
+  "capacity_source": "stima",
+  "city": null,
+  "competition": {
+   "capacity_same_night": 3450,
+   "events_same_night": 11,
+   "same_family": 4,
+   "strongest_rival": "NXT Station @ NXT Station"
+  },
+  "confidence": 0.9,
+  "date": "2026-12-26",
+  "day_note": "festivo (Santo Stefano)",
+  "end": null,
+  "entry": "a pagamento",
+  "family": "Commerciale",
+  "fascia": "preserata",
+  "fascia_why": "locale di solito preserata",
+  "first_seen": "2026-12-26",
+  "genre": "Commerciale",
+  "genre_source": "promoter (conoscenze)",
+  "guests": [],
+  "handles": [
+   "miumiuu_official_"
+  ],
+  "headliner": null,
+  "id": "2026-12-26-arya_lounge",
+  "image": "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m86/AQM1owyf8n37eMlnTK6lLUe-mP2HulR6A6iel33_1gwLk19SrZEsQIgQIetQka5Yn__SjBPXZ2fyyujc6TpEZhEAUG4EKfTBtuPkG9g.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=R0xIBsJ8ey4Q7kNvwE7fGzz&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjI1Njc3MjAzNTI3ODE1MiwiYXNzZXRfYWdlX2RheXMiOjMsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjoxMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=6c7ee290c997f8bd&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82OTNENkQ1QjgyODU0MEE2OTZFMjYxNTdFQzM3OUI2Q192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0I2MEMxMTQyREJCODQyMEU4MERCQkE4Q0U2NTZEMkMwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaQ1YP4taGCCBUCKAJDMywXQCchysCDEm8YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=axp2E_1Gmm_tZ4MRkT6swg&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U3ILZ7a96Xte_d2vmy0GbWG0qfE8vIz7KJO2dcPd86ggX_XgEpsCU6t1q6nCrgmt-olJqpNmwwzbF4KDvuCs-dkNLX-ux_O1z1SsypznevX4p9sDfL7UNfYM79RnZdYNDCTX&oh=00_AQUe4JPHQZLRbFkCATjWP_1MlrDGnqu1D1Ke-VqFy4tmaA&oe=6B30F72C",
+  "in_posts": true,
+  "km": 20.2,
+  "lead_days": 4,
+  "nightlife": true,
+  "party": "MiuMiuu",
+  "posted": "2026-12-22T19:22+00:00",
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": "miu.miuu_official_",
+  "promoter_name": "MiuMiuu",
+  "rank_in_night": 12,
+  "room": null,
+  "scope": "zona",
+  "score": 13.8,
+  "score_parts": {
+   "capacity": 0.0,
+   "distance": 1.9,
+   "promoter": 0.0,
+   "venue_followers": 3.0
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": null,
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "dj set",
+  "urls": [
+   "https://www.instagram.com/reel/DhQyrVEqbwM/",
+   "https://www.instagram.com/reel/DhTKe8fmZdi/"
+  ],
+  "venue": "Arya Lounge",
+  "venue_followers": 2489,
+  "venue_instagram": "arya.lounge",
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "sabato"
+ },
  "2026-12-26-baia_del_re": {
   "address": "Via Cologno 22, Brignano Gera d'Adda",
   "brand": null,
@@ -49105,10 +49173,10 @@
     "name": "coreografie"
    },
    {
-    "followers": null,
+    "followers": 165,
     "instagram": "spettacolo",
     "level": null,
-    "name": "spettacolo"
+    "name": "SpettacoloSalvador"
    }
   ],
   "handles": [
@@ -49165,9 +49233,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 3250,
-   "events_same_night": 10,
-   "same_family": 3,
+   "capacity_same_night": 3300,
+   "events_same_night": 11,
+   "same_family": 4,
    "strongest_rival": "NXT Station @ NXT Station"
   },
   "confidence": 0.95,
@@ -49237,9 +49305,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 3250,
-   "events_same_night": 10,
-   "same_family": 3,
+   "capacity_same_night": 3300,
+   "events_same_night": 11,
+   "same_family": 4,
    "strongest_rival": "NXT Station @ NXT Station"
   },
   "confidence": 0.95,
@@ -49378,8 +49446,8 @@
   "capacity_source": "stima",
   "city": "Ranica",
   "competition": {
-   "capacity_same_night": 3150,
-   "events_same_night": 10,
+   "capacity_same_night": 3200,
+   "events_same_night": 11,
    "same_family": 4,
    "strongest_rival": "NXT Station @ NXT Station"
   },
@@ -49592,8 +49660,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 2950,
-   "events_same_night": 10,
+   "capacity_same_night": 3000,
+   "events_same_night": 11,
    "same_family": 1,
    "strongest_rival": "NXT Station @ NXT Station"
   },
@@ -49667,8 +49735,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 3050,
-   "events_same_night": 10,
+   "capacity_same_night": 3100,
+   "events_same_night": 11,
    "same_family": 4,
    "strongest_rival": "NXT Station @ NXT Station"
   },
@@ -49732,8 +49800,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 3400,
-   "events_same_night": 10,
+   "capacity_same_night": 3450,
+   "events_same_night": 11,
    "same_family": 4,
    "strongest_rival": "NXT Station @ NXT Station"
   },
@@ -49752,7 +49820,7 @@
   "handles": [],
   "headliner": null,
   "id": "2026-12-26-la_plaza-pre",
-  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958517574_18412280737207532_1086524923827643522_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ei7Vz96Pj2cQ7kNvwEs0lqw&_nc_oc=Adp8XfP42H2LwJQRCHJT4eeELBIDV72prFxU3_JcwE9B6pK0UIu4INKn-q0lFItpYCc&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=PcQ1HCovhbPtc4Wkd-iO6Q&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQW7B_n1WC1TgdOydmNQ51R3HM95HgTjFYWArN2f-6QCZA&oe=6B300504",
+  "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/958517574_18412280737207532_1086524923827643522_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=71wzawXUQvAQ7kNvwG2zFXm&_nc_oc=Adppv2M1xMgh7uYCFRentyD1JdLQtvdLb3lVM-1OKiegzOalhIVonJo9QOVTqMu5yQY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=q-7Lj2GCosCXz8hjZcMO7g&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVlwKp7tdCdXtAGOVTJwl_OKK3O1JjWzmK_LQLPEptzSQ&oe=6B3512C4",
   "in_posts": true,
   "km": 3.1,
   "lead_days": 4,
@@ -49784,7 +49852,7 @@
    "https://www.instagram.com/p/DhPZEdcoj3W/"
   ],
   "venue": "La Plaza",
-  "venue_followers": 4276,
+  "venue_followers": 4277,
   "venue_instagram": "laplazabg",
   "venue_known": true,
   "venue_type": "bar",
@@ -49797,9 +49865,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 3250,
-   "events_same_night": 10,
-   "same_family": 3,
+   "capacity_same_night": 3300,
+   "events_same_night": 11,
+   "same_family": 4,
    "strongest_rival": "NXT Station @ NXT Station"
   },
   "confidence": 0.9,
@@ -50057,8 +50125,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 2450,
-   "events_same_night": 10,
+   "capacity_same_night": 2500,
+   "events_same_night": 11,
    "same_family": 4,
    "strongest_rival": "utōpia @ Tassino Café"
   },
@@ -50249,8 +50317,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 3350,
-   "events_same_night": 10,
+   "capacity_same_night": 3400,
+   "events_same_night": 11,
    "same_family": 4,
    "strongest_rival": "NXT Station @ NXT Station"
   },
@@ -50314,9 +50382,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 3050,
-   "events_same_night": 10,
-   "same_family": 3,
+   "capacity_same_night": 3100,
+   "events_same_night": 11,
+   "same_family": 4,
    "strongest_rival": "NXT Station @ NXT Station"
   },
   "confidence": 0.95,
@@ -50460,8 +50528,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 3350,
-   "events_same_night": 10,
+   "capacity_same_night": 3400,
+   "events_same_night": 11,
    "same_family": 1,
    "strongest_rival": "NXT Station @ NXT Station"
   },
@@ -50825,7 +50893,7 @@
   "competition": {
    "capacity_same_night": 2950,
    "events_same_night": 9,
-   "same_family": 5,
+   "same_family": 4,
    "strongest_rival": "NXT Station @ NXT Station"
   },
   "confidence": 0.8,
@@ -51153,7 +51221,7 @@
   "competition": {
    "capacity_same_night": 2950,
    "events_same_night": 9,
-   "same_family": 5,
+   "same_family": 4,
    "strongest_rival": "NXT Station @ NXT Station"
   },
   "confidence": 0.8,
@@ -51485,7 +51553,7 @@
   "competition": {
    "capacity_same_night": 2950,
    "events_same_night": 9,
-   "same_family": 5,
+   "same_family": 4,
    "strongest_rival": "NXT Station @ NXT Station"
   },
   "confidence": 0.9,
@@ -51569,10 +51637,10 @@
   "genre_source": "promoter (conoscenze)",
   "guests": [
    {
-    "followers": null,
+    "followers": 165,
     "instagram": "spettacolo",
     "level": null,
-    "name": "spettacolo"
+    "name": "SpettacoloSalvador"
    },
    {
     "followers": null,
@@ -51643,7 +51711,7 @@
   "competition": {
    "capacity_same_night": 2850,
    "events_same_night": 9,
-   "same_family": 5,
+   "same_family": 4,
    "strongest_rival": "NXT Station @ NXT Station"
   },
   "confidence": 0.95,
@@ -51726,7 +51794,7 @@
   "competition": {
    "capacity_same_night": 2850,
    "events_same_night": 9,
-   "same_family": 5,
+   "same_family": 1,
    "strongest_rival": "NXT Station @ NXT Station"
   },
   "confidence": 0.95,
@@ -51734,12 +51802,12 @@
   "day_note": null,
   "end": null,
   "entry": null,
-  "family": "Altro",
+  "family": "House / Elettronica",
   "fascia": "preserata",
   "fascia_why": "inizia alle 14:00",
   "first_seen": "2026-12-25",
-  "genre": null,
-  "genre_source": null,
+  "genre": "House",
+  "genre_source": "locale (abitudine)",
   "guests": [
    {
     "followers": null,
@@ -51997,7 +52065,7 @@
   "competition": {
    "capacity_same_night": 2500,
    "events_same_night": 9,
-   "same_family": 0,
+   "same_family": 1,
    "strongest_rival": "NXT Station @ NXT Station"
   },
   "confidence": 0.95,
@@ -52125,7 +52193,7 @@
   "competition": {
    "capacity_same_night": 2050,
    "events_same_night": 9,
-   "same_family": 5,
+   "same_family": 4,
    "strongest_rival": "Tributo a Michael Jackson @ Daste"
   },
   "confidence": 0.75,
@@ -52301,6 +52369,64 @@
   "venue": "Teatro Sociale, Citta Alta",
   "venue_followers": null,
   "venue_instagram": null,
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "domenica"
+ },
+ "2026-12-27-trex_ristoforno_caffe": {
+  "address": "Via Mauro Gavazzeni, 39, 24125 Bergamo BG",
+  "brand": null,
+  "capacity": 100,
+  "capacity_source": "stima",
+  "city": null,
+  "confidence": 0.65,
+  "date": "2026-12-27",
+  "day_note": null,
+  "end": null,
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "tipo di evento: evento",
+  "first_seen": "2026-12-26",
+  "genre": null,
+  "genre_source": null,
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2026-12-27-trex_ristoforno_caffe",
+  "image": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/938745866_1780545987169920_2957277380701771989_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6j3MB1M5dkwQ7kNvwFr2M9I&_nc_oc=AdqCc-iITvRoX_pW6GybPUgWYb9OBpvPXI9g8bOXVsnuy1Uy56tWTCMqsAHI6yqQZdE&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=T4Qg8n2wTPa6XAGh-yt74w&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWt6VeXxPiMxguhfzjNs3M16bs9511AE4f9kd6HLExh8w&oe=6B34FE10",
+  "in_posts": true,
+  "km": 1.1,
+  "lead_days": 5,
+  "nightlife": false,
+  "party": "TREX",
+  "posted": "2026-12-22T10:00+00:00",
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "room": null,
+  "scope": "zona",
+  "score": 40.6,
+  "score_parts": {
+   "capacity": 1.7,
+   "distance": 9.6,
+   "promoter": 0.0,
+   "venue_followers": 4.7
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": null,
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "evento",
+  "urls": [
+   "https://www.instagram.com/p/DhPyc5QjSOo/"
+  ],
+  "venue": "Trex Ristoforno caffe",
+  "venue_followers": 6021,
+  "venue_instagram": "trexristofornocaffe",
   "venue_known": true,
   "venue_type": "bar",
   "weekday": "domenica"
@@ -53147,6 +53273,65 @@
   "venue": "Al Tabarin",
   "venue_followers": 864,
   "venue_instagram": "al_tabarin",
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "giovedì"
+ },
+ "2026-12-31-arya_lounge": {
+  "address": "Via Balilla, 66, 24058 Romano di Lombardia BG",
+  "brand": null,
+  "capacity": 50,
+  "capacity_source": "stima",
+  "city": null,
+  "confidence": 0.95,
+  "date": "2026-12-31",
+  "day_note": "Capodanno (veglione)",
+  "end": null,
+  "entry": "a pagamento",
+  "family": "Hip Hop / Trap",
+  "fascia": "serata",
+  "fascia_why": "inizia dopo mezzanotte (00:00)",
+  "first_seen": "2026-12-26",
+  "genre": "Trap / Hip Hop",
+  "genre_source": "locale (abitudine)",
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2026-12-31-arya_lounge",
+  "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/958686274_17921985345513946_1154244527311184202_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=IC-a8dGYdHoQ7kNvwHvs8Gl&_nc_oc=AdqbRuFLgcAVrO0EFMh3F49sYPL83QHMhJifeen9s-ch6nj_pw-bxN-5vPfsWlhVpWc&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=axp2E_1Gmm_tZ4MRkT6swg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWSp2PGaBeTogy56RVxzzWilboSTrtRzlOhS8U6zckEeg&oe=6B350FA5",
+  "in_posts": true,
+  "km": 20.2,
+  "lead_days": 7,
+  "nightlife": false,
+  "party": null,
+  "posted": "2026-12-24T14:15+00:00",
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "room": null,
+  "scope": "zona",
+  "score": 13.5,
+  "score_parts": {
+   "capacity": 0.0,
+   "guest": 0.0,
+   "promoter": 0.0,
+   "venue": 3,
+   "venue_followers": 3.0
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": "00:00",
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "evento",
+  "urls": [
+   "https://www.instagram.com/p/DhVWwC4KdX6/"
+  ],
+  "venue": "Arya Lounge",
+  "venue_followers": 2489,
+  "venue_instagram": "arya.lounge",
   "venue_known": true,
   "venue_type": "bar",
   "weekday": "giovedì"
@@ -54110,10 +54295,10 @@
   "genre_source": "post",
   "guests": [
    {
-    "followers": null,
+    "followers": 165,
     "instagram": "spettacolo",
     "level": null,
-    "name": "spettacolo"
+    "name": "SpettacoloSalvador"
    },
    {
     "followers": null,
@@ -54260,7 +54445,7 @@
   "handles": [],
   "headliner": null,
   "id": "2026-12-31-la_plaza-pre",
-  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958517574_18412280737207532_1086524923827643522_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ei7Vz96Pj2cQ7kNvwEs0lqw&_nc_oc=Adp8XfP42H2LwJQRCHJT4eeELBIDV72prFxU3_JcwE9B6pK0UIu4INKn-q0lFItpYCc&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=PcQ1HCovhbPtc4Wkd-iO6Q&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQW7B_n1WC1TgdOydmNQ51R3HM95HgTjFYWArN2f-6QCZA&oe=6B300504",
+  "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/958517574_18412280737207532_1086524923827643522_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=71wzawXUQvAQ7kNvwG2zFXm&_nc_oc=Adppv2M1xMgh7uYCFRentyD1JdLQtvdLb3lVM-1OKiegzOalhIVonJo9QOVTqMu5yQY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=q-7Lj2GCosCXz8hjZcMO7g&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVlwKp7tdCdXtAGOVTJwl_OKK3O1JjWzmK_LQLPEptzSQ&oe=6B3512C4",
   "in_posts": true,
   "km": 3.1,
   "lead_days": 9,
@@ -54292,7 +54477,7 @@
    "https://www.instagram.com/p/DhPZEdcoj3W/"
   ],
   "venue": "La Plaza",
-  "venue_followers": 4276,
+  "venue_followers": 4277,
   "venue_instagram": "laplazabg",
   "venue_known": true,
   "venue_type": "bar",
@@ -54867,6 +55052,64 @@
   "venue": "The Alchemist Bar Bergamo",
   "venue_followers": 1572,
   "venue_instagram": "the_alchemist_bar",
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "giovedì"
+ },
+ "2026-12-31-trex_ristoforno_caffe": {
+  "address": "Via Mauro Gavazzeni, 39, 24125 Bergamo BG",
+  "brand": null,
+  "capacity": 100,
+  "capacity_source": "stima",
+  "city": null,
+  "confidence": 0.65,
+  "date": "2026-12-31",
+  "day_note": "Capodanno (veglione)",
+  "end": null,
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "tipo di evento: evento",
+  "first_seen": "2026-12-26",
+  "genre": null,
+  "genre_source": null,
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2026-12-31-trex_ristoforno_caffe",
+  "image": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/938745866_1780545987169920_2957277380701771989_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6j3MB1M5dkwQ7kNvwFr2M9I&_nc_oc=AdqCc-iITvRoX_pW6GybPUgWYb9OBpvPXI9g8bOXVsnuy1Uy56tWTCMqsAHI6yqQZdE&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=T4Qg8n2wTPa6XAGh-yt74w&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWt6VeXxPiMxguhfzjNs3M16bs9511AE4f9kd6HLExh8w&oe=6B34FE10",
+  "in_posts": true,
+  "km": 1.1,
+  "lead_days": 9,
+  "nightlife": false,
+  "party": "TREX",
+  "posted": "2026-12-22T10:00+00:00",
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "room": null,
+  "scope": "zona",
+  "score": 40.6,
+  "score_parts": {
+   "capacity": 1.7,
+   "distance": 9.6,
+   "promoter": 0.0,
+   "venue_followers": 4.7
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": null,
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "evento",
+  "urls": [
+   "https://www.instagram.com/p/DhPyc5QjSOo/"
+  ],
+  "venue": "Trex Ristoforno caffe",
+  "venue_followers": 6021,
+  "venue_instagram": "trexristofornocaffe",
   "venue_known": true,
   "venue_type": "bar",
   "weekday": "giovedì"
@@ -55563,7 +55806,7 @@
   "handles": [],
   "headliner": null,
   "id": "2027-01-01-la_plaza-pre",
-  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958517574_18412280737207532_1086524923827643522_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ei7Vz96Pj2cQ7kNvwEs0lqw&_nc_oc=Adp8XfP42H2LwJQRCHJT4eeELBIDV72prFxU3_JcwE9B6pK0UIu4INKn-q0lFItpYCc&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=PcQ1HCovhbPtc4Wkd-iO6Q&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQW7B_n1WC1TgdOydmNQ51R3HM95HgTjFYWArN2f-6QCZA&oe=6B300504",
+  "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/958517574_18412280737207532_1086524923827643522_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=71wzawXUQvAQ7kNvwG2zFXm&_nc_oc=Adppv2M1xMgh7uYCFRentyD1JdLQtvdLb3lVM-1OKiegzOalhIVonJo9QOVTqMu5yQY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=q-7Lj2GCosCXz8hjZcMO7g&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVlwKp7tdCdXtAGOVTJwl_OKK3O1JjWzmK_LQLPEptzSQ&oe=6B3512C4",
   "in_posts": true,
   "km": 3.1,
   "lead_days": 10,
@@ -55595,7 +55838,7 @@
    "https://www.instagram.com/p/DhPZEdcoj3W/"
   ],
   "venue": "La Plaza",
-  "venue_followers": 4276,
+  "venue_followers": 4277,
   "venue_instagram": "laplazabg",
   "venue_known": true,
   "venue_type": "bar",
@@ -56093,6 +56336,64 @@
   "venue": "The Alchemist Bar Bergamo",
   "venue_followers": 1572,
   "venue_instagram": "the_alchemist_bar",
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "venerdì"
+ },
+ "2027-01-01-trex_ristoforno_caffe": {
+  "address": "Via Mauro Gavazzeni, 39, 24125 Bergamo BG",
+  "brand": null,
+  "capacity": 100,
+  "capacity_source": "stima",
+  "city": null,
+  "confidence": 0.65,
+  "date": "2027-01-01",
+  "day_note": "festivo (Capodanno)",
+  "end": null,
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "tipo di evento: evento",
+  "first_seen": "2026-12-26",
+  "genre": null,
+  "genre_source": null,
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2027-01-01-trex_ristoforno_caffe",
+  "image": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/938745866_1780545987169920_2957277380701771989_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6j3MB1M5dkwQ7kNvwFr2M9I&_nc_oc=AdqCc-iITvRoX_pW6GybPUgWYb9OBpvPXI9g8bOXVsnuy1Uy56tWTCMqsAHI6yqQZdE&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=T4Qg8n2wTPa6XAGh-yt74w&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWt6VeXxPiMxguhfzjNs3M16bs9511AE4f9kd6HLExh8w&oe=6B34FE10",
+  "in_posts": true,
+  "km": 1.1,
+  "lead_days": 10,
+  "nightlife": false,
+  "party": "TREX",
+  "posted": "2026-12-22T10:00+00:00",
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "room": null,
+  "scope": "zona",
+  "score": 40.6,
+  "score_parts": {
+   "capacity": 1.7,
+   "distance": 9.6,
+   "promoter": 0.0,
+   "venue_followers": 4.7
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": null,
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "evento",
+  "urls": [
+   "https://www.instagram.com/p/DhPyc5QjSOo/"
+  ],
+  "venue": "Trex Ristoforno caffe",
+  "venue_followers": 6021,
+  "venue_instagram": "trexristofornocaffe",
   "venue_known": true,
   "venue_type": "bar",
   "weekday": "venerdì"
@@ -57098,6 +57399,64 @@
   "venue_type": "bar",
   "weekday": "mercoledì"
  },
+ "2027-01-06-trex_ristoforno_caffe": {
+  "address": "Via Mauro Gavazzeni, 39, 24125 Bergamo BG",
+  "brand": null,
+  "capacity": 100,
+  "capacity_source": "stima",
+  "city": null,
+  "confidence": 0.65,
+  "date": "2027-01-06",
+  "day_note": "festivo (Epifania)",
+  "end": null,
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "tipo di evento: evento",
+  "first_seen": "2026-12-26",
+  "genre": null,
+  "genre_source": null,
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2027-01-06-trex_ristoforno_caffe",
+  "image": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/938745866_1780545987169920_2957277380701771989_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6j3MB1M5dkwQ7kNvwFr2M9I&_nc_oc=AdqCc-iITvRoX_pW6GybPUgWYb9OBpvPXI9g8bOXVsnuy1Uy56tWTCMqsAHI6yqQZdE&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=T4Qg8n2wTPa6XAGh-yt74w&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWt6VeXxPiMxguhfzjNs3M16bs9511AE4f9kd6HLExh8w&oe=6B34FE10",
+  "in_posts": true,
+  "km": 1.1,
+  "lead_days": 15,
+  "nightlife": false,
+  "party": "TREX",
+  "posted": "2026-12-22T10:00+00:00",
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "room": null,
+  "scope": "zona",
+  "score": 40.6,
+  "score_parts": {
+   "capacity": 1.7,
+   "distance": 9.6,
+   "promoter": 0.0,
+   "venue_followers": 4.7
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": null,
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "evento",
+  "urls": [
+   "https://www.instagram.com/p/DhPyc5QjSOo/"
+  ],
+  "venue": "Trex Ristoforno caffe",
+  "venue_followers": 6021,
+  "venue_instagram": "trexristofornocaffe",
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "mercoledì"
+ },
  "2027-01-08-bloom": {
   "address": "Via Eugenio Curiel, 39, 20883 Mezzago MB",
   "brand": null,
@@ -57129,10 +57488,10 @@
     "name": "PaT - Passi Teatrali"
    },
    {
-    "followers": null,
+    "followers": 165,
     "instagram": "spettacolo",
     "level": null,
-    "name": "spettacolo"
+    "name": "SpettacoloSalvador"
    },
    {
     "followers": null,
@@ -58366,10 +58725,10 @@
   "genre_source": null,
   "guests": [
    {
-    "followers": null,
+    "followers": 165,
     "instagram": "spettacolo",
     "level": null,
-    "name": "spettacolo"
+    "name": "SpettacoloSalvador"
    }
   ],
   "handles": [
@@ -59034,10 +59393,10 @@
   "genre_source": "locale (abitudine)",
   "guests": [
    {
-    "followers": null,
+    "followers": 165,
     "instagram": "spettacolo",
     "level": null,
-    "name": "spettacolo"
+    "name": "SpettacoloSalvador"
    },
    {
     "followers": 458,
@@ -59194,10 +59553,10 @@
     "name": "tricarico"
    },
    {
-    "followers": null,
+    "followers": 165,
     "instagram": "spettacolo",
     "level": null,
-    "name": "spettacolo"
+    "name": "SpettacoloSalvador"
    }
   ],
   "handles": [
@@ -61736,10 +62095,10 @@
   "genre_source": "locale (conoscenze)",
   "guests": [
    {
-    "followers": null,
+    "followers": 165,
     "instagram": "spettacolo",
     "level": null,
-    "name": "spettacolo"
+    "name": "SpettacoloSalvador"
    }
   ],
   "handles": [
@@ -62207,10 +62566,10 @@
   "genre_source": "locale (conoscenze)",
   "guests": [
    {
-    "followers": null,
+    "followers": 165,
     "instagram": "spettacolo",
     "level": null,
-    "name": "spettacolo"
+    "name": "SpettacoloSalvador"
    }
   ],
   "handles": [
@@ -62910,34 +63269,28 @@
   "genre_source": "post",
   "guests": [
    {
+    "followers": 3927,
+    "instagram": "studio.pwcc",
+    "level": null,
+    "name": "STUDIO PWCC"
+   },
+   {
     "followers": 2083,
     "instagram": "crunchyhouse.records",
     "level": null,
     "name": "CrunchyHouse"
    },
    {
-    "followers": null,
-    "instagram": "pwcc.pwcc",
+    "followers": 646,
+    "instagram": "de.bunk.er",
     "level": null,
-    "name": "pwcc.pwcc"
-   },
-   {
-    "followers": null,
-    "instagram": "studio.pwcc",
-    "level": null,
-    "name": "studio.pwcc"
+    "name": "debunker"
    },
    {
     "followers": null,
     "instagram": "bodycode____",
     "level": null,
     "name": "bodycode____"
-   },
-   {
-    "followers": null,
-    "instagram": "de.bunk.er",
-    "level": null,
-    "name": "de.bunk.er"
    }
   ],
   "handles": [
@@ -62947,7 +63300,7 @@
    "pwcc.pwcc",
    "studio.pwcc"
   ],
-  "headliner": "CrunchyHouse",
+  "headliner": "STUDIO PWCC",
   "id": "2027-09-19-linea",
   "image": "https://scontent-lga3-1.cdninstagram.com/v/t51.82787-15/966321003_18038637104884819_1702044656747954847_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=d7qUndCYFwcQ7kNvwH_PMYj&_nc_oc=AdpbfacfWIvrNWDNfOL4CE57aVvrUtX5WAyo01uaAV-e-PwvJ0yq-NvmzA6Zhwvh6as&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=8xRrjs-D5w25biLmAHLhZg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWuLoStDye6Tjok5DSDPuVDnf_sEEFwxyMRZGHf7Jhp7w&oe=6B349AC6",
   "in_posts": true,
@@ -63012,34 +63365,28 @@
   "genre_source": "post",
   "guests": [
    {
+    "followers": 3927,
+    "instagram": "studio.pwcc",
+    "level": null,
+    "name": "STUDIO PWCC"
+   },
+   {
     "followers": 2083,
     "instagram": "crunchyhouse.records",
     "level": null,
     "name": "CrunchyHouse"
    },
    {
-    "followers": null,
-    "instagram": "pwcc.pwcc",
+    "followers": 646,
+    "instagram": "de.bunk.er",
     "level": null,
-    "name": "pwcc.pwcc"
-   },
-   {
-    "followers": null,
-    "instagram": "studio.pwcc",
-    "level": null,
-    "name": "studio.pwcc"
+    "name": "debunker"
    },
    {
     "followers": null,
     "instagram": "bodycode____",
     "level": null,
     "name": "bodycode____"
-   },
-   {
-    "followers": null,
-    "instagram": "de.bunk.er",
-    "level": null,
-    "name": "de.bunk.er"
    }
   ],
   "handles": [
@@ -63049,7 +63396,7 @@
    "pwcc.pwcc",
    "studio.pwcc"
   ],
-  "headliner": "CrunchyHouse",
+  "headliner": "STUDIO PWCC",
   "id": "2027-10-18-linea",
   "image": "https://scontent-lga3-1.cdninstagram.com/v/t51.82787-15/966321003_18038637104884819_1702044656747954847_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=d7qUndCYFwcQ7kNvwH_PMYj&_nc_oc=AdpbfacfWIvrNWDNfOL4CE57aVvrUtX5WAyo01uaAV-e-PwvJ0yq-NvmzA6Zhwvh6as&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=8xRrjs-D5w25biLmAHLhZg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWuLoStDye6Tjok5DSDPuVDnf_sEEFwxyMRZGHf7Jhp7w&oe=6B349AC6",
   "in_posts": true,
