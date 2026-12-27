@@ -1,51 +1,7 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-26T20:30",
+ "generated": "2026-12-27T00:06",
  "nights": [
-  {
-   "date": "2026-12-26",
-   "weekday": "sabato",
-   "note": "festivo (Santo Stefano)",
-   "weekend_like": true,
-   "events": 12,
-   "load": 558.4,
-   "level": "piena",
-   "capacity_taken": 9550,
-   "by_family": {
-    "House / Elettronica": 3,
-    "Hip Hop / Trap": 1,
-    "Commerciale": 7,
-    "Altro": 1
-   },
-   "missing_families": [],
-   "top": [
-    {
-     "title": "[Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999",
-     "score": 86.0,
-     "capacity": 3000
-    },
-    {
-     "title": "[Commerciale] Nikita · MASK OFF",
-     "score": 67.2,
-     "capacity": 1000
-    },
-    {
-     "title": "Divina Music Bar · Miss DIVINA Fulvio Facchinetti",
-     "score": 60.6,
-     "capacity": 950
-    },
-    {
-     "title": "[Commerciale] Capogiro · Cheri",
-     "score": 45.8,
-     "capacity": 600
-    },
-    {
-     "title": "[Hip Hop / Trap] Zero Club · CRØMA",
-     "score": 45.1,
-     "capacity": 500
-    }
-   ]
-  },
   {
    "date": "2026-12-27",
    "weekday": "domenica",
@@ -758,7 +714,7 @@
    "note": null,
    "weekend_like": true,
    "events": 3,
-   "load": 120.4,
+   "load": 129.0,
    "level": "media",
    "capacity_taken": 1500,
    "by_family": {
@@ -773,14 +729,14 @@
    ],
    "top": [
     {
+     "title": "[Rock] Bloom · A Night w/ Andrea Cegna",
+     "score": 48.8,
+     "capacity": 900
+    },
+    {
      "title": "[Techno / Trance] Oronero · Metempsicosi - Pagina ufficiale",
      "score": 48.6,
      "capacity": 400
-    },
-    {
-     "title": "[Rock] Bloom · A Night",
-     "score": 40.2,
-     "capacity": 900
     },
     {
      "title": "[House] Oriocenter",
@@ -2146,6 +2102,28 @@
    "weekday": "giovedì",
    "note": null,
    "weekend_like": false,
+   "events": 0,
+   "load": 0,
+   "level": "non ancora annunciata",
+   "capacity_taken": 0,
+   "by_family": {
+    "House / Elettronica": 0,
+    "Hip Hop / Trap": 0,
+    "Commerciale": 0,
+    "Altro": 0
+   },
+   "missing_families": [
+    "House / Elettronica",
+    "Hip Hop / Trap",
+    "Commerciale"
+   ],
+   "top": []
+  },
+  {
+   "date": "2027-03-26",
+   "weekday": "venerdì",
+   "note": null,
+   "weekend_like": true,
    "events": 0,
    "load": 0,
    "level": "non ancora annunciata",
