@@ -51240,6 +51240,71 @@
   "venue_type": "club",
   "weekday": "sabato"
  },
+ "2026-12-27-basilica_di_sant_alessandro_in_colonna-pre": {
+  "address": "Via Sant'Alessandro, 35, 24122 Bergamo BG",
+  "brand": null,
+  "capacity": 100,
+  "capacity_source": "stima",
+  "city": null,
+  "competition": {
+   "capacity_same_night": 2950,
+   "events_same_night": 9,
+   "same_family": 5,
+   "strongest_rival": "Flexi Dischi @ LINEA"
+  },
+  "confidence": 0.8,
+  "date": "2026-12-27",
+  "day_note": null,
+  "end": null,
+  "entry": null,
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 16:00",
+  "first_seen": "2026-12-27",
+  "genre": null,
+  "genre_source": null,
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2026-12-27-basilica_di_sant_alessandro_in_colonna-pre",
+  "image": null,
+  "in_posts": true,
+  "km": 1.0,
+  "lead_days": null,
+  "nightlife": true,
+  "party": "Elevazione musicale",
+  "posted": null,
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "rank_in_night": 8,
+  "room": null,
+  "scope": "zona",
+  "score": 26.6,
+  "score_parts": {
+   "capacity": 1.7,
+   "distance": 9.6,
+   "promoter": 0.0,
+   "venue_followers": 0.0
+  },
+  "sources": [
+   "agenda"
+  ],
+  "start": "16:00",
+  "status": "pubblicato",
+  "tickets": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/castione-della-presolana/elevazione-musicale_308977/",
+  "type": "aperitivo",
+  "urls": [
+   "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/castione-della-presolana/elevazione-musicale_308977/"
+  ],
+  "venue": "Basilica di Sant’Alessandro in Colonna",
+  "venue_followers": null,
+  "venue_instagram": null,
+  "venue_known": true,
+  "venue_type": "bar",
+  "weekday": "domenica"
+ },
  "2026-12-27-bloom-pre": {
   "address": "Via Eugenio Curiel, 39, 20883 Mezzago MB",
   "brand": null,
@@ -51510,9 +51575,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 2850,
-   "events_same_night": 8,
-   "same_family": 4,
+   "capacity_same_night": 2950,
+   "events_same_night": 9,
+   "same_family": 5,
    "strongest_rival": "Flexi Dischi @ LINEA"
   },
   "confidence": 0.8,
@@ -51541,7 +51606,7 @@
   "promoter_followers": null,
   "promoter_instagram": null,
   "promoter_name": null,
-  "rank_in_night": 9,
+  "rank_in_night": 10,
   "room": null,
   "scope": "zona",
   "score": 6.5,
@@ -51633,8 +51698,8 @@
   "capacity_source": "conoscenze",
   "city": "Bergamo",
   "competition": {
-   "capacity_same_night": 2550,
-   "events_same_night": 8,
+   "capacity_same_night": 2650,
+   "events_same_night": 9,
    "same_family": 2,
    "strongest_rival": "Flexi Dischi @ LINEA"
   },
@@ -51698,8 +51763,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 2750,
-   "events_same_night": 8,
+   "capacity_same_night": 2850,
+   "events_same_night": 9,
    "same_family": 2,
    "strongest_rival": "Flexi Dischi @ LINEA"
   },
@@ -51770,8 +51835,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 2750,
-   "events_same_night": 8,
+   "capacity_same_night": 2850,
+   "events_same_night": 9,
    "same_family": 2,
    "strongest_rival": "Flexi Dischi @ LINEA"
   },
@@ -51842,9 +51907,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 2850,
-   "events_same_night": 8,
-   "same_family": 4,
+   "capacity_same_night": 2950,
+   "events_same_night": 9,
+   "same_family": 5,
    "strongest_rival": "Flexi Dischi @ LINEA"
   },
   "confidence": 0.9,
@@ -51882,7 +51947,7 @@
   "promoter_followers": 387,
   "promoter_instagram": "alonic_shakti",
   "promoter_name": "nicola",
-  "rank_in_night": 8,
+  "rank_in_night": 9,
   "room": null,
   "scope": "zona",
   "score": 25.6,
@@ -52000,9 +52065,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 2750,
-   "events_same_night": 8,
-   "same_family": 4,
+   "capacity_same_night": 2850,
+   "events_same_night": 9,
+   "same_family": 5,
    "strongest_rival": "Flexi Dischi @ LINEA"
   },
   "confidence": 0.95,
@@ -52083,9 +52148,9 @@
   "capacity_source": "stima",
   "city": "Bergamo",
   "competition": {
-   "capacity_same_night": 2750,
-   "events_same_night": 8,
-   "same_family": 4,
+   "capacity_same_night": 2850,
+   "events_same_night": 9,
+   "same_family": 5,
    "strongest_rival": "NXT Station @ NXT Station"
   },
   "confidence": 0.99,
@@ -52233,7 +52298,7 @@
   "handles": [],
   "headliner": null,
   "id": "2026-12-27-moto_e_bike",
-  "image": "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m86/AQM48r7694P2F0715U39NUiIXi65XhMwnrVCSkp196Ob0yhA1zuUeEt4MmLV0Bl1zPibPz2GTMPvhKPU4ACs_u22iAHLcmZDUwox6VY.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=AO2Q5ohgJ7YQ7kNvwF3LvIT&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ4OTQyNzg1NTkwMTExOSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=a8a7570f50715105&_nc_vs=HBkcFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CODRFNUFGRUE2RDE0Qzg4QThEOUZGRjIxOERDOTcwQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm_oaopI6opQUVAigCQzMsF0AQAAAAAAAAGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=QoIZKjYEd-XHKgFNJhp7_w&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U3x2R_syydcO-BAe7HYTtFzub5gp4pGyONqWbAAlnY_yPEzPwUQ1_qcmn1VaFmyP5VHEbXBQGHc19REqLJTMNjTdi345mB4mqEW6EQF5nRggnBaICA_7GPjBAQB0cBEEXHbq&oh=00_AQX4ivNUcG5N5fAVBpZi_jzhA22XH16gQnvGzuGwc9QDLA&oe=6B2D8D4C",
+  "image": "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m86/AQM48r7694P2F0715U39NUiIXi65XhMwnrVCSkp196Ob0yhA1zuUeEt4MmLV0Bl1zPibPz2GTMPvhKPU4ACs_u22iAHLcmZDUwox6VY.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=_e-pAd3qK7oQ7kNvwGvUjyj&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ4OTQyNzg1NTkwMTExOSwiYXNzZXRfYWdlX2RheXMiOjMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=a8a7570f50715105&_nc_vs=HBkcFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CODRFNUFGRUE2RDE0Qzg4QThEOUZGRjIxOERDOTcwQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm_oaopI6opQUVAigCQzMsF0AQAAAAAAAAGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=t8Chm4wiO_ATklJ9Je6YsA&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U7QQXoc4tJdM2keOOf4bMrLePaqreitE13xzbj2CF3uw6y5Nj_YZ6LoNswrM1b9bSLI_jC1xClyPpJAE3RqDNWQ7_pzJm2NHasoxqAe12V-YAfbpe6TkivIWG2q6oPJfyxXS&oh=00_AQbN2Qb_g6LOlIWTq7rZ5M9SNJdwuury7M7sX9Ls8ZbH4A&oe=6B329B0C",
   "in_posts": true,
   "km": 3.9,
   "lead_days": 4,
@@ -52264,7 +52329,7 @@
    "https://www.instagram.com/reel/DhSc3D7s1q-/"
   ],
   "venue": "Moto e Bike",
-  "venue_followers": 5136,
+  "venue_followers": 5142,
   "venue_instagram": "motoebike.bergamo",
   "venue_known": true,
   "venue_type": "bar",
@@ -52365,8 +52430,8 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 2400,
-   "events_same_night": 8,
+   "capacity_same_night": 2500,
+   "events_same_night": 9,
    "same_family": 0,
    "strongest_rival": "Flexi Dischi @ LINEA"
   },
@@ -52493,9 +52558,9 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 1950,
-   "events_same_night": 8,
-   "same_family": 4,
+   "capacity_same_night": 2050,
+   "events_same_night": 9,
+   "same_family": 5,
    "strongest_rival": "Flexi Dischi @ LINEA"
   },
   "confidence": 0.8,
@@ -57640,10 +57705,10 @@
   "capacity_source": "stima",
   "city": "Ranica",
   "competition": {
-   "capacity_same_night": 0,
-   "events_same_night": 0,
+   "capacity_same_night": 500,
+   "events_same_night": 1,
    "same_family": 0,
-   "strongest_rival": null
+   "strongest_rival": "Teatro Miela @ Teatro Miela"
   },
   "confidence": 0.8,
   "date": "2027-01-03",
@@ -57759,6 +57824,71 @@
   "venue_type": "open_air",
   "weekday": "domenica"
  },
+ "2027-01-03-teatro_miela-pre": {
+  "address": null,
+  "brand": null,
+  "capacity": 500,
+  "capacity_source": "stima",
+  "city": "Bergamo",
+  "competition": {
+   "capacity_same_night": 300,
+   "events_same_night": 1,
+   "same_family": 0,
+   "strongest_rival": "Druso @ Druso"
+  },
+  "confidence": 0.9,
+  "date": "2027-01-03",
+  "day_note": null,
+  "end": null,
+  "entry": "a pagamento",
+  "family": "Altro",
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 18:00",
+  "first_seen": "2026-12-27",
+  "genre": null,
+  "genre_source": null,
+  "guests": [],
+  "handles": [],
+  "headliner": null,
+  "id": "2027-01-03-teatro_miela-pre",
+  "image": "https://scontent-iad6-1.cdninstagram.com/v/t15.5256-10/980757265_1880065679805461_8982376220113045364_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=scX-cpXU22cQ7kNvwFqsiEC&_nc_oc=Adpuw-A3iL2hoMpjKmz_WxzmT6EBbXC-jrxVv0XK_koTopMBArW3iAx9FIJXw7cyLAg&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=QrUcg2NvypSwKm19Fa2PdQ&_nc_tpa=Q5bMBQIHXuCtaafoPYquwmgEan9dSoBkjT7QQibmNGvo2khtrXPzd7WANaFYCLnoJjv2LnLxx5pj6D48ZQ&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQYXGppnidD_99QvCvm6GDXH_a1lnuPOslhBhU54yo19hg&oe=6B367B34",
+  "in_posts": true,
+  "km": 0.6,
+  "lead_days": 11,
+  "nightlife": true,
+  "party": null,
+  "posted": "2026-12-23T14:45+00:00",
+  "price": null,
+  "promoter_followers": null,
+  "promoter_instagram": null,
+  "promoter_name": null,
+  "rank_in_night": 2,
+  "room": null,
+  "scope": "zona",
+  "score": 48.8,
+  "score_parts": {
+   "capacity": 5.6,
+   "distance": 9.8,
+   "promoter": 0.0,
+   "venue_followers": 5.3
+  },
+  "sources": [
+   "instagram-locale"
+  ],
+  "start": "18:00",
+  "status": "pubblicato",
+  "tickets": null,
+  "type": "comedy",
+  "urls": [
+   "https://www.instagram.com/reel/DhS21xfg5pG/"
+  ],
+  "venue": "Teatro Miela",
+  "venue_followers": 8248,
+  "venue_instagram": "teatromiela_trieste",
+  "venue_known": true,
+  "venue_type": "live_club",
+  "weekday": "domenica"
+ },
  "2027-01-05-bloom": {
   "address": "Via Eugenio Curiel, 39, 20883 Mezzago MB",
   "brand": null,
@@ -57848,64 +57978,6 @@
   "venue_type": "club",
   "weekday": "martedì"
  },
- "2027-01-05-chiesa_di_sant_andrea_apostolo-pre": {
-  "address": "Via Porta Dipinta, 39, 24129 Bergamo BG",
-  "brand": null,
-  "capacity": 100,
-  "capacity_source": "stima",
-  "city": null,
-  "confidence": 0.8,
-  "date": "2027-01-05",
-  "day_note": "prefestivo (Epifania)",
-  "end": null,
-  "entry": null,
-  "family": "Altro",
-  "fascia": "preserata",
-  "fascia_why": "inizia alle 20:30",
-  "first_seen": "2026-12-27",
-  "genre": null,
-  "genre_source": null,
-  "guests": [],
-  "handles": [],
-  "headliner": null,
-  "id": "2027-01-05-chiesa_di_sant_andrea_apostolo-pre",
-  "image": null,
-  "in_posts": true,
-  "km": 0.9,
-  "lead_days": null,
-  "nightlife": false,
-  "party": "Concerto d'Epifania",
-  "posted": null,
-  "price": null,
-  "promoter_followers": null,
-  "promoter_instagram": null,
-  "promoter_name": null,
-  "room": null,
-  "scope": "zona",
-  "score": 26.6,
-  "score_parts": {
-   "capacity": 1.7,
-   "distance": 9.6,
-   "promoter": 0.0,
-   "venue_followers": 0.0
-  },
-  "sources": [
-   "agenda"
-  ],
-  "start": "20:30",
-  "status": "pubblicato",
-  "tickets": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/concerto-depifania_308639/",
-  "type": "culture",
-  "urls": [
-   "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/concerto-depifania_308639/"
-  ],
-  "venue": "Chiesa e Museo di Sant'Andrea",
-  "venue_followers": null,
-  "venue_instagram": null,
-  "venue_known": true,
-  "venue_type": "bar",
-  "weekday": "martedì"
- },
  "2027-01-05-choruslife-pre": {
   "address": "Via Carlo Serassi, 26, Bergamo",
   "brand": null,
@@ -57962,71 +58034,6 @@
   "venue_instagram": "choruslife.bergamo",
   "venue_known": true,
   "venue_type": "arena",
-  "weekday": "martedì"
- },
- "2027-01-05-cineteatro_di_rosciate-pre": {
-  "address": "via don Giulio Calvi,9, Scanzorosciate",
-  "brand": null,
-  "capacity": 100,
-  "capacity_source": "stima",
-  "city": "Zanica",
-  "competition": {
-   "capacity_same_night": 1000,
-   "events_same_night": 1,
-   "same_family": 0,
-   "strongest_rival": "NXT Station @ NXT Station"
-  },
-  "confidence": 0.8,
-  "date": "2027-01-05",
-  "day_note": "prefestivo (Epifania)",
-  "end": null,
-  "entry": null,
-  "family": "Altro",
-  "fascia": "preserata",
-  "fascia_why": "inizia alle 20:45",
-  "first_seen": "2026-12-27",
-  "genre": null,
-  "genre_source": null,
-  "guests": [],
-  "handles": [],
-  "headliner": null,
-  "id": "2027-01-05-cineteatro_di_rosciate-pre",
-  "image": null,
-  "in_posts": true,
-  "km": 6.3,
-  "lead_days": null,
-  "nightlife": true,
-  "party": "Concerto di Capodanno a Scanzorosciate con la Fanfara Alpina",
-  "posted": null,
-  "price": null,
-  "promoter_followers": null,
-  "promoter_instagram": null,
-  "promoter_name": null,
-  "rank_in_night": 2,
-  "room": null,
-  "scope": "zona",
-  "score": 21.3,
-  "score_parts": {
-   "capacity": 1.7,
-   "distance": 7.5,
-   "promoter": 0.0,
-   "venue_followers": 0.0
-  },
-  "sources": [
-   "agenda"
-  ],
-  "start": "20:45",
-  "status": "pubblicato",
-  "tickets": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/scanzorosciate/concerto-di-capodanno-a-scanzorosciate-con-la-fanfara-alpina_308887/",
-  "type": "live",
-  "urls": [
-   "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/scanzorosciate/concerto-di-capodanno-a-scanzorosciate-con-la-fanfara-alpina_308887/"
-  ],
-  "venue": "Cineteatro di Rosciate",
-  "venue_followers": null,
-  "venue_instagram": null,
-  "venue_known": true,
-  "venue_type": "bar",
   "weekday": "martedì"
  },
  "2027-01-05-druso": {
@@ -58111,10 +58118,10 @@
   "capacity_source": "stima",
   "city": null,
   "competition": {
-   "capacity_same_night": 100,
-   "events_same_night": 1,
+   "capacity_same_night": 0,
+   "events_same_night": 0,
    "same_family": 0,
-   "strongest_rival": "Concerto di Capodanno a Scanzorosciate con la Fanfara Alpina @ Cineteatro di Rosciate"
+   "strongest_rival": null
   },
   "confidence": 0.95,
   "date": "2027-01-05",
@@ -58919,7 +58926,7 @@
     "name": "HOLLEZ"
    },
    {
-    "followers": null,
+    "followers": 187,
     "instagram": "uncle.deew",
     "level": null,
     "name": "uncle.deew"
@@ -60205,10 +60212,10 @@
     "name": "paletta_punkreas"
    },
    {
-    "followers": null,
+    "followers": 236,
     "instagram": "transazione_negata",
     "level": null,
-    "name": "transazione_negata"
+    "name": "Transazione Negata"
    }
   ],
   "handles": [
@@ -61903,7 +61910,7 @@
   "party": "Francesco Leone",
   "posted": "2026-12-09T17:48+00:00",
   "price": null,
-  "promoter_followers": 25479,
+  "promoter_followers": 25610,
   "promoter_instagram": "gliindecisi18",
   "promoter_name": "Francesco Leone",
   "rank_in_night": 1,
@@ -63127,7 +63134,7 @@
    "https://www.instagram.com/p/DejX1FnITzQ/"
   ],
   "venue": "delleAli Teatro",
-  "venue_followers": 2390,
+  "venue_followers": 2393,
   "venue_instagram": "delleali_teatro",
   "venue_known": true,
   "venue_type": "live_club",
@@ -63564,7 +63571,7 @@
   ],
   "headliner": null,
   "id": "2027-06-04-delleali_teatro",
-  "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/943505975_18654802897054743_3613674603452506551_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=YNR48obeEgMQ7kNvwErPtvo&_nc_oc=AdqZDfFwOfMB53i6De5mhnPTn61T1J_uKmA3q3gPzHF_-aewIscazbdpI-Qg9dk3WeI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=tpK8RPDC2ZYpBUNsZrYKjw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQViZJoEfM29OHP_y59Fch_WmPMQE9cDlVLA4MmOTt4L5Q&oe=6B317C2D",
+  "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/943505975_18654802897054743_3613674603452506551_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=voJQIob6nK4Q7kNvwFemTvq&_nc_oc=AdoMvnumzDPOKy-33IYmCKKlfRvZBjOR86LN4tXFm6ynB4bHIT6RgzkDI5GreydklQo&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uzJsXcapls6vxsKJdW09wA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQb7F7upPvasTNIQCrecjEbeT8V_cRsrhV9X1g7WUsC8Gw&oe=6B3689ED",
   "in_posts": true,
   "km": 0.6,
   "lead_days": 182,
@@ -63595,7 +63602,7 @@
    "https://www.instagram.com/p/DgiIU-mKLPC/"
   ],
   "venue": "delleAli Teatro",
-  "venue_followers": 2390,
+  "venue_followers": 2393,
   "venue_instagram": "delleali_teatro",
   "venue_known": true,
   "venue_type": "live_club",
@@ -63698,7 +63705,7 @@
   ],
   "headliner": null,
   "id": "2027-07-03-lazzaretto",
-  "image": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/945584949_18114377012260339_5685304798470998732_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XzEUgZalvz8Q7kNvwGkoKb2&_nc_oc=AdqhbDrHk-q02GFWRzP-FeVypYGD4ErHBMzqfzxb6ScVQN0BQqQdO9vDb7cPNdpwe-8&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Bk_o2FFiYkRlAKhDh_jllg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWyi2wnNiyfOGljoDxoc6P3rITo6_atWO7_kGA_hV70ag&oe=6B31DE59",
+  "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/945584949_18114377012260339_5685304798470998732_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=-EKW4pCyQh0Q7kNvwEeFf6g&_nc_oc=Ado-qSqtAk0yoF8rbcmZNAMN_RxGV-KLT89ZTa9jrA7BNuUHM7uLkaPY6BpWaoHLAek&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=yfxYBRxBYdtdsWwyfwvz2g&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYbxNwvnSmRSd773I_A4AQK5ES2hI2TdZK8ui5aEvS5pA&oe=6B367B99",
   "in_posts": true,
   "km": 1.7,
   "lead_days": 205,
@@ -63729,7 +63736,7 @@
    "https://www.instagram.com/p/Dgw5ksWg1sb/"
   ],
   "venue": "Lazzaretto",
-  "venue_followers": 11519,
+  "venue_followers": 11515,
   "venue_instagram": "lazzaretto_bergamo_estate",
   "venue_known": true,
   "venue_type": "open_air",
@@ -63778,7 +63785,7 @@
   ],
   "headliner": null,
   "id": "2027-07-11-lazzaretto-pre",
-  "image": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/914585128_18112584644260339_1251112385330165679_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=vSx9vF5NLNIQ7kNvwFq0zbl&_nc_oc=AdoK4oJ5hfOYFypD5ZE2oTYgKi2kOwV7efnGsqQTjSQeendeK3Q-NtBgMJZ6clSkj3A&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Bk_o2FFiYkRlAKhDh_jllg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWzqUssrX7t_hFXqDjebcpP1LUuswLdRUwDNNtuCtnh1w&oe=6B31FC49",
+  "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/914585128_18112584644260339_1251112385330165679_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=8813421ymDAQ7kNvwFunb2Y&_nc_oc=AdrcX8ynolJxFfM2wwbXvVoyH4MWf63J5DHwLSimzu3Br4P9ztwFRQJyimjG-hkwEW4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=yfxYBRxBYdtdsWwyfwvz2g&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZlEKPcM125za_Vmu90Jdkpv7L44OPFzU0osdhCYUFzUA&oe=6B369989",
   "in_posts": true,
   "km": 1.7,
   "lead_days": 234,
@@ -63810,7 +63817,7 @@
    "https://www.instagram.com/p/Df6tvKdut9E/"
   ],
   "venue": "Lazzaretto",
-  "venue_followers": 11519,
+  "venue_followers": 11515,
   "venue_instagram": "lazzaretto_bergamo_estate",
   "venue_known": true,
   "venue_type": "open_air",
