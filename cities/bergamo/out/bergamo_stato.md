@@ -1,9 +1,9 @@
 # Stato · Bergamo e dintorni
 
-Ultimo giro: 27/12/2026 14:02
+Ultimo giro: 27/12/2026 19:12
 
-- Eventi in arrivo: **198** (43 serate, 155 preserate, 2 grandi eventi fuori zona)
-- Locali in anagrafica: **499**, profili Instagram conosciuti: **1347**, seguiti: **280**
+- Eventi in arrivo: **201** (43 serate, 158 preserate, 2 grandi eventi fuori zona)
+- Locali in anagrafica: **499**, profili Instagram conosciuti: **1351**, seguiti: **281**
 - Da controllare (affidabilità bassa, non pubblicati): **0**
 
 ## Cosa è successo in questo giro
