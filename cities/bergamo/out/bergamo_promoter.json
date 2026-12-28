@@ -1,43 +1,7 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-27T19:12",
+ "generated": "2026-12-28T00:19",
  "nights": [
-  {
-   "date": "2026-12-27",
-   "weekday": "domenica",
-   "note": null,
-   "weekend_like": false,
-   "events": 3,
-   "load": 130.8,
-   "level": "media",
-   "capacity_taken": 1700,
-   "by_family": {
-    "House / Elettronica": 1,
-    "Hip Hop / Trap": 0,
-    "Commerciale": 2,
-    "Altro": 0
-   },
-   "missing_families": [
-    "Hip Hop / Trap"
-   ],
-   "top": [
-    {
-     "title": "[Commerciale] Setai Club · Merci",
-     "score": 46.8,
-     "capacity": 700
-    },
-    {
-     "title": "[Commerciale] Bobadilla · Aperitivo Martini",
-     "score": 44.1,
-     "capacity": 500
-    },
-    {
-     "title": "[House] Zero Club · Viperrrnight",
-     "score": 39.9,
-     "capacity": 500
-    }
-   ]
-  },
   {
    "date": "2026-12-28",
    "weekday": "lunedì",
@@ -93,7 +57,7 @@
    "note": null,
    "weekend_like": false,
    "events": 2,
-   "load": 85.5,
+   "load": 85.6,
    "level": "media",
    "capacity_taken": 1350,
    "by_family": {
@@ -109,7 +73,7 @@
    "top": [
     {
      "title": "[Commerciale 360] Zero Club · Please",
-     "score": 46.3,
+     "score": 46.4,
      "capacity": 500
     },
     {
@@ -125,7 +89,7 @@
    "note": "Capodanno (veglione)",
    "weekend_like": true,
    "events": 13,
-   "load": 375.8,
+   "load": 376.2,
    "level": "piena",
    "capacity_taken": 2850,
    "by_family": {
@@ -138,7 +102,7 @@
    "top": [
     {
      "title": "[House] Zero Club · NØID",
-     "score": 50.3,
+     "score": 50.4,
      "capacity": 500
     },
     {
@@ -148,7 +112,7 @@
     },
     {
      "title": "[Afro / Reggaeton] Queen Club · Afrodylan",
-     "score": 47.9,
+     "score": 48.0,
      "capacity": 400
     },
     {
@@ -196,7 +160,7 @@
    "note": null,
    "weekend_like": true,
    "events": 5,
-   "load": 253.0,
+   "load": 253.5,
    "level": "media",
    "capacity_taken": 4300,
    "by_family": {
@@ -216,17 +180,17 @@
     },
     {
      "title": "[Afro / Reggaeton] Queen Club · Afrodylan",
-     "score": 56.9,
+     "score": 57.0,
      "capacity": 400
     },
     {
      "title": "[Afro / Reggaeton] Druso (sala 1) · Afrodylan",
-     "score": 38.7,
+     "score": 38.9,
      "capacity": 300
     },
     {
      "title": "[Afro / Reggaeton] Druso (sala 2) · Afrodylan",
-     "score": 38.7,
+     "score": 38.9,
      "capacity": 300
     },
     {
@@ -2123,6 +2087,28 @@
    "date": "2027-03-26",
    "weekday": "venerdì",
    "note": null,
+   "weekend_like": true,
+   "events": 0,
+   "load": 0,
+   "level": "non ancora annunciata",
+   "capacity_taken": 0,
+   "by_family": {
+    "House / Elettronica": 0,
+    "Hip Hop / Trap": 0,
+    "Commerciale": 0,
+    "Altro": 0
+   },
+   "missing_families": [
+    "House / Elettronica",
+    "Hip Hop / Trap",
+    "Commerciale"
+   ],
+   "top": []
+  },
+  {
+   "date": "2027-03-27",
+   "weekday": "sabato",
+   "note": "prefestivo (Pasqua)",
    "weekend_like": true,
    "events": 0,
    "load": 0,
