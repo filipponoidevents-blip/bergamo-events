@@ -1,6 +1,6 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-29T13:06",
+ "generated": "2026-12-29T21:37",
  "nights": [
   {
    "date": "2026-12-29",
@@ -66,14 +66,14 @@
    "weekday": "giovedì",
    "note": "Capodanno (veglione)",
    "weekend_like": true,
-   "events": 13,
-   "load": 376.3,
+   "events": 14,
+   "load": 414.4,
    "level": "piena",
-   "capacity_taken": 2850,
+   "capacity_taken": 3350,
    "by_family": {
     "House / Elettronica": 5,
     "Hip Hop / Trap": 1,
-    "Commerciale": 4,
+    "Commerciale": 5,
     "Altro": 3
    },
    "missing_families": [],
@@ -99,9 +99,9 @@
      "capacity": 100
     },
     {
-     "title": "[Commerciale] Casa Costez · One Night. A New Beginning",
-     "score": 32.1,
-     "capacity": 300
+     "title": "[Commerciale] Bobadilla",
+     "score": 38.1,
+     "capacity": 500
     }
    ]
   },

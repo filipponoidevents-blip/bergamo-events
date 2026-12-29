@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-29T13:06",
+ "generated": "2026-12-29T21:37",
  "this_week": {
   "from": "2026-12-28",
   "to": "2027-01-03",
@@ -56,6 +56,14 @@
       "line2": "Afro / Reggaeton",
       "time": "00:00",
       "score": 48.0,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Bobadilla",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 38.1,
       "fascia": "serata",
       "family": "Commerciale"
      },
@@ -1370,6 +1378,14 @@
       "line2": "Afro / Reggaeton",
       "time": "00:00",
       "score": 48.0,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Bobadilla",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 38.1,
       "fascia": "serata",
       "family": "Commerciale"
      },
@@ -4112,9 +4128,9 @@
    "@sommet_night",
    "@divinabergamo",
    "@missdivina1",
+   "@bobadillafeelingclub",
    "@galactica.festival",
-   "@officinapanarari",
-   "@bobadillafeelingclub"
+   "@officinapanarari"
   ],
   "hashtags": [
    "#bergamo",
@@ -4566,6 +4582,16 @@
      "family": "Altro"
     }
    ],
+   "2027-01-19": [
+    {
+     "line1": "Bric-a-Brac @ Circolino della Malpensata",
+     "line2": "Rock",
+     "time": "21:00",
+     "score": 42.2,
+     "fascia": "preserata",
+     "family": "Altro"
+    }
+   ],
    "2027-01-22": [
     {
      "line1": "Quei Bravi Ragazzi",
@@ -4641,11 +4667,11 @@
    "@drusobg",
    "@bloom_mezzago",
    "@spettacolo",
+   "@circolinomalpensata_bergamo",
    "@bolgia.official",
    "@afrodylanofficial",
    "@nxtbergamo",
    "@contributo",
-   "@circolinomalpensata_bergamo",
    "@galactica.festival",
    "@alignment__official",
    "@onlynumbers_uju",
