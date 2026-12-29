@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-28T19:32",
+ "generated": "2026-12-29T03:19",
  "this_week": {
   "from": "2026-12-28",
   "to": "2027-01-03",
@@ -457,6 +457,36 @@
    "2027-01-09"
   ],
   "serate_by_family": {
+   "House / Elettronica": {
+    "2027-01-05": [
+     {
+      "line1": "Offline @ Vibe Club",
+      "line2": "Tech House / Minimal",
+      "time": "00:00",
+      "score": 42.0,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     }
+    ],
+    "2027-01-09": [
+     {
+      "line1": "Bolgia",
+      "line2": "Techno",
+      "time": "23:00",
+      "score": 60.0,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
+      "line1": "Offline @ Vibe Club",
+      "line2": "Tech House / Minimal",
+      "time": "00:00",
+      "score": 42.0,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     }
+    ]
+   },
    "Commerciale": {
     "2027-01-05": [
      {
@@ -466,18 +496,6 @@
       "score": 32.7,
       "fascia": "serata",
       "family": "Commerciale"
-     }
-    ]
-   },
-   "House / Elettronica": {
-    "2027-01-09": [
-     {
-      "line1": "Bolgia",
-      "line2": "Techno",
-      "time": "23:00",
-      "score": 60.0,
-      "fascia": "serata",
-      "family": "House / Elettronica"
      }
     ]
    },
@@ -651,6 +669,9 @@
   "caption_handles": [
    "@drusobg",
    "@bloom_mezzago",
+   "@vibetheclub",
+   "@offline.raw",
+   "@trapkartelnight",
    "@nxtbergamo",
    "@contributo",
    "@orobiaclimbing",
@@ -675,10 +696,7 @@
    "@kubrick23",
    "@analogica_milano",
    "@circolinomalpensata_bergamo",
-   "@serp.wav",
-   "@pochissimo",
-   "@sinapsi_aps",
-   "@jom_jokesonme"
+   "@serp.wav"
   ],
   "hashtags": [
    "#bergamo",
@@ -4141,12 +4159,30 @@
       "family": "House / Elettronica"
      }
     ],
+    "2027-01-05": [
+     {
+      "line1": "Offline @ Vibe Club",
+      "line2": "Tech House / Minimal",
+      "time": "00:00",
+      "score": 42.0,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     }
+    ],
     "2027-01-09": [
      {
       "line1": "Bolgia",
       "line2": "Techno",
       "time": "23:00",
       "score": 60.0,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
+      "line1": "Offline @ Vibe Club",
+      "line2": "Tech House / Minimal",
+      "time": "00:00",
+      "score": 42.0,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -4504,7 +4540,7 @@
    ],
    "2027-01-16": [
     {
-     "line1": "Druso",
+     "line1": "We Love 2000 @ Druso",
      "line2": "Rock",
      "time": "22:30",
      "score": 49.8,
@@ -4618,6 +4654,9 @@
    "@zapravka_music",
    "@aerea000",
    "@olivef__",
+   "@vibetheclub",
+   "@offline.raw",
+   "@trapkartelnight",
    "@animazione",
    "@inkclub_bergamo",
    "@orobiaclimbing",
@@ -4628,10 +4667,7 @@
    "@pasticceria_bar_lasirena",
    "@discoteca_queen",
    "@jolly_club_mantova_",
-   "@teatromiela_trieste",
-   "@santeriamilano",
-   "@santeriatoscana31",
-   "@prenotazione"
+   "@teatromiela_trieste"
   ],
   "hashtags": [
    "#bergamo",

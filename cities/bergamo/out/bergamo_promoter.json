@@ -1,29 +1,7 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-28T19:32",
+ "generated": "2026-12-29T03:19",
  "nights": [
-  {
-   "date": "2026-12-28",
-   "weekday": "lunedì",
-   "note": null,
-   "weekend_like": false,
-   "events": 0,
-   "load": 0,
-   "level": "tranquilla",
-   "capacity_taken": 0,
-   "by_family": {
-    "House / Elettronica": 0,
-    "Hip Hop / Trap": 0,
-    "Commerciale": 0,
-    "Altro": 0
-   },
-   "missing_families": [
-    "House / Elettronica",
-    "Hip Hop / Trap",
-    "Commerciale"
-   ],
-   "top": []
-  },
   {
    "date": "2026-12-29",
    "weekday": "martedì",
@@ -249,21 +227,25 @@
    "weekday": "martedì",
    "note": "prefestivo (Epifania)",
    "weekend_like": true,
-   "events": 1,
-   "load": 32.7,
-   "level": "libera",
-   "capacity_taken": 300,
+   "events": 2,
+   "load": 74.7,
+   "level": "media",
+   "capacity_taken": 800,
    "by_family": {
-    "House / Elettronica": 0,
+    "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
     "Commerciale": 1,
     "Altro": 0
    },
    "missing_families": [
-    "House / Elettronica",
     "Hip Hop / Trap"
    ],
    "top": [
+    {
+     "title": "[Tech House / Minimal] Vibe Club · Offline",
+     "score": 42.0,
+     "capacity": 500
+    },
     {
      "title": "[Revival / Commerciale] Druso · Si Torna Negli Anni '90!",
      "score": 32.7,
@@ -342,12 +324,12 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 3,
-   "load": 130.7,
+   "events": 4,
+   "load": 172.7,
    "level": "media",
-   "capacity_taken": 4100,
+   "capacity_taken": 4600,
    "by_family": {
-    "House / Elettronica": 1,
+    "House / Elettronica": 2,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
     "Altro": 2
@@ -361,6 +343,11 @@
      "title": "[Techno] Bolgia",
      "score": 60.0,
      "capacity": 3000
+    },
+    {
+     "title": "[Tech House / Minimal] Vibe Club · Offline",
+     "score": 42.0,
+     "capacity": 500
     },
     {
      "title": "[Rock / Hard Techno] Bloom · RUDE",
@@ -2109,6 +2096,28 @@
    "date": "2027-03-27",
    "weekday": "sabato",
    "note": "prefestivo (Pasqua)",
+   "weekend_like": true,
+   "events": 0,
+   "load": 0,
+   "level": "non ancora annunciata",
+   "capacity_taken": 0,
+   "by_family": {
+    "House / Elettronica": 0,
+    "Hip Hop / Trap": 0,
+    "Commerciale": 0,
+    "Altro": 0
+   },
+   "missing_families": [
+    "House / Elettronica",
+    "Hip Hop / Trap",
+    "Commerciale"
+   ],
+   "top": []
+  },
+  {
+   "date": "2027-03-28",
+   "weekday": "domenica",
+   "note": "prefestivo (Pasquetta)",
    "weekend_like": true,
    "events": 0,
    "load": 0,
