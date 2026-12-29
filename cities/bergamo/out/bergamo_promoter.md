@@ -1,13 +1,13 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 29/12/2026 03:19. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 29/12/2026 13:06. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 29/01 sono ancora quasi vuote.
 
 ## Le prossime sere da weekend più libere
 
 - **venerdì 01/01** · festivo (Capodanno): 1 serate, carico 86.0, manca Hip Hop / Trap, Commerciale
-- **martedì 05/01** · prefestivo (Epifania): 2 serate, carico 74.7, manca Hip Hop / Trap
+- **martedì 05/01** · prefestivo (Epifania): 2 serate, carico 90.3, manca Hip Hop / Trap
 - **venerdì 08/01**: 0 serate, carico 0, manca House / Elettronica, Hip Hop / Trap, Commerciale
 - **venerdì 15/01**: 1 serate, carico 40.2, manca House / Elettronica, Hip Hop / Trap, Commerciale
 - **sabato 16/01**: 1 serate, carico 50.0, manca House / Elettronica, Hip Hop / Trap, Commerciale
@@ -24,9 +24,9 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 29/01 sono a
 | 31/12 gio (Capodanno (veglione)) | piena | 13 | 376.3 | 2850 | House 5, Hip Hop 1, Commerciale 4, Altro 3 | [House] Zero Club · NØID; [Melodic House] Daste · utōpia w/ Andrea Vaccaro; [Afro / Reggaeton] Queen Club · Afrodylan |
 | 01/01 ven (festivo (Capodanno)) | media | 1 | 86.0 | 3000 | House 1 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999 |
 | 02/01 sab | media | 5 | 253.5 | 4300 | House 1, Commerciale 3, Altro 1 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999; [Afro / Reggaeton] Queen Club · Afrodylan; [Afro / Reggaeton] Druso (sala 1) · Afrodylan |
-| 05/01 mar (prefestivo (Epifania)) | media | 2 | 74.7 | 800 | House 1, Commerciale 1 | [Tech House / Minimal] Vibe Club · Offline; [Revival / Commerciale] Druso · Si Torna Negli Anni '90! |
+| 05/01 mar (prefestivo (Epifania)) | media | 2 | 90.3 | 800 | House 1, Commerciale 1 | [Tech House / Minimal] Vibe Club · Offline w/ TRAP KARTEL; [Revival / Commerciale] Druso · Si Torna Negli Anni '90! |
 | 08/01 ven | libera | 0 | 0 | 0 | - | - |
-| 09/01 sab | media | 4 | 172.7 | 4600 | House 2, Altro 2 | [Techno] Bolgia; [Tech House / Minimal] Vibe Club · Offline; [Rock / Hard Techno] Bloom · RUDE |
+| 09/01 sab | media | 4 | 188.3 | 4600 | House 2, Altro 2 | [Techno] Bolgia; [Tech House / Minimal] Vibe Club · Offline w/ TRAP KARTEL; [Rock / Hard Techno] Bloom · RUDE |
 | 15/01 ven | libera | 1 | 40.2 | 900 | Altro 1 | [Rock / Jazz] Bloom |
 | 16/01 sab | libera | 1 | 50.0 | 900 | Altro 1 | [Rock / Jazz] Bloom · Tutto De Andre’ w/ POLLIO |
 | 22/01 ven | libera | 0 | 0 | 0 | - | - |
