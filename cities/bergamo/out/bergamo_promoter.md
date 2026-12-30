@@ -1,6 +1,6 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 30/12/2026 03:05. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 30/12/2026 12:19. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 29/01 sono ancora quasi vuote.
 
@@ -22,7 +22,8 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 29/01 sono a
 | 30/12 mer | media | 2 | 85.6 | 1350 | Commerciale 2 | [Commerciale 360] Zero Club · Please; [Commerciale] JClub |
 | 31/12 gio (Capodanno (veglione)) | piena | 14 | 414.4 | 3350 | House 5, Hip Hop 1, Commerciale 5, Altro 3 | [House] Zero Club · NØID; [Melodic House] Daste · utōpia w/ Andrea Vaccaro; [Afro / Reggaeton] Queen Club · Afrodylan |
 | 01/01 ven (festivo (Capodanno)) | media | 1 | 86.0 | 3000 | House 1 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999 |
-| 02/01 sab | media | 5 | 253.5 | 4300 | House 1, Commerciale 3, Altro 1 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999; [Afro / Reggaeton] Queen Club · Afrodylan; [Afro / Reggaeton] Druso (sala 1) · Afrodylan |
+| 02/01 sab | media | 6 | 314.1 | 5250 | House 1, Commerciale 3, Altro 2 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999; Divina Music Bar · Miss DIVINA Fulvio Facchinetti; [Afro / Reggaeton] Queen Club · Afrodylan |
+| 03/01 dom | tranquilla | 1 | 43.9 | 500 | Commerciale 1 | [Commerciale] Bobadilla · Doctor Beat |
 | 05/01 mar (prefestivo (Epifania)) | media | 2 | 90.3 | 800 | House 1, Commerciale 1 | [Tech House / Minimal] Vibe Club · Offline w/ TRAP KARTEL; [Revival / Commerciale] Druso · Si Torna Negli Anni '90! |
 | 08/01 ven | libera | 1 | 41.4 | 1000 | Altro 1 | [Latin] Thanka · Noche Latina |
 | 09/01 sab | media | 4 | 188.3 | 4600 | House 2, Altro 2 | [Techno] Bolgia; [Tech House / Minimal] Vibe Club · Offline w/ TRAP KARTEL; [Rock / Hard Techno] Bloom · RUDE |

@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-30T03:05",
+ "generated": "2026-12-30T12:19",
  "this_week": {
   "from": "2026-12-28",
   "to": "2027-01-03",
@@ -18,7 +18,8 @@
    "2026-12-30",
    "2026-12-31",
    "2027-01-01",
-   "2027-01-02"
+   "2027-01-02",
+   "2027-01-03"
   ],
   "serate_by_family": {
    "Commerciale": {
@@ -114,6 +115,16 @@
       "line2": "Afro / Reggaeton, sala 2",
       "time": "00:00",
       "score": 38.9,
+      "fascia": "serata",
+      "family": "Commerciale"
+     }
+    ],
+    "2027-01-03": [
+     {
+      "line1": "Doctor Beat @ Bobadilla",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 43.9,
       "fascia": "serata",
       "family": "Commerciale"
      }
@@ -223,6 +234,14 @@
      }
     ],
     "2027-01-02": [
+     {
+      "line1": "Miss DIVINA Fulvio Facchinetti @ Divina Music Bar",
+      "line2": "",
+      "time": "00:00",
+      "score": 60.6,
+      "fascia": "serata",
+      "family": "Altro"
+     },
      {
       "line1": "Druso",
       "line2": "Rock",
@@ -418,10 +437,21 @@
     }
    ]
   },
-  "big_events": [],
+  "big_events": [
+   {
+    "date": "2026-12-31",
+    "line1": "Luciano @ Parco pubblico - Martiri della Liberta Iracheni Vittime del Terrorismo",
+    "line2": "Hip Hop",
+    "time": "20:30",
+    "score": 55.7,
+    "fascia": "serata",
+    "family": "Hip Hop / Trap",
+    "km": 41.0
+   }
+  ],
   "caption_handles": [
-   "@afrodylanofficial",
    "@prenotazione",
+   "@afrodylanofficial",
    "@drusobg",
    "@zeroclub.bg",
    "@nxtbergamo",
@@ -440,6 +470,7 @@
    "@daste_bergamo",
    "@utopia.direction",
    "@discoteca_queen",
+   "@bobadillafeelingclub",
    "@laplazabg",
    "@sprint_bergamo",
    "@baiadelrebrignano",
@@ -448,8 +479,7 @@
    "@please.nights",
    "@jclubbergamo",
    "@daste_bistro",
-   "@matteo_coluccia_universe",
-   "@francesbelmonte_"
+   "@matteo_coluccia_universe"
   ],
   "hashtags": [
    "#bergamo",
@@ -560,6 +590,14 @@
      "family": "Commerciale"
     },
     {
+     "line1": "Unplug.Project @ Be Up",
+     "line2": "dj set",
+     "time": "00:00",
+     "score": 30.7,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Concerto di Capodanno a Scanzorosciate con la Fanfara Alpina @ Cineteatro di Rosciate",
      "line2": "live",
      "time": "20:45",
@@ -584,6 +622,16 @@
      "score": 19.6,
      "fascia": "preserata",
      "family": "Altro"
+    }
+   ],
+   "2027-01-07": [
+    {
+     "line1": "Winter Season 2027 Calendario Eventi @ Into The Woods",
+     "line2": "Revival / Commerciale",
+     "time": "00:00",
+     "score": 51.3,
+     "fascia": "preserata",
+     "family": "Commerciale"
     }
    ],
    "2027-01-08": [
@@ -696,6 +744,9 @@
    "@orobiaclimbing",
    "@utopia.direction",
    "@animazione",
+   "@beup_bergamo",
+   "@unplug.project",
+   "@intothewoodsbg",
    "@santeriamilano",
    "@santeriatoscana31",
    "@prenotazione",
@@ -712,10 +763,7 @@
    "@inkclub_bergamo",
    "@hollez_band",
    "@uncle.deew",
-   "@and.vcr",
-   "@lorenzobani_",
-   "@kubrick23",
-   "@analogica_milano"
+   "@and.vcr"
   ],
   "hashtags": [
    "#bergamo",
@@ -4109,6 +4157,16 @@
     "fascia": "serata",
     "family": "Altro",
     "km": 48.7
+   },
+   {
+    "date": "2026-12-31",
+    "line1": "Luciano @ Parco pubblico - Martiri della Liberta Iracheni Vittime del Terrorismo",
+    "line2": "Hip Hop",
+    "time": "20:30",
+    "score": 55.7,
+    "fascia": "serata",
+    "family": "Hip Hop / Trap",
+    "km": 41.0
    }
   ],
   "caption_handles": [
@@ -4156,6 +4214,7 @@
   "dates_with_serate": [
    "2027-01-01",
    "2027-01-02",
+   "2027-01-03",
    "2027-01-05",
    "2027-01-08",
    "2027-01-09",
@@ -4254,46 +4313,16 @@
      }
     ]
    },
-   "Commerciale": {
-    "2027-01-02": [
-     {
-      "line1": "Afrodylan @ Queen Club",
-      "line2": "Afro / Reggaeton",
-      "time": "00:00",
-      "score": 57.0,
-      "fascia": "serata",
-      "family": "Commerciale"
-     },
-     {
-      "line1": "Afrodylan @ Druso",
-      "line2": "Afro / Reggaeton, sala 1",
-      "time": "00:00",
-      "score": 38.9,
-      "fascia": "serata",
-      "family": "Commerciale"
-     },
-     {
-      "line1": "Afrodylan @ Druso",
-      "line2": "Afro / Reggaeton, sala 2",
-      "time": "00:00",
-      "score": 38.9,
-      "fascia": "serata",
-      "family": "Commerciale"
-     }
-    ],
-    "2027-01-05": [
-     {
-      "line1": "Si Torna Negli Anni '90! @ Druso",
-      "line2": "Revival / Commerciale",
-      "time": "00:00",
-      "score": 32.7,
-      "fascia": "serata",
-      "family": "Commerciale"
-     }
-    ]
-   },
    "Altro": {
     "2027-01-02": [
+     {
+      "line1": "Miss DIVINA Fulvio Facchinetti @ Divina Music Bar",
+      "line2": "",
+      "time": "00:00",
+      "score": 60.6,
+      "fascia": "serata",
+      "family": "Altro"
+     },
      {
       "line1": "Druso",
       "line2": "Rock",
@@ -4369,6 +4398,54 @@
       "score": 40.2,
       "fascia": "serata",
       "family": "Altro"
+     }
+    ]
+   },
+   "Commerciale": {
+    "2027-01-02": [
+     {
+      "line1": "Afrodylan @ Queen Club",
+      "line2": "Afro / Reggaeton",
+      "time": "00:00",
+      "score": 57.0,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Afrodylan @ Druso",
+      "line2": "Afro / Reggaeton, sala 1",
+      "time": "00:00",
+      "score": 38.9,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Afrodylan @ Druso",
+      "line2": "Afro / Reggaeton, sala 2",
+      "time": "00:00",
+      "score": 38.9,
+      "fascia": "serata",
+      "family": "Commerciale"
+     }
+    ],
+    "2027-01-03": [
+     {
+      "line1": "Doctor Beat @ Bobadilla",
+      "line2": "Commerciale",
+      "time": "00:00",
+      "score": 43.9,
+      "fascia": "serata",
+      "family": "Commerciale"
+     }
+    ],
+    "2027-01-05": [
+     {
+      "line1": "Si Torna Negli Anni '90! @ Druso",
+      "line2": "Revival / Commerciale",
+      "time": "00:00",
+      "score": 32.7,
+      "fascia": "serata",
+      "family": "Commerciale"
      }
     ]
    }
@@ -4456,6 +4533,14 @@
      "family": "Commerciale"
     },
     {
+     "line1": "Unplug.Project @ Be Up",
+     "line2": "dj set",
+     "time": "00:00",
+     "score": 30.7,
+     "fascia": "preserata",
+     "family": "Altro"
+    },
+    {
      "line1": "Concerto di Capodanno a Scanzorosciate con la Fanfara Alpina @ Cineteatro di Rosciate",
      "line2": "live",
      "time": "20:45",
@@ -4480,6 +4565,16 @@
      "score": 19.6,
      "fascia": "preserata",
      "family": "Altro"
+    }
+   ],
+   "2027-01-07": [
+    {
+     "line1": "Winter Season 2027 Calendario Eventi @ Into The Woods",
+     "line2": "Revival / Commerciale",
+     "time": "00:00",
+     "score": 51.3,
+     "fascia": "preserata",
+     "family": "Commerciale"
     }
    ],
    "2027-01-08": [
@@ -4723,9 +4818,9 @@
    "@quei_bravi_ragazzi_bg",
    "@laplazabg",
    "@pasticceria_bar_lasirena",
-   "@discoteca_queen",
-   "@jolly_club_mantova_",
-   "@teatromiela_trieste"
+   "@divinabergamo",
+   "@missdivina1",
+   "@discoteca_queen"
   ],
   "hashtags": [
    "#bergamo",

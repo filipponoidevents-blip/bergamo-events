@@ -1,6 +1,6 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-30T03:05",
+ "generated": "2026-12-30T12:19",
  "nights": [
   {
    "date": "2026-12-30",
@@ -110,15 +110,15 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 5,
-   "load": 253.5,
+   "events": 6,
+   "load": 314.1,
    "level": "media",
-   "capacity_taken": 4300,
+   "capacity_taken": 5250,
    "by_family": {
     "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
     "Commerciale": 3,
-    "Altro": 1
+    "Altro": 2
    },
    "missing_families": [
     "Hip Hop / Trap"
@@ -128,6 +128,11 @@
      "title": "[Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999",
      "score": 86.0,
      "capacity": 3000
+    },
+    {
+     "title": "Divina Music Bar · Miss DIVINA Fulvio Facchinetti",
+     "score": 60.6,
+     "capacity": 950
     },
     {
      "title": "[Afro / Reggaeton] Queen Club · Afrodylan",
@@ -143,11 +148,6 @@
      "title": "[Afro / Reggaeton] Druso (sala 2) · Afrodylan",
      "score": 38.9,
      "capacity": 300
-    },
-    {
-     "title": "[Rock] Druso",
-     "score": 32.7,
-     "capacity": 300
     }
    ]
   },
@@ -156,22 +156,27 @@
    "weekday": "domenica",
    "note": null,
    "weekend_like": false,
-   "events": 0,
-   "load": 0,
+   "events": 1,
+   "load": 43.9,
    "level": "tranquilla",
-   "capacity_taken": 0,
+   "capacity_taken": 500,
    "by_family": {
     "House / Elettronica": 0,
     "Hip Hop / Trap": 0,
-    "Commerciale": 0,
+    "Commerciale": 1,
     "Altro": 0
    },
    "missing_families": [
     "House / Elettronica",
-    "Hip Hop / Trap",
-    "Commerciale"
+    "Hip Hop / Trap"
    ],
-   "top": []
+   "top": [
+    {
+     "title": "[Commerciale] Bobadilla · Doctor Beat",
+     "score": 43.9,
+     "capacity": 500
+    }
+   ]
   },
   {
    "date": "2027-01-04",
