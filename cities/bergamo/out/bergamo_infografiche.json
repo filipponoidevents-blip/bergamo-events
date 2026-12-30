@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-29T21:37",
+ "generated": "2026-12-30T03:05",
  "this_week": {
   "from": "2026-12-28",
   "to": "2027-01-03",
@@ -462,6 +462,7 @@
   "to": "2027-01-10",
   "dates_with_serate": [
    "2027-01-05",
+   "2027-01-08",
    "2027-01-09"
   ],
   "serate_by_family": {
@@ -508,6 +509,16 @@
     ]
    },
    "Altro": {
+    "2027-01-08": [
+     {
+      "line1": "Noche Latina @ Thanka",
+      "line2": "Latin",
+      "time": "00:00",
+      "score": 41.4,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
     "2027-01-09": [
      {
       "line1": "RUDE @ Bloom",
@@ -688,6 +699,8 @@
    "@santeriamilano",
    "@santeriatoscana31",
    "@prenotazione",
+   "@thanka.official",
+   "@noche__latina",
    "@kellerfactory_",
    "@pat_passiteatrali",
    "@spettacolo",
@@ -702,9 +715,7 @@
    "@and.vcr",
    "@lorenzobani_",
    "@kubrick23",
-   "@analogica_milano",
-   "@circolinomalpensata_bergamo",
-   "@serp.wav"
+   "@analogica_milano"
   ],
   "hashtags": [
    "#bergamo",
@@ -4146,6 +4157,7 @@
    "2027-01-01",
    "2027-01-02",
    "2027-01-05",
+   "2027-01-08",
    "2027-01-09",
    "2027-01-15",
    "2027-01-16",
@@ -4199,6 +4211,16 @@
       "line2": "Tech House / Minimal, TRAP KARTEL",
       "time": "00:00",
       "score": 57.6,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     }
+    ],
+    "2027-01-16": [
+     {
+      "line1": "KRUELTY @ Bolgia",
+      "line2": "Techno",
+      "time": "23:30",
+      "score": 60.0,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -4277,6 +4299,16 @@
       "line2": "Rock",
       "time": "00:00",
       "score": 32.7,
+      "fascia": "serata",
+      "family": "Altro"
+     }
+    ],
+    "2027-01-08": [
+     {
+      "line1": "Noche Latina @ Thanka",
+      "line2": "Latin",
+      "time": "00:00",
+      "score": 41.4,
       "fascia": "serata",
       "family": "Altro"
      }
@@ -4666,9 +4698,9 @@
   "caption_handles": [
    "@drusobg",
    "@bloom_mezzago",
+   "@bolgia.official",
    "@spettacolo",
    "@circolinomalpensata_bergamo",
-   "@bolgia.official",
    "@afrodylanofficial",
    "@nxtbergamo",
    "@contributo",

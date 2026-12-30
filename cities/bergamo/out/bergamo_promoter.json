@@ -1,34 +1,7 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-29T21:37",
+ "generated": "2026-12-30T03:05",
  "nights": [
-  {
-   "date": "2026-12-29",
-   "weekday": "martedì",
-   "note": null,
-   "weekend_like": false,
-   "events": 1,
-   "load": 32.5,
-   "level": "tranquilla",
-   "capacity_taken": 500,
-   "by_family": {
-    "House / Elettronica": 0,
-    "Hip Hop / Trap": 0,
-    "Commerciale": 1,
-    "Altro": 0
-   },
-   "missing_families": [
-    "House / Elettronica",
-    "Hip Hop / Trap"
-   ],
-   "top": [
-    {
-     "title": "[Commerciale] Baia del Re · Non E Ancora Finito",
-     "score": 32.5,
-     "capacity": 500
-    }
-   ]
-  },
   {
    "date": "2026-12-30",
    "weekday": "mercoledì",
@@ -302,22 +275,28 @@
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 0,
-   "load": 0,
+   "events": 1,
+   "load": 41.4,
    "level": "libera",
-   "capacity_taken": 0,
+   "capacity_taken": 1000,
    "by_family": {
     "House / Elettronica": 0,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
-    "Altro": 0
+    "Altro": 1
    },
    "missing_families": [
     "House / Elettronica",
     "Hip Hop / Trap",
     "Commerciale"
    ],
-   "top": []
+   "top": [
+    {
+     "title": "[Latin] Thanka · Noche Latina",
+     "score": 41.4,
+     "capacity": 1000
+    }
+   ]
   },
   {
    "date": "2027-01-09",
@@ -504,22 +483,26 @@
    "weekday": "sabato",
    "note": null,
    "weekend_like": true,
-   "events": 1,
-   "load": 50.0,
-   "level": "libera",
-   "capacity_taken": 900,
+   "events": 2,
+   "load": 110.0,
+   "level": "media",
+   "capacity_taken": 3900,
    "by_family": {
-    "House / Elettronica": 0,
+    "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
     "Altro": 1
    },
    "missing_families": [
-    "House / Elettronica",
     "Hip Hop / Trap",
     "Commerciale"
    ],
    "top": [
+    {
+     "title": "[Techno] Bolgia · KRUELTY",
+     "score": 60.0,
+     "capacity": 3000
+    },
     {
      "title": "[Rock / Jazz] Bloom · Tutto De Andre’ w/ POLLIO",
      "score": 50.0,
@@ -2119,6 +2102,28 @@
    "weekday": "domenica",
    "note": "prefestivo (Pasquetta)",
    "weekend_like": true,
+   "events": 0,
+   "load": 0,
+   "level": "non ancora annunciata",
+   "capacity_taken": 0,
+   "by_family": {
+    "House / Elettronica": 0,
+    "Hip Hop / Trap": 0,
+    "Commerciale": 0,
+    "Altro": 0
+   },
+   "missing_families": [
+    "House / Elettronica",
+    "Hip Hop / Trap",
+    "Commerciale"
+   ],
+   "top": []
+  },
+  {
+   "date": "2027-03-29",
+   "weekday": "lunedì",
+   "note": "festivo (Pasquetta)",
+   "weekend_like": false,
    "events": 0,
    "load": 0,
    "level": "non ancora annunciata",
