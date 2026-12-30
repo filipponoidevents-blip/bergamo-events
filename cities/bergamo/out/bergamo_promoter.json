@@ -1,6 +1,6 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-30T12:19",
+ "generated": "2026-12-30T23:42",
  "nights": [
   {
    "date": "2026-12-30",
@@ -39,14 +39,14 @@
    "weekday": "giovedì",
    "note": "Capodanno (veglione)",
    "weekend_like": true,
-   "events": 14,
-   "load": 414.4,
+   "events": 15,
+   "load": 453.6,
    "level": "piena",
-   "capacity_taken": 3350,
+   "capacity_taken": 4200,
    "by_family": {
     "House / Elettronica": 5,
     "Hip Hop / Trap": 1,
-    "Commerciale": 5,
+    "Commerciale": 6,
     "Altro": 3
    },
    "missing_families": [],
@@ -72,9 +72,9 @@
      "capacity": 100
     },
     {
-     "title": "[Commerciale] Bobadilla",
-     "score": 38.1,
-     "capacity": 500
+     "title": "[Commerciale] JClub · Capodanno Balkan 2027",
+     "score": 39.2,
+     "capacity": 850
     }
    ]
   },
@@ -111,7 +111,7 @@
    "note": null,
    "weekend_like": true,
    "events": 6,
-   "load": 314.1,
+   "load": 302.0,
    "level": "media",
    "capacity_taken": 5250,
    "by_family": {
@@ -135,8 +135,8 @@
      "capacity": 950
     },
     {
-     "title": "[Afro / Reggaeton] Queen Club · Afrodylan",
-     "score": 57.0,
+     "title": "[Commerciale] Queen Club · Chewing Gum",
+     "score": 44.9,
      "capacity": 400
     },
     {
@@ -205,12 +205,12 @@
    "weekday": "martedì",
    "note": "prefestivo (Epifania)",
    "weekend_like": true,
-   "events": 2,
-   "load": 90.3,
+   "events": 3,
+   "load": 130.2,
    "level": "media",
-   "capacity_taken": 800,
+   "capacity_taken": 1200,
    "by_family": {
-    "House / Elettronica": 1,
+    "House / Elettronica": 2,
     "Hip Hop / Trap": 0,
     "Commerciale": 1,
     "Altro": 0
@@ -225,6 +225,11 @@
      "capacity": 500
     },
     {
+     "title": "[Hard Techno] Queen Club · Code",
+     "score": 39.9,
+     "capacity": 400
+    },
+    {
      "title": "[Revival / Commerciale] Druso · Si Torna Negli Anni '90!",
      "score": 32.7,
      "capacity": 300
@@ -236,22 +241,27 @@
    "weekday": "mercoledì",
    "note": "festivo (Epifania)",
    "weekend_like": false,
-   "events": 0,
-   "load": 0,
+   "events": 1,
+   "load": 35.9,
    "level": "tranquilla",
-   "capacity_taken": 0,
+   "capacity_taken": 400,
    "by_family": {
     "House / Elettronica": 0,
     "Hip Hop / Trap": 0,
-    "Commerciale": 0,
+    "Commerciale": 1,
     "Altro": 0
    },
    "missing_families": [
     "House / Elettronica",
-    "Hip Hop / Trap",
-    "Commerciale"
+    "Hip Hop / Trap"
    ],
-   "top": []
+   "top": [
+    {
+     "title": "[Latino] Queen Club",
+     "score": 35.9,
+     "capacity": 400
+    }
+   ]
   },
   {
    "date": "2027-01-07",

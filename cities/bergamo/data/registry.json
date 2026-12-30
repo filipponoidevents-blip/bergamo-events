@@ -234,7 +234,7 @@
    "followers": 12372,
    "kind": "promoter",
    "last_read": "2026-12-28T00:12+00:00",
-   "mentions": 4,
+   "mentions": 3,
    "name": "Afrodylan",
    "readable": true,
    "reads": 12,
@@ -852,6 +852,9 @@
    "readable": true,
    "website": null
   },
+  "antonio_deluca74": {
+   "cands": 1
+  },
   "aperi_single": {
    "bio": "Prossimo appuntamento sab 26/12 alla @discoteca_queen",
    "cands": 5,
@@ -867,7 +870,7 @@
   "aperitivomartini": {
    "bio": "L’aperitivo domenicale, quello vero! 🍹\nTutte le domeniche al @bobadillafeelingclub 👈🏻",
    "checked": "2026-12-28",
-   "events_found": 29,
+   "events_found": 28,
    "followers": 2401,
    "kind": "promoter",
    "last_read": "2026-12-28T07:20+00:00",
@@ -1292,15 +1295,15 @@
   "bar_barrier": {
    "bio": "Listed @top500bars world\n1 pin  @thepinnacleguide \nAlways open!\nLunedì a Giovedì 7.30-01.00\nVenerdì / Sabato 08.00-02.00\nDomenica 08.00-01.00",
    "cands": 1,
-   "checked": "2026-12-26",
+   "checked": "2026-12-30",
    "events_found": 9,
-   "followers": 10721,
+   "followers": 10811,
    "kind": "venue",
-   "last_read": "2026-12-26T20:23+00:00",
+   "last_read": "2026-12-30T23:35+00:00",
    "mentions": 1,
    "name": "Barrier This is the right place",
    "readable": true,
-   "reads": 17,
+   "reads": 18,
    "website": "https://www.barbarrier.com/"
   },
   "bar_inc_osaka": {
@@ -1556,15 +1559,15 @@
   "beup_bergamo": {
    "bio": "𝗕𝗲 𝗨𝗽 | 𝙇𝘼 𝘾𝘼𝙎𝘼 𝘿𝙀𝙇𝙇` 𝘼𝙋𝙀𝙍𝙄𝘾𝙀𝙉𝘼\nApericena che diventa cena\n📍Albino (BG) - Via Cave 5\n⏰️Dalle 18 | Lun-Dom\n👇Prenota / Menù/ Eventi",
    "cands": 4,
-   "checked": "2026-12-26",
+   "checked": "2026-12-30",
    "events_found": 4,
-   "followers": 5757,
+   "followers": 5760,
    "kind": "venue",
-   "last_read": "2026-12-26T20:23+00:00",
+   "last_read": "2026-12-30T23:35+00:00",
    "mentions": 1,
    "name": "Be Up",
    "readable": true,
-   "reads": 4,
+   "reads": 5,
    "venue_done": true,
    "website": null
   },
@@ -1665,7 +1668,7 @@
   },
   "bloomcinema_mezzago": {
    "bio": "Cinema d'essai, da martedì a domenica\n📍Via Curiel 39, Mezzago \n🎬 @bloom_mezzago\n⚠️ Orari, eventi, shop e cucina ⤵️",
-   "cands": 4,
+   "cands": 2,
    "checked": "2026-11-20",
    "followers": 1860,
    "kind": "venue",
@@ -1759,7 +1762,7 @@
   "bobadillafeelingclub": {
    "bio": "Il locale Storico di Bergamo✨\nRistorante: @bobadillaristorante\nDiscoteca: @bobadillafeelingclub \nAperitivo Domenica: @aperitivomartini",
    "checked": "2026-12-29",
-   "events_found": 24,
+   "events_found": 23,
    "followers": 31928,
    "kind": "venue",
    "last_read": "2026-12-29T21:29+00:00",
@@ -1822,6 +1825,7 @@
    "kind": "venue",
    "name": "Brasiliana",
    "readable": true,
+   "venue_done": true,
    "website": "https://wa.me/5539333808126"
   },
   "breathtaking": {
@@ -1837,6 +1841,7 @@
    "kind": "venue",
    "name": "Brembo SGL Carbon Ceramic Brakes",
    "readable": true,
+   "venue_done": true,
    "website": "http://www.shor.by/brembo_sgl_carbon_ceramic_brakes"
   },
   "brendon_montanari": {
@@ -1891,17 +1896,35 @@
    "bio": "Attore 🎭\nModello d'arte 🎨\n📍Roma, Italia\n\"Le strade in salita portano ai panorami più belli.\"\n\"Meglio non capiti che scontati.\"",
    "cands": 1,
    "checked": "2026-12-30",
+   "events_found": 2,
    "followers": 3762,
    "kind": "venue",
+   "last_read": "2026-12-30T23:35+00:00",
    "name": "Bruno Petrosino",
    "readable": true,
+   "reads": 1,
+   "venue_done": true,
    "website": null
   },
   "bruno_di_voi": {
-   "cands": 1
+   "bio": "Uno di voi che fa stand up 🎙️🎤🗣️\nMC @guarda_che_luni \nCarromedy @carro_social_club \nOpen lab casa dei giochi",
+   "cands": 1,
+   "checked": "2026-12-30",
+   "followers": 2491,
+   "kind": "unknown",
+   "name": "Bruno di voi Stand-up Comedy",
+   "readable": true,
+   "website": null
   },
   "brusa.biscotti": {
-   "cands": 1
+   "bio": "🍞 Biscottificio e panificio artigianale 🥨\n🥧 Scopri i nostri panettoni 🍪\n👉 Vieni a trovarci a Biella e Saronno 👈",
+   "cands": 1,
+   "checked": "2026-12-30",
+   "followers": 1688,
+   "kind": "ignore",
+   "name": "Brusa",
+   "readable": true,
+   "website": "https://www.spacciobrusa.com/"
   },
   "bsk.sound": {
    "bio": "25.12 BOLGIA w/ @leonofficial \nAnd then see you in 2027\n_____________\n \n📩: bsksound.mgmt@gmail.com",
@@ -1946,10 +1969,24 @@
    "website": null
   },
   "buenaondadancestudio": {
-   "cands": 1
+   "bio": "Il posto perfetto per trasformare la tua passione in movimento!😊\nVia Roggia Vignola, 9 Treviglio",
+   "cands": 1,
+   "checked": "2026-12-30",
+   "followers": 73279,
+   "kind": "venue",
+   "name": "Buena Onda Dance Studio",
+   "readable": true,
+   "website": "https://linktr.ee/buenaondadancestudio"
   },
   "buendiazdj_ole": {
-   "cands": 1
+   "bio": "DJ 🎧  \nReggaeton - Dmbw | Latin Tech House  \nDoppia anima. Ritmo nelle vene.  \nSanto Domingo → Italia",
+   "cands": 1,
+   "checked": "2026-12-30",
+   "followers": 1523,
+   "kind": "artist",
+   "name": "Alfonso Mori Diaz",
+   "readable": true,
+   "website": null
   },
   "bumbumfestival": {
    "bio": "Concerts. 100% Free. 100% Fun.\n20/08 -> 30/08/2026 , Trescore Balneario (BG) ITALY. INGRESSO GRATUITO. #bumbumfestival",
@@ -2126,15 +2163,15 @@
   },
   "capogirojoyclub": {
    "bio": "THE PLACE TO BE\nPrenota subito il tuo tavolo DM!\nIl nostro party restaurant: @feelpartyrestaurant",
-   "checked": "2026-12-26",
+   "checked": "2026-12-30",
    "events_found": 9,
-   "followers": 18074,
+   "followers": 18121,
    "kind": "venue",
-   "last_read": "2026-12-26T23:58+00:00",
+   "last_read": "2026-12-30T23:35+00:00",
    "mentions": 1,
    "name": "CaPoGiRo Joy Club",
    "readable": true,
-   "reads": 13,
+   "reads": 14,
    "website": "https://upass.easy-links.org/JRMN"
   },
   "capolinea_eat.drink.relax": {
@@ -2812,16 +2849,16 @@
    "website": "http://www.croceviabar.com"
   },
   "cromaroom": {
-   "bio": "NEXT PARTY\n26.12 @zeroclub.bg \nAttractive peoples,\nDoing attractive things,\nIn attractive places.",
-   "checked": "2026-12-26",
+   "bio": "NEXT PARTY\n31.12 @zeroclub.bg \nAttractive peoples,\nDoing attractive things,\nIn attractive places.",
+   "checked": "2026-12-30",
    "events_found": 24,
-   "followers": 2001,
+   "followers": 2005,
    "kind": "promoter",
-   "last_read": "2026-12-26T20:23+00:00",
+   "last_read": "2026-12-30T23:35+00:00",
    "mentions": 1,
    "name": "CRØMA",
    "readable": true,
-   "reads": 12,
+   "reads": 13,
    "watch": true,
    "website": "http://cromaroom.it/links"
   },
@@ -3296,18 +3333,21 @@
   "discoteca_queen": {
    "bio": "Info & prenotazione tavoli 3316218709 📲\n#queen",
    "cands": 4,
-   "checked": "2026-12-26",
-   "events_found": 43,
-   "followers": 18425,
+   "checked": "2026-12-30",
+   "events_found": 51,
+   "followers": 18510,
    "kind": "venue",
-   "last_read": "2026-12-26T23:58+00:00",
+   "last_read": "2026-12-30T23:35+00:00",
    "mentions": 1,
    "name": "Queen club",
    "readable": true,
-   "reads": 13,
+   "reads": 14,
    "website": null
   },
   "discrezione": {
+   "cands": 1
+  },
+  "disegno_dal_vero_al_drop": {
    "cands": 1
   },
   "disinvoltura": {
@@ -3776,7 +3816,7 @@
   },
   "eisnobiety": {
    "bio": "@cromaroom Creative Director",
-   "cands": 2,
+   "cands": 3,
    "checked": "2026-12-19",
    "followers": 1405,
    "kind": "unknown",
@@ -4757,6 +4797,9 @@
    "readable": true,
    "website": "https://www.goodbyetribute.it/"
   },
+  "gossvinyard": {
+   "cands": 1
+  },
   "greebopartybergamo": {
    "checked": "2026-11-23",
    "error": "110: Invalid user id",
@@ -4924,7 +4967,7 @@
   },
   "hiddenhell.techno": {
    "bio": "THE MOVEMENT FROM HELL 🩸 🇮🇹\n💿Label: \n@hiddenhell.records \n👹Next events:\n• 05.01 @bolgia.official \n• 22.01 @zeroclub.bg",
-   "cands": 7,
+   "cands": 6,
    "checked": "2026-12-28",
    "events_found": 6,
    "followers": 11418,
@@ -4989,14 +5032,14 @@
   },
   "honeyy.event": {
    "bio": "📍Bergamo\n23/12 VIBE",
-   "checked": "2026-12-26",
+   "checked": "2026-12-30",
    "events_found": 2,
-   "followers": 436,
+   "followers": 439,
    "kind": "promoter",
-   "last_read": "2026-12-26T20:23+00:00",
+   "last_read": "2026-12-30T23:35+00:00",
    "name": "party",
    "readable": true,
-   "reads": 9,
+   "reads": 10,
    "website": "https://upass.easy-links.org/TLLM"
   },
   "hotelcostez__official": {
@@ -5383,7 +5426,7 @@
   },
   "inkclub_bergamo": {
    "bio": "MUSICA, CULTURA e cose belle ⚡️\nConcerti • club • radio • arte • birrette\n🎓 Academy → @inkclub.academy\n📍 Bergamo\n↓ Scopri cosa succede a Ink",
-   "cands": 9,
+   "cands": 8,
    "checked": "2026-12-29",
    "events_found": 41,
    "followers": 14857,
@@ -5397,7 +5440,7 @@
   },
   "inkclub_radio": {
    "bio": "Web radio & podcast by @inkclub_bergamo \n📡 LIVE/stream 🔴",
-   "cands": 4,
+   "cands": 3,
    "checked": "2026-11-19",
    "followers": 1179,
    "kind": "media",
@@ -5620,15 +5663,15 @@
   },
   "jclubbergamo": {
    "bio": "🗓️ 𝐅𝐑𝐈𝐃𝐀𝐘 • 𝐒𝐀𝐓𝐔𝐑𝐃𝐀𝐘\n🌙 𝐎𝐏𝐄𝐍 𝐓𝐈𝐋𝐋 𝟓 𝐀𝐌\n📲 𝟑𝟗𝟐𝟔𝟑𝟏𝟐𝟒𝟖𝟑 / 𝟑𝟐𝟒𝟖𝟔𝟓𝟕𝟐𝟎𝟏\n📍 Via G. Marconi 23/B • Ponte S. Pietro (BG)",
-   "checked": "2026-12-26",
-   "events_found": 3,
-   "followers": 14654,
+   "checked": "2026-12-30",
+   "events_found": 4,
+   "followers": 14659,
    "kind": "venue",
-   "last_read": "2026-12-26T23:58+00:00",
+   "last_read": "2026-12-30T23:35+00:00",
    "name": "J CLUB",
    "readable": true,
-   "reads": 13,
-   "website": null
+   "reads": 14,
+   "website": "https://api.whatsapp.com/send?phone=393926312483&text=Ciao+vorrei+fare+una+prenotazione."
   },
   "jesuisyouandi": {
    "cands": 1
@@ -5730,7 +5773,7 @@
    "bio": "Luxury destination in the heart of Milano\nItalian&Japanese Restaurant | Club | Terrace | Shisha | Bar\nCelebrate life with us!\nOpen 7/7 7:30 Pm-5:00 Am",
    "cands": 2,
    "checked": "2026-12-29",
-   "events_found": 10,
+   "events_found": 9,
    "followers": 113249,
    "kind": "venue",
    "last_read": "2026-12-29T03:11+00:00",
@@ -5824,14 +5867,14 @@
   },
   "kilometrorosso": {
    "bio": "🔴Kilometro Rosso is among the major \ninnovation districts in Europe🌍🚀\n85+ resident companies🏭🤖🔬🦾🧪\n3000+ staff & researchers👨🏻‍🔧👩‍🔬🕵🏻‍♂️",
-   "checked": "2026-12-26",
+   "checked": "2026-12-30",
    "events_found": 6,
-   "followers": 6521,
+   "followers": 6520,
    "kind": "venue",
-   "last_read": "2026-12-26T23:58+00:00",
+   "last_read": "2026-12-30T23:35+00:00",
    "name": "Kilometro Rosso",
    "readable": true,
-   "reads": 12,
+   "reads": 13,
    "website": "http://linktr.ee/kilometro_rosso"
   },
   "kimi.antonelli": {
@@ -5843,6 +5886,9 @@
    "name": "Andrea Kimi Antonelli",
    "readable": true,
    "website": null
+  },
+  "kino_campus": {
+   "cands": 1
   },
   "kinodeejay": {
    "bio": "𝗞𝗜𝗡𝗢\nDJ from Bergamo, Italy 🇮🇹 \nNext events under👇 📆\nSound for 🎵: \n     • @earth.ofc\n     • @jolie.bg\n     • @aura.rdl\n     • @jamlivestudio",
@@ -5874,15 +5920,15 @@
   "kokedama_laboratorio": {
    "bio": "Realizzazione vendita  kokedama\neventi \nlaboratori\nbomboniere",
    "cands": 1,
-   "checked": "2026-12-26",
+   "checked": "2026-12-30",
    "events_found": 7,
-   "followers": 2179,
+   "followers": 2183,
    "kind": "promoter",
-   "last_read": "2026-12-26T20:23+00:00",
+   "last_read": "2026-12-30T23:35+00:00",
    "mentions": 1,
    "name": "Mattia Benedetti",
    "readable": true,
-   "reads": 12,
+   "reads": 13,
    "watch": true,
    "website": "http://www.kokedamaitalia.it"
   },
@@ -7743,12 +7789,12 @@
   "nightlifebergamo": {
    "bio": "Il punto di riferimento degli eventi a Bergamo e provincia🪩⭐️🆒🥂🐆\n🤝 @nightlifebrescia \nLocali e brand: scrivete PARTNER in DM📥",
    "checked": "2026-12-30",
-   "followers": 11876,
+   "followers": 11888,
    "kind": "scout",
-   "last_read": "2026-12-30T12:13+00:00",
+   "last_read": "2026-12-30T23:35+00:00",
    "name": "Night Life Bergamo",
    "readable": true,
-   "reads": 135,
+   "reads": 136,
    "watch": true,
    "website": "https://linktr.ee/nightlifebergamo"
   },
@@ -8003,15 +8049,15 @@
   "offline.raw": {
    "bio": "(EST.) 2023. | not usual concept.\n—\nTURN OFF YOUR MIND.",
    "cands": 3,
-   "checked": "2026-12-26",
+   "checked": "2026-12-30",
    "events_found": 3,
-   "followers": 3021,
+   "followers": 3017,
    "kind": "promoter",
-   "last_read": "2026-12-26T20:23+00:00",
+   "last_read": "2026-12-30T23:35+00:00",
    "mentions": 2,
    "name": "OFFLINE",
    "readable": true,
-   "reads": 10,
+   "reads": 11,
    "watch": true,
    "website": null
   },
@@ -8631,15 +8677,15 @@
   "please.nights": {
    "bio": "❤️‍🔥 Tutti i MERCOLEDÌ - @zeroclub.bg 📍\n🌵 We will PLEASE you 😎",
    "cands": 3,
-   "checked": "2026-12-26",
-   "events_found": 21,
-   "followers": 2449,
+   "checked": "2026-12-30",
+   "events_found": 22,
+   "followers": 2443,
    "kind": "promoter",
-   "last_read": "2026-12-26T20:23+00:00",
+   "last_read": "2026-12-30T23:35+00:00",
    "mentions": 1,
    "name": "PLEASE",
    "readable": true,
-   "reads": 12,
+   "reads": 13,
    "watch": true,
    "website": "https://t.me/mercolediplease"
   },
@@ -8775,17 +8821,17 @@
    "website": null
   },
   "premiere.premiere": {
-   "bio": "Est. 2019",
+   "bio": "Est. 2019\n09 Gennaio @vibetheclub w/ @socbemben",
    "cands": 5,
-   "checked": "2026-12-26",
-   "events_found": 1,
-   "followers": 2212,
+   "checked": "2026-12-30",
+   "events_found": 2,
+   "followers": 2224,
    "kind": "promoter",
-   "last_read": "2026-12-26T20:23+00:00",
+   "last_read": "2026-12-30T23:35+00:00",
    "mentions": 2,
    "name": "PREMIERE",
    "readable": true,
-   "reads": 12,
+   "reads": 13,
    "watch": true,
    "website": "https://linktr.ee/premierefam"
   },
@@ -8930,14 +8976,14 @@
   },
   "quei_bravi_ragazzi_bg": {
    "bio": "Locale elegante e dinamico\n🍴 Ristorante\n🍕 Pizzeria\n🍝 Pranzi di lavoro\n🎶 Live Music Dj set Karaoke",
-   "checked": "2026-12-26",
+   "checked": "2026-12-30",
    "events_found": 13,
-   "followers": 5119,
+   "followers": 5121,
    "kind": "venue",
-   "last_read": "2026-12-26T20:23+00:00",
+   "last_read": "2026-12-30T23:35+00:00",
    "name": "Quei Bravi Ragazzi Risto-Pub | Risto Pizzeria Pub & Eventi Live",
    "readable": true,
-   "reads": 12,
+   "reads": 13,
    "website": null
   },
   "quintessenza": {
@@ -9038,7 +9084,7 @@
   },
   "regionelombardia.official": {
    "bio": "Canale Instagram ufficiale di #RegioneLombardia\nSiamo anche su TikTok! Segui regione_lombardia",
-   "cands": 3,
+   "cands": 1,
    "checked": "2026-11-21",
    "followers": 164312,
    "kind": "unknown",
@@ -9216,14 +9262,14 @@
   },
   "rocksulserio": {
    "bio": "🦦 Musica, eventi e sostenibilità\n🗓️ dal 15 al 19 Luglio 2026\n🌳 Parco Carrara, Villa di Serio (BG)\n✨ ingresso gratuito ✨",
-   "checked": "2026-12-26",
+   "checked": "2026-12-30",
    "events_found": 1,
-   "followers": 6110,
+   "followers": 6108,
    "kind": "venue",
-   "last_read": "2026-12-26T23:58+00:00",
+   "last_read": "2026-12-30T23:35+00:00",
    "name": "Rock sul Serio",
    "readable": true,
-   "reads": 12,
+   "reads": 13,
    "website": null
   },
   "roger_aka_erre": {
@@ -9367,15 +9413,15 @@
   "sandrina_bergamo": {
    "bio": "Wine and Food Club\nDove tutto il buono del mondo è di Casa 😋\n@pexxmarco 💚 @franciravasio \n📍via Borgo S. Caterina, 26/B",
    "cands": 4,
-   "checked": "2026-12-26",
+   "checked": "2026-12-30",
    "events_found": 1,
    "followers": 3125,
    "kind": "venue",
-   "last_read": "2026-12-26T20:23+00:00",
+   "last_read": "2026-12-30T23:35+00:00",
    "mentions": 1,
    "name": "Sandrina Bergamo",
    "readable": true,
-   "reads": 1,
+   "reads": 2,
    "venue_done": true,
    "website": null
   },
@@ -9759,15 +9805,15 @@
   "slacker85": {
    "bio": "From the mind of @stroxler \n🔈 Music \n💃 Parties \n🧪 Experiments",
    "cands": 1,
-   "checked": "2026-12-26",
+   "checked": "2026-12-30",
    "events_found": 7,
-   "followers": 26040,
+   "followers": 26432,
    "kind": "promoter",
-   "last_read": "2026-12-26T20:23+00:00",
+   "last_read": "2026-12-30T23:35+00:00",
    "mentions": 3,
    "name": "Slacker 85",
    "readable": true,
-   "reads": 6,
+   "reads": 7,
    "watch": true,
    "website": "https://linktr.ee/slacker85"
   },
@@ -10218,17 +10264,17 @@
    "website": "https://wa.me/393927708083"
   },
   "talk.maf": {
-   "bio": "Sorry we need to Talk\n26 Dic @karma_lounge_official_",
+   "bio": "Sorry we need to Talk",
    "cands": 5,
-   "checked": "2026-12-26",
+   "checked": "2026-12-30",
    "events_found": 3,
-   "followers": 2165,
+   "followers": 2168,
    "kind": "promoter",
-   "last_read": "2026-12-26T20:23+00:00",
+   "last_read": "2026-12-30T23:35+00:00",
    "mentions": 1,
    "name": "TALKMAF",
    "readable": true,
-   "reads": 12,
+   "reads": 13,
    "watch": true,
    "website": null
   },
@@ -10346,8 +10392,15 @@
    "website": "https://tengrams.bandcamp.com/"
   },
   "teo.manzo": {
+   "bio": "La notte sono @kublaismusic\n𝄖\nIl mio primo libro di poesie:",
    "cands": 1,
-   "mentions": 1
+   "checked": "2026-12-30",
+   "followers": 1751,
+   "kind": "unknown",
+   "mentions": 1,
+   "name": "Matteo Manzo",
+   "readable": true,
+   "website": "https://www.italicpequod.it/books/canzoni-dellabaco/"
   },
   "test_pressing_official": {
    "cands": 1
@@ -10828,15 +10881,15 @@
   "unibg_party": {
    "bio": "🎓 Dal 2015, il Party Universitario di Bergamo\n🔜 20 NOVEMBRE📍Zero Club\n🤝 In collaborazione con le associazioni universitarie\n📲 3332127647",
    "cands": 1,
-   "checked": "2026-12-26",
+   "checked": "2026-12-30",
    "events_found": 5,
-   "followers": 3411,
+   "followers": 3406,
    "kind": "promoter",
-   "last_read": "2026-12-26T20:23+00:00",
+   "last_read": "2026-12-30T23:35+00:00",
    "mentions": 1,
    "name": "UNIBG PARTY TM",
    "readable": true,
-   "reads": 12,
+   "reads": 13,
    "website": "https://t.me/unibgpartyofficial"
   },
   "unicredit_eu": {
@@ -11319,7 +11372,7 @@
   "whatsapp": {
    "bio": "Download WhatsApp",
    "checked": "2026-12-28",
-   "events_found": 1,
+   "events_found": 0,
    "followers": 5659946,
    "kind": "venue",
    "last_read": "2026-12-28T19:24+00:00",
@@ -11488,7 +11541,7 @@
   },
   "zeb_horsemann": {
    "bio": "Divulgo musica, creo video e vedo concerti.\nOrganizzatore e Dj di @blaster_event e @messa.night",
-   "cands": 4,
+   "cands": 3,
    "checked": "2026-11-19",
    "followers": 63378,
    "kind": "artist",
@@ -11498,7 +11551,7 @@
   },
   "zeroclub.bg": {
    "bio": "Sun 27th @viperrrnight \nWed 30th @please.nights \nThu 31st @noidfamilia + @cromaroom \nInfo +393474100909",
-   "cands": 77,
+   "cands": 79,
    "checked": "2026-12-28",
    "events_found": 14,
    "followers": 21012,
@@ -11594,6 +11647,14 @@
   "Baracu, Bergamo |nome": null,
   "Basella la festa dell’agricoltura, Bergamo |nome": null,
   "Bloom from Seoul, Bergamo |nome": null,
+  "Brasiliana, Bergamo |nome": null,
+  "Brembo SGL Carbon Ceramic Brakes, Bergamo |nome": null,
+  "Bruno Petrosino, Bergamo |nome": {
+   "city": "Bergamo",
+   "lat": 45.70465,
+   "lon": 9.66203,
+   "province": null
+  },
   "Bunny Club, Bergamo |nome": null,
   "CHORUSLIFE BERGAMO, Bergamo": {
    "city": "Bergamo",
@@ -13261,7 +13322,7 @@
    "tried": []
   },
   "active party": {
-   "count": 2,
+   "count": 1,
    "done": true,
    "handle": "activeparty",
    "name": "Active Party",
@@ -13417,7 +13478,7 @@
    ]
   },
   "baci abbracci": {
-   "count": 2,
+   "count": 1,
    "done": true,
    "name": "Baci&Abbracci",
    "tried": [
@@ -13651,7 +13712,7 @@
    "tried": []
   },
   "calor night": {
-   "count": 2,
+   "count": 1,
    "done": true,
    "name": "Calor Night",
    "tried": [
@@ -13914,7 +13975,7 @@
    ]
   },
   "discodance": {
-   "count": 6,
+   "count": 5,
    "done": true,
    "name": "DiscoDance",
    "tried": [
@@ -13993,7 +14054,7 @@
    ]
   },
   "earth": {
-   "count": 3,
+   "count": 2,
    "done": true,
    "handle": "earth_ofc",
    "name": "Earth",
@@ -14013,7 +14074,7 @@
    ]
   },
   "eclipse": {
-   "count": 2,
+   "count": 1,
    "done": true,
    "name": "Eclipse",
    "tried": [
@@ -14061,7 +14122,7 @@
    ]
   },
   "elysium prive": {
-   "count": 11,
+   "count": 10,
    "done": true,
    "name": "Elysium Privè",
    "tried": [
@@ -14097,7 +14158,7 @@
    ]
   },
   "essence": {
-   "count": 2,
+   "count": 1,
    "done": true,
    "name": "Essence",
    "tried": [
@@ -14348,7 +14409,7 @@
    ]
   },
   "groove factory": {
-   "count": 4,
+   "count": 3,
    "done": true,
    "name": "Groove Factory",
    "tried": [
@@ -14384,7 +14445,7 @@
    ]
   },
   "hello weekend": {
-   "count": 9,
+   "count": 8,
    "done": true,
    "name": "Hello Weekend",
    "tried": [
@@ -14396,7 +14457,7 @@
    ]
   },
   "hi fi fever": {
-   "count": 11,
+   "count": 10,
    "done": true,
    "name": "Hi-Fi Fever",
    "tried": [
@@ -14408,7 +14469,7 @@
    ]
   },
   "hidden hell": {
-   "count": 5,
+   "count": 4,
    "done": true,
    "handle": "hiddenhell.techno",
    "name": "Hidden Hell",
@@ -14544,7 +14605,7 @@
    ]
   },
   "jolie": {
-   "count": 3,
+   "count": 2,
    "done": true,
    "name": "Jolie",
    "tried": [
@@ -14599,7 +14660,7 @@
    ]
   },
   "kawabonga": {
-   "count": 2,
+   "count": 1,
    "done": true,
    "name": "Kawabonga",
    "tried": [
@@ -14659,7 +14720,7 @@
    ]
   },
   "l aperitif": {
-   "count": 3,
+   "count": 2,
    "done": true,
    "name": "L'Apéritif",
    "tried": [
@@ -14783,7 +14844,7 @@
    ]
   },
   "lova": {
-   "count": 3,
+   "count": 2,
    "done": true,
    "name": "Lova",
    "tried": [
@@ -14855,7 +14916,7 @@
    ]
   },
   "mammamia": {
-   "count": 3,
+   "count": 2,
    "done": true,
    "name": "MammaMia",
    "tried": [
@@ -15037,7 +15098,7 @@
    ]
   },
   "nofilter": {
-   "count": 2,
+   "count": 1,
    "done": true,
    "name": "NoFilter",
    "tried": [
@@ -15073,7 +15134,7 @@
    ]
   },
   "nova": {
-   "count": 2,
+   "count": 1,
    "done": true,
    "name": "Nova",
    "tried": [
@@ -15168,7 +15229,7 @@
    ]
   },
   "otra vez": {
-   "count": 2,
+   "count": 1,
    "done": true,
    "name": "Otra Vez",
    "tried": [
@@ -15199,7 +15260,7 @@
    ]
   },
   "pitch": {
-   "count": 2,
+   "count": 1,
    "done": true,
    "name": "Pitch",
    "tried": [
@@ -15324,7 +15385,7 @@
    ]
   },
   "sabado de pikete": {
-   "count": 8,
+   "count": 7,
    "done": true,
    "name": "Sabado de Pikete",
    "tried": [
@@ -15372,7 +15433,7 @@
    ]
   },
   "savage": {
-   "count": 2,
+   "count": 1,
    "done": true,
    "name": "Savage",
    "tried": [
@@ -15396,7 +15457,7 @@
    ]
   },
   "shadow night": {
-   "count": 2,
+   "count": 1,
    "done": true,
    "name": "Shadow Night",
    "tried": [
@@ -15439,7 +15500,7 @@
    "tried": []
   },
   "spicy": {
-   "count": 2,
+   "count": 1,
    "done": true,
    "name": "Spicy",
    "tried": [
@@ -15547,7 +15608,7 @@
    ]
   },
   "take over": {
-   "count": 4,
+   "count": 3,
    "done": true,
    "name": "Take Over",
    "tried": [
@@ -15670,7 +15731,7 @@
    ]
   },
   "tocame": {
-   "count": 3,
+   "count": 2,
    "done": true,
    "name": "Tocame",
    "tried": [
@@ -15766,7 +15827,7 @@
    ]
   },
   "traviesa": {
-   "count": 9,
+   "count": 8,
    "done": true,
    "handle": null,
    "name": "Traviesa",
@@ -15788,7 +15849,7 @@
    ]
   },
   "trl2000": {
-   "count": 2,
+   "count": 1,
    "done": true,
    "name": "TRL2000",
    "tried": [
@@ -17474,7 +17535,7 @@
    "capacity": 100,
    "capacity_source": "stima",
    "first_seen": "2026-11-20",
-   "followers": 10721,
+   "followers": 10811,
    "instagram": "bar_barrier",
    "km": 0.8,
    "lat": 45.69369,
@@ -17608,7 +17669,7 @@
    "capacity_source": "stima",
    "city": "Albino",
    "first_seen": "2026-12-16",
-   "followers": 5757,
+   "followers": 5760,
    "instagram": "beup_bergamo",
    "km": 11.2,
    "lat": 45.75393,
@@ -17981,6 +18042,23 @@
    ],
    "type": "bar",
    "website": "http://www.broeatdrink.it/"
+  },
+  "bruno petrosino": {
+   "auto_vote": 2.3,
+   "capacity": 50,
+   "capacity_source": "stima",
+   "city": "Bergamo",
+   "first_seen": "2026-12-30",
+   "followers": 3762,
+   "instagram": "bruno.petrosino",
+   "km": 1.4,
+   "lat": 45.70465,
+   "lon": 9.66203,
+   "name": "Bruno Petrosino",
+   "sources": [
+    "instagram"
+   ],
+   "type": "bar"
   },
   "bum bum festival": {
    "address": "Parco Le Stanze, 24069 Trescore Balneario BG",
@@ -21927,7 +22005,7 @@
    "capacity": 850,
    "capacity_source": "stima",
    "first_seen": "2026-11-20",
-   "followers": 14654,
+   "followers": 14659,
    "ig_guessed": "2026-11-21",
    "instagram": "jclubbergamo",
    "km": 7.5,
@@ -25087,7 +25165,7 @@
    "capacity": 100,
    "capacity_source": "stima",
    "first_seen": "2026-11-20",
-   "followers": 5119,
+   "followers": 5121,
    "instagram": "quei_bravi_ragazzi_bg",
    "km": 13.6,
    "lat": 45.62006,
@@ -25257,7 +25335,7 @@
    "capacity": 450,
    "capacity_source": "stima",
    "first_seen": "2026-11-20",
-   "followers": 6110,
+   "followers": 6108,
    "instagram": "rocksulserio",
    "km": 5.3,
    "lat": 45.72245,
@@ -25790,7 +25868,7 @@
    "capacity": 450,
    "capacity_source": "stima",
    "first_seen": "2026-11-20",
-   "followers": 6521,
+   "followers": 6520,
    "instagram": "kilometrorosso",
    "km": 4.6,
    "lat": 45.6605,
