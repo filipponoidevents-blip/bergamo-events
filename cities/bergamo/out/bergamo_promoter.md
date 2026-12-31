@@ -1,6 +1,6 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 30/12/2026 23:42. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 31/12/2026 01:24. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 29/01 sono ancora quasi vuote.
 
@@ -19,7 +19,6 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 29/01 sono a
 
 | Data | Sera | Serate | Carico | Capienza impegnata | Generi | Le più forti |
 |---|---|---|---|---|---|---|
-| 30/12 mer | media | 2 | 85.6 | 1350 | Commerciale 2 | [Commerciale 360] Zero Club · Please; [Commerciale] JClub |
 | 31/12 gio (Capodanno (veglione)) | piena | 15 | 453.6 | 4200 | House 5, Hip Hop 1, Commerciale 6, Altro 3 | [House] Zero Club · NØID; [Melodic House] Daste · utōpia w/ Andrea Vaccaro; [Afro / Reggaeton] Queen Club · Afrodylan |
 | 01/01 ven (festivo (Capodanno)) | media | 1 | 86.0 | 3000 | House 1 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999 |
 | 02/01 sab | media | 6 | 302.0 | 5250 | House 1, Commerciale 3, Altro 2 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999; Divina Music Bar · Miss DIVINA Fulvio Facchinetti; [Commerciale] Queen Club · Chewing Gum |
