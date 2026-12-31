@@ -1,5 +1,5 @@
 ﻿nome;tipo;indirizzo;comune;km;instagram;follower;capienza;capienza_fonte;voto;voto_auto;fonti
-Casa Costez;club;;Bergamo;0.0;casacostez;7119;300;;6;;conoscenze
+Casa Costez;club;;Bergamo;0.0;casacostez;7174;300;;6;;conoscenze
 BÙ Cheese Bar;bar;;Bergamo;0.0;bucheesebar;6845;;;3;;conoscenze
 Savana King;bar;Via Baschenis 3/c, Bergamo;Bergamo;0.0;savana.king25;192;;;3;;conoscenze
 Cosmo Food Club;bar;;Bergamo;0.0;cosmo.food.club;2344;;;3;;conoscenze
@@ -15,7 +15,7 @@ Chiesa parrocchiale di Sant’Anna;bar;Via Borgo Palazzo, 49, 24125 Bergamo BG;;
 Via Binda 29, Milano;bar;Via Binda 29;Bergamo;0.5;;;100;stima;;1.7;eventi
 Bar Arkadia Bergamo;bar;Via Foro Boario, 13, 24121 Bergamo BG;;0.6;;;100;stima;;1.7;google
 Caffe Degli Artisti;bar;Via San Tomaso, 70, 24126 Bergamo BG;;0.6;;;100;stima;;1.7;google
-delleAli Teatro;live_club;;Bergamo;0.6;delleali_teatro;2393;300;stima;;4.2;instagram
+delleAli Teatro;live_club;;Bergamo;0.6;delleali_teatro;2390;300;stima;;4.2;instagram
 Farina & Caffe;bar;Via Alberico da Rosciate 32, Via G. Suardi, 9, 24124 Bergamo BG;;0.6;;;100;stima;;1.7;google
 MURETTO DI BERGAMO;bar;PIAZZA DANTE (BG);Bergamo;0.6;berghem_freestyle;17162;150;stima;;4.0;instagram
 Teatro Donizetti;bar;Piazza Cavour 15, Bergamo;Bergamo;0.6;;;100;stima;;1.7;eventi
@@ -49,7 +49,7 @@ MOSS | Via G. Bonomelli 9, Bergamo;bar;Via G. Bonomelli 9;Bergamo;1.0;;;100;stim
 Petit - Antica Caffetteria Del Borgo;bar;Via Borgo Santa Caterina, 88/b, 24124 Bergamo BG;;1.0;;;100;stima;;1.7;google
 OperaPrima Café;bar;Via dei Caniana, Bergamo;Bergamo;1.0;operaprimacafe_;;;;3;;conoscenze
 Accanto;bar;Via Zambonate, 29, 24122 Bergamo BG;;1.1;danastipizzeria;11457;100;stima;;3.5;google
-Alta Funicolare;bar;Via Porta Dipinta, 1, 24129 Bergamo BG;;1.1;altafunicolare;2103;50;stima;;2.0;google
+Alta Funicolare;bar;Via Porta Dipinta, 1, 24129 Bergamo BG;;1.1;altafunicolare;2120;50;stima;;2.0;google
 Botep Bergamo;bar;Via Gombito, 32a, 24129 Bergamo BG;;1.1;;;100;stima;;1.7;google
 Club G. Quarenghi Per L'Arte Cultura E Spettacolo;live_club;Via Giacomo Quarenghi, 42, 24122 Bergamo BG;;1.1;;;400;stima;;3.5;google
 Fly Pub;bar;Via Gombito, 28a, 24129 Bergamo BG;;1.1;;;100;stima;;1.7;google
@@ -141,7 +141,7 @@ Contest Cocktail Bar;bar;Via Vincenzo Bellini, 47, 24129 Bergamo BG;;3.7;contest
 Chiesa della Madonna del Bosco (Bergamo - Astino);bar;V. Madonna del Bosco, 58, 24129 Bergamo BG;;3.8;madonnadelboscobergamo;;100;stima;;1.7;eventi
 Setai Club;club;Località, Via Portico, 21, 24050 Orio al Serio BG;;3.8;setai_club_official;36901;700;stima;6;4.1;google
 Druso;live_club;Via Antonio Locatelli 17, 24020, Ranica;Ranica;3.9;drusobg;25172;300;stima;5;6.9;osm, google, eventi
-Moto e Bike;bar;Via Roggia Colleonesca 7, Bergamo;Bergamo;3.9;motoebike.bergamo;5142;100;stima;;3.0;instagram
+Moto e Bike;bar;Via Roggia Colleonesca 7, Bergamo;Bergamo;3.9;motoebike.bergamo;5149;100;stima;;3.0;instagram
 New Era Cocktail & Wine Bar;bar;Via Piave, 36, 24052 Azzano San Paolo BG;;3.9;;;100;stima;;1.7;google
 Vibe Club;club;Via Mohandas Karamchand Gandhi, 24048, Treviolo;Treviolo;3.9;vibetheclub;11666;500;stima;6;6.1;osm, google
 Bono' s bar;bar;Viale Trieste, 24052 Azzano San Paolo BG;;4.0;;;100;stima;;1.7;google
@@ -269,7 +269,7 @@ Chiesa parrocchiale Santo Stefano martire di Stabello;bar;24019 Stabello BG;;9.9
 Oronero;club;Via Case Sparse Europa 15, 24027, Nembro;Nembro;10.1;oroneroloveandmusic;7881;400;stima;6;5.9;osm, google
 Dama Pasticceria Forneria Caffetteria;bar;Via S. Martino, 3, 24020 Pradalunga BG;;10.2;;;100;stima;;1.7;google
 Towers' Cafe;bar;Via Marco Biagi, 93, 24030 Terno D'isola BG;;10.2;;;100;stima;;1.7;google
-Two Festival;open_air;Parco di Prada, Mapello;Mapello;10.2;twofestival;2934;;;6;;conoscenze
+Two Festival;open_air;Parco di Prada, Mapello;Mapello;10.2;twofestival;2935;;;6;;conoscenze
 Victoria Lounge Bar;bar;Via Vittorio Veneto, 82H, 24040 Bonate Sotto BG;Bergamo;10.4;victorialoungebar_bonate;1285;50;stima;3;1.7;google, eventi
 Art Cafe;bar;Via Francesco Cavagnis, N 3, 24019 Zogno BG;;10.6;;;100;stima;;1.7;google
 Birra 'n Banda;live_club;Via Buzzone, 24060 San Paolo d'Argon BG;;10.6;;;400;stima;;3.5;google
@@ -277,7 +277,7 @@ Estafestarock;live_club;24060 Montello BG;;10.6;estafestarock;1380;250;stima;;3.
 Libera La Festa;live_club;Via Circonvallaz. Nord, 24040 Osio Sopra BG;;10.6;;;400;stima;;3.5;google
 Delizie - Croissanteria, Gelateria, Pasticceria, Cocktail Bar;bar;Via Piemonte, 105, 24059 Urgnano BG;;10.7;;;100;stima;;1.7;google
 Joe Koala;bar;Via Leonardo Da Vinci, 35, 24040 Osio Sopra BG;;10.7;;;100;stima;;1.7;google
-Cremeria delle valli;bar;Via Mazzini, 61, 24019 Zogno BG;;10.8;cremeria_dellevalli;4734;100;stima;;3.0;google
+Cremeria delle valli;bar;Via Mazzini, 61, 24019 Zogno BG;;10.8;cremeria_dellevalli;4741;100;stima;;3.0;google
 DAUDA CAFE;bar;Via Roma, 66, 24030 Terno d'Isola BG;;10.8;;;100;stima;;1.7;google
 Pasticceria Melograno Urgnano;bar;Via C. Colombo, 271, 24059 Urgnano BG;;10.8;pasticceriamelograno;17821;150;stima;;4.0;google, eventi
 Bar Marika;bar;Corso Milano, 17, 24020 Selvino BG;;10.9;;;100;stima;;1.7;google
@@ -307,7 +307,7 @@ PIJEY LOUNGE BAR;bar;Via del Commercio, 110, 24059 Urgnano BG;;12.2;;;100;stima;
 Caffetteria Colleoni 2.0;bar;Via Antignano, 23, 24055 Zona Artigianale Francesca BG;;12.3;;;100;stima;;1.7;google
 Bum Bum Festival;live_club;Parco Le Stanze, 24069 Trescore Balneario BG;;12.4;bumbumfestival;12393;650;stima;;5.7;google
 Piper Live;bar;Via Enrico Fermi, 24030 Terno d'Isola BG;;12.5;;;100;stima;;1.7;google
-Sabbie Mobili;club;Via Bedeschi, 24040 Chignolo d'Isola BG;;12.5;sabbiemobili_official;7993;500;stima;6;4.1;google
+Sabbie Mobili;club;Via Bedeschi, 24040 Chignolo d'Isola BG;;12.5;sabbiemobili_official;8000;500;stima;6;4.1;google
 Badaboom;bar;;Verdellino;12.6;badaboom.verdellino;2823;50;stima;;2.2;instagram
 CIVICO 6 Bar & Enosteria;bar;24040 Rio Isolo III BG;;12.6;civico6_barebottega;379;50;stima;;1.2;google
 In Croissanteria Lab;bar;;Carobbio degli Angeli;12.6;incroissanterialab;27988;;;3;;conoscenze
@@ -359,7 +359,7 @@ PROSSIMO APPUNTAMENTO: BRESCIA PIAZZA TEBALDO BRUSATO;bar;Piazza Visconti;Brigna
 BV Rooftop;bar;Via Provinciale per Verdello, 9, 24053 Brignano Gera d'Adda BG;;17.5;bv_rooftop;11304;750;stima;3;6.1;google
 La Pasticceria di Dario;bar;Via Roma, 206, 24064 Grumello del Monte BG;;17.6;lapasticceriadidario;25652;200;stima;;4.4;google
 Officina Caffe;bar;Via dei Mille, 188, 24060 Tagliuno BG;;17.6;;;100;stima;;1.7;google
-Baia del Re;club;Via Cologno 22, Brignano Gera d'Adda;Brignano Gera d'Adda;17.6;baiadelrebrignano;4291;500;;6;;conoscenze
+Baia del Re;club;Via Cologno 22, Brignano Gera d'Adda;Brignano Gera d'Adda;17.6;baiadelrebrignano;4284;500;;6;;conoscenze
 Aguadecoco;bar;Via Treviglio, 22, 24053 Brignano Gera d'Adda BG;;17.8;;;100;stima;;1.7;google
 Cine - teatro parrocchiale;bar;Via Miravalle, Costa Valle Imagna;Costa Valle Imagna;17.8;;;100;stima;;1.7;eventi
 Chiesa di Santa Margherita;bar;23804 Monte Marenzo BG;;18.1;;;100;stima;;1.7;eventi
@@ -399,7 +399,7 @@ Area Fara Rock;live_club;Via Angelo Reseghetti, 116/324, 24045 Fara Gera d'Adda 
 Arya Lounge;bar;Via Balilla, 66, 24058 Romano di Lombardia BG;;20.2;arya.lounge;2497;50;stima;3;2.1;google
 Mai Uguali Lounge Bar;bar;Piazza Sant'Ambrogio, 3, 20877 Roncello MB;;20.2;;;100;stima;;1.7;google
 Auditorium SAME;bar;Viale Francesco Cassani, 15, Treviglio;Treviglio;20.3;;;100;stima;;1.7;eventi
-Drink Responsibly Club: The Pub;bar;Via Nazionale, 38, 24060 Spinone al Lago BG;;20.3;drinkresponsiblyclub;2214;50;stima;;2.0;google
+Drink Responsibly Club: The Pub;bar;Via Nazionale, 38, 24060 Spinone al Lago BG;;20.3;drinkresponsiblyclub;2211;50;stima;;2.0;google
 La Capannina;live_club;;;20.3;;;400;stima;;3.5;osm
 Dama lounge bar;bar;Via Duca D'Aosta, 24058 Romano di Lombardia BG;;20.4;bar.dama;539;50;stima;;1.2;google
 Giancarlo;bar;Via Monsignor Ambrogio Portaluppi, 75, 24047 Treviglio BG;;20.4;;;100;stima;;1.7;google
