@@ -2769,12 +2769,78 @@
   "brand": "Cocoricò",
   "rank_in_night": 1,
   "competition": {
-   "events_same_night": 0,
-   "same_family": 0,
-   "capacity_same_night": 0,
-   "strongest_rival": null
+   "events_same_night": 1,
+   "same_family": 1,
+   "capacity_same_night": 300,
+   "strongest_rival": "Tiky Klub @ Tiky Klub"
   },
   "first_seen": "2026-12-03",
+  "status": "pubblicato"
+ },
+ {
+  "id": "2027-01-01-tiky_klub",
+  "date": "2027-01-01",
+  "weekday": "venerdì",
+  "start": null,
+  "end": null,
+  "fascia": "serata",
+  "fascia_why": "locale di solito serata",
+  "scope": "zona",
+  "type": "dj set",
+  "nightlife": true,
+  "party": null,
+  "promoter_name": null,
+  "promoter_instagram": null,
+  "promoter_followers": null,
+  "headliner": null,
+  "guests": [],
+  "genre": "Tech House",
+  "genre_source": "locale (conoscenze)",
+  "family": "House / Elettronica",
+  "venue": "Tiky Klub",
+  "venue_known": true,
+  "address": "Via Nazionale, 93, 24068 Seriate BG",
+  "city": null,
+  "km": 5.0,
+  "venue_instagram": "tiky.klub",
+  "venue_type": "club",
+  "venue_followers": 1039,
+  "capacity": 300,
+  "capacity_source": "stima",
+  "room": null,
+  "entry": null,
+  "price": null,
+  "tickets": null,
+  "image": "https://scontent-atl3-1.cdninstagram.com/v/t39.30808-6/932561673_1727132109424663_2522080134288479129_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=c__dDmHK-LMQ7kNvwHDcPkr&_nc_oc=AdrAF2rzc_ca8EtCqngIcOp99p6UcUEHOezYZD3bswXXMbND66EFnofy3Kcl1nLdH7E&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=KBbvIavvUu0GChPqA0kmlg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQa3e7txsVI54kBoZtXhEj9y4J6x32vMRXaHRjUpfX8I1A&oe=6B3C59AA",
+  "score": 26.7,
+  "score_parts": {
+   "venue": 6,
+   "capacity": 4.4,
+   "venue_followers": 1.4,
+   "promoter": 0.0,
+   "guest": 0.0
+  },
+  "confidence": 0.7,
+  "sources": [
+   "instagram-locale"
+  ],
+  "urls": [
+   "https://www.instagram.com/p/Dhim7v3nQaH/"
+  ],
+  "handles": [],
+  "posted": "2026-12-29T17:25+00:00",
+  "lead_days": 3,
+  "day_note": "festivo (Capodanno)",
+  "in_posts": true,
+  "brand": null,
+  "rank_in_night": 2,
+  "competition": {
+   "events_same_night": 1,
+   "same_family": 1,
+   "capacity_same_night": 3000,
+   "strongest_rival": "Galactica Festival @ Bolgia"
+  },
+  "first_seen": "2026-12-31",
   "status": "pubblicato"
  },
  {
@@ -2835,6 +2901,74 @@
   "in_posts": true,
   "brand": null,
   "first_seen": "2026-12-26",
+  "status": "pubblicato"
+ },
+ {
+  "id": "2027-01-01-gres_art_671-pre",
+  "date": "2027-01-01",
+  "weekday": "venerdì",
+  "start": "18:30",
+  "end": null,
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 18:30",
+  "scope": "zona",
+  "type": "culture",
+  "nightlife": false,
+  "party": null,
+  "promoter_name": null,
+  "promoter_instagram": null,
+  "promoter_followers": null,
+  "headliner": null,
+  "guests": [
+   {
+    "name": "contemporary",
+    "instagram": "contemporary",
+    "followers": null,
+    "level": null
+   }
+  ],
+  "genre": null,
+  "genre_source": null,
+  "family": "Altro",
+  "venue": "Gres Art 671",
+  "venue_known": true,
+  "address": "Via S. Bernardino, 141, 24126 Bergamo BG",
+  "city": null,
+  "km": 2.6,
+  "venue_instagram": "gres_art_671",
+  "venue_type": "live_club",
+  "venue_followers": 21921,
+  "capacity": 2000,
+  "capacity_source": "stima",
+  "room": null,
+  "entry": null,
+  "price": null,
+  "tickets": null,
+  "image": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/963106709_18007206153034022_8346423210786203325_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=PtNegsyr9qcQ7kNvwENYQ37&_nc_oc=AdofDCG_pcp_c8p732evFLKBou76k9KzWgdui9Y33r_x3etrvrBLoWM53zaMRbSkwLk&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=VwMM49fNjxQTx3zCVf7ngw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYEP2lu9OMqHYP8qL4-3WanY3iWs7jJg6EA5mNMeBr3Kw&oe=6B3C86A9",
+  "score": 57.3,
+  "score_parts": {
+   "promoter": 0.0,
+   "distance": 9.0,
+   "capacity": 9.0,
+   "venue_followers": 7.1
+  },
+  "confidence": 0.85,
+  "sources": [
+   "instagram-locale"
+  ],
+  "urls": [
+   "https://www.instagram.com/p/DhGQYdyoIY5/",
+   "https://www.instagram.com/p/Dhm2v1jN--d/"
+  ],
+  "handles": [
+   "contemporary"
+  ],
+  "posted": "2026-12-28T17:35+00:00",
+  "lead_days": 4,
+  "day_note": "festivo (Capodanno)",
+  "in_posts": true,
+  "brand": null,
+  "first_seen": "2026-12-31",
   "status": "pubblicato"
  },
  {
@@ -3055,7 +3189,7 @@
   "km": 3.0,
   "venue_instagram": "csapacipaciana",
   "venue_type": "live_club",
-  "venue_followers": 14146,
+  "venue_followers": 14175,
   "capacity": null,
   "capacity_source": null,
   "room": null,
@@ -4402,6 +4536,64 @@
    "strongest_rival": null
   },
   "first_seen": "2026-12-26",
+  "status": "pubblicato"
+ },
+ {
+  "id": "2027-01-02-gres_art_671",
+  "date": "2027-01-02",
+  "weekday": "sabato",
+  "start": null,
+  "end": null,
+  "fascia": "preserata",
+  "fascia_why": "tipo di evento: culture",
+  "scope": "zona",
+  "type": "culture",
+  "nightlife": false,
+  "party": null,
+  "promoter_name": null,
+  "promoter_instagram": null,
+  "promoter_followers": null,
+  "headliner": null,
+  "guests": [],
+  "genre": null,
+  "genre_source": null,
+  "family": "Altro",
+  "venue": "Gres Art 671",
+  "venue_known": true,
+  "address": "Via S. Bernardino, 141, 24126 Bergamo BG",
+  "city": null,
+  "km": 2.6,
+  "venue_instagram": "gres_art_671",
+  "venue_type": "live_club",
+  "venue_followers": 21921,
+  "capacity": 2000,
+  "capacity_source": "stima",
+  "room": null,
+  "entry": null,
+  "price": null,
+  "tickets": null,
+  "image": "https://scontent-atl3-1.cdninstagram.com/v/t39.30808-6/934228062_1047199881776909_3679500919951033539_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=bWM5n1alqcAQ7kNvwHiMAkL&_nc_oc=AdrbbO-l7NIXgWl0kmC7IheIZTDZolxEBJ1zjt-nBD5xwjG8_ynuW37sosTOS1qpqbI&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=VwMM49fNjxQTx3zCVf7ngw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQY8G4BQWYDw-GpZ4cAhJn8sJJf6GpKGVrTJpCCzl5n_Gg&oe=6B3C8721",
+  "score": 57.3,
+  "score_parts": {
+   "promoter": 0.0,
+   "distance": 9.0,
+   "capacity": 9.0,
+   "venue_followers": 7.1
+  },
+  "confidence": 0.65,
+  "sources": [
+   "instagram-locale"
+  ],
+  "urls": [
+   "https://www.instagram.com/p/Dhm2v1jN--d/"
+  ],
+  "handles": [],
+  "posted": "2026-12-31T09:00+00:00",
+  "lead_days": 2,
+  "day_note": null,
+  "in_posts": true,
+  "brand": null,
+  "first_seen": "2026-12-31",
   "status": "pubblicato"
  },
  {
@@ -5785,9 +5977,9 @@
   "brand": null,
   "rank_in_night": 1,
   "competition": {
-   "events_same_night": 2,
+   "events_same_night": 1,
    "same_family": 0,
-   "capacity_same_night": 500,
+   "capacity_same_night": 400,
    "strongest_rival": "Queen Club @ Queen Club"
   },
   "first_seen": "2026-12-26",
@@ -5968,9 +6160,9 @@
   "brand": null,
   "rank_in_night": 2,
   "competition": {
-   "events_same_night": 2,
+   "events_same_night": 1,
    "same_family": 0,
-   "capacity_same_night": 1100,
+   "capacity_same_night": 1000,
    "strongest_rival": "Saltafos @ NXT Station"
   },
   "first_seen": "2026-12-30",
@@ -6092,129 +6284,6 @@
   "in_posts": true,
   "brand": null,
   "first_seen": "2026-12-26",
-  "status": "pubblicato"
- },
- {
-  "id": "2027-01-06-auditorium_modernissimo-pre",
-  "date": "2027-01-06",
-  "weekday": "mercoledì",
-  "start": "16:00",
-  "end": null,
-  "fascia": "preserata",
-  "fascia_why": "inizia alle 16:00",
-  "scope": "zona",
-  "type": "live",
-  "nightlife": true,
-  "party": "Concerto: Gran Gala dell'Epifania con l'Orchestra Prelude",
-  "promoter_name": null,
-  "promoter_instagram": null,
-  "promoter_followers": null,
-  "headliner": null,
-  "guests": [],
-  "genre": null,
-  "genre_source": null,
-  "family": "Altro",
-  "venue": "Auditorium Modernissimo",
-  "venue_known": true,
-  "address": "Piazza Libertà, Nembro",
-  "city": "Nembro",
-  "km": 8.1,
-  "venue_instagram": null,
-  "venue_type": "bar",
-  "venue_followers": null,
-  "capacity": 100,
-  "capacity_source": "stima",
-  "room": null,
-  "entry": null,
-  "price": null,
-  "tickets": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/nembro/concerto-gran-gala-dellepifania-con-lorchestra-prelude_309059/",
-  "image": null,
-  "score": 19.6,
-  "score_parts": {
-   "promoter": 0.0,
-   "distance": 6.8,
-   "capacity": 1.7,
-   "venue_followers": 0.0
-  },
-  "confidence": 0.8,
-  "sources": [
-   "agenda"
-  ],
-  "urls": [
-   "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/nembro/concerto-gran-gala-dellepifania-con-lorchestra-prelude_309059/"
-  ],
-  "handles": [],
-  "posted": null,
-  "lead_days": null,
-  "day_note": "festivo (Epifania)",
-  "in_posts": true,
-  "brand": null,
-  "rank_in_night": 3,
-  "competition": {
-   "events_same_night": 2,
-   "same_family": 0,
-   "capacity_same_night": 1400,
-   "strongest_rival": "Saltafos @ NXT Station"
-  },
-  "first_seen": "2026-12-28",
-  "status": "pubblicato"
- },
- {
-  "id": "2027-01-06-lounge_garibaldi_treviglio-pre",
-  "date": "2027-01-06",
-  "weekday": "mercoledì",
-  "start": "11:00",
-  "end": null,
-  "fascia": "preserata",
-  "fascia_why": "inizia alle 11:00",
-  "scope": "zona",
-  "type": "culture",
-  "nightlife": false,
-  "party": "Gran Gala dell’Epifania",
-  "promoter_name": null,
-  "promoter_instagram": null,
-  "promoter_followers": null,
-  "headliner": null,
-  "guests": [],
-  "genre": null,
-  "genre_source": null,
-  "family": "Altro",
-  "venue": "Lounge Garibaldi Treviglio",
-  "venue_known": true,
-  "address": "Piazza Garibaldi, 7G, 24047 Treviglio BG",
-  "city": null,
-  "km": 20.8,
-  "venue_instagram": null,
-  "venue_type": "bar",
-  "venue_followers": null,
-  "capacity": 100,
-  "capacity_source": "stima",
-  "room": null,
-  "entry": null,
-  "price": null,
-  "tickets": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/treviglio/gran-gala-dellepifania-concerto-con-lorchestra-prelude_308724/",
-  "image": null,
-  "score": 6.8,
-  "score_parts": {
-   "promoter": 0.0,
-   "distance": 1.7,
-   "capacity": 1.7,
-   "venue_followers": 0.0
-  },
-  "confidence": 0.8,
-  "sources": [
-   "agenda"
-  ],
-  "urls": [
-   "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/treviglio/gran-gala-dellepifania-concerto-con-lorchestra-prelude_308724/"
-  ],
-  "handles": [],
-  "posted": null,
-  "lead_days": null,
-  "day_note": "festivo (Epifania)",
-  "in_posts": true,
-  "brand": null,
-  "first_seen": "2026-12-28",
   "status": "pubblicato"
  },
  {
@@ -6431,12 +6500,172 @@
   "brand": null,
   "rank_in_night": 1,
   "competition": {
-   "events_same_night": 0,
+   "events_same_night": 1,
    "same_family": 0,
-   "capacity_same_night": 0,
-   "strongest_rival": null
+   "capacity_same_night": 300,
+   "strongest_rival": "FOR THE GROOVERS @ Tiky Klub"
   },
   "first_seen": "2026-12-30",
+  "status": "pubblicato"
+ },
+ {
+  "id": "2027-01-08-tiky_klub",
+  "date": "2027-01-08",
+  "weekday": "venerdì",
+  "start": null,
+  "end": null,
+  "fascia": "serata",
+  "fascia_why": "locale di solito serata",
+  "scope": "zona",
+  "type": "dj set",
+  "nightlife": true,
+  "party": "FOR THE GROOVERS",
+  "promoter_name": "FOR THE GROOVERS",
+  "promoter_instagram": "4thegroovers_",
+  "promoter_followers": 487,
+  "headliner": "Dirty Andry",
+  "guests": [
+   {
+    "name": "Dirty Andry",
+    "instagram": null,
+    "followers": null,
+    "level": null
+   },
+   {
+    "name": "Salvo",
+    "instagram": null,
+    "followers": null,
+    "level": null
+   },
+   {
+    "name": "Riod",
+    "instagram": null,
+    "followers": null,
+    "level": null
+   },
+   {
+    "name": "3ROSS",
+    "instagram": null,
+    "followers": null,
+    "level": null
+   }
+  ],
+  "genre": "Tech House / Commerciale",
+  "genre_source": "post",
+  "family": "House / Elettronica",
+  "venue": "Tiky Klub",
+  "venue_known": true,
+  "address": "Via Nazionale, 93, 24068 Seriate BG",
+  "city": null,
+  "km": 5.0,
+  "venue_instagram": "tiky.klub",
+  "venue_type": "club",
+  "venue_followers": 1039,
+  "capacity": 300,
+  "capacity_source": "stima",
+  "room": null,
+  "entry": null,
+  "price": null,
+  "tickets": null,
+  "image": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/958126008_18131946655972479_2355910396476478185_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=EYLeCdnvW5oQ7kNvwE-urY4&_nc_oc=AdqMeGU4CRneJK2B0SMFa4haR0L8rG83IUSR0NhogZ9BqDbOmanXZ_2XUyrpDX5FF5U&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=KBbvIavvUu0GChPqA0kmlg&_nc_tpa=Q5bMBQKfJ7HWjeYINeOPRsgyk9ig8C2Kd1VhqdBdwGvIctsiGJW4j15BsTxWs76PrGYn_a0dei2M_9uXRQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQZ3E296AFF8PKimg1b9TVImsTO4il_Y6tug2_jnbySiHg&oe=6B3C627E",
+  "score": 26.7,
+  "score_parts": {
+   "venue": 6,
+   "capacity": 4.4,
+   "venue_followers": 1.4,
+   "promoter": 0.0,
+   "guest": 0.0
+  },
+  "confidence": 0.9,
+  "sources": [
+   "instagram-locale"
+  ],
+  "urls": [
+   "https://www.instagram.com/reel/DhlLoW_E0P5/"
+  ],
+  "handles": [
+   "4thegroovers_"
+  ],
+  "posted": "2026-12-30T17:24+00:00",
+  "lead_days": 9,
+  "day_note": null,
+  "in_posts": true,
+  "brand": null,
+  "rank_in_night": 2,
+  "competition": {
+   "events_same_night": 1,
+   "same_family": 0,
+   "capacity_same_night": 1000,
+   "strongest_rival": "Noche Latina @ Thanka"
+  },
+  "first_seen": "2026-12-31",
+  "status": "pubblicato"
+ },
+ {
+  "id": "2027-01-08-gres_art_671-pre",
+  "date": "2027-01-08",
+  "weekday": "venerdì",
+  "start": "18:30",
+  "end": null,
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 18:30",
+  "scope": "zona",
+  "type": "culture",
+  "nightlife": false,
+  "party": null,
+  "promoter_name": null,
+  "promoter_instagram": null,
+  "promoter_followers": null,
+  "headliner": null,
+  "guests": [
+   {
+    "name": "contemporary",
+    "instagram": "contemporary",
+    "followers": null,
+    "level": null
+   }
+  ],
+  "genre": null,
+  "genre_source": null,
+  "family": "Altro",
+  "venue": "Gres Art 671",
+  "venue_known": true,
+  "address": "Via S. Bernardino, 141, 24126 Bergamo BG",
+  "city": null,
+  "km": 2.6,
+  "venue_instagram": "gres_art_671",
+  "venue_type": "live_club",
+  "venue_followers": 21921,
+  "capacity": 2000,
+  "capacity_source": "stima",
+  "room": null,
+  "entry": null,
+  "price": null,
+  "tickets": null,
+  "image": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/963106709_18007206153034022_8346423210786203325_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=PtNegsyr9qcQ7kNvwENYQ37&_nc_oc=AdofDCG_pcp_c8p732evFLKBou76k9KzWgdui9Y33r_x3etrvrBLoWM53zaMRbSkwLk&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=VwMM49fNjxQTx3zCVf7ngw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYEP2lu9OMqHYP8qL4-3WanY3iWs7jJg6EA5mNMeBr3Kw&oe=6B3C86A9",
+  "score": 57.3,
+  "score_parts": {
+   "promoter": 0.0,
+   "distance": 9.0,
+   "capacity": 9.0,
+   "venue_followers": 7.1
+  },
+  "confidence": 0.85,
+  "sources": [
+   "instagram-locale"
+  ],
+  "urls": [
+   "https://www.instagram.com/p/DhGQYdyoIY5/"
+  ],
+  "handles": [
+   "contemporary"
+  ],
+  "posted": "2026-12-28T17:35+00:00",
+  "lead_days": 11,
+  "day_note": null,
+  "in_posts": true,
+  "brand": null,
+  "first_seen": "2026-12-31",
   "status": "pubblicato"
  },
  {
@@ -7723,6 +7952,12 @@
     "instagram": "recovering",
     "followers": null,
     "level": null
+   },
+   {
+    "name": "importanti",
+    "instagram": "importanti",
+    "followers": null,
+    "level": null
    }
   ],
   "genre": null,
@@ -7735,7 +7970,7 @@
   "km": 2.6,
   "venue_instagram": "gres_art_671",
   "venue_type": "live_club",
-  "venue_followers": 21838,
+  "venue_followers": 21921,
   "capacity": 2000,
   "capacity_source": "stima",
   "room": null,
@@ -7762,6 +7997,7 @@
   ],
   "handles": [
    "encounters",
+   "importanti",
    "possibilita",
    "recovering"
   ],
@@ -8203,6 +8439,73 @@
    "strongest_rival": null
   },
   "first_seen": "2026-11-20",
+  "status": "pubblicato"
+ },
+ {
+  "id": "2027-01-15-gres_art_671-pre",
+  "date": "2027-01-15",
+  "weekday": "venerdì",
+  "start": "18:30",
+  "end": null,
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 18:30",
+  "scope": "zona",
+  "type": "culture",
+  "nightlife": false,
+  "party": null,
+  "promoter_name": null,
+  "promoter_instagram": null,
+  "promoter_followers": null,
+  "headliner": null,
+  "guests": [
+   {
+    "name": "contemporary",
+    "instagram": "contemporary",
+    "followers": null,
+    "level": null
+   }
+  ],
+  "genre": null,
+  "genre_source": null,
+  "family": "Altro",
+  "venue": "Gres Art 671",
+  "venue_known": true,
+  "address": "Via S. Bernardino, 141, 24126 Bergamo BG",
+  "city": null,
+  "km": 2.6,
+  "venue_instagram": "gres_art_671",
+  "venue_type": "live_club",
+  "venue_followers": 21921,
+  "capacity": 2000,
+  "capacity_source": "stima",
+  "room": null,
+  "entry": null,
+  "price": null,
+  "tickets": null,
+  "image": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/963106709_18007206153034022_8346423210786203325_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=PtNegsyr9qcQ7kNvwENYQ37&_nc_oc=AdofDCG_pcp_c8p732evFLKBou76k9KzWgdui9Y33r_x3etrvrBLoWM53zaMRbSkwLk&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=VwMM49fNjxQTx3zCVf7ngw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYEP2lu9OMqHYP8qL4-3WanY3iWs7jJg6EA5mNMeBr3Kw&oe=6B3C86A9",
+  "score": 57.3,
+  "score_parts": {
+   "promoter": 0.0,
+   "distance": 9.0,
+   "capacity": 9.0,
+   "venue_followers": 7.1
+  },
+  "confidence": 0.85,
+  "sources": [
+   "instagram-locale"
+  ],
+  "urls": [
+   "https://www.instagram.com/p/DhGQYdyoIY5/"
+  ],
+  "handles": [
+   "contemporary"
+  ],
+  "posted": "2026-12-28T17:35+00:00",
+  "lead_days": 18,
+  "day_note": null,
+  "in_posts": true,
+  "brand": null,
+  "first_seen": "2026-12-31",
   "status": "pubblicato"
  },
  {
@@ -10643,7 +10946,7 @@
   "km": 3.0,
   "venue_instagram": "csapacipaciana",
   "venue_type": "live_club",
-  "venue_followers": 14146,
+  "venue_followers": 14175,
   "capacity": null,
   "capacity_source": null,
   "room": null,
@@ -11430,6 +11733,64 @@
   "status": "pubblicato"
  },
  {
+  "id": "2027-02-20-sala_della_comunita",
+  "date": "2027-02-20",
+  "weekday": "sabato",
+  "start": null,
+  "end": null,
+  "fascia": "preserata",
+  "fascia_why": "tipo di evento: culture",
+  "scope": "zona",
+  "type": "culture",
+  "nightlife": false,
+  "party": null,
+  "promoter_name": null,
+  "promoter_instagram": null,
+  "promoter_followers": null,
+  "headliner": null,
+  "guests": [],
+  "genre": null,
+  "genre_source": null,
+  "family": "Altro",
+  "venue": "Sala della comunita",
+  "venue_known": true,
+  "address": "Via A. Locatelli, Via Roma, 24040 Bottanuco BG",
+  "city": null,
+  "km": 14.9,
+  "venue_instagram": "amicidelteatrobottanuco",
+  "venue_type": "bar",
+  "venue_followers": 78,
+  "capacity": 50,
+  "capacity_source": "stima",
+  "room": null,
+  "entry": null,
+  "price": null,
+  "tickets": null,
+  "image": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/958154736_18136714249899447_8563492053947697887_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=oL6PW0VFNAcQ7kNvwFS3VT3&_nc_oc=AdoyDqEC21sUDLV-AphEb7Tr6v7QN7K3NkfErruO9ThjRlTAhU6EoNQaexeTBEjnMBE&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=JmQCmjbtI2UzkSahAw7QRg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZNzW4dkYlDNss7ZJG44bcaa3O_zzY5RPwnv3JQ2Uc7yw&oe=6B3C5202",
+  "score": 10.0,
+  "score_parts": {
+   "promoter": 0.0,
+   "distance": 4.0,
+   "capacity": 0.0,
+   "venue_followers": 0.0
+  },
+  "confidence": 0.65,
+  "sources": [
+   "instagram-locale"
+  ],
+  "urls": [
+   "https://www.instagram.com/p/DhiYfATOgYs/"
+  ],
+  "handles": [],
+  "posted": "2026-12-29T15:19+00:00",
+  "lead_days": 53,
+  "day_note": null,
+  "in_posts": true,
+  "brand": null,
+  "first_seen": "2026-12-31",
+  "status": "pubblicato"
+ },
+ {
   "id": "2027-02-21-bloom",
   "date": "2027-02-21",
   "weekday": "domenica",
@@ -11485,6 +11846,64 @@
   "in_posts": true,
   "brand": null,
   "first_seen": "2026-12-30",
+  "status": "pubblicato"
+ },
+ {
+  "id": "2027-02-27-sala_della_comunita",
+  "date": "2027-02-27",
+  "weekday": "sabato",
+  "start": null,
+  "end": null,
+  "fascia": "preserata",
+  "fascia_why": "tipo di evento: culture",
+  "scope": "zona",
+  "type": "culture",
+  "nightlife": false,
+  "party": null,
+  "promoter_name": null,
+  "promoter_instagram": null,
+  "promoter_followers": null,
+  "headliner": null,
+  "guests": [],
+  "genre": null,
+  "genre_source": null,
+  "family": "Altro",
+  "venue": "Sala della comunita",
+  "venue_known": true,
+  "address": "Via A. Locatelli, Via Roma, 24040 Bottanuco BG",
+  "city": null,
+  "km": 14.9,
+  "venue_instagram": "amicidelteatrobottanuco",
+  "venue_type": "bar",
+  "venue_followers": 78,
+  "capacity": 50,
+  "capacity_source": "stima",
+  "room": null,
+  "entry": null,
+  "price": null,
+  "tickets": null,
+  "image": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/958154736_18136714249899447_8563492053947697887_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=oL6PW0VFNAcQ7kNvwFS3VT3&_nc_oc=AdoyDqEC21sUDLV-AphEb7Tr6v7QN7K3NkfErruO9ThjRlTAhU6EoNQaexeTBEjnMBE&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=JmQCmjbtI2UzkSahAw7QRg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZNzW4dkYlDNss7ZJG44bcaa3O_zzY5RPwnv3JQ2Uc7yw&oe=6B3C5202",
+  "score": 10.0,
+  "score_parts": {
+   "promoter": 0.0,
+   "distance": 4.0,
+   "capacity": 0.0,
+   "venue_followers": 0.0
+  },
+  "confidence": 0.65,
+  "sources": [
+   "instagram-locale"
+  ],
+  "urls": [
+   "https://www.instagram.com/p/DhiYfATOgYs/"
+  ],
+  "handles": [],
+  "posted": "2026-12-29T15:19+00:00",
+  "lead_days": 60,
+  "day_note": null,
+  "in_posts": true,
+  "brand": null,
+  "first_seen": "2026-12-31",
   "status": "pubblicato"
  },
  {
@@ -11689,6 +12108,64 @@
    "strongest_rival": null
   },
   "first_seen": "2026-12-18",
+  "status": "pubblicato"
+ },
+ {
+  "id": "2027-03-06-sala_della_comunita",
+  "date": "2027-03-06",
+  "weekday": "sabato",
+  "start": null,
+  "end": null,
+  "fascia": "preserata",
+  "fascia_why": "tipo di evento: culture",
+  "scope": "zona",
+  "type": "culture",
+  "nightlife": false,
+  "party": null,
+  "promoter_name": null,
+  "promoter_instagram": null,
+  "promoter_followers": null,
+  "headliner": null,
+  "guests": [],
+  "genre": null,
+  "genre_source": null,
+  "family": "Altro",
+  "venue": "Sala della comunita",
+  "venue_known": true,
+  "address": "Via A. Locatelli, Via Roma, 24040 Bottanuco BG",
+  "city": null,
+  "km": 14.9,
+  "venue_instagram": "amicidelteatrobottanuco",
+  "venue_type": "bar",
+  "venue_followers": 78,
+  "capacity": 50,
+  "capacity_source": "stima",
+  "room": null,
+  "entry": null,
+  "price": null,
+  "tickets": null,
+  "image": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/958154736_18136714249899447_8563492053947697887_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=oL6PW0VFNAcQ7kNvwFS3VT3&_nc_oc=AdoyDqEC21sUDLV-AphEb7Tr6v7QN7K3NkfErruO9ThjRlTAhU6EoNQaexeTBEjnMBE&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=JmQCmjbtI2UzkSahAw7QRg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZNzW4dkYlDNss7ZJG44bcaa3O_zzY5RPwnv3JQ2Uc7yw&oe=6B3C5202",
+  "score": 10.0,
+  "score_parts": {
+   "promoter": 0.0,
+   "distance": 4.0,
+   "capacity": 0.0,
+   "venue_followers": 0.0
+  },
+  "confidence": 0.65,
+  "sources": [
+   "instagram-locale"
+  ],
+  "urls": [
+   "https://www.instagram.com/p/DhiYfATOgYs/"
+  ],
+  "handles": [],
+  "posted": "2026-12-29T15:19+00:00",
+  "lead_days": 67,
+  "day_note": null,
+  "in_posts": true,
+  "brand": null,
+  "first_seen": "2026-12-31",
   "status": "pubblicato"
  },
  {
@@ -11947,6 +12424,64 @@
    "strongest_rival": null
   },
   "first_seen": "2026-11-20",
+  "status": "pubblicato"
+ },
+ {
+  "id": "2027-03-20-sala_della_comunita",
+  "date": "2027-03-20",
+  "weekday": "sabato",
+  "start": null,
+  "end": null,
+  "fascia": "preserata",
+  "fascia_why": "tipo di evento: culture",
+  "scope": "zona",
+  "type": "culture",
+  "nightlife": false,
+  "party": null,
+  "promoter_name": null,
+  "promoter_instagram": null,
+  "promoter_followers": null,
+  "headliner": null,
+  "guests": [],
+  "genre": null,
+  "genre_source": null,
+  "family": "Altro",
+  "venue": "Sala della comunita",
+  "venue_known": true,
+  "address": "Via A. Locatelli, Via Roma, 24040 Bottanuco BG",
+  "city": null,
+  "km": 14.9,
+  "venue_instagram": "amicidelteatrobottanuco",
+  "venue_type": "bar",
+  "venue_followers": 78,
+  "capacity": 50,
+  "capacity_source": "stima",
+  "room": null,
+  "entry": null,
+  "price": null,
+  "tickets": null,
+  "image": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/958154736_18136714249899447_8563492053947697887_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=oL6PW0VFNAcQ7kNvwFS3VT3&_nc_oc=AdoyDqEC21sUDLV-AphEb7Tr6v7QN7K3NkfErruO9ThjRlTAhU6EoNQaexeTBEjnMBE&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=JmQCmjbtI2UzkSahAw7QRg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZNzW4dkYlDNss7ZJG44bcaa3O_zzY5RPwnv3JQ2Uc7yw&oe=6B3C5202",
+  "score": 10.0,
+  "score_parts": {
+   "promoter": 0.0,
+   "distance": 4.0,
+   "capacity": 0.0,
+   "venue_followers": 0.0
+  },
+  "confidence": 0.65,
+  "sources": [
+   "instagram-locale"
+  ],
+  "urls": [
+   "https://www.instagram.com/p/DhiYfATOgYs/"
+  ],
+  "handles": [],
+  "posted": "2026-12-29T15:19+00:00",
+  "lead_days": 81,
+  "day_note": null,
+  "in_posts": true,
+  "brand": null,
+  "first_seen": "2026-12-31",
   "status": "pubblicato"
  },
  {
@@ -12805,7 +13340,7 @@
   "entry": null,
   "price": null,
   "tickets": null,
-  "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/926657532_18136599929499712_4210641196870856246_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=JAZKFuxTynEQ7kNvwE8M2NV&_nc_oc=AdrlstvDdlMZmMCCsftG8ehKJrt_kIBDEdxmI-rXbRPfhiTCl5iLyHWcszNh9ieD9mE&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=wPnNdRFLxib7qbgPSifYPA&_nc_tpa=Q5bMBQJA_FnNEZEEY9DpAb0O-jirJzRUYmqEdYn8wIDnFEO_u2sl15neOgWhB1-EZBDw9md0Q1gfHEp6JA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQa3r854Rk6Iu08bZ0pr99hBtSTwksm99eUfwESb1Xvf2g&oe=6B36FFFD",
+  "image": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/926657532_18136599929499712_4210641196870856246_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=f_nfVlieQugQ7kNvwGeINY0&_nc_oc=AdoUuq4aPPLh-VYJ8fXjHkMXMEgoRWmPSNicjBcTvE0OrEbI87QZAFZ7ufliegIQ8mw&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uxlJmuRdtezKoq5kOHMxAw&_nc_tpa=Q5bMBQJOKbMWeTqc7UumoAskt6RZZy2a5XtRFPj6LxilhOkP-D-RuG9_AXN_nm2OwjvxWFG6PvpNSdpDng&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQZVCbOC7ypbBzKMEVml64wuIuoofX0WSvyBCG2ko-iSpQ&oe=6B3C7E3D",
   "score": 25.8,
   "score_parts": {
    "promoter": 0.0,
@@ -12863,7 +13398,7 @@
   "entry": null,
   "price": null,
   "tickets": null,
-  "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/927317244_18136706513499712_4292648366583004404_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=zsOuVCeKnyMQ7kNvwE1Txb2&_nc_oc=AdpcsV521E5bPZZDepwjIW_e9eHu2bRzGgFZ1lMzJfO4IRHxzmIiAQ0XxZDX4Is_R_o&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=wPnNdRFLxib7qbgPSifYPA&_nc_tpa=Q5bMBQJC52LOm7hgR6AooAq7KBS1t3bZtB306VeNMjDmO2E9pdi0I2cQqMn2xV8zPMMCh3okBaQLeg30Jg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQYfsTkDs-IFfoqfC9lXoUchRzko6P5JeUkxMK_StON1Sg&oe=6B36F45F",
+  "image": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/927317244_18136706513499712_4292648366583004404_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Qt6tFwYTVt8Q7kNvwEsKimZ&_nc_oc=AdpgjjNZmU1VwUCxjaNKU7XTwOnY8TfGtvH-69FnBACWPpaViC-TRY0N8gA8Q0opFUw&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uxlJmuRdtezKoq5kOHMxAw&_nc_tpa=Q5bMBQLdThXfH5SBOPzMaSi7JNwz8nW6CDFlMgXGXHlOBan9Aie2VxWwVo2YQEgcLKK1eMChgRXXGZd96Q&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQakNvcDouxiIT7sqrRrzLemetrSpg05FKhcOFvefqYKxQ&oe=6B3C729F",
   "score": 25.8,
   "score_parts": {
    "promoter": 0.0,
@@ -12928,7 +13463,7 @@
   "entry": null,
   "price": null,
   "tickets": null,
-  "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/942836314_18136805999499712_7771075590247362592_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=P3UPc5wMmm0Q7kNvwEU0N-m&_nc_oc=AdqjgypebAi-Va-mumYenexk_JOCPt7H03NhlTaaUNCjVeKE1OFqe_AbQjmCaSiEvE4&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=wPnNdRFLxib7qbgPSifYPA&_nc_tpa=Q5bMBQIvO9l5Ng_oL8u9o-t8nwX0E82YAKSDHNdkcSSAxzRbf7q7lcWCVEnIkkagr-hSehJBeJ1yOyCIag&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQZ9MUktCovlBXwfdf4eP60wP9atm67DoivoUBPJ02ZSiQ&oe=6B36D8EB",
+  "image": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/942836314_18136805999499712_7771075590247362592_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=JirzdlV7zrMQ7kNvwHBnExR&_nc_oc=AdrxzMqDGUciTtoSD9DvaMP_4u6b6Z3L5wkAVHfnExLFRdrHCXY4mzNryG33OeBHQes&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uxlJmuRdtezKoq5kOHMxAw&_nc_tpa=Q5bMBQIpcVUaAWCE1pIyCzYllgpOTPzin5OuVIx9Q3BkaUO7PhSgHwSbJ-yH2fmZAlDHQiuN96xYwZS8Ng&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQau7SXIy0g-pvRfnon16Ct5K1432hntuk9n6TRGHAru1g&oe=6B3C572B",
   "score": 25.8,
   "score_parts": {
    "promoter": 0.0,
@@ -12988,7 +13523,7 @@
   "entry": null,
   "price": null,
   "tickets": null,
-  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/944780426_18136989176499712_4310698325290558952_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=pHThPpwvIk4Q7kNvwHEnIjF&_nc_oc=AdoQlZmqTVWBcSWhmsTi2Pwqyn2_gj2KZZXA__q6cB7JwuIP4oBB3n-nv7W37bDJ6hs&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=wPnNdRFLxib7qbgPSifYPA&_nc_tpa=Q5bMBQINTcXqgaQhyYijnS5JHc4gaTcO5sc4F3MTP5nyskpMd4r75Km1UQMcAah5ULGa2FODMx7kwah3RQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQYyYRISkgZWxH1R7zErFY_PCt1JEHz3PsFofGFczqslWg&oe=6B370319",
+  "image": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/944780426_18136989176499712_4310698325290558952_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=vddfaTRfTcUQ7kNvwHWy-Uo&_nc_oc=AdpsNAy1yBKV8bnDT8CbIduuXSUuLYOlvYI71C9tMtSMIcCuE-VlSmiHwrzYpCHgTLg&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uxlJmuRdtezKoq5kOHMxAw&_nc_tpa=Q5bMBQLdy0V_19aKreQ6E6aNYQdV4vCHhhRDxiFmYDAFXh4nnHXj_xDZAdDbpciTSXQg0Qk5FNvnlhOMkg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQYnFTXHka-bbX8nETaBA8XpgaSinAeHVaz3F8nsLEoKPw&oe=6B3C8159",
   "score": 25.8,
   "score_parts": {
    "promoter": 0.0,
@@ -13053,7 +13588,7 @@
   "entry": null,
   "price": null,
   "tickets": null,
-  "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/943302587_18137111171499712_7190714650433760258_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=i_8YN19F-GkQ7kNvwE3FQdW&_nc_oc=Ador7RuVDTFdaKVQKc6TCHXgq8FdDwNOoW6LJ7RFLIptrIYZuam2oPHVQS4NhaSqfx4&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=wPnNdRFLxib7qbgPSifYPA&_nc_tpa=Q5bMBQIcWCqt2WHo3TTnVmEqQopQkjhc37-2ZWRxTLz3q0iS8fgREfku17MlCnYjtiKCfX7Fd4HNtDtHmQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQaxtl2I64N2hajARVVudtnTXWDEkt_U9uzVv7XtJ6PXmg&oe=6B36F72B",
+  "image": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/943302587_18137111171499712_7190714650433760258_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=bR4GOWj0nLAQ7kNvwGVwMtA&_nc_oc=AdoScKUHBdCreGGdr9YhEV-iTKT8phySHDDfC92smsje5MnkLIul9C0YqI0_3mvip-s&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uxlJmuRdtezKoq5kOHMxAw&_nc_tpa=Q5bMBQIWmqel0sWqMLgkmL1NETakzufyGhK3a_VBWfrmU0DdVi-eKPhpDs8ODWSCsnkhvuBF_MjfP9iMNQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQZj7sJCzg2BLjXOe6chkIylU90Spi4W29bYDmokmNbdTg&oe=6B3C756B",
   "score": 25.8,
   "score_parts": {
    "promoter": 0.0,
@@ -13113,7 +13648,7 @@
   "entry": null,
   "price": null,
   "tickets": null,
-  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/945969090_18137205932499712_8662985630374951385_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=t0wMNuHjxeoQ7kNvwGTtu3-&_nc_oc=Adp2NkTEVBcyU6A_QgbB8aShawi-H_hXPxtA8WYMIE7uPpridYNsWr9irSoboXU2gww&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=wPnNdRFLxib7qbgPSifYPA&_nc_tpa=Q5bMBQKoUnDZbgH4cIEksHy_dw_DVCNB6gMPf-zzF-4yekajJhPcXrKcvAxsUNCjhkU5pf8x3p9Z12_uLw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQbejqK6t-tuqd5vacwiLwX4TH9u6Fab8mYaWwHgZN5oiQ&oe=6B36F980",
+  "image": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/945969090_18137205932499712_8662985630374951385_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=9nHtJOrKZmUQ7kNvwFgqiwe&_nc_oc=Adp2WWD-zl38O6DfUKIkrV3yWyIG8G06yS0bg6JyzIWcn9pXhqpP-WSxZRoSQZ499X0&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uxlJmuRdtezKoq5kOHMxAw&_nc_tpa=Q5bMBQIOnHjXnLG-GaLdD__NfDahTvyToXuArcrdDoEjLYzDB0tzYqE7D02LV8CWvZ8m57QW1vlB7ikWoQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQa8itUvC2K9UrIaKJPMTa7svVqd5LiHYqNsgJSy7h-gNg&oe=6B3C77C0",
   "score": 25.8,
   "score_parts": {
    "promoter": 0.0,
@@ -13171,7 +13706,7 @@
   "entry": null,
   "price": null,
   "tickets": null,
-  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/952327551_18137472857499712_3070538866876269152_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=xEfUnr5o-pUQ7kNvwGhUW0l&_nc_oc=AdrayJ6cDSKsAinEeFpFuOQQdkRzl9UMdFTIsnSpLZAeWoHdfbqnpVlIyPLfCSfRNjM&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=wPnNdRFLxib7qbgPSifYPA&_nc_tpa=Q5bMBQJC01AcARLtwPgfHEcK5O8T-PfM_IOwJIlF8knRUtMu-1LmG632vKNgThWZHyxPWHzc--qlCloSPA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQakQb_psrAmjqtFpjW54bEjfxKc52BdqfreeXFrmMn44A&oe=6B370210",
+  "image": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/952327551_18137472857499712_3070538866876269152_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=WNlrpj3J-3EQ7kNvwGgxgRz&_nc_oc=AdoC6uTqAkbOUoQ8gl6vwdZ6R5Q-v-Ie2_cPppPfftwvXRcwmV_n7Coo7ID0zkRSP3E&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uxlJmuRdtezKoq5kOHMxAw&_nc_tpa=Q5bMBQJCwGb1cL58zwURnjebeWzFQ2idbdXPBTevMWKQqoNg86Tb-vp5PjAX_ybpG9CozAAG9OVyRDjuHQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQZ6ENYly-mgke7EX4qgYSQuKLhmWKHSI7FqRS9JTuQN8A&oe=6B3C8050",
   "score": 25.8,
   "score_parts": {
    "promoter": 0.0,
@@ -13236,7 +13771,7 @@
   "entry": null,
   "price": null,
   "tickets": null,
-  "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958291921_18137588114499712_5746528661818954178_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=VEELOa5-LgUQ7kNvwEsVe85&_nc_oc=Ado9MTFYvhECYlee2aEvXO0Zo0MzpI_Um8geAVAgJOvZXhU51WnjfUrN_nQMiDZjIQM&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=wPnNdRFLxib7qbgPSifYPA&_nc_tpa=Q5bMBQKBtk1ovwawlVb_bY9y7TR_vf3321VXSKvWhl1i4jC_AhCasjdXsJrnnEchErdnxVgq7Sbar7J2_A&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQbwrWltMWK6AnU9CXa2qGov-_Aq7TjzQvpBKzn3smcLcQ&oe=6B36E2BC",
+  "image": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/958291921_18137588114499712_5746528661818954178_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=UE7-LVuOK7sQ7kNvwHk0vQa&_nc_oc=Adp97XpDSlLzIY8_flnMeYN3PL6TzQ34pyknoalqhRxS_nfbUJGjNqeHtu2Cdq_4d3o&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uxlJmuRdtezKoq5kOHMxAw&_nc_tpa=Q5bMBQLrpFoPmhiSToZmZK23tRYxEnhE8uSK4Tkn1Mt8qByrkZ78utdlUXHuZbRYvluMMaf1jt0VcrZ4gw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQaAZKT6azYu7RBrqFQbuvZwot6YE0Zw177Q-5VgJcAKig&oe=6B3C60FC",
   "score": 25.8,
   "score_parts": {
    "promoter": 0.0,
@@ -13296,7 +13831,7 @@
   "entry": null,
   "price": null,
   "tickets": null,
-  "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/946555151_18137665991499712_8557935256904005581_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=k761sqe0Nc8Q7kNvwHVFDMM&_nc_oc=Adp4rFWf6Kx4_n3qFl7i94UW0mDXXMhEj0mjE3G6ncgMC5HmtMP0CYYZ3JDJo3lCJW0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=wPnNdRFLxib7qbgPSifYPA&_nc_tpa=Q5bMBQIuSZCnSPOSYCcsbFFdBa0D66M0NWlIXlWOOoeBv27y780HV36nbRmWjfj6PXYhjCJLSXNb0ExQSg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQa53J-R-fdbpCF70Q1ZcsklP-Hxg-MVLHHMikJW3uaR9g&oe=6B36FFBC",
+  "image": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/946555151_18137665991499712_8557935256904005581_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=rPOLEIhS04AQ7kNvwFKE1Du&_nc_oc=AdoA5G2EBXvPgFyWU1PrkQr7IDzgnkWWQ6pnRGTNwk0yTMhVQjl8cpNxOY9YOs4V00k&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uxlJmuRdtezKoq5kOHMxAw&_nc_tpa=Q5bMBQKALxfv-zcVIbVqTsgFubLwiRe9DCIlcyMJI9viNOdDNU1g9mF_f9E-cEz5hQTMbGDlvA2Axfp1NA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQZ0Bp07C3b_-wNxVY_eQ8SAzLU2cPwlQQduae7-ZKot-g&oe=6B3C7DFC",
   "score": 25.8,
   "score_parts": {
    "promoter": 0.0,

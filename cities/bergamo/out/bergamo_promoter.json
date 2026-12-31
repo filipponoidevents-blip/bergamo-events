@@ -1,6 +1,6 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-31T09:57",
+ "generated": "2026-12-31T18:16",
  "nights": [
   {
    "date": "2026-12-31",
@@ -51,12 +51,12 @@
    "weekday": "venerdì",
    "note": "festivo (Capodanno)",
    "weekend_like": true,
-   "events": 1,
-   "load": 86.0,
+   "events": 2,
+   "load": 112.7,
    "level": "media",
-   "capacity_taken": 3000,
+   "capacity_taken": 3300,
    "by_family": {
-    "House / Elettronica": 1,
+    "House / Elettronica": 2,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
     "Altro": 0
@@ -70,6 +70,11 @@
      "title": "[Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999",
      "score": 86.0,
      "capacity": 3000
+    },
+    {
+     "title": "[Tech House] Tiky Klub",
+     "score": 26.7,
+     "capacity": 300
     }
    ]
   },
@@ -258,18 +263,17 @@
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 1,
-   "load": 41.4,
-   "level": "libera",
-   "capacity_taken": 1000,
+   "events": 2,
+   "load": 68.1,
+   "level": "media",
+   "capacity_taken": 1300,
    "by_family": {
-    "House / Elettronica": 0,
+    "House / Elettronica": 1,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
     "Altro": 1
    },
    "missing_families": [
-    "House / Elettronica",
     "Hip Hop / Trap",
     "Commerciale"
    ],
@@ -278,6 +282,11 @@
      "title": "[Latin] Thanka · Noche Latina",
      "score": 41.4,
      "capacity": 1000
+    },
+    {
+     "title": "[Tech House / Commerciale] Tiky Klub · FOR THE GROOVERS w/ Dirty Andry",
+     "score": 26.7,
+     "capacity": 300
     }
    ]
   },

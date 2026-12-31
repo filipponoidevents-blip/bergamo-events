@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-31T09:57",
+ "generated": "2026-12-31T18:16",
  "this_week": {
   "from": "2026-12-28",
   "to": "2027-01-03",
@@ -187,6 +187,14 @@
       "line2": "Techno, Hard Techno, 999999999",
       "time": "22:00",
       "score": 86.0,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     },
+     {
+      "line1": "Tiky Klub",
+      "line2": "Tech House",
+      "time": "00:00",
+      "score": 26.7,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -524,6 +532,16 @@
       "family": "House / Elettronica"
      }
     ],
+    "2027-01-08": [
+     {
+      "line1": "FOR THE GROOVERS @ Tiky Klub",
+      "line2": "Tech House / Commerciale, Dirty Andry",
+      "time": "00:00",
+      "score": 26.7,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     }
+    ],
     "2027-01-09": [
      {
       "line1": "Bolgia",
@@ -649,14 +667,6 @@
      "score": 46.8,
      "fascia": "preserata",
      "family": "Commerciale"
-    },
-    {
-     "line1": "Concerto: Gran Gala dell'Epifania con l'Orchestra Prelude @ Auditorium Modernissimo",
-     "line2": "live",
-     "time": "16:00",
-     "score": 19.6,
-     "fascia": "preserata",
-     "family": "Altro"
     }
    ],
    "2027-01-07": [
@@ -812,6 +822,8 @@
    "@prenotazione",
    "@thanka.official",
    "@noche__latina",
+   "@tiky.klub",
+   "@4thegroovers_",
    "@kellerfactory_",
    "@pat_passiteatrali",
    "@spettacolo",
@@ -820,9 +832,7 @@
    "@about.rude",
    "@amo_noise",
    "@alternative",
-   "@inkclub_bergamo",
-   "@hollez_band",
-   "@uncle.deew"
+   "@inkclub_bergamo"
   ],
   "hashtags": [
    "#bergamo",
@@ -4302,6 +4312,14 @@
       "score": 86.0,
       "fascia": "serata",
       "family": "House / Elettronica"
+     },
+     {
+      "line1": "Tiky Klub",
+      "line2": "Tech House",
+      "time": "00:00",
+      "score": 26.7,
+      "fascia": "serata",
+      "family": "House / Elettronica"
      }
     ],
     "2027-01-02": [
@@ -4328,6 +4346,16 @@
       "line2": "Hard Techno",
       "time": "22:30",
       "score": 39.9,
+      "fascia": "serata",
+      "family": "House / Elettronica"
+     }
+    ],
+    "2027-01-08": [
+     {
+      "line1": "FOR THE GROOVERS @ Tiky Klub",
+      "line2": "Tech House / Commerciale, Dirty Andry",
+      "time": "00:00",
+      "score": 26.7,
       "fascia": "serata",
       "family": "House / Elettronica"
      }
@@ -4651,14 +4679,6 @@
      "score": 46.8,
      "fascia": "preserata",
      "family": "Commerciale"
-    },
-    {
-     "line1": "Concerto: Gran Gala dell'Epifania con l'Orchestra Prelude @ Auditorium Modernissimo",
-     "line2": "live",
-     "time": "16:00",
-     "score": 19.6,
-     "fascia": "preserata",
-     "family": "Altro"
     }
    ],
    "2027-01-07": [
@@ -4925,6 +4945,7 @@
    "@zapravka_music",
    "@aerea000",
    "@olivef__",
+   "@tiky.klub",
    "@afrodylanofficial",
    "@vibetheclub",
    "@offline.raw",
@@ -4937,8 +4958,7 @@
    "@quei_bravi_ragazzi_bg",
    "@laplazabg",
    "@pasticceria_bar_lasirena",
-   "@divinabergamo",
-   "@missdivina1"
+   "@divinabergamo"
   ],
   "hashtags": [
    "#bergamo",
