@@ -9,7 +9,7 @@
   ]
  },
  "area": "Bergamo e dintorni",
- "generated": "2026-12-31T18:16",
+ "generated": "2026-12-31T23:59",
  "this_week": {
   "from": "2026-12-28",
   "to": "2027-01-03",
@@ -85,7 +85,7 @@
       "family": "Commerciale"
      },
      {
-      "line1": "Keller Factory",
+      "line1": "E Capodanno! @ Keller Factory",
       "line2": "Revival",
       "time": "23:00",
       "score": 24.3,
@@ -107,6 +107,14 @@
       "line2": "Commerciale",
       "time": "22:30",
       "score": 44.9,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
+      "line1": "Enter the Void @ Nikita",
+      "line2": "Commerciale 360",
+      "time": "00:00",
+      "score": 43.2,
       "fascia": "serata",
       "family": "Commerciale"
      },
@@ -165,7 +173,7 @@
       "family": "House / Elettronica"
      },
      {
-      "line1": "Cafeteria",
+      "line1": "Is The Night! @ Cafeteria",
       "line2": "House / Commerciale",
       "time": "23:15",
       "score": 18.3,
@@ -361,7 +369,15 @@
      "line1": "Capodanno 2027 @ Ninfea Social Club",
      "line2": "Elettronica, Birrificio Indipendente Elav",
      "time": "19:00",
-     "score": 44.9,
+     "score": 45.1,
+     "fascia": "preserata",
+     "family": "House / Elettronica"
+    },
+    {
+     "line1": "Metaphora @ Ninfea Social Club",
+     "line2": "Elettronica",
+     "time": "00:00",
+     "score": 45.1,
      "fascia": "preserata",
      "family": "House / Elettronica"
     },
@@ -432,6 +448,14 @@
      "score": 58.6,
      "fascia": "preserata",
      "family": "Commerciale"
+    },
+    {
+     "line1": "Cumbia Antimperialista @ Ninfea Social Club",
+     "line2": "Elettronica / Techno, Assonica",
+     "time": "18:00",
+     "score": 45.1,
+     "fascia": "preserata",
+     "family": "House / Elettronica"
     }
    ],
    "2027-01-03": [
@@ -450,6 +474,14 @@
      "score": 48.8,
      "fascia": "preserata",
      "family": "Altro"
+    },
+    {
+     "line1": "Assonica @ Ninfea Social Club",
+     "line2": "Hip Hop",
+     "time": "15:00",
+     "score": 45.1,
+     "fascia": "preserata",
+     "family": "Hip Hop / Trap"
     }
    ]
   },
@@ -466,6 +498,7 @@
    }
   ],
   "caption_handles": [
+   "@ninfeasocialclub",
    "@prenotazione",
    "@drusobg",
    "@zeroclub.bg",
@@ -481,21 +514,20 @@
    "@zapravka_music",
    "@aerea000",
    "@olivef__",
-   "@ninfeasocialclub",
+   "@assonica_",
    "@consumazione",
    "@jclubbergamo",
    "@daste_bergamo",
    "@utopia.direction",
+   "@elettronica",
    "@discoteca_queen",
    "@bobadillafeelingclub",
+   "@metaphora.ofc",
+   "@vittorio_manzoni",
+   "@dct_genesis",
    "@laplazabg",
    "@sprint_bergamo",
-   "@baiadelrebrignano",
-   "@inkclub_bergamo",
-   "@zuccomiaomiao",
-   "@please.nights",
-   "@daste_bistro",
-   "@matteo_coluccia_universe"
+   "@baiadelrebrignano"
   ],
   "hashtags": [
    "#bergamo",
@@ -667,6 +699,14 @@
      "score": 46.8,
      "fascia": "preserata",
      "family": "Commerciale"
+    },
+    {
+     "line1": "Concerto: Gran Gala dell'Epifania con l'Orchestra Prelude @ Auditorium Modernissimo",
+     "line2": "live",
+     "time": "16:00",
+     "score": 19.6,
+     "fascia": "preserata",
+     "family": "Altro"
     }
    ],
    "2027-01-07": [
@@ -1534,7 +1574,7 @@
       "family": "Commerciale"
      },
      {
-      "line1": "Keller Factory",
+      "line1": "E Capodanno! @ Keller Factory",
       "line2": "Revival",
       "time": "23:00",
       "score": 24.3,
@@ -1968,7 +2008,7 @@
       "family": "House / Elettronica"
      },
      {
-      "line1": "Cafeteria",
+      "line1": "Is The Night! @ Cafeteria",
       "line2": "House / Commerciale",
       "time": "23:15",
       "score": 18.3,
@@ -4194,7 +4234,15 @@
      "line1": "Capodanno 2027 @ Ninfea Social Club",
      "line2": "Elettronica, Birrificio Indipendente Elav",
      "time": "19:00",
-     "score": 44.9,
+     "score": 45.1,
+     "fascia": "preserata",
+     "family": "House / Elettronica"
+    },
+    {
+     "line1": "Metaphora @ Ninfea Social Club",
+     "line2": "Elettronica",
+     "time": "00:00",
+     "score": 45.1,
      "fascia": "preserata",
      "family": "House / Elettronica"
     },
@@ -4252,9 +4300,9 @@
    "@decibel_club",
    "@discoteca_queen",
    "@prenotazione",
+   "@ninfeasocialclub",
    "@vibetheclub",
    "@drusobg",
-   "@ninfeasocialclub",
    "@nxtbergamo",
    "@capogirojoyclub",
    "@inkclub_bergamo",
@@ -4516,6 +4564,14 @@
       "family": "Commerciale"
      },
      {
+      "line1": "Enter the Void @ Nikita",
+      "line2": "Commerciale 360",
+      "time": "00:00",
+      "score": 43.2,
+      "fascia": "serata",
+      "family": "Commerciale"
+     },
+     {
       "line1": "Afrodylan @ Druso",
       "line2": "Afro / Reggaeton, sala 1",
       "time": "00:00",
@@ -4607,6 +4663,14 @@
      "score": 58.6,
      "fascia": "preserata",
      "family": "Commerciale"
+    },
+    {
+     "line1": "Cumbia Antimperialista @ Ninfea Social Club",
+     "line2": "Elettronica / Techno, Assonica",
+     "time": "18:00",
+     "score": 45.1,
+     "fascia": "preserata",
+     "family": "House / Elettronica"
     }
    ],
    "2027-01-03": [
@@ -4625,6 +4689,14 @@
      "score": 48.8,
      "fascia": "preserata",
      "family": "Altro"
+    },
+    {
+     "line1": "Assonica @ Ninfea Social Club",
+     "line2": "Hip Hop",
+     "time": "15:00",
+     "score": 45.1,
+     "fascia": "preserata",
+     "family": "Hip Hop / Trap"
     }
    ],
    "2027-01-04": [
@@ -4679,6 +4751,14 @@
      "score": 46.8,
      "fascia": "preserata",
      "family": "Commerciale"
+    },
+    {
+     "line1": "Concerto: Gran Gala dell'Epifania con l'Orchestra Prelude @ Auditorium Modernissimo",
+     "line2": "live",
+     "time": "16:00",
+     "score": 19.6,
+     "fascia": "preserata",
+     "family": "Altro"
     }
    ],
    "2027-01-07": [
@@ -4947,6 +5027,9 @@
    "@olivef__",
    "@tiky.klub",
    "@afrodylanofficial",
+   "@ninfeasocialclub",
+   "@assonica_",
+   "@alternative",
    "@vibetheclub",
    "@offline.raw",
    "@trapkartelnight",
@@ -4955,10 +5038,7 @@
    "@orobiaclimbing",
    "@utopia.direction",
    "@esperienza",
-   "@quei_bravi_ragazzi_bg",
-   "@laplazabg",
-   "@pasticceria_bar_lasirena",
-   "@divinabergamo"
+   "@quei_bravi_ragazzi_bg"
   ],
   "hashtags": [
    "#bergamo",

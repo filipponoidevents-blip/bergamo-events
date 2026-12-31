@@ -1,6 +1,6 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 31/12/2026 18:16. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 31/12/2026 23:59. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 29/01 sono ancora quasi vuote.
 
@@ -21,7 +21,7 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 29/01 sono a
 |---|---|---|---|---|---|---|
 | 31/12 gio (Capodanno (veglione)) | piena | 15 | 453.6 | 4200 | House 5, Hip Hop 1, Commerciale 6, Altro 3 | [House] Zero Club · NØID; [Melodic House] Daste · utōpia w/ Andrea Vaccaro; [Afro / Reggaeton] Queen Club · Afrodylan |
 | 01/01 ven (festivo (Capodanno)) | media | 2 | 112.7 | 3300 | House 2 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999; [Tech House] Tiky Klub |
-| 02/01 sab | media | 6 | 302.0 | 5250 | House 1, Commerciale 3, Altro 2 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999; Divina Music Bar · Miss DIVINA Fulvio Facchinetti; [Commerciale] Queen Club · Chewing Gum |
+| 02/01 sab | media | 7 | 345.2 | 6250 | House 1, Commerciale 4, Altro 2 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999; Divina Music Bar · Miss DIVINA Fulvio Facchinetti; [Commerciale] Queen Club · Chewing Gum |
 | 03/01 dom | tranquilla | 1 | 43.9 | 500 | Commerciale 1 | [Commerciale] Bobadilla · Doctor Beat |
 | 05/01 mar (prefestivo (Epifania)) | media | 3 | 130.2 | 1200 | House 2, Commerciale 1 | [Tech House / Minimal] Vibe Club · Offline w/ TRAP KARTEL; [Hard Techno] Queen Club · Code; [Revival / Commerciale] Druso · Si Torna Negli Anni '90! |
 | 06/01 mer (festivo (Epifania)) | tranquilla | 1 | 35.9 | 400 | Commerciale 1 | [Latino] Queen Club |
