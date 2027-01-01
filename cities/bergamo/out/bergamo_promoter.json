@@ -1,51 +1,7 @@
 {
  "city": "Bergamo",
- "generated": "2026-12-31T23:59",
+ "generated": "2027-01-01T07:40",
  "nights": [
-  {
-   "date": "2026-12-31",
-   "weekday": "giovedì",
-   "note": "Capodanno (veglione)",
-   "weekend_like": true,
-   "events": 15,
-   "load": 453.6,
-   "level": "piena",
-   "capacity_taken": 4200,
-   "by_family": {
-    "House / Elettronica": 5,
-    "Hip Hop / Trap": 1,
-    "Commerciale": 6,
-    "Altro": 3
-   },
-   "missing_families": [],
-   "top": [
-    {
-     "title": "[House] Zero Club · NØID",
-     "score": 50.4,
-     "capacity": 500
-    },
-    {
-     "title": "[Melodic House] Daste · utōpia w/ Andrea Vaccaro",
-     "score": 49.9,
-     "capacity": 400
-    },
-    {
-     "title": "[Afro / Reggaeton] Queen Club · Afrodylan",
-     "score": 48.0,
-     "capacity": 400
-    },
-    {
-     "title": "[Melodic House] Edoné · utōpia",
-     "score": 39.7,
-     "capacity": 100
-    },
-    {
-     "title": "[Commerciale] JClub · Capodanno Balkan 2027",
-     "score": 39.2,
-     "capacity": 850
-    }
-   ]
-  },
   {
    "date": "2027-01-01",
    "weekday": "venerdì",
@@ -263,12 +219,12 @@
    "weekday": "venerdì",
    "note": null,
    "weekend_like": true,
-   "events": 2,
-   "load": 68.1,
+   "events": 3,
+   "load": 110.1,
    "level": "media",
-   "capacity_taken": 1300,
+   "capacity_taken": 1800,
    "by_family": {
-    "House / Elettronica": 1,
+    "House / Elettronica": 2,
     "Hip Hop / Trap": 0,
     "Commerciale": 0,
     "Altro": 1
@@ -278,6 +234,11 @@
     "Commerciale"
    ],
    "top": [
+    {
+     "title": "[Witch House / EDM] Zero Club · Crystal Castles Night",
+     "score": 42.0,
+     "capacity": 500
+    },
     {
      "title": "[Latin] Thanka · Noche Latina",
      "score": 41.4,
@@ -2136,6 +2097,28 @@
   {
    "date": "2027-03-30",
    "weekday": "martedì",
+   "note": null,
+   "weekend_like": false,
+   "events": 0,
+   "load": 0,
+   "level": "non ancora annunciata",
+   "capacity_taken": 0,
+   "by_family": {
+    "House / Elettronica": 0,
+    "Hip Hop / Trap": 0,
+    "Commerciale": 0,
+    "Altro": 0
+   },
+   "missing_families": [
+    "House / Elettronica",
+    "Hip Hop / Trap",
+    "Commerciale"
+   ],
+   "top": []
+  },
+  {
+   "date": "2027-03-31",
+   "weekday": "mercoledì",
    "note": null,
    "weekend_like": false,
    "events": 0,
