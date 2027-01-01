@@ -1,6 +1,6 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 01/01/2027 07:40. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 01/01/2027 17:01. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 29/01 sono ancora quasi vuote.
 
@@ -21,7 +21,7 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 29/01 sono a
 |---|---|---|---|---|---|---|
 | 01/01 ven (festivo (Capodanno)) | media | 2 | 112.7 | 3300 | House 2 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999; [Tech House] Tiky Klub |
 | 02/01 sab | media | 7 | 345.2 | 6250 | House 1, Commerciale 4, Altro 2 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999; Divina Music Bar · Miss DIVINA Fulvio Facchinetti; [Commerciale] Queen Club · Chewing Gum |
-| 03/01 dom | tranquilla | 1 | 43.9 | 500 | Commerciale 1 | [Commerciale] Bobadilla · Doctor Beat |
+| 03/01 dom | tranquilla | 1 | 44.1 | 500 | Commerciale 1 | [Commerciale] Bobadilla · Aperitivo Martini |
 | 05/01 mar (prefestivo (Epifania)) | media | 3 | 130.2 | 1200 | House 2, Commerciale 1 | [Tech House / Minimal] Vibe Club · Offline w/ TRAP KARTEL; [Hard Techno] Queen Club · Code; [Revival / Commerciale] Druso · Si Torna Negli Anni '90! |
 | 06/01 mer (festivo (Epifania)) | tranquilla | 1 | 35.9 | 400 | Commerciale 1 | [Latino] Queen Club |
 | 08/01 ven | media | 3 | 110.1 | 1800 | House 2, Altro 1 | [Witch House / EDM] Zero Club · Crystal Castles Night; [Latin] Thanka · Noche Latina; [Tech House / Commerciale] Tiky Klub · FOR THE GROOVERS w/ Dirty Andry |
