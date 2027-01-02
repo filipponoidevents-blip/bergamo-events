@@ -1333,7 +1333,7 @@
   "km": 9.1,
   "venue_instagram": "bobadillafeelingclub",
   "venue_type": "club",
-  "venue_followers": 31928,
+  "venue_followers": 31967,
   "capacity": 500,
   "capacity_source": "stima",
   "room": null,
@@ -1362,12 +1362,12 @@
   "day_note": null,
   "in_posts": true,
   "brand": null,
-  "rank_in_night": 2,
+  "rank_in_night": 1,
   "competition": {
-   "events_same_night": 1,
-   "same_family": 1,
-   "capacity_same_night": 500,
-   "strongest_rival": "Aperitivo Martini @ Bobadilla"
+   "events_same_night": 0,
+   "same_family": 0,
+   "capacity_same_night": 0,
+   "strongest_rival": null
   },
   "first_seen": "2026-12-30",
   "status": "pubblicato"
@@ -1489,6 +1489,103 @@
   "status": "pubblicato"
  },
  {
+  "id": "2027-01-03-bobadilla-pre",
+  "date": "2027-01-03",
+  "weekday": "domenica",
+  "start": "19:00",
+  "end": "03:00",
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 19:00",
+  "scope": "zona",
+  "type": "dj set",
+  "nightlife": true,
+  "party": "Aperitivo Martini",
+  "promoter_name": "Aperitivo Martini",
+  "promoter_instagram": "aperitivomartini",
+  "promoter_followers": 2412,
+  "headliner": null,
+  "guests": [
+   {
+    "name": "VIII. Deslumbre",
+    "instagram": "consumazione",
+    "followers": 556,
+    "level": null
+   },
+   {
+    "name": "Benny Di Gioia",
+    "instagram": null,
+    "followers": null,
+    "level": null
+   },
+   {
+    "name": "allestimenti",
+    "instagram": "allestimenti",
+    "followers": null,
+    "level": null
+   },
+   {
+    "name": "animazione",
+    "instagram": "animazione",
+    "followers": null,
+    "level": null
+   }
+  ],
+  "genre": "Commerciale",
+  "genre_source": "promoter (conoscenze)",
+  "family": "Commerciale",
+  "venue": "Bobadilla",
+  "venue_known": true,
+  "address": "Via Pascolo, 34, 24044 Dalmine BG",
+  "city": null,
+  "km": 9.1,
+  "venue_instagram": "bobadillafeelingclub",
+  "venue_type": "club",
+  "venue_followers": 31967,
+  "capacity": 500,
+  "capacity_source": "stima",
+  "room": null,
+  "entry": "a pagamento",
+  "price": 17,
+  "tickets": null,
+  "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/985232855_18403538689201957_7298236287657275851_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=CCPR2m988IwQ7kNvwFrEFyN&_nc_oc=AdpMFA-agunl8IBzh7aJeyFXjRo5RGf0SP2ly6iPOPgPHjinHj2sW7kNFKFf9FTlyMc&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=67_UKAWYQoo-HTybplpDSw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQahguubR6EoiM7AFXUPVn0-0SYMr2rXSisGz3WUJZDcPw&oe=6B3EEE20",
+  "score": 56.8,
+  "score_parts": {
+   "promoter": 3.0,
+   "distance": 6.4,
+   "capacity": 5.6,
+   "venue_followers": 7.8
+  },
+  "confidence": 0.99,
+  "sources": [
+   "instagram-locale",
+   "instagram-promoter"
+  ],
+  "urls": [
+   "https://www.instagram.com/p/DhqLChbIGp8/",
+   "https://www.instagram.com/p/DhidOIWDagI/",
+   "https://www.instagram.com/reel/Dhkn0VHimeK/"
+  ],
+  "handles": [
+   "allestimenti",
+   "animazione",
+   "consumazione"
+  ],
+  "posted": "2026-12-29T16:00+00:00",
+  "lead_days": 5,
+  "day_note": null,
+  "in_posts": true,
+  "brand": null,
+  "rank_in_night": 1,
+  "competition": {
+   "events_same_night": 5,
+   "same_family": 3,
+   "capacity_same_night": 1750,
+   "strongest_rival": "Druso @ Druso"
+  },
+  "first_seen": "2027-01-02",
+  "status": "pubblicato"
+ },
+ {
   "id": "2027-01-03-druso",
   "date": "2027-01-03",
   "weekday": "domenica",
@@ -1547,12 +1644,12 @@
   "day_note": null,
   "in_posts": true,
   "brand": null,
-  "rank_in_night": 1,
+  "rank_in_night": 2,
   "competition": {
-   "events_same_night": 4,
-   "same_family": 2,
-   "capacity_same_night": 1450,
-   "strongest_rival": "Teatro Miela @ Teatro Miela"
+   "events_same_night": 5,
+   "same_family": 3,
+   "capacity_same_night": 1950,
+   "strongest_rival": "Aperitivo Martini @ Bobadilla"
   },
   "first_seen": "2026-12-04",
   "status": "pubblicato"
@@ -1612,12 +1709,12 @@
   "day_note": null,
   "in_posts": true,
   "brand": null,
-  "rank_in_night": 2,
+  "rank_in_night": 3,
   "competition": {
-   "events_same_night": 4,
+   "events_same_night": 5,
    "same_family": 0,
-   "capacity_same_night": 1250,
-   "strongest_rival": "Druso @ Druso"
+   "capacity_same_night": 1750,
+   "strongest_rival": "Aperitivo Martini @ Bobadilla"
   },
   "first_seen": "2026-12-27",
   "status": "pubblicato"
@@ -1728,12 +1825,12 @@
   "day_note": null,
   "in_posts": true,
   "brand": null,
-  "rank_in_night": 3,
+  "rank_in_night": 4,
   "competition": {
-   "events_same_night": 4,
+   "events_same_night": 5,
    "same_family": 0,
-   "capacity_same_night": 1200,
-   "strongest_rival": "Druso @ Druso"
+   "capacity_same_night": 1700,
+   "strongest_rival": "Aperitivo Martini @ Bobadilla"
   },
   "first_seen": "2026-12-31",
   "status": "pubblicato"
@@ -1925,12 +2022,12 @@
   "day_note": null,
   "in_posts": true,
   "brand": "Decibel",
-  "rank_in_night": 4,
+  "rank_in_night": 5,
   "competition": {
-   "events_same_night": 4,
-   "same_family": 2,
-   "capacity_same_night": 1550,
-   "strongest_rival": "Druso @ Druso"
+   "events_same_night": 5,
+   "same_family": 3,
+   "capacity_same_night": 2050,
+   "strongest_rival": "Aperitivo Martini @ Bobadilla"
   },
   "first_seen": "2027-01-01",
   "status": "pubblicato"
@@ -1997,12 +2094,12 @@
   "day_note": null,
   "in_posts": true,
   "brand": "Decibel",
-  "rank_in_night": 5,
+  "rank_in_night": 6,
   "competition": {
-   "events_same_night": 4,
-   "same_family": 2,
-   "capacity_same_night": 1550,
-   "strongest_rival": "Druso @ Druso"
+   "events_same_night": 5,
+   "same_family": 3,
+   "capacity_same_night": 2050,
+   "strongest_rival": "Aperitivo Martini @ Bobadilla"
   },
   "first_seen": "2027-01-01",
   "status": "pubblicato"
@@ -3992,7 +4089,7 @@
   "party": "Noche Latina",
   "promoter_name": "Noche Latina",
   "promoter_instagram": "noche__latina",
-  "promoter_followers": 613,
+  "promoter_followers": 684,
   "headliner": null,
   "guests": [],
   "genre": "Latin",
@@ -4013,12 +4110,12 @@
   "price": null,
   "tickets": null,
   "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958292025_18409122019204392_7158945491200770227_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=9e2Td6Z94h0Q7kNvwEtZnjh&_nc_oc=AdoQIR4sfsLuifjdZqdbu-8Q8ehqtWW2UMv8MXT0fKrTDuLCG3FkS-92x8AUQCmh71I&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=WAaWWG-5VnoVqOciFikVSQ&_nc_tpa=Q5bMBQJdPPdg40TQY9_g5EJ1WTmXS8C2y4364IFUxqQzubXPaNn1vhSUvwmiBTPQO1BUK5i2F0i-yYuNOw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQaeO-nzqGfc9pNapVwyjNIP3WVfn-czhiePPxa-r1Zvig&oe=6B3A2B70",
-  "score": 41.4,
+  "score": 41.9,
   "score_parts": {
    "venue": 6,
    "capacity": 7.3,
    "venue_followers": 7.8,
-   "promoter": 0.4,
+   "promoter": 0.6,
    "guest": 0.0
   },
   "confidence": 0.9,
@@ -4269,12 +4366,79 @@
   "brand": null,
   "rank_in_night": 1,
   "competition": {
-   "events_same_night": 2,
+   "events_same_night": 3,
    "same_family": 0,
-   "capacity_same_night": 1300,
-   "strongest_rival": "Piano Primo Cena Live @ Keller Factory"
+   "capacity_same_night": 1450,
+   "strongest_rival": "Bro taste the summer @ Bro taste the summer"
   },
   "first_seen": "2026-11-28",
+  "status": "pubblicato"
+ },
+ {
+  "id": "2027-01-08-bro_taste_the_summer-pre",
+  "date": "2027-01-08",
+  "weekday": "venerdì",
+  "start": "21:00",
+  "end": null,
+  "fascia": "preserata",
+  "fascia_why": "inizia alle 21:00",
+  "scope": "zona",
+  "type": "dinner show",
+  "nightlife": true,
+  "party": null,
+  "promoter_name": null,
+  "promoter_instagram": null,
+  "promoter_followers": null,
+  "headliner": null,
+  "guests": [],
+  "genre": null,
+  "genre_source": null,
+  "family": "Altro",
+  "venue": "Bro taste the summer",
+  "venue_known": true,
+  "address": "Via dell’industria 6",
+  "city": "Bergamo",
+  "km": 3.6,
+  "venue_instagram": "bro__eat_drinks",
+  "venue_type": "bar",
+  "venue_followers": 14772,
+  "capacity": 150,
+  "capacity_source": "stima",
+  "room": null,
+  "entry": "gratis",
+  "price": 0,
+  "tickets": null,
+  "image": "https://scontent-ord5-1.cdninstagram.com/o1/v/t2/f2/m86/AQPh26ozV85EOuyp3xt0to4CLUXi2HR7rQN0XqzhNcgo5DTXktg3rV5B4wxmhXsLmfoiDm5Ns17E8KYvsAM8--di-cdV8vlctN8do5E.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_ohc=dcDQgkY0F-kQ7kNvwGjcn8N&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc0MjU4Mzc3MDc5NDM0OCwiYXNzZXRfYWdlX2RheXMiOjIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=514ab4a532d1731e&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9BODUyOTA4RTZCMkY0OTVBOTA0RTlDNEU5MUY2NkIxMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzUxQkQ0NDQzOEZCRDQyNkE5MzQ3MjA5OUU5QjZCNzRFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbYpbLq3LeYBhUCKAJDMywXQDJ3S8an754YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=nJ3G5tD_eR_LPmRr4rfvLQ&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VAijufWX9yCefiQufuJlcCGbJYu8xGVbf8MEw2eGaQQgaXDfiYoUVvo8-ZfplothEzkSI6f_RwTa-OsVPEeJjfIvPbfWkjkNP2kXgcytVEykxv6pIcRt5BMbDl2vYufY21w_&oh=00_AQY_dvNtk1Is0BSw-v5jeq1Wnuddlh8rzXaccDU2_60Y5A&oe=6B3AE71E",
+  "score": 44.8,
+  "score_parts": {
+   "promoter": 0.0,
+   "distance": 8.6,
+   "capacity": 2.7,
+   "venue_followers": 6.4
+  },
+  "confidence": 0.9,
+  "sources": [
+   "instagram-locale"
+  ],
+  "urls": [
+   "https://www.instagram.com/reel/Dhpsx8ap46E/"
+  ],
+  "handles": [
+   "whatsapp"
+  ],
+  "posted": "2027-01-01T11:30+00:00",
+  "lead_days": 7,
+  "day_note": null,
+  "in_posts": true,
+  "brand": null,
+  "rank_in_night": 2,
+  "competition": {
+   "events_same_night": 3,
+   "same_family": 1,
+   "capacity_same_night": 1600,
+   "strongest_rival": "Druso @ Druso"
+  },
+  "first_seen": "2027-01-02",
   "status": "pubblicato"
  },
  {
@@ -4340,11 +4504,11 @@
   "day_note": null,
   "in_posts": true,
   "brand": null,
-  "rank_in_night": 2,
+  "rank_in_night": 3,
   "competition": {
-   "events_same_night": 2,
+   "events_same_night": 3,
    "same_family": 0,
-   "capacity_same_night": 1200,
+   "capacity_same_night": 1350,
    "strongest_rival": "Druso @ Druso"
   },
   "first_seen": "2026-12-27",
@@ -4486,11 +4650,11 @@
   "day_note": null,
   "in_posts": true,
   "brand": null,
-  "rank_in_night": 3,
+  "rank_in_night": 4,
   "competition": {
-   "events_same_night": 2,
-   "same_family": 0,
-   "capacity_same_night": 700,
+   "events_same_night": 3,
+   "same_family": 1,
+   "capacity_same_night": 850,
    "strongest_rival": "Druso @ Druso"
   },
   "first_seen": "2026-12-10",
@@ -7289,14 +7453,14 @@
   "km": 10.1,
   "venue_instagram": "oroneroloveandmusic",
   "venue_type": "club",
-  "venue_followers": 7881,
+  "venue_followers": 7877,
   "capacity": 400,
   "capacity_source": "stima",
   "room": null,
   "entry": "a pagamento",
   "price": null,
   "tickets": "https://www.ticketsms.it/event/-The-History-Night-Nembro-Oronero-Garden-23-01-2027",
-  "image": "https://scontent-dfw6-1.cdninstagram.com/v/t51.82787-15/918036415_18582894121075006_1213827381999366117_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=1-eajvYrsYsQ7kNvwEkBXHn&_nc_oc=AdqsC0ztaKcJByg4-nvc8zvqLXe4WkQcJeVyw9sA_ItFRzxNyTEuJkwBglzgoAgJ3lo&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=YVD0lxlBcn8Um8QVT1JH5Q&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQY3fyqXmiNkaZVK3ZdFYRJXyma3KL3_5Ef7swNTOYaD2Q&oe=6B39FD5E",
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/918036415_18582894121075006_1213827381999366117_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=QNW0HJnjLsoQ7kNvwG3V2UZ&_nc_oc=AdpwhKGG7qRxLExaBfE8sXndMDspJUPOvrSn39kpkivXDbWUjHZ22BY4yzxxHb_ENxI&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=IwXI2ejzEzkfVYJ97vDp9g&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQY4iLGHRrJsZ1VfxCJa0UxD3wToJw-8tEh1mZ78EMqBHw&oe=6B3ED2DE",
   "score": 48.6,
   "score_parts": {
    "venue": 6,
@@ -9216,14 +9380,14 @@
   "km": 16.6,
   "venue_instagram": "liveclub",
   "venue_type": "live_club",
-  "venue_followers": 33870,
+  "venue_followers": 33851,
   "capacity": 2500,
   "capacity_source": "stima",
   "room": null,
   "entry": "a pagamento",
   "price": null,
   "tickets": null,
-  "image": "https://scontent-dfw6-1.cdninstagram.com/v/t39.30808-6/930287706_1486853230211433_3205967912849776004_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZT6kgRe0XSsQ7kNvwGMsdXU&_nc_oc=AdqkZeW06HxRAQXYfCxTMxJZ7XwpVxSQGi13rTJtpIZsJLMplZyCeUbhSS91uk7CaPk&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=fBqiKs0UszOtJorSg37zxQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQb8UIrYm10wEkLeAikgx_Xi2EQ9rJPJSEDhZysKWcXcVQ&oe=6B3A0BA9",
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t39.30808-6/930287706_1486853230211433_3205967912849776004_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=CrPN7jsqh6sQ7kNvwEfgly9&_nc_oc=AdpbStt7cRR4j1LsddkOrcyRQn-5nVQ_A7UDX5d--AzVil3X_YlaCkaeu5Uo8ZXaooc&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=bmRrzUGt-tnsi2gEXJL5BQ&_nc_ct=FQQlAhUILDwVChUCAAAA&oh=00_AQYVbU7BLE4wUKjW-S-0K7qwO5UfAFbUOaTfYMkNzSjtAw&oe=6B3EE129",
   "score": 46.9,
   "score_parts": {
    "promoter": 0.0,
@@ -11915,14 +12079,14 @@
   "km": 16.6,
   "venue_instagram": "liveclub",
   "venue_type": "live_club",
-  "venue_followers": 33870,
+  "venue_followers": 33851,
   "capacity": 2500,
   "capacity_source": "stima",
   "room": null,
   "entry": "a pagamento",
   "price": null,
   "tickets": null,
-  "image": "https://scontent-dfw6-2.cdninstagram.com/v/t51.82787-15/958749599_18664419808042262_4933874857209621271_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6mWU2MDnOUMQ7kNvwGpVwvq&_nc_oc=AdrOLI_JAJhkCBZfyscogJEVlcRLGMLOq6XiKbQChjydHNaGE3TfovYynxC0i0MPuYs&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=fBqiKs0UszOtJorSg37zxQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZS_1mJh-fcypTBylGEYaBCDv7qlsep28GqUMiSPDiAHQ&oe=6B3A0DE8",
+  "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958749599_18664419808042262_4933874857209621271_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=XB49bbhsN_YQ7kNvwGy-YRS&_nc_oc=AdojELAXYrLol_8mbmuSJGybxWuMabK-Hq5JDTY4nA84CVfIjQeIYAMeDkCxDjWnr78&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=bmRrzUGt-tnsi2gEXJL5BQ&_nc_ct=FQQlAhUILDwVChUCAAAA&oh=00_AQZWF_ze9SGt0QJ_5bLdoKVyazBz2D1MPW46POKL3ZP7oQ&oe=6B3EE368",
   "score": 46.9,
   "score_parts": {
    "promoter": 0.0,
@@ -11968,7 +12132,7 @@
   "party": "Bucolic Party",
   "promoter_name": "Bucolic Party",
   "promoter_instagram": "bucolic.party",
-  "promoter_followers": 342,
+  "promoter_followers": 341,
   "headliner": "marzia",
   "guests": [
    {
@@ -12001,7 +12165,7 @@
   "entry": null,
   "price": null,
   "tickets": null,
-  "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958132725_17998496514079152_2499671065472829883_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=inQDP5na6UIQ7kNvwFglQer&_nc_oc=AdodnH-Qk24waLQddGvWXnsdbUJmUvB7YhuT6ZEHifN6q0M59_2NK42WuKa_6BdQ-34&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZvHeMXp7Vz9euwbnhMzmlw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQbd36CJkCzRAsJDQfM0Moi8fW0GHrGLcS3z7XzlJY6L5g&oe=6B396B28",
+  "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958132725_17998496514079152_2499671065472829883_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=WZdYkVhRPs0Q7kNvwFvDYRV&_nc_oc=AdoHMFX18RM1lNsux0Z1d1rTXJVg6VUnqPjsDorX_usrfKv6bq7XFflEt0juDA_ysyc&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=DcM6yryCr7TlIiPi-5IMJw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQa74PLFaes5H4YrUEGQ3TsLBR30m0uQPAyM-dZVxK7Jig&oe=6B3EE968",
   "score": 47.6,
   "score_parts": {
    "promoter": 0.0,
