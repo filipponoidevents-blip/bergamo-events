@@ -1,14 +1,14 @@
 # Calendario per promoter · Bergamo e dintorni
 
-Aggiornato 01/01/2027 17:01. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
+Aggiornato 02/01/2027 00:11. Solo serate in zona (entro 25 km). Carico = somma dei voti delle serate della stessa sera: più è alto, più la sera è contesa.
 
 Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 29/01 sono ancora quasi vuote.
 
 ## Le prossime sere da weekend più libere
 
-- **venerdì 01/01** · festivo (Capodanno): 2 serate, carico 112.7, manca Hip Hop / Trap, Commerciale
 - **martedì 05/01** · prefestivo (Epifania): 3 serate, carico 130.2, manca Hip Hop / Trap
 - **venerdì 08/01**: 3 serate, carico 110.1, manca Hip Hop / Trap, Commerciale
+- **sabato 09/01**: 4 serate, carico 188.3, manca Hip Hop / Trap, Commerciale
 - **venerdì 15/01**: 1 serate, carico 40.2, manca House / Elettronica, Hip Hop / Trap, Commerciale
 - **sabato 16/01**: 2 serate, carico 110.0, manca Hip Hop / Trap, Commerciale
 - **venerdì 22/01**: 0 serate, carico 0, manca House / Elettronica, Hip Hop / Trap, Commerciale
@@ -19,7 +19,6 @@ Gli annunci arrivano di solito 1-3 settimane prima: le date dopo il 29/01 sono a
 
 | Data | Sera | Serate | Carico | Capienza impegnata | Generi | Le più forti |
 |---|---|---|---|---|---|---|
-| 01/01 ven (festivo (Capodanno)) | media | 2 | 112.7 | 3300 | House 2 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999; [Tech House] Tiky Klub |
 | 02/01 sab | media | 7 | 345.2 | 6250 | House 1, Commerciale 4, Altro 2 | [Techno, Hard Techno] Bolgia · Galactica Festival w/ 999999999; Divina Music Bar · Miss DIVINA Fulvio Facchinetti; [Commerciale] Queen Club · Chewing Gum |
 | 03/01 dom | tranquilla | 1 | 44.1 | 500 | Commerciale 1 | [Commerciale] Bobadilla · Aperitivo Martini |
 | 05/01 mar (prefestivo (Epifania)) | media | 3 | 130.2 | 1200 | House 2, Commerciale 1 | [Tech House / Minimal] Vibe Club · Offline w/ TRAP KARTEL; [Hard Techno] Queen Club · Code; [Revival / Commerciale] Druso · Si Torna Negli Anni '90! |
